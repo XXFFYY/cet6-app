@@ -4,11 +4,15 @@ const {buildSync} = require('esbuild');
 const root = path.resolve(__dirname, '../..');
 const compiled = buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export {renderMarkdown} from './src/utils/renderMarkdown'; export {requestCPA,createCPAPayload,CPA_TIMEOUT_MS,CPARequestError} from './src/services/cpa'; export {askFollowUpQuestion,getOrGenerateExplanation} from './src/services/aiExplanation';"},bundle:true,write:false,platform:'node',format:'cjs'});
 const loaded={exports:{}};new Function('module','exports',compiled.outputFiles[0].text)(loaded,loaded.exports);
-const {renderMarkdown,requestCPA,CPA_TIMEOUT_MS,CPARequestError,askFollowUpQuestion,getOrGenerateExplanation}=loaded.exports;
+const {renderMarkdown,requestCPA,createCPAPayload,CPA_TIMEOUT_MS,CPARequestError,askFollowUpQuestion,getOrGenerateExplanation}=loaded.exports;
 const checks=[];
 (async()=>{
   const globals={fetch:global.fetch,localStorage:global.localStorage,setTimeout:global.setTimeout,clearTimeout:global.clearTimeout,error:console.error};
   try {
+    const capped=createCPAPayload({messages:[],reasoning_effort:'low',max_tokens:800});
+    assert.equal(capped.max_tokens,800);assert.equal(capped.model,'gemini-3.8-flash-high');
+    for(const max_tokens of [undefined,0,-1,NaN,Infinity,'800'])assert.equal('max_tokens' in createCPAPayload({messages:[],max_tokens}),false);
+    checks.push('CPA passes a positive finite max_tokens unchanged and omits unset/invalid limits without changing the model');
     const html=renderMarkdown('**state** 与 `status`\r\n这是第二行。\r\n\r\n1. 内在状态\n2. 身份地位\n\n* 一个要点\n- 另一个要点\n\n> 口诀：看**内在**，选 `state`。');
     assert.match(html,/<strong>state<\/strong>/);assert.match(html,/<code class="md-code">status<\/code>/);
     assert.match(html,/这是第二行。<\/p>/);assert.match(html,/<ol start="1"><li>内在状态<\/li><li>身份地位<\/li><\/ol>/);

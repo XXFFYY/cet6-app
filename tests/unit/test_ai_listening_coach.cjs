@@ -42,6 +42,10 @@ function reportFor(source) {
     assert.equal(requests[0].body.model, api.CPA_MODEL);
     assert.deepEqual(requests[0].body.response_format, { type: 'json_object' });
     assert.equal(requests[0].body.reasoning_effort, 'low');
+    assert.equal(requests[0].body.max_tokens, 800);
+    assert.match(requests[0].body.messages[0].content, /20\s*字以内/);
+    assert.match(requests[0].body.messages[0].content, /25\s*字以内/);
+    assert.ok(requests[0].body.messages[0].content.length < 800, 'Report instructions must remain concise');
     assert.match(requests[0].body.messages[0].content, /没有听到录音/);
     assert.match(requests[0].body.messages[0].content, /失爆/);
     assert.equal(cache.get('cet6_ai_coach_7'), JSON.stringify(report));
@@ -107,6 +111,81 @@ function reportFor(source) {
     assert.equal(requests.length, count);
     await assert.rejects(api.getOrGenerateListeningCoachReport({ ...sentence, text: '' }), /不可用/);
     checks.push('Follow-up includes the sentence, report and conversation history, accepts Markdown, and rejects empty/stale questions');
+
+    const savedGlobals = { window: global.window, setTimeout: global.setTimeout, clearTimeout: global.clearTimeout, error: console.error };
+    try {
+      Object.defineProperty(global, 'localStorage', { configurable: true, value: { getItem: key => cache.get(key) ?? null, setItem: (key, value) => cache.set(key, value) } });
+      let now = 0, nextId = 0;
+      const timers = new Map(), idles = new Map(), loggedErrors = [];
+      global.setTimeout = (fn, delay) => { const id = ++nextId; timers.set(id, { fn, at: now + delay }); return id; };
+      global.clearTimeout = id => timers.delete(id);
+      global.window = { location: { hostname: 'localhost' },
+        requestIdleCallback: fn => { const id = ++nextId; idles.set(id, fn); return id; },
+        cancelIdleCallback: id => idles.delete(id) };
+      console.error = (...args) => loggedErrors.push(args);
+      const settle = async () => { for (let i = 0; i < 20; i++) await Promise.resolve(); };
+      const tick = async ms => {
+        const end = now + ms;
+        while (true) {
+          const due = [...timers].filter(([, timer]) => timer.at <= end).sort((a, b) => a[1].at - b[1].at)[0];
+          if (!due) break;
+          timers.delete(due[0]); now = due[1].at; due[1].fn(); await settle();
+        }
+        now = end; await settle();
+      };
+      const runIdle = async () => {
+        for (const [id, fn] of [...idles]) { idles.delete(id); fn(); }
+        await settle();
+      };
+      const warmer = api.createListeningCoachPrewarmer(), otherWarmer = api.createListeningCoachPrewarmer();
+      const source = id => ({ sentence_id: `warm-${id}`, text: `Warm sentence ${id}.` });
+      let release;
+      responder = body => new Promise(resolve => { release = () => resolve(JSON.stringify(reportFor(JSON.parse(body.messages.at(-1).content)))); });
+      const baseline = requests.length;
+      warmer.schedule(source('stale')); await tick(1499);
+      warmer.schedule(source('current')); await tick(1499);
+      assert.equal(requests.length, baseline, 'Rapid sentence changes must restart the 1.5s debounce');
+      await tick(1); assert.equal(requests.length, baseline, 'Debounce completion must wait for idle');
+      await runIdle(); assert.equal(requests.length, baseline + 1);
+      assert.equal(JSON.parse(requests.at(-1).body.messages.at(-1).content).sentence_id, 'warm-current');
+      const foreground = api.getOrGenerateListeningCoachReport(source('current'));
+      assert.equal(requests.length, baseline + 1, 'Clicking while warming must reuse the same request');
+      warmer.schedule(source('obsolete')); await tick(1500); await runIdle();
+      warmer.schedule(source('latest')); await tick(1500); await runIdle();
+      otherWarmer.schedule(source('other-workspace')); await tick(1500); await runIdle();
+      assert.equal(requests.length, baseline + 1, 'Only one prewarm may run globally');
+      otherWarmer.cancel();
+      release(); await foreground; await settle(); await runIdle();
+      assert.equal(requests.length, baseline + 2);
+      assert.equal(JSON.parse(requests.at(-1).body.messages.at(-1).content).sentence_id, 'warm-latest', 'Only the latest still-active queued sentence may start');
+      assert.ok(api.getCachedListeningCoachReport(source('current')));
+      release(); await settle();
+      assert.ok(api.getCachedListeningCoachReport(source('latest')));
+      warmer.schedule(source('latest')); await tick(1600); await runIdle();
+      assert.equal(requests.length, baseline + 2, 'Cached sentences must skip prewarming');
+      warmer.schedule(source('cancel-debounce')); await tick(1400); warmer.cancel(); await tick(200); await runIdle();
+      warmer.schedule(source('cancel-idle')); await tick(1500); warmer.cancel(); await runIdle();
+      assert.equal(requests.length, baseline + 2, 'Pause/unmount must cancel debounce and idle work');
+      checks.push('Prewarm debounces rapid changes, waits for idle, reuses foreground promises, caches reports, globally serializes requests and cancels stale work');
+
+      delete global.window.requestIdleCallback;
+      responder = body => JSON.stringify(reportFor(JSON.parse(body.messages.at(-1).content)));
+      warmer.schedule(source('fallback')); await tick(1500);
+      assert.ok(api.getCachedListeningCoachReport(source('fallback')), 'Browsers without idle callbacks use a timer');
+      responder = () => { throw new Error('Offline'); };
+      warmer.schedule(source('offline')); await tick(1500); await settle();
+      assert.equal(api.getCachedListeningCoachReport(source('offline')), null);
+      assert.deepEqual(loggedErrors, [], 'Failed background requests must not log errors');
+      responder = body => JSON.stringify(reportFor(JSON.parse(body.messages.at(-1).content)));
+      await api.getOrGenerateListeningCoachReport(source('offline'));
+      warmer.schedule(source('recovered')); await tick(1500);
+      assert.ok(api.getCachedListeningCoachReport(source('recovered')), 'A failure must release the global prewarm slot');
+      warmer.cancel(); otherWarmer.cancel();
+      checks.push('Timer fallback works; offline prewarm fails silently, releases its slot and permits foreground retry');
+    } finally {
+      if (savedGlobals.window === undefined) delete global.window; else global.window = savedGlobals.window;
+      global.setTimeout = savedGlobals.setTimeout; global.clearTimeout = savedGlobals.clearTimeout; console.error = savedGlobals.error;
+    }
 
     console.log(JSON.stringify({ passed: checks.length, checks }, null, 2));
   } finally {

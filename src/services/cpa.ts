@@ -11,6 +11,7 @@ export interface CPARequestOptions {
   messages: { role: 'system' | 'user' | 'assistant'; content: string }[]
   response_format?: { type: 'json_object' }
   reasoning_effort?: 'none' | 'low' | 'medium' | 'high'
+  max_tokens?: number
   timeoutMs?: number
   silent?: boolean
 }
@@ -26,6 +27,9 @@ export function createCPAPayload(options: CPARequestOptions) {
   if (effort === 'none') {
     payload.thinking = { type: 'disabled' }
     payload.thinking_budget = 0
+  }
+  if (typeof options.max_tokens === 'number' && Number.isFinite(options.max_tokens) && options.max_tokens > 0) {
+    payload.max_tokens = options.max_tokens
   }
   return payload
 }

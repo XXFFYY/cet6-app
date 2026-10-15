@@ -1,0 +1,61 @@
+{
+  "task": "cet6-listening-coach-speed-optimization-20261015",
+  "model": "gemini-3.8-flash-high",
+  "request": {
+    "max_tokens": 800,
+    "reasoning_effort": "low"
+  },
+  "liveSample": {
+    "elapsedMs": 5677,
+    "usage": {
+      "completion_tokens": 222,
+      "total_tokens": 537,
+      "prompt_tokens": 315
+    },
+    "sentence": "That's all I'm going to say.",
+    "samples": 1
+  },
+  "browser": {
+    "passed": true,
+    "results": [
+      {
+        "width": 390,
+        "cachedOpenMs": 145,
+        "noLoadingFrame": true,
+        "requests": [
+          "prewarm-1",
+          "prewarm-2",
+          "prewarm-2"
+        ],
+        "debounce": true,
+        "silentFailure": true,
+        "pauseAndUnmount": true
+      },
+      {
+        "width": 1280,
+        "cachedOpenMs": 114,
+        "noLoadingFrame": true,
+        "requests": [
+          "prewarm-1",
+          "prewarm-2",
+          "prewarm-2"
+        ],
+        "debounce": true,
+        "silentFailure": true,
+        "pauseAndUnmount": true
+      }
+    ],
+    "errors": []
+  },
+  "existingCoachRegression": {
+    "passed": 6,
+    "checks": [
+      "390: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+      "390: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+      "390: malformed report has a working retry; switching units closes the coach and discards a late answer",
+      "1280: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+      "1280: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+      "1280: malformed report has a working retry; switching units closes the coach and discards a late answer"
+    ]
+  }
+}

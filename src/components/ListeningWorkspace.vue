@@ -7,6 +7,7 @@ import { ensureAudioSession, setAudioSessionMode, setListeningMediaMetadata, set
 import { usePaperStore } from '../stores/paperStore'
 import InteractiveText from './InteractiveText.vue'
 import ListeningCoachSheet from './ListeningCoachSheet.vue'
+import { createListeningCoachPrewarmer } from '../services/aiListeningCoach'
 import { findListeningLoopSentence, listeningLoopRestartMs, nextListeningLoopMode, validListeningLoopRange, type LoopMode, type ListeningLoopRange } from '../services/listeningLoop'
 import { dismissCustomSelection, customSelectionState } from '../services/customSelection'
 import { useQuestionSwipe } from '../composables/useQuestionSwipe'
@@ -145,6 +146,14 @@ const currentSentence = computed(() => transcript.value.find(sentence => sentenc
 const activeSentenceId = computed(() => (loopMode.value === 'sentence' ? currentSentence.value?.sentence_id : null) ?? transcript.value.find(sentence =>
   store.audioCurrentTimeMs >= sentence.start_ms && store.audioCurrentTimeMs < sentence.end_ms
 )?.sentence_id ?? null)
+const coachPrewarmer = createListeningCoachPrewarmer()
+watch([() => store.audioPlaying, activeSentenceId, transcript, coachSentence,
+  () => customSelectionState.active, () => store.globalLookupModal], () => {
+  const sentence = store.audioPlaying && !coachSentence.value && !customSelectionState.active && !store.globalLookupModal
+    ? transcript.value.find(item => item.sentence_id === activeSentenceId.value) : null
+  coachPrewarmer.schedule(sentence ?? null)
+}, { immediate: true })
+onBeforeUnmount(coachPrewarmer.cancel)
 const loopLabel = computed(() => loopMode.value === 'sentence' ? '单句循环' : loopUnit.value ? '篇章循环' : '循环关闭')
 const loopTooltip = computed(() => `${loopLabel.value} · 点击切换为${loopMode.value === 'none' ? '篇章循环' : loopMode.value === 'unit' ? '单句循环' : '无循环'}`)
 
