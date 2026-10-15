@@ -545,7 +545,7 @@ function playTranscriptSentence(sentence: ListeningTranscriptSentence) {
   // Reuse the player seek path, which also starts paused audio and catches play errors.
   store.seekAudioToMs(sentence.start_ms)
   store.audioPlaying = true
-  void nextTick(() => scrollToActiveSentence(true))
+  void nextTick(() => scrollToActiveSentence())
 }
 function clickTranscriptRow(sentence:ListeningTranscriptSentence,event:MouseEvent){
   if(window.getSelection()?.toString()||(event.target as Element|null)?.closest('.transcript-translation'))return
@@ -577,7 +577,7 @@ watch(() => store.currentListeningUnit, async () => {
   if (!transcript.value.length) showTranscript.value = false
   await nextTick()
   if (store.audioPlaying && transcriptList.value) transcriptList.value.scrollTop = 0
-  if (store.audioPlaying && showTranscript.value) scrollToActiveSentence()
+  if (store.audioPlaying && showTranscript.value) scrollToActiveSentence(true)
 })
 
 // 当前单元内已答题数
@@ -1620,7 +1620,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 .transcript-header-actions .transcript-follow-btn { display: inline-flex; align-items: center; justify-content: center; width: 62px; height: 44px; min-height: 44px; padding: 6px; font-size: 11px; border: 1px solid var(--accent-olive); background: rgba(90,115,89,.12); flex-shrink: 0; }
 .transcript-header-actions .transcript-follow-btn.is-following { border-color: transparent; background: rgba(90,115,89,.05); }
 .transcript-list { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 8px 12px 24px; overflow-anchor: none; }
-.transcript-sentence { display: flex; width: 100%; align-items: flex-start; gap: 10px; text-align: left; padding: 8px 10px; border-radius: 8px; border-left: 3px solid transparent; color: #2e2b27; }
+.transcript-sentence { display: flex; width: 100%; align-items: flex-start; gap: 10px; text-align: left; padding: 8px 10px; border-radius: 8px; border-left: 3px solid transparent; color: #2e2b27; transition: background-color 0.25s ease, border-color 0.25s ease; }
 .transcript-sentence + .transcript-sentence { margin-top: 3px; }
 @media (hover: hover) and (pointer: fine) { .transcript-sentence:hover { background: rgba(90,115,89,.04); } }
 .transcript-list, .transcript-sentence, .transcript-list :deep(.word-token) { -webkit-tap-highlight-color: transparent; }
@@ -1635,7 +1635,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 .listening-coach-trigger { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 9px; border-radius: 10px; color: var(--accent-olive); background: rgba(90,115,89,.07); font-size: 11px; }
 .sentence-loop-badge { display: inline-flex; align-items: center; gap: 4px; border-radius: 20px; padding: 3px 7px; background: rgba(90,115,89,.12); color: var(--accent-olive); font-size: 10px; }
 .listening-coach-trigger:focus-visible { outline: 2px solid var(--accent-olive); outline-offset: 2px; }
-.transcript-text { min-width: 0; overflow-wrap: break-word; word-break: normal; white-space: normal; font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; }
+.transcript-text { min-width: 0; overflow-wrap: break-word; word-break: normal; white-space: normal; font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; transition: color 0.25s ease; }
 .transcript-sentence.active .transcript-text { color: #435941; }
 .transcript-translation { font-size: 12.5px; line-height: 1.5; color: #5a7359; font-family: var(--font-sans,system-ui); opacity: .92; padding-top: 2px; }
 .transcript-translation-pending { font-size: 12px; color: #a8a29e; font-style: italic; }
@@ -1686,5 +1686,5 @@ function handleListeningTextSelection(sentenceText?: string) {
 .tips-list li + li { margin-top: 14px; }
 @media (max-width: 360px) { .listening-slim-header { gap: 3px; padding-inline: 6px; } .compact-unit-title { font-size: 14px; } .compact-unit-meta { font-size: 9px; } .dock-left, .dock-right { gap: 4px; } .listening-action-dock { padding-inline: 8px; } .q-card-header { gap: 3px; } .q-status-box { gap: 3px; } }
 @media (max-width: 600px) { .unit-questions-bar { gap: 8px; padding-inline: 10px; } .unit-question-pills { gap: 6px; } .bar-toggle-btn { padding-inline: 7px; } }
-@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet, .question-stem-enter-active, .question-stem-leave-active, .bar-toggle-btn { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet, .question-stem-enter-active, .question-stem-leave-active, .bar-toggle-btn, .transcript-sentence, .transcript-text { transition: none; } }
 </style>

@@ -10,6 +10,13 @@ import {
   retryCustomSelection
 } from '../services/customSelection'
 import DefinitionList from './DefinitionList.vue'
+import { useVocabularyNotebookStore } from '../stores/vocabularyNotebookStore'
+
+const notebook = useVocabularyNotebookStore()
+const disconnectNotebook = notebook.connect()
+watch(() => notebook.hasWord(customSelectionState.text), saved => {
+  if (customSelectionState.active) customSelectionState.isSaved = saved
+}, { flush: 'sync' })
 
 const popoverEl = ref<HTMLElement | null>(null)
 const viewport = reactive({ width: window.innerWidth, height: window.innerHeight })
@@ -85,6 +92,7 @@ onMounted(() => {
 })
 
 onUnmounted(() => {
+  disconnectNotebook()
   document.removeEventListener('pointerdown', handleDocumentClick)
   window.removeEventListener('scroll', handleScroll, { capture: true })
   window.removeEventListener('resize', updateViewport)
@@ -176,7 +184,8 @@ onUnmounted(() => {
           <button
             class="action-btn save-btn"
             :class="{ 'is-saved': customSelectionState.isSaved }"
-            :disabled="customSelectionState.loading || customSelectionState.error || !customSelectionState.translation"
+            :aria-pressed="customSelectionState.isSaved"
+            :disabled="!customSelectionState.isSaved && (customSelectionState.loading || customSelectionState.error || !customSelectionState.translation)"
             @click="saveCurrentSelectionToNotebook"
           >
             {{ customSelectionState.isSaved ? '✓ 已收藏' : '★ 收藏' }}

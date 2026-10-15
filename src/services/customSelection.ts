@@ -2,6 +2,7 @@ import { reactive } from 'vue'
 import { lookupWordOrPhrase, currentDefinitionText, getFastLocalLookup, type DefinitionItem, type MeaningSelectionSource } from './dictionary'
 import { saveWordToNotebook } from './storage'
 import { usePaperStore } from '../stores/paperStore'
+import { useVocabularyNotebookStore } from '../stores/vocabularyNotebookStore'
 import type { VocabularySourceContext } from '../types/paper'
 
 export interface PopoverRect {
@@ -69,6 +70,16 @@ export const customSelectionState = reactive<CustomSelectionState>({
 })
 
 let currentQueryId = 0
+let saveToastTimer: ReturnType<typeof setTimeout> | undefined
+
+function showSaveToast(message: string) {
+  clearTimeout(saveToastTimer)
+  customSelectionState.saveToast = message
+  const queryId = currentQueryId
+  saveToastTimer = setTimeout(() => {
+    if (queryId === currentQueryId) customSelectionState.saveToast = ''
+  }, 2000)
+}
 
 /**
  * 触发自定义划词查询并定位浮窗
@@ -108,7 +119,7 @@ export async function triggerCustomSelection(params: {
   customSelectionState.shrinkRight = params.onShrinkRight
   customSelectionState.clearSelection = params.onClear
 
-  customSelectionState.isSaved = false
+  customSelectionState.isSaved = useVocabularyNotebookStore().hasWord(clean)
   customSelectionState.saveToast = ''
   customSelectionState.error = false
   customSelectionState.errorMessage = ''
@@ -209,6 +220,8 @@ export function updateCustomSelectionControls(controls: {
  */
 export function dismissCustomSelection() {
   currentQueryId++
+  clearTimeout(saveToastTimer)
+  window.getSelection()?.removeAllRanges()
   if (customSelectionState.clearSelection) {
     try {
       customSelectionState.clearSelection()
@@ -244,6 +257,11 @@ export function dismissCustomSelection() {
  * 一键保存至生词本
  */
 export async function saveCurrentSelectionToNotebook() {
+  if (!customSelectionState.active) return
+  if (customSelectionState.isSaved) {
+    showSaveToast('已在生词本中')
+    return
+  }
   if (!customSelectionState.text || customSelectionState.loading || customSelectionState.error) return
   const queryId = currentQueryId
   try {
@@ -255,16 +273,10 @@ export async function saveCurrentSelectionToNotebook() {
     })
     if (queryId !== currentQueryId) return
     customSelectionState.isSaved = true
-    customSelectionState.saveToast = '已收藏'
-    setTimeout(() => {
-      if (queryId === currentQueryId) customSelectionState.saveToast = ''
-    }, 2000)
+    showSaveToast('已收藏')
   } catch (e) {
     if (queryId !== currentQueryId) return
-    customSelectionState.saveToast = '收藏失败'
-    setTimeout(() => {
-      if (queryId === currentQueryId) customSelectionState.saveToast = ''
-    }, 2000)
+    showSaveToast('收藏失败')
   }
 }
 

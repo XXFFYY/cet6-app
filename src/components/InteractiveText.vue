@@ -1,12 +1,11 @@
 <script setup lang="ts">
-import { computed, ref, watch, onUnmounted, nextTick } from 'vue'
+import { computed, ref, watch, onBeforeUnmount, nextTick } from 'vue'
 import { createLongPress } from '../services/longPress'
 import { usePaperStore } from '../stores/paperStore'
 import {
   customSelectionState,
   triggerCustomSelection,
   updateCustomSelectionRect,
-  updateCustomSelectionControls,
   dismissCustomSelection,
   type PopoverRect
 } from '../services/customSelection'
@@ -69,15 +68,22 @@ const totalWords = computed(() => {
 // 选中的词元索引范围 [start, end]（闭区间）
 const selectedRange = ref<{ start: number; end: number } | null>(null)
 const wrapperEl = ref<HTMLElement | null>(null)
+let selectionRevision = 0
+let activeHandle: 'left' | 'right' | null = null
+let initialRange: { start: number; end: number } | null = null
 
 // Activation writes active before ownership; observe each field without clearing a new selection.
 function clearSelectedRange() {
+  selectionRevision++
   selectedRange.value = null
   activeHandle = null
   initialRange = null
 }
 watch(() => customSelectionState.active, active => {
-  if (!active) clearSelectedRange()
+  if (!active) {
+    clearSelectedRange()
+    if (customSelectionState.activeInstanceId === instanceId) window.getSelection()?.removeAllRanges()
+  }
 }, { flush: 'sync' })
 watch(() => customSelectionState.activeInstanceId, owner => {
   if (owner !== instanceId) clearSelectedRange()
@@ -151,51 +157,55 @@ function computeCombinedRect(start: number, end: number): PopoverRect | null {
 
 // 执行选区更新并同步至全局 popover
 function applySelection(start: number, end: number) {
+  const rect = computeCombinedRect(start, end)
+  if (!rect || !props.enableWordLookup) return
   selectedRange.value = { start, end }
-  nextTick(() => {
-    const rect = computeCombinedRect(start, end)
-    if (!rect) return
-    const text = getSelectedText(start, end)
-    const canExpandLeft = start > 0
-    const canExpandRight = end < totalWords.value - 1
-    const canShrinkLeft = start < end
-    const canShrinkRight = start < end
+  const revision = ++selectionRevision
+  // Claim ownership synchronously; a queued render must never reopen a dismissed selection.
+  const text = getSelectedText(start, end)
+  const canExpandLeft = start > 0
+  const canExpandRight = end < totalWords.value - 1
+  const canShrinkLeft = start < end
+  const canShrinkRight = start < end
 
-    triggerCustomSelection({
-      instanceId,
-      text,
-      contextSentence: props.contextSentence || props.text,
-      contextSource: store.vocabularySourceContext(props.contextSentence || props.text,
-        props.sentenceId || wrapperEl.value?.closest<HTMLElement>('[data-sentence-id]')?.dataset.sentenceId),
-      rect,
-      canExpandLeft,
-      canExpandRight,
-      canShrinkLeft,
-      canShrinkRight,
-      onExpandLeft: () => {
-        if (selectedRange.value && selectedRange.value.start > 0) {
-          applySelection(selectedRange.value.start - 1, selectedRange.value.end)
-        }
-      },
-      onExpandRight: () => {
-        if (selectedRange.value && selectedRange.value.end < totalWords.value - 1) {
-          applySelection(selectedRange.value.start, selectedRange.value.end + 1)
-        }
-      },
-      onShrinkLeft: () => {
-        if (selectedRange.value && selectedRange.value.start < selectedRange.value.end) {
-          applySelection(selectedRange.value.start + 1, selectedRange.value.end)
-        }
-      },
-      onShrinkRight: () => {
-        if (selectedRange.value && selectedRange.value.start < selectedRange.value.end) {
-          applySelection(selectedRange.value.start, selectedRange.value.end - 1)
-        }
-      },
-      onClear: () => {
-        selectedRange.value = null
+  triggerCustomSelection({
+    instanceId,
+    text,
+    contextSentence: props.contextSentence || props.text,
+    contextSource: store.vocabularySourceContext(props.contextSentence || props.text,
+      props.sentenceId || wrapperEl.value?.closest<HTMLElement>('[data-sentence-id]')?.dataset.sentenceId),
+    rect,
+    canExpandLeft,
+    canExpandRight,
+    canShrinkLeft,
+    canShrinkRight,
+    onExpandLeft: () => {
+      if (selectedRange.value && selectedRange.value.start > 0) {
+        applySelection(selectedRange.value.start - 1, selectedRange.value.end)
       }
-    })
+    },
+    onExpandRight: () => {
+      if (selectedRange.value && selectedRange.value.end < totalWords.value - 1) {
+        applySelection(selectedRange.value.start, selectedRange.value.end + 1)
+      }
+    },
+    onShrinkLeft: () => {
+      if (selectedRange.value && selectedRange.value.start < selectedRange.value.end) {
+        applySelection(selectedRange.value.start + 1, selectedRange.value.end)
+      }
+    },
+    onShrinkRight: () => {
+      if (selectedRange.value && selectedRange.value.start < selectedRange.value.end) {
+        applySelection(selectedRange.value.start, selectedRange.value.end - 1)
+      }
+    },
+    onClear: clearSelectedRange
+  })
+  void nextTick(() => {
+    if (revision !== selectionRevision || !customSelectionState.active || customSelectionState.activeInstanceId !== instanceId) return
+    // Selected words become bold, so refine geometry after their new layout renders.
+    const updated = computeCombinedRect(start, end)
+    if (updated) updateCustomSelectionRect(updated)
   })
 }
 
@@ -206,27 +216,29 @@ const wordPress=createLongPress((_event,target)=>{
 })
 function handleWordClick(_wordIdx:number,event:MouseEvent){
   if(wordPress.consumeClick())return
+  dismissCustomSelection()
   emit('sentenceClick',event)
 }
-watch(()=>[props.text,props.enableWordLookup],()=>wordPress.cancel())
+watch(() => [props.text, props.contextSentence, props.sentenceId, props.enableWordLookup], () => {
+  wordPress.cancel()
+  if (customSelectionState.activeInstanceId === instanceId) dismissCustomSelection()
+  clearSelectedRange()
+}, { flush: 'sync' })
 
 // 手柄拖拽扩展选区交互
-let activeHandle: 'left' | 'right' | null = null
-let handleTouchStartX = 0
-let initialRange: { start: number; end: number } | null = null
-
 function startHandleDrag(handle: 'left' | 'right', e: TouchEvent) {
-  if (!selectedRange.value) return
+  if (!selectedRange.value || !e.touches.length || !customSelectionState.active || customSelectionState.activeInstanceId !== instanceId) return
+  wordPress.cancel()
   activeHandle = handle
-  handleTouchStartX = e.touches[0].clientX
   initialRange = { ...selectedRange.value }
   // 阻止冒泡避免触发父级滚动干扰
   e.stopPropagation()
 }
 
 function handleHandleTouchMove(e: TouchEvent) {
-  if (!activeHandle || !initialRange || !wrapperEl.value) return
+  if (!activeHandle || !initialRange || !wrapperEl.value || !customSelectionState.active || customSelectionState.activeInstanceId !== instanceId) return
   const touch = e.touches[0]
+  if (!touch) return
   // 查找触摸点当前所指词元
   const el = document.elementFromPoint(touch.clientX, touch.clientY) as HTMLElement | null
   if (el) {
@@ -248,8 +260,8 @@ function handleHandleTouchMove(e: TouchEvent) {
   }
 }
 
-function handleHandleTouchEnd(e: TouchEvent) {
-  if (!activeHandle || !selectedRange.value) {
+function handleHandleTouchEnd() {
+  if (!activeHandle || !selectedRange.value || !customSelectionState.active || customSelectionState.activeInstanceId !== instanceId) {
     activeHandle = null
     initialRange = null
     return
@@ -260,19 +272,28 @@ function handleHandleTouchEnd(e: TouchEvent) {
   initialRange = null
 }
 
+function cancelHandleDrag() {
+  if (customSelectionState.activeInstanceId === instanceId) dismissCustomSelection()
+  clearSelectedRange()
+}
+
 function handleWrapperClick(e: MouseEvent) {
   // 如果点的是空白或标点，向外抛出句子点击事件
   const target = e.target as HTMLElement
   if (!target.classList.contains('word-token')) {
+    wordPress.cancel()
+    dismissCustomSelection()
+    clearSelectedRange()
     emit('sentenceClick', e)
   }
 }
 
-onUnmounted(() => {
+onBeforeUnmount(() => {
   wordPress.cancel()
   if (customSelectionState.activeInstanceId === instanceId) {
     dismissCustomSelection()
   }
+  clearSelectedRange()
 })
 </script>
 
@@ -297,16 +318,20 @@ onUnmounted(() => {
       ><span
           v-if="isRangeStart(token.wordIdx)"
           class="selection-handle handle-left"
+          @pointerdown.stop
           @touchstart.stop="startHandleDrag('left', $event)"
           @touchmove.stop="handleHandleTouchMove($event)"
-          @touchend.stop="handleHandleTouchEnd($event)"
+          @touchend.stop="handleHandleTouchEnd"
+          @touchcancel.stop="cancelHandleDrag"
           @click.stop
         ><span class="handle-pin"></span></span>{{ token.text }}<span
           v-if="isRangeEnd(token.wordIdx)"
           class="selection-handle handle-right"
+          @pointerdown.stop
           @touchstart.stop="startHandleDrag('right', $event)"
           @touchmove.stop="handleHandleTouchMove($event)"
-          @touchend.stop="handleHandleTouchEnd($event)"
+          @touchend.stop="handleHandleTouchEnd"
+          @touchcancel.stop="cancelHandleDrag"
           @click.stop
         ><span class="handle-pin"></span></span></span><span v-else class="sep-token">{{ token.text }}</span></template></span>
 </template>

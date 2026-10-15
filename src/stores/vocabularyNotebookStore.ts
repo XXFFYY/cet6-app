@@ -9,6 +9,7 @@ export const useVocabularyNotebookStore=defineStore('vocabularyNotebook',()=>{
   let requestId=0,consumers=0,timer:ReturnType<typeof setInterval>|undefined
   const stats=computed(()=>summarizeVocabulary(words.value,now.value))
   const byWord=computed(()=>new Map(words.value.map(entry=>[normalizeExactWord(entry.word),entry])))
+  function hasWord(text:string){return byWord.value.has(normalizeExactWord(text))}
   const byBook=computed(()=>{
     const map=new Map<string,WordEntry>()
     for(const entry of words.value)for(const context of entry.bookContexts || (entry.bookContext?[entry.bookContext]:[]))map.set(`${context.bookId}:${context.vocabularyId}`,entry)
@@ -27,5 +28,5 @@ export const useVocabularyNotebookStore=defineStore('vocabularyNotebook',()=>{
     if(++consumers===1){void refresh();window.addEventListener(VOCABULARY_CHANGED_EVENT,notify);window.addEventListener('focus',notify);document.addEventListener('visibilitychange',visible);timer=setInterval(()=>{now.value=Date.now()},60000);}
     return ()=>{if(--consumers===0){window.removeEventListener(VOCABULARY_CHANGED_EVENT,notify);window.removeEventListener('focus',notify);document.removeEventListener('visibilitychange',visible);clearInterval(timer);}}
   }
-  return {words,loading,error,now,stats,membership,refresh,apply,connect}
+  return {words,loading,error,now,stats,hasWord,membership,refresh,apply,connect}
 })
