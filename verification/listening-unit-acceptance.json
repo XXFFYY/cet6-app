@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "sha256": "72c8fdbe03d3262e9e36e3626a43f09b3ea745d805956ae8ff32fadfe9550caf",
+  "sha256": "8bffacd9cefaffcf39249e3709f5201c9dc8c3456d6a08afe28d6039bc0d1004",
   "checks": [
     "390: click while playing/paused and upward grabber release align the current sentence within 250ms, then settle at 36% without waiting for the next sentence",
     "390: paused gap falls back to the focused sentence",
@@ -20,12 +20,12 @@
       "trigger": "click",
       "playing": true,
       "immediate": {
-        "elapsedMs": 177.60000038146973,
-        "ratio": 0.43506493506493504,
+        "elapsedMs": 224.0999994277954,
+        "ratio": 0.30158730158730157,
         "sentenceId": 3,
-        "listHeight": 308,
-        "top": 554.875,
-        "bottom": 617.25
+        "listHeight": 252,
+        "top": 552.84375,
+        "bottom": 656.21875
       },
       "settled": {
         "ratio": 0.3587570621468927,
@@ -40,12 +40,12 @@
       "trigger": "click",
       "playing": false,
       "immediate": {
-        "elapsedMs": 130,
+        "elapsedMs": 144.69999980926514,
         "ratio": 0.30158730158730157,
         "sentenceId": 3,
         "listHeight": 252,
-        "top": 552.546875,
-        "bottom": 614.921875
+        "top": 552.921875,
+        "bottom": 656.296875
       },
       "settled": {
         "ratio": 0.3587570621468927,
@@ -60,12 +60,12 @@
       "trigger": "drag",
       "playing": false,
       "immediate": {
-        "elapsedMs": 105.29999923706055,
+        "elapsedMs": 109.39999961853027,
         "ratio": 0.3176895306859206,
         "sentenceId": 3,
         "listHeight": 277,
-        "top": 540.125,
-        "bottom": 602.5
+        "top": 540.140625,
+        "bottom": 643.515625
       },
       "settled": {
         "ratio": 0.3559322033898305,
@@ -107,15 +107,15 @@
       "trigger": "click",
       "playing": true,
       "immediate": {
-        "elapsedMs": 129.5999994277954,
+        "elapsedMs": 156.5999994277954,
         "ratio": 0.3007246376811594,
         "sentenceId": 3,
         "listHeight": 276,
-        "top": 592.15625,
-        "bottom": 652.15625
+        "top": 592.078125,
+        "bottom": 672.265625
       },
       "settled": {
-        "ratio": 0.34545454545454546,
+        "ratio": 0.34805194805194806,
         "active": 3
       }
     },
@@ -127,15 +127,15 @@
       "trigger": "click",
       "playing": false,
       "immediate": {
-        "elapsedMs": 130.5,
-        "ratio": 0.3007246376811594,
+        "elapsedMs": 168.70000076293945,
+        "ratio": 0.3333333333333333,
         "sentenceId": 3,
-        "listHeight": 276,
-        "top": 591.921875,
-        "bottom": 651.921875
+        "listHeight": 336,
+        "top": 561.03125,
+        "bottom": 641.21875
       },
       "settled": {
-        "ratio": 0.34545454545454546,
+        "ratio": 0.34805194805194806,
         "active": 3
       }
     },
@@ -147,12 +147,12 @@
       "trigger": "drag",
       "playing": false,
       "immediate": {
-        "elapsedMs": 112.60000038146973,
-        "ratio": 0.31666666666666665,
+        "elapsedMs": 102.69999980926514,
+        "ratio": 0.31893687707641194,
         "sentenceId": 3,
-        "listHeight": 300,
-        "top": 579.578125,
-        "bottom": 639.578125
+        "listHeight": 301,
+        "top": 580.453125,
+        "bottom": 660.640625
       },
       "settled": {
         "ratio": 0.34805194805194806,

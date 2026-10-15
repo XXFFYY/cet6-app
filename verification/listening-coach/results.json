@@ -1,0 +1,39 @@
+{
+  "checks": [
+    "390: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+    "390: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+    "390: malformed report has a working retry; switching units closes the coach and discards a late answer",
+    "1280: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+    "1280: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+    "1280: malformed report has a working retry; switching units closes the coach and discards a late answer"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "seeks": [
+        39906.093,
+        39900,
+        39900,
+        40800.302,
+        40800
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "seeks": [
+        39900,
+        39900,
+        39900,
+        40807.763,
+        40800
+      ]
+    }
+  ],
+  "errors": []
+}

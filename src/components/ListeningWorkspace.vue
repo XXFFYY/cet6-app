@@ -6,6 +6,8 @@ import { claimMediaFocus, onMediaFocus } from '../services/mediaFocus'
 import { ensureAudioSession, setAudioSessionMode, setListeningMediaMetadata, setMediaSessionPlaybackState, setMediaSessionAction } from '../services/audioSession'
 import { usePaperStore } from '../stores/paperStore'
 import InteractiveText from './InteractiveText.vue'
+import ListeningCoachSheet from './ListeningCoachSheet.vue'
+import { findListeningLoopSentence, listeningLoopRestartMs, nextListeningLoopMode, validListeningLoopRange, type LoopMode, type ListeningLoopRange } from '../services/listeningLoop'
 import { dismissCustomSelection, customSelectionState } from '../services/customSelection'
 import { useQuestionSwipe } from '../composables/useQuestionSwipe'
 import { createAudioSeekGuard } from '../services/audioSeekGuard'
@@ -27,6 +29,8 @@ import {
   ChevronDown,
   Lightbulb,
   MoreHorizontal,
+  Repeat,
+  Repeat1,
   X
 } from 'lucide-vue-next'
 import {
@@ -55,11 +59,14 @@ let dragUnitRange: { startMs: number; durationMs: number } | null = null
 const audioMuted = ref(false)
 const audioError = ref(false)
 const fallbackAttempted = ref(false)
-const loopUnit = ref(false)
+const loopMode = ref<LoopMode>('none')
+const loopUnit = computed(() => loopMode.value === 'unit')
+const sentenceLoopId = ref<number | null>(null)
+const coachSentence = ref<ListeningTranscriptSentence | null>(null)
 const showTipsDrawer = ref(false)
 const showTranscript = ref(store.contextView?.source.mode === 'listening')
 const questionSwipe = useQuestionSwipe({
-  disabled: () => showTranscript.value || unitPickerOpen.value || moreMenuOpen.value || showTipsDrawer.value || store.globalLookupModal || customSelectionState.active || !!store.wrongReview || !!store.workspaceWrongChallenge || !!store.contextView,
+  disabled: () => !!coachSentence.value || showTranscript.value || unitPickerOpen.value || moreMenuOpen.value || showTipsDrawer.value || store.globalLookupModal || customSelectionState.active || !!store.wrongReview || !!store.workspaceWrongChallenge || !!store.contextView,
   context: () => `${store.currentListeningPaper?.paper_id}:${store.currentListeningQuestionNumber}`,
   next: () => swipeQuestion(1),
   previous: () => swipeQuestion(-1)
@@ -131,9 +138,29 @@ const shortUnitLabel = computed(() => {
   return `${/conversation/i.test(title) ? '对话' : /passage/i.test(title) ? '短文' : /recording|lecture/i.test(title) ? '讲座' : '单元'} ${number}`
 })
 const compactUnitTitle = computed(() => `${store.currentListeningPaper?.meta.exam_session || '听力'} · ${shortUnitLabel.value}`)
-const activeSentenceId = computed(() => transcript.value.find(sentence =>
+const currentSentence = computed(() => transcript.value.find(sentence => sentence.sentence_id === sentenceLoopId.value) ?? null)
+const activeSentenceId = computed(() => (loopMode.value === 'sentence' ? currentSentence.value?.sentence_id : null) ?? transcript.value.find(sentence =>
   store.audioCurrentTimeMs >= sentence.start_ms && store.audioCurrentTimeMs < sentence.end_ms
 )?.sentence_id ?? null)
+const loopLabel = computed(() => loopMode.value === 'sentence' ? '单句循环' : loopUnit.value ? '篇章循环' : '循环关闭')
+const loopTooltip = computed(() => `${loopLabel.value} · 点击切换为${loopMode.value === 'none' ? '篇章循环' : loopMode.value === 'unit' ? '单句循环' : '无循环'}`)
+
+function cycleLoopMode() {
+  const next = nextListeningLoopMode(loopMode.value)
+  // Untimed transcripts cannot define a safe sentence loop; keep ordinary controls usable.
+  const sentence = findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs)
+  loopMode.value = next === 'sentence' && !sentence ? 'none' : next
+  sentenceLoopId.value = loopMode.value === 'sentence' ? sentence!.sentence_id : null
+  contextAudioStopMs.value = store.contextView && loopMode.value === 'none'
+    ? findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs, store.focusedListeningSentenceId)?.end_ms ?? null : null
+  if (loopMode.value === 'sentence' && sentence && (store.audioCurrentTimeMs < sentence.start_ms || store.audioCurrentTimeMs >= sentence.end_ms)) setAudioPosition(sentence.start_ms, true)
+}
+
+function openListeningCoach(sentence: ListeningTranscriptSentence) {
+  dismissCustomSelection()
+  store.focusedListeningSentenceId = sentence.sentence_id
+  coachSentence.value = { ...sentence }
+}
 
 const showTranscriptTranslation = ref(false)
 const sentenceTranslations = ref<Record<string, string>>({})
@@ -510,7 +537,8 @@ function playTranscriptSentence(sentence: ListeningTranscriptSentence) {
   resetDrag()
   store.focusedListeningSentenceId = sentence.sentence_id
   followTranscript.value = true
-  contextAudioStopMs.value = store.contextView ? sentence.end_ms : null
+  if (loopMode.value === 'sentence' && validListeningLoopRange(sentence)) sentenceLoopId.value = sentence.sentence_id
+  contextAudioStopMs.value = store.contextView && loopMode.value === 'none' ? sentence.end_ms : null
   // Reuse the player seek path, which also starts paused audio and catches play errors.
   store.seekAudioToMs(sentence.start_ms)
   store.audioPlaying = true
@@ -534,6 +562,10 @@ watch(activeSentenceId, async sentenceId => {
 })
 
 watch(() => store.currentListeningUnit, async () => {
+  coachSentence.value = null
+  contextAudioStopMs.value = null
+  sentenceLoopId.value = loopMode.value === 'sentence' ? findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs)?.sentence_id ?? null : null
+  if (loopMode.value === 'sentence' && sentenceLoopId.value === null) loopMode.value = 'none'
   dismissCustomSelection()
   clearLocatedClue()
   clearTranscriptResume()
@@ -647,6 +679,7 @@ function cancelSheetDrag(event: PointerEvent) {
   if (event.pointerId === sheetPointerId) { sheetPointerId = null; sheetPreviewHeight.value = null; showTranscript.value = sheetStartedOpen; fullTranscript.value = sheetStartedFull }
 }
 function handleWorkspaceKey(event: KeyboardEvent) {
+  if (coachSentence.value) return
   if (event.key === 'Escape') {
     if (store.globalLookupModal) store.closeGlobalLookup()
     else if (unitPickerOpen.value) unitPickerOpen.value = false
@@ -742,6 +775,7 @@ function onAudioPlay(){
 }
 function onAudioPause(){
   // A queued pause event from a source replacement must not cancel a newer play request.
+  if (audioElement.value?.ended && loopMode.value !== 'none') return
   if(!playbackDisposed&&audioElement.value?.paused)pauseListeningAudio()
 }
 // 音频播放控制
@@ -751,27 +785,57 @@ function togglePlay() {
   else void playListeningAudio()
 }
 
+function playbackLoopRange(): ListeningLoopRange | null {
+  if (loopMode.value === 'sentence') return currentSentence.value
+  const unit = userBrowsingQuestionNumber !== null
+    ? store.currentListeningPaper?.sections.flatMap(section => section.units).find(unit => unit.questions.some(q => q.number === browsingAudioQuestionNumber)) || store.currentListeningUnit
+    : store.currentListeningUnit
+  return unit?.audio_start_ms != null && unit.audio_end_ms != null ? { start_ms: unit.audio_start_ms, end_ms: unit.audio_end_ms } : null
+}
+
+function restartLoopAtBoundary(currentMs: number, ended = false): boolean {
+  if (playbackDisposed) return false
+  const target = listeningLoopRestartMs(loopMode.value, playbackLoopRange(), currentMs, ended || store.audioPlaying)
+  if (target === null || isDragging.value) return false
+  setAudioPosition(target, true)
+  if (ended) void playListeningAudio()
+  return true
+}
+
+// Native timeupdate can be 250ms apart. Frame checks keep short loops close to their
+// boundary while the existing seek guard still rejects old queued media events.
+let loopFrame: number | null = null
+function stopLoopMonitor() {
+  if (loopFrame !== null) cancelAnimationFrame(loopFrame)
+  loopFrame = null
+}
+function monitorLoopBoundary() {
+  loopFrame = null
+  if (playbackDisposed || !store.audioPlaying || loopMode.value === 'none') return
+  const audio = audioElement.value
+  if (audio && !audio.paused && !isDragging.value) {
+    const currentMs = Math.floor(audio.currentTime * 1000)
+    if (audioSeekGuard.accepts(currentMs, store.audioPlaybackRate)) restartLoopAtBoundary(currentMs)
+  }
+  loopFrame = requestAnimationFrame(monitorLoopBoundary)
+}
+watch([loopMode, () => store.audioPlaying], () => {
+  stopLoopMonitor()
+  if (store.audioPlaying && loopMode.value !== 'none') loopFrame = requestAnimationFrame(monitorLoopBoundary)
+})
+
 function onAudioTimeUpdate() {
   if (isDragging.value) return
   if (!audioElement.value) return
   const currentMs = Math.floor(audioElement.value.currentTime * 1000)
   if (!audioSeekGuard.accepts(currentMs, store.audioPlaybackRate)) return
+  // Test the pinned sentence before publishing the new timestamp or applying context stops.
+  if (restartLoopAtBoundary(currentMs)) return
   store.audioCurrentTimeMs = currentMs
   if (contextAudioStopMs.value !== null && currentMs >= contextAudioStopMs.value) {
     pauseListeningAudio()
     contextAudioStopMs.value = null
     return
-  }
-
-  // 单篇精听循环模式：到达单元结束点自动回到单元起点
-  const loopTarget = userBrowsingQuestionNumber !== null
-    ? store.currentListeningPaper?.sections.flatMap(section => section.units).find(unit => unit.questions.some(q => q.number === browsingAudioQuestionNumber)) || store.currentListeningUnit
-    : store.currentListeningUnit
-  if (loopUnit.value && store.audioPlaying && loopTarget?.audio_end_ms && loopTarget.audio_start_ms !== null) {
-    if (currentMs >= loopTarget.audio_end_ms) {
-      setAudioPosition(loopTarget.audio_start_ms)
-      return
-    }
   }
 
   // 自动根据当前播放时间判断高亮题目
@@ -805,16 +869,19 @@ function onAudioTimeUpdate() {
       lastAudioQuestionNumber = q.number
     }
   }
-  const sentence = transcript.value.find(s => currentMs >= s.start_ms && currentMs < s.end_ms)
+  const sentence = loopMode.value === 'sentence' ? currentSentence.value
+    : transcript.value.find(s => currentMs >= s.start_ms && currentMs < s.end_ms)
   if (sentence && (!store.contextView || store.audioPlaying)) store.focusedListeningSentenceId = sentence.sentence_id
 }
 
-function setAudioPosition(targetMs: number) {
+function setAudioPosition(targetMs: number, preserveSentenceLoop = false) {
   dismissCustomSelection()
   const target = Math.max(0, Math.min(targetMs, store.audioDurationMs || targetMs))
   audioSeekGuard.begin(target)
   store.audioCurrentTimeMs = Math.floor(target)
-  const sentence = transcript.value.find(item => target >= item.start_ms && target < item.end_ms)
+  const sentence = preserveSentenceLoop && currentSentence.value?.start_ms === target
+    ? currentSentence.value : transcript.value.find(item => target >= item.start_ms && target < item.end_ms)
+  if (loopMode.value === 'sentence' && !preserveSentenceLoop) sentenceLoopId.value = findListeningLoopSentence(transcript.value, target)?.sentence_id ?? null
   if (sentence) store.focusedListeningSentenceId = sentence.sentence_id
   if (audioElement.value && audioElement.value.readyState >= 1) audioElement.value.currentTime = target / 1000
 }
@@ -855,6 +922,7 @@ function onAudioError() {
 }
 
 function onAudioEnded() {
+  if (audioElement.value && restartLoopAtBoundary(Math.floor(audioElement.value.currentTime * 1000), true)) return
   pauseListeningAudio()
 }
 
@@ -947,6 +1015,7 @@ function handleLostPointerCapture(e: PointerEvent) {
 }
 
 onBeforeUnmount(() => {
+  stopLoopMonitor()
   dismissCustomSelection()
   audioSeekGuard.clear()
   resetDrag()
@@ -959,6 +1028,9 @@ onBeforeUnmount(() => {
 
 // 监听换卷，重置 fallback 状态
 watch(() => store.currentListeningPaper?.paper_id, () => {
+  coachSentence.value = null
+  sentenceLoopId.value = null
+  loopMode.value = 'none'
   dismissCustomSelection()
   audioSeekGuard.clear()
   pauseListeningAudio()
@@ -971,7 +1043,7 @@ watch(() => store.currentListeningPaper?.paper_id, () => {
 watch(() => store.audioSeekTargetMs, (newMs) => {
   if (newMs !== null) {
     clearQuestionBrowsing()
-    setAudioPosition(newMs)
+    setAudioPosition(newMs, loopMode.value === 'sentence' && currentSentence.value?.start_ms === newMs)
     if (!audioElement.value || audioElement.value.readyState < 1) return
     store.audioSeekTargetMs = null
     if (!store.contextView) {
@@ -1308,6 +1380,10 @@ function handleListeningTextSelection(sentenceText?: string) {
               <span v-if="sentenceTranslations[getSentenceKey(sentence.sentence_id)]">{{ sentenceTranslations[getSentenceKey(sentence.sentence_id)] }}</span>
               <span v-else class="transcript-translation-pending">获取译文中…</span>
             </div>
+            <div v-if="activeSentenceId === sentence.sentence_id || store.focusedListeningSentenceId === sentence.sentence_id" class="transcript-sentence-tools">
+              <span v-if="loopMode === 'sentence' && sentenceLoopId === sentence.sentence_id" class="sentence-loop-badge"><Repeat1 :size="12" /> 循环中</span>
+              <button type="button" class="listening-coach-trigger" @click.stop="openListeningCoach(sentence)"><Sparkles :size="13" /> 听力教练</button>
+            </div>
           </div>
         </div>
       </div>
@@ -1360,13 +1436,15 @@ function handleListeningTextSelection(sentenceText?: string) {
         <div class="dock-right">
           <button
             class="loop-toggle-btn"
-            :class="{ active: loopUnit }"
-            :aria-pressed="loopUnit"
-            aria-label="本篇循环精听"
-            @click="loopUnit = !loopUnit"
-            :title="loopUnit ? '已开启篇章循环精听' : '开启本篇循环精听'"
+            :class="{ active: loopMode !== 'none', 'sentence-loop': loopMode === 'sentence' }"
+            :aria-pressed="loopMode !== 'none'"
+            :aria-label="loopTooltip"
+            :data-loop-mode="loopMode"
+            @click="cycleLoopMode"
+            :title="loopTooltip"
           >
-            <RotateCw :size="18" />
+            <component :is="loopMode === 'sentence' ? Repeat1 : Repeat" :size="18" />
+            <span class="loop-mode-caption">{{ loopLabel }}</span>
           </button>
           <!-- 倍速选择器（弹窗气泡） -->
           <div class="speed-popover-container">
@@ -1414,6 +1492,7 @@ function handleListeningTextSelection(sentenceText?: string) {
         </div>
       </div>
     </footer>
+    <ListeningCoachSheet v-if="coachSentence" :sentence="coachSentence" @close="coachSentence = null" @play="playTranscriptSentence" />
   </div>
 </template>
 
@@ -1530,6 +1609,10 @@ function handleListeningTextSelection(sentenceText?: string) {
 .transcript-time { font-size: 10px; font-variant-numeric: tabular-nums; }
 .transcript-position svg { color: var(--accent-olive); opacity: .65; }
 .transcript-content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.transcript-sentence-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.listening-coach-trigger { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 9px; border-radius: 10px; color: var(--accent-olive); background: rgba(90,115,89,.07); font-size: 11px; }
+.sentence-loop-badge { display: inline-flex; align-items: center; gap: 4px; border-radius: 20px; padding: 3px 7px; background: rgba(90,115,89,.12); color: var(--accent-olive); font-size: 10px; }
+.listening-coach-trigger:focus-visible { outline: 2px solid var(--accent-olive); outline-offset: 2px; }
 .transcript-text { min-width: 0; overflow-wrap: break-word; word-break: normal; white-space: normal; font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; }
 .transcript-sentence.active .transcript-text { color: #435941; }
 .transcript-translation { font-size: 12.5px; line-height: 1.5; color: #5a7359; font-family: var(--font-sans,system-ui); opacity: .92; padding-top: 2px; }
@@ -1549,6 +1632,8 @@ function handleListeningTextSelection(sentenceText?: string) {
 .skip-btn, .loop-toggle-btn, .mute-btn, .speed-trigger-btn { display: inline-flex; align-items: center; justify-content: center; width: 44px; min-width: 44px; height: 44px; padding: 5px; border-radius: 12px; color: var(--ink-secondary); font-size: 10px; background: transparent; }
 .skip-btn { gap: 3px; }
 .loop-toggle-btn.active { background: rgba(90,115,89,.08); color: var(--accent-olive); }
+.loop-toggle-btn { flex-direction: column; gap: 2px; }
+.loop-mode-caption { font-size: 8px; white-space: nowrap; line-height: 1.2; }
 .speed-trigger-btn { width: 52px; gap: 2px; font-size: 12px; }
 .speed-popover-container { position: relative; }
 .speed-menu-backdrop { position: fixed; inset: 0; z-index: 110; background: transparent; }
