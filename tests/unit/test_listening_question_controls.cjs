@@ -24,8 +24,9 @@ const styles = fs.readFileSync(path.join(root, 'src/style.css'), 'utf8') + '\n'
       import Workspace from './src/components/ListeningWorkspace.vue';
       const pinia=createPinia();setActivePinia(pinia);
       const store=usePaperStore();
-      const questions=Array.from({length:6},(_,index)=>({number:index+1,audio_stem:index===1?null:'What does speaker '+(index+1)+' mean?',options:{A:'First option '+index,B:'Second option '+index,C:'Third option '+index,D:'Fourth option '+index},official_answer:'A',audio_start_ms:index*1000,audio_end_ms:(index+1)*1000}));
-      store.currentListeningPaper={paper_id:'question-controls',meta:{title:'Question controls',exam_session:'2026-10'},audio_url:'',sections:[{section_id:'A',title:'Section A',units:[{unit_id:'controls',title:'Conversation 1',audio_start_ms:0,audio_end_ms:9000,questions,transcript:[]}]}]};
+      const questions=Array.from({length:6},(_,index)=>({number:index+1,audio_stem:index===1||index===2?null:'What does speaker '+(index+1)+' mean?',options:{A:'First option '+index,B:'Second option '+index,C:'Third option '+index,D:'Fourth option '+index},official_answer:'A',audio_start_ms:index*1000,audio_end_ms:(index+1)*1000}));
+      const transcript=[{sentence_id:1,start_ms:0,end_ms:1000,text:'A short conversation.'},{sentence_id:2,start_ms:1000,end_ms:2000,text:'Question 3.'},{sentence_id:3,start_ms:2000,end_ms:3000,text:'What does speaker 3 mean?'}];
+      store.currentListeningPaper={paper_id:'question-controls',meta:{title:'Question controls',exam_session:'2026-10'},audio_url:'',sections:[{section_id:'A',title:'Section A',units:[{unit_id:'controls',title:'Conversation 1',audio_start_ms:0,audio_end_ms:9000,questions,transcript}]}]};
       store.currentListeningQuestionNumber=1;
       let app;
       const mount=()=>{app=createApp(Workspace);app.use(pinia);app.mount('#app')};
@@ -109,7 +110,7 @@ const styles = fs.readFileSync(path.join(root, 'src/style.css'), 'utf8') + '\n'
 
       await bar.getByRole('button', { name: 'Q2', exact: true }).click();
       await state(true, true, false);
-      assert.match(await page.locator('.asr-empty').innerText(), /录音提问将在音频中播报/);
+      assert.match(await page.locator('.asr-empty').innerText(), /Question 2.*录音提问在音频中播报，结合下方选项作答/);
       await bar.getByRole('button', { name: 'Q3', exact: true }).click();
       await state(true, true);
       assert.match(await page.locator('.asr-stem').innerText(), /speaker 3/);
@@ -118,6 +119,19 @@ const styles = fs.readFileSync(path.join(root, 'src/style.css'), 'utf8') + '\n'
       await page.evaluate(() => window.controlsFixture.remount());
       await state(false, true);
       assert.equal(requests.length, requestCount);
+      await page.locator('.transcript-toggle-btn').click();
+      await page.locator('.transcript-panel').waitFor();
+      assert.equal(await page.locator('.listening-quiz-viewport').evaluate(el => el.inert), true);
+      await page.locator('.full-transcript-btn').click();
+      await stem.click(); await state(true, true);
+      assert.equal(await page.locator('.transcript-panel').count(), 0, 'Question button must dismiss full transcript');
+      assert.equal(await page.locator('.listening-quiz-viewport').evaluate(el => el.inert), false);
+      await stem.click(); await state(false, true);
+      await page.locator('.transcript-toggle-btn').click();
+      await page.locator('.transcript-panel').waitFor();
+      await stem.click(); await state(true, true);
+      assert.equal(await page.locator('.transcript-panel').count(), 0, 'Question button must also dismiss half transcript');
+      await stem.click(); await state(false, true);
       const layout = await bar.evaluate(el => {
         const b = el.getBoundingClientRect(), actions = el.querySelector('.bar-actions-right').getBoundingClientRect();
         const buttons = [...el.querySelectorAll('.bar-toggle-btn')].map(button => { const r = button.getBoundingClientRect(); return { left:r.left, right:r.right, top:r.top, height:r.height }; });

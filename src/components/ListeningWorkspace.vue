@@ -8,6 +8,7 @@ import { usePaperStore } from '../stores/paperStore'
 import InteractiveText from './InteractiveText.vue'
 import ListeningCoachSheet from './ListeningCoachSheet.vue'
 import { createListeningCoachPrewarmer } from '../services/aiListeningCoach'
+import { resolveListeningQuestionStem } from '../services/listeningStem'
 import { findListeningLoopSentence, listeningLoopRestartMs, nextListeningLoopMode, validListeningLoopRange, type LoopMode, type ListeningLoopRange } from '../services/listeningLoop'
 import { dismissCustomSelection, customSelectionState } from '../services/customSelection'
 import { useQuestionSwipe } from '../composables/useQuestionSwipe'
@@ -49,6 +50,7 @@ const audioSeekGuard = createAudioSeekGuard()
 const workbench = ref<HTMLElement | null>(null)
 const audioDock = ref<HTMLElement | null>(null)
 const dockHeight = ref(128)
+const listeningControlsHeight = ref(127)
 const unitPickerOpen = ref(false)
 const moreMenuOpen = ref(false)
 const fullTranscript = ref(false)
@@ -80,6 +82,7 @@ const transcriptList = ref<HTMLElement | null>(null)
 const contextAudioStopMs = ref<number | null>(null)
 const transcript = computed(() => store.currentListeningUnit?.transcript || [])
 const unitQuestions = computed(() => store.workspaceWrongChallenge ? store.currentListeningUnit?.questions.filter(q => q.number === store.workspaceWrongChallenge!.item.questionNumber) || [] : store.currentListeningUnit?.questions || [])
+const questionStems = computed(() => new Map(unitQuestions.value.map(q => [q.number, resolveListeningQuestionStem(q, transcript.value)])))
 const visibleQuestions = computed(() => {
   const current = unitQuestions.value.find(q => q.number === store.currentListeningQuestionNumber)
   return current ? [current] : unitQuestions.value.slice(0, 1)
@@ -103,7 +106,7 @@ function loadListeningExplanation(q: ListeningQuestion) {
   const paperId = store.currentListeningPaper?.paper_id
   if (!paperId || store.isWrongChallengeAnswering) return
   const params: ListeningExplanationParams = {
-    paperId, questionNumber:q.number, audioStem:q.audio_stem || '',
+    paperId, questionNumber:q.number, audioStem:questionStems.value.get(q.number) || '',
     options:Object.entries(q.options).map(([label, text]) => ({label,text})),
     correctLabel:q.official_answer,
     transcript:transcript.value.map(({sentence_id,start_ms,end_ms,text}) => ({sentence_id,start_ms,end_ms,text}))
@@ -188,7 +191,7 @@ function quizTranslationKey(number: number, part: string) {
 async function loadQuizTranslations() {
   if (!store.showTranslation || !store.currentListeningUnit) return
   const items = unitQuestions.value.flatMap(q => [
-    ...(q.audio_stem?.trim() ? [{key:quizTranslationKey(q.number, 'stem'),text:q.audio_stem}] : []),
+    ...(questionStems.value.get(q.number) ? [{key:quizTranslationKey(q.number, 'stem'),text:questionStems.value.get(q.number)!}] : []),
     ...Object.entries(q.options).filter(([, text]) => text.trim()).map(([label, text]) => ({key:quizTranslationKey(q.number, label),text}))
   ])
   // Fill memory hits in the same render cycle as the translation toggle.
@@ -213,7 +216,7 @@ async function loadQuizTranslations() {
     quizTranslationLoads.delete(requestKey)
   }
 }
-watch([() => store.showTranslation, unitQuestions], () => { void loadQuizTranslations() }, {immediate:true})
+watch([() => store.showTranslation, unitQuestions, questionStems], () => { void loadQuizTranslations() }, {immediate:true})
 
 interface TranscriptViewportAnchor {
   list: HTMLElement
@@ -622,6 +625,22 @@ function scrollToQuestion(qNum: number) {
   userBrowsingQuestionNumber = qNum
   browsingAudioQuestionNumber = audioQuestionAt((audioElement.value?.currentTime ?? store.audioCurrentTimeMs / 1000) * 1000)?.number ?? lastAudioQuestionNumber
   store.setListeningQuestionNumber(qNum)
+  void nextTick(() => {
+    const viewport = workbench.value?.querySelector<HTMLElement>('.listening-quiz-viewport')
+    const card = viewport?.querySelector<HTMLElement>(`#q-card-${qNum}`)
+    if (!viewport || !card) return
+    const top = viewport.scrollTop + card.getBoundingClientRect().top - viewport.getBoundingClientRect().top
+      - Math.max(0, (viewport.clientHeight - card.offsetHeight) / 2)
+    viewport.scrollTo({ top: Math.max(0, top), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })
+  })
+}
+
+function handleToggleListeningStem() {
+  dismissCustomSelection()
+  showTranscript.value = false
+  fullTranscript.value = false
+  showListeningStem.value = !showListeningStem.value
+  if (showListeningStem.value) scrollToQuestion(store.currentListeningQuestionNumber)
 }
 
 function swipeQuestion(direction: -1 | 1) {
@@ -666,7 +685,7 @@ function moveSheetDrag(event: PointerEvent) {
   if (Math.abs(delta) < 10 && sheetPreviewHeight.value === null) return
   ignoreSheetClick = true
   if (delta > 0) showTranscript.value = true
-  sheetPreviewHeight.value = Math.max(60, Math.min((workbench.value?.clientHeight || window.innerHeight) - dockHeight.value - 70, sheetStartHeight + delta))
+  sheetPreviewHeight.value = Math.max(60, Math.min((workbench.value?.clientHeight || window.innerHeight) - dockHeight.value - listeningControlsHeight.value, sheetStartHeight + delta))
 }
 function endSheetDrag(event: PointerEvent) {
   if (event.pointerId !== sheetPointerId) return
@@ -716,8 +735,16 @@ watch(showTipsDrawer, async open => { await nextTick(); if (open) workbench.valu
 watch(() => store.currentListeningQuestionNumber, async () => { dismissCustomSelection(); clearLocatedClue(); scheduleTranscriptResume(); await nextTick(); document.querySelector('.listening-quiz-viewport')?.scrollTo({ top: 0, behavior: 'instant' }) })
 let layoutObserver: ResizeObserver | undefined
 onMounted(() => {
-  layoutObserver = new ResizeObserver(() => { if (audioDock.value) dockHeight.value = Math.ceil(audioDock.value.getBoundingClientRect().height) })
+  layoutObserver = new ResizeObserver(() => {
+    if (audioDock.value) dockHeight.value = Math.ceil(audioDock.value.getBoundingClientRect().height)
+    const bar = workbench.value?.querySelector('.unit-questions-bar')
+    if (bar && workbench.value) listeningControlsHeight.value = Math.ceil(bar.getBoundingClientRect().bottom - workbench.value.getBoundingClientRect().top)
+  })
   if (audioDock.value) layoutObserver.observe(audioDock.value)
+  for (const selector of ['.listening-slim-header', '.unit-questions-bar']) {
+    const element = workbench.value?.querySelector(selector)
+    if (element) layoutObserver.observe(element)
+  }
   window.addEventListener('keydown', handleWorkspaceKey, true)
 })
 onUnmounted(() => {
@@ -1153,7 +1180,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 </script>
 
 <template>
-  <div ref="workbench" class="listening-workbench" v-if="store.currentListeningPaper" :style="{ '--dock-height': `${dockHeight}px` }">
+  <div ref="workbench" class="listening-workbench" v-if="store.currentListeningPaper" :style="{ '--dock-height': `${dockHeight}px`, '--listening-controls-height': `${listeningControlsHeight}px` }">
     <!-- 隐藏式真实 HTML5 Audio 元素 -->
     <audio 
       ref="audioElement"
@@ -1187,7 +1214,7 @@ function handleListeningTextSelection(sentenceText?: string) {
         <button v-for="q in unitQuestions" :key="q.number" class="q-pill-btn" :class="{ active: store.currentListeningQuestionNumber === q.number }" :aria-current="store.currentListeningQuestionNumber === q.number ? 'step' : undefined" @click="scrollToQuestion(q.number)">Q{{ q.number }}<span v-if="store.listeningAnswers[q.number] && !store.isWrongChallengeAnswering" class="q-status-dot" :class="store.listeningAnswers[q.number] === q.official_answer ? 'correct' : 'wrong'" :aria-label="store.listeningAnswers[q.number] === q.official_answer ? '回答正确' : '待订正'"></span></button>
       </div>
       <div class="bar-actions-right">
-        <button type="button" class="bar-toggle-btn" :class="{ active: showListeningStem }" :aria-pressed="showListeningStem" :aria-expanded="showListeningStem" :aria-controls="`listening-question-stem-${store.currentListeningQuestionNumber}`" :title="showListeningStem ? '隐藏题目' : '显示题目'" @click="showListeningStem = !showListeningStem"><CircleHelp :size="14" aria-hidden="true" /><span>题目</span></button>
+        <button type="button" class="bar-toggle-btn" :class="{ active: showListeningStem }" :aria-pressed="showListeningStem" :aria-expanded="showListeningStem" :aria-controls="`listening-question-stem-${store.currentListeningQuestionNumber}`" :title="showListeningStem ? '隐藏题目' : '显示题目'" @click="handleToggleListeningStem"><CircleHelp :size="14" aria-hidden="true" /><span>题目</span></button>
         <button type="button" class="bar-toggle-btn" :class="{ active: store.showTranslation }" :aria-pressed="store.showTranslation" :title="store.showTranslation ? '隐藏翻译' : '显示翻译'" @click="store.toggleTranslation()"><Languages :size="14" aria-hidden="true" /><span>翻译</span></button>
       </div>
     </nav>
@@ -1266,13 +1293,13 @@ function handleListeningTextSelection(sentenceText?: string) {
           <Transition name="question-stem">
             <div v-if="showListeningStem" :id="`listening-question-stem-${q.number}`" class="q-stem-hint" role="region" aria-label="录音提问">
               <div class="q-stem-content">
-                <span v-if="q.audio_stem" class="asr-stem">
-                  🎙️ <strong>录音提问</strong>：{{ q.audio_stem }}
+                <span v-if="questionStems.get(q.number)" class="asr-stem">
+                  🎙️ <strong>录音提问</strong>：{{ questionStems.get(q.number) }}
                 </span>
                 <span v-else class="asr-empty">
-                  🎙️ 录音提问将在音频中播报
+                  🎙️ Question {{ q.number }} · 录音提问在音频中播报，结合下方选项作答
                 </span>
-                <div v-if="showListeningStem && store.showTranslation && q.audio_stem" class="option-translation stem-translation">{{ quizTranslations[quizTranslationKey(q.number, 'stem')] || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+                <div v-if="showListeningStem && store.showTranslation && questionStems.get(q.number)" class="option-translation stem-translation">{{ quizTranslations[quizTranslationKey(q.number, 'stem')] || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
               </div>
             </div>
           </Transition>
@@ -1399,14 +1426,13 @@ function handleListeningTextSelection(sentenceText?: string) {
         >
           <button type="button" class="transcript-position" :aria-label="`播放第 ${index+1} 句`" @click.stop="playTranscriptSentence(sentence)"><span class="transcript-number">{{ String(index + 1).padStart(2, '0') }}</span><span class="transcript-time">{{ formatTime(sentence.start_ms) }}</span><Play :size="11" aria-hidden="true" /></button>
           <div class="transcript-content">
-            <span class="transcript-text" lang="en"><InteractiveText :text="sentence.text" :context-sentence="sentence.text" :sentence-id="String(sentence.sentence_id)" @sentence-click="clickTranscriptRow(sentence, $event)" /></span>
+            <span class="transcript-text" lang="en"><InteractiveText :text="sentence.text" :context-sentence="sentence.text" :sentence-id="String(sentence.sentence_id)" @sentence-click="clickTranscriptRow(sentence, $event)" /><button type="button" class="acoustic-lens-inline-btn" :class="{ active: activeSentenceId === sentence.sentence_id }" title="原声透镜：剖析发音与意群" aria-label="打开原声透镜" @click.stop="openListeningCoach(sentence)"><Sparkles :size="13" aria-hidden="true" /></button></span>
             <div v-if="showTranscriptTranslation" class="transcript-translation selectable-text">
               <span v-if="sentenceTranslations[getSentenceKey(sentence.sentence_id)]">{{ sentenceTranslations[getSentenceKey(sentence.sentence_id)] }}</span>
               <span v-else class="transcript-translation-pending">获取译文中…</span>
             </div>
-            <div v-if="activeSentenceId === sentence.sentence_id || store.focusedListeningSentenceId === sentence.sentence_id" class="transcript-sentence-tools">
-              <span v-if="loopMode === 'sentence' && sentenceLoopId === sentence.sentence_id" class="sentence-loop-badge"><Repeat1 :size="12" /> 循环中</span>
-              <button type="button" class="listening-coach-trigger" @click.stop="openListeningCoach(sentence)"><Sparkles :size="13" /> 听力教练</button>
+            <div v-if="loopMode === 'sentence' && sentenceLoopId === sentence.sentence_id" class="transcript-sentence-tools">
+              <span class="sentence-loop-badge"><Repeat1 :size="12" /> 循环中</span>
             </div>
           </div>
         </div>
@@ -1533,7 +1559,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 .compact-unit-meta { font-size: 10px; color: var(--ink-muted); line-height: 1.4; }
 .nav-icon-button { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--accent-olive); border-radius: 12px; }
 .nav-icon-button:hover { background: rgba(90,115,89,.06); }
-.unit-questions-bar { display: flex; align-items: center; gap: 10px; padding: 5px 16px 12px; min-height: 61px; min-width: 0; flex-shrink: 0; background: var(--surface-subtle); }
+.unit-questions-bar { position: relative; z-index: 60; display: flex; align-items: center; gap: 10px; padding: 5px 16px 12px; min-height: 61px; min-width: 0; flex-shrink: 0; background: var(--surface-subtle); }
 .unit-question-pills { display: flex; align-items: center; gap: 8px; min-width: 0; overflow-x: auto; padding: 2px 1px; scrollbar-width: thin; }
 .bar-actions-right { display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0; }
 .bar-toggle-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 38px; padding: 7px 9px; border: 1px solid var(--border-whisper); border-radius: 11px; color: var(--ink-muted); background: transparent; font-size: 12px; line-height: 1.2; white-space: nowrap; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
@@ -1605,11 +1631,11 @@ function handleListeningTextSelection(sentenceText?: string) {
 @media (prefers-reduced-motion: reduce) { .listening-loading-icon, .transcript-sentence.clue-pulse-highlight { animation: none; } .transcript-sentence.clue-pulse-highlight { background: rgba(234,179,8,.18); outline: 1px solid var(--accent-terracotta); outline-offset: -1px; } }
 .unit-pagination-footer { display: flex; justify-content: space-between; gap: 12px; }
 .nav-unit-link-btn { min-height: 44px; padding: 10px 14px; color: var(--accent-olive); font-size: 12px; }
-.transcript-sheet-backdrop { position: absolute; inset: 126px 0 var(--dock-height); background: rgba(28,25,23,.1); z-index: 45; }
+.transcript-sheet-backdrop { position: absolute; inset: var(--listening-controls-height) 0 var(--dock-height); background: rgba(28,25,23,.1); z-index: 45; }
 .transcript-sheet-reservation { height: 62px; flex-shrink: 0; }
 .listening-transcript-sheet { position: absolute; bottom: var(--dock-height); left: 0; right: 0; height: 62px; display: flex; flex-direction: column; overflow: hidden; border-radius: 18px 18px 0 0; border: 1px solid var(--border-whisper); border-bottom: 0; background: var(--surface-subtle); box-shadow: 0 -5px 24px rgba(28,25,23,.08); z-index: 50; transition: height .22s ease; }
-.listening-transcript-sheet.expanded { height: min(56dvh, calc(100% - var(--dock-height) - 90px)); }
-.listening-transcript-sheet.is-full { height: calc(100% - var(--dock-height) - 72px); }
+.listening-transcript-sheet.expanded { height: min(56dvh, calc(100% - var(--dock-height) - var(--listening-controls-height))); }
+.listening-transcript-sheet.is-full { height: calc(100% - var(--dock-height) - var(--listening-controls-height)); }
 .listening-transcript-sheet.dragging { transition: none; }
 .transcript-toggle-btn { display: grid; align-content: center; gap: 10px; padding: 9px 16px 12px; min-height: 62px; width: 100%; flex-shrink: 0; touch-action: none; color: var(--ink-secondary); text-align: left; }
 .transcript-grabber { display: block; width: 36px; height: 4px; margin: 0 auto; background: #cfcdc5; border-radius: 4px; }
@@ -1641,9 +1667,13 @@ function handleListeningTextSelection(sentenceText?: string) {
 .transcript-position svg { color: var(--accent-olive); opacity: .65; }
 .transcript-content { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
 .transcript-sentence-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.listening-coach-trigger { display: inline-flex; align-items: center; gap: 5px; min-height: 36px; padding: 5px 9px; border-radius: 10px; color: var(--accent-olive); background: rgba(90,115,89,.07); font-size: 11px; }
+.acoustic-lens-inline-btn { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-left: 6px; padding: 0; vertical-align: middle; border: 0; border-radius: 7px; color: var(--accent-olive); background: transparent; opacity: .45; cursor: pointer; touch-action: manipulation; transition: opacity .2s ease, transform .2s ease, background-color .2s ease, box-shadow .2s ease; }
+.acoustic-lens-inline-btn.active { opacity: 1; background: rgba(90,115,89,.08); animation: acousticLensGlow 2.8s ease-in-out infinite; }
+@media (hover: hover) { .acoustic-lens-inline-btn:hover { opacity: 1; transform: scale(1.1); background: rgba(90,115,89,.13); box-shadow: 0 0 10px rgba(90,115,89,.16); } }
+.acoustic-lens-inline-btn:active { opacity: 1; transform: scale(.94); }
+@keyframes acousticLensGlow { 0%, 100% { box-shadow: 0 0 0 rgba(90,115,89,0); } 50% { box-shadow: 0 0 8px rgba(90,115,89,.2); } }
 .sentence-loop-badge { display: inline-flex; align-items: center; gap: 4px; border-radius: 20px; padding: 3px 7px; background: rgba(90,115,89,.12); color: var(--accent-olive); font-size: 10px; }
-.listening-coach-trigger:focus-visible { outline: 2px solid var(--accent-olive); outline-offset: 2px; }
+.acoustic-lens-inline-btn:focus-visible { opacity: 1; outline: 2px solid var(--accent-olive); outline-offset: 2px; }
 .transcript-text { min-width: 0; overflow-wrap: break-word; word-break: normal; white-space: normal; font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; transition: color 0.25s ease; }
 .transcript-sentence.active .transcript-text { color: #435941; }
 .transcript-translation { font-size: 12.5px; line-height: 1.5; color: #5a7359; font-family: var(--font-sans,system-ui); opacity: .92; padding-top: 2px; }
@@ -1695,5 +1725,5 @@ function handleListeningTextSelection(sentenceText?: string) {
 .tips-list li + li { margin-top: 14px; }
 @media (max-width: 360px) { .listening-slim-header { gap: 3px; padding-inline: 6px; } .compact-unit-title { font-size: 14px; } .compact-unit-meta { font-size: 9px; } .dock-left, .dock-right { gap: 4px; } .listening-action-dock { padding-inline: 8px; } .q-card-header { gap: 3px; } .q-status-box { gap: 3px; } }
 @media (max-width: 600px) { .unit-questions-bar { gap: 8px; padding-inline: 10px; } .unit-question-pills { gap: 6px; } .bar-toggle-btn { padding-inline: 7px; } }
-@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet, .question-stem-enter-active, .question-stem-leave-active, .bar-toggle-btn, .transcript-sentence, .transcript-text { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet, .question-stem-enter-active, .question-stem-leave-active, .bar-toggle-btn, .transcript-sentence, .transcript-text, .acoustic-lens-inline-btn { transition: none; } .acoustic-lens-inline-btn.active, .acoustic-lens-inline-btn:hover, .acoustic-lens-inline-btn:active { animation: none; transform: none; } }
 </style>

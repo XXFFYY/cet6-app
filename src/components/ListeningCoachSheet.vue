@@ -104,15 +104,15 @@ useStudySheet(dialog, event => {
         :class="{ dragging: dragY > 0 }" :style="dragY ? { transform: `translateY(${dragY}px)` } : undefined">
         <div class="coach-drag-area" aria-hidden="true" @pointerdown="startDrag" @pointermove="moveDrag" @pointerup="endDrag" @pointercancel="endDrag" @lostpointercapture="endDrag"><span></span></div>
         <header class="coach-header">
-          <h2 id="listening-coach-title"><Sparkles :size="18" /> 听力教练</h2>
-          <button ref="closeButton" class="coach-icon-button" aria-label="关闭听力教练" @click="emit('close')"><X :size="20" /></button>
+          <h2 id="listening-coach-title"><Sparkles :size="18" /> 原声透镜</h2>
+          <button ref="closeButton" class="coach-icon-button" aria-label="关闭原声透镜" @click="emit('close')"><X :size="20" /></button>
         </header>
         <div class="coach-scroll">
           <div class="coach-sentence-card">
             <p lang="en">{{ sentence.text }}</p>
             <button class="coach-replay" @click="emit('play', sentence)"><Volume2 :size="17" /> 听原句</button>
           </div>
-          <div v-if="loading" class="coach-status" role="status"><LoaderCircle :size="18" class="coach-spinner" /> 正在拆解这句的发音…</div>
+          <div v-if="loading" class="coach-status" role="status"><LoaderCircle :size="18" class="coach-spinner" /> 原声透镜正在剖析…</div>
           <div v-else-if="error" class="coach-status" role="alert"><p>{{ error }}</p><button class="coach-retry" @click="loadReport">重新分析</button></div>
           <template v-else-if="report">
             <section class="coach-section">
@@ -128,13 +128,13 @@ useStudySheet(dialog, event => {
             </section>
             <section class="coach-section coach-tip-card"><h3>这句怎么听</h3><p>{{ report.listening_key_tips }}</p></section>
             <section class="coach-section"><h3>按意群拆开</h3><ol class="coach-chunks"><li v-for="(chunk, index) in report.chunk_breakdown" :key="index"><p lang="en">{{ chunk.en }}</p><span>{{ chunk.zh }}</span></li></ol></section>
-            <section class="coach-section coach-conversation" aria-label="听音教练对话">
-              <h3>继续问教练</h3>
+            <section class="coach-section coach-conversation" aria-label="原声透镜答疑">
+              <h3>深入追问</h3>
               <div class="coach-question-chips"><button v-for="chip in chips" :key="chip" :disabled="asking" @click="ask(chip)">{{ chip }}</button></div>
               <div class="coach-messages" aria-live="polite" aria-relevant="additions text">
-                <article v-for="(message, index) in renderedMessages" :key="index" class="coach-message" :class="message.role"><strong>{{ message.role === 'user' ? '你' : '听力教练' }}</strong><div class="coach-markdown" v-html="message.html"></div></article>
+                <article v-for="(message, index) in renderedMessages" :key="index" class="coach-message" :class="message.role"><strong>{{ message.role === 'user' ? '你' : '原声透镜' }}</strong><div class="coach-markdown" v-html="message.html"></div></article>
                 <article v-if="asking" class="coach-message user"><strong>你</strong><p>{{ pendingQuestion }}</p></article>
-                <p v-if="asking" class="coach-answer-status" role="status"><LoaderCircle :size="14" class="coach-spinner" /> 教练正在回复…</p>
+                <p v-if="asking" class="coach-answer-status" role="status"><LoaderCircle :size="14" class="coach-spinner" /> 原声透镜正在剖析…</p>
               </div>
               <p v-if="answerError" class="coach-answer-error" role="alert">{{ answerError }}</p>
               <span ref="conversationEnd"></span>
@@ -143,7 +143,7 @@ useStudySheet(dialog, event => {
         </div>
         <form class="coach-composer" @submit.prevent="ask()">
           <label class="coach-input-label" for="listening-coach-question">关于这句，你想问什么？</label>
-          <div><textarea id="listening-coach-question" v-model="question" rows="2" maxlength="2000" :disabled="!report || asking" placeholder="例如：为什么这里听不到 t？" @keydown.ctrl.enter.prevent="ask()" @keydown.meta.enter.prevent="ask()"></textarea><button type="submit" :disabled="!report || asking || !question.trim()" aria-label="发送给听力教练"><Send :size="19" /></button></div>
+          <div><textarea id="listening-coach-question" v-model="question" rows="2" maxlength="2000" :disabled="!report || asking" placeholder="向原声透镜提问，例如：为什么这里听不到 t？" @keydown.ctrl.enter.prevent="ask()" @keydown.meta.enter.prevent="ask()"></textarea><button type="submit" :disabled="!report || asking || !question.trim()" aria-label="发送给原声透镜"><Send :size="19" /></button></div>
         </form>
       </section>
     </div>

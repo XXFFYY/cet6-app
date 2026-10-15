@@ -1,0 +1,196 @@
+{
+  "task": "cet6-listening-question-and-acoustic-lens-20261015",
+  "browser": {
+    "passed": true,
+    "results": [
+      {
+        "width": 320,
+        "reducedMotion": "no-preference",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      },
+      {
+        "width": 320,
+        "reducedMotion": "reduce",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      },
+      {
+        "width": 390,
+        "reducedMotion": "no-preference",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      },
+      {
+        "width": 390,
+        "reducedMotion": "reduce",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      },
+      {
+        "width": 1280,
+        "reducedMotion": "no-preference",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      },
+      {
+        "width": 1280,
+        "reducedMotion": "reduce",
+        "questionButton": true,
+        "inferredTranslation": true,
+        "inlineLens": true,
+        "noPlaybackBubbling": true,
+        "reducedMotionRespected": true
+      }
+    ],
+    "errors": []
+  },
+  "questionControls": {
+    "passed": 6,
+    "checks": [
+      "320: all four DOM combinations, no collapsed layout space, pending-to-ready translation, and cached independent toggles",
+      "320: missing-stem placeholder, question navigation, remount defaults, translation cache, and fixed right controls with scrollable question pills",
+      "390: all four DOM combinations, no collapsed layout space, pending-to-ready translation, and cached independent toggles",
+      "390: missing-stem placeholder, question navigation, remount defaults, translation cache, and fixed right controls with scrollable question pills",
+      "1280: all four DOM combinations, no collapsed layout space, pending-to-ready translation, and cached independent toggles",
+      "1280: missing-stem placeholder, question navigation, remount defaults, translation cache, and fixed right controls with scrollable question pills"
+    ],
+    "metrics": [
+      {
+        "width": 320,
+        "actionsRight": 310,
+        "viewport": 320,
+        "buttons": [
+          {
+            "left": 186,
+            "right": 245,
+            "top": 76,
+            "height": 38
+          },
+          {
+            "left": 251,
+            "right": 310,
+            "top": 76,
+            "height": 38
+          }
+        ],
+        "overflow": false,
+        "scrollable": true
+      },
+      {
+        "width": 390,
+        "actionsRight": 380,
+        "viewport": 390,
+        "buttons": [
+          {
+            "left": 256,
+            "right": 315,
+            "top": 76,
+            "height": 38
+          },
+          {
+            "left": 321,
+            "right": 380,
+            "top": 76,
+            "height": 38
+          }
+        ],
+        "overflow": false,
+        "scrollable": true
+      },
+      {
+        "width": 1280,
+        "actionsRight": 1264,
+        "viewport": 1280,
+        "buttons": [
+          {
+            "left": 1132,
+            "right": 1195,
+            "top": 76,
+            "height": 38
+          },
+          {
+            "left": 1201,
+            "right": 1264,
+            "top": 76,
+            "height": 38
+          }
+        ],
+        "overflow": false,
+        "scrollable": false
+      }
+    ]
+  },
+  "analysisRegression": {
+    "passed": 6,
+    "checks": [
+      "390: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+      "390: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+      "390: malformed report has a working retry; switching units closes the coach and discards a late answer",
+      "1280: native audio repeats the pinned sentence, retargets on click and stays paused when requested",
+      "1280: coach shows report and expandable IPA, supports safe Markdown follow-ups with history, cached reopen, original audio and modal focus restoration",
+      "1280: malformed report has a working retry; switching units closes the coach and discards a late answer"
+    ]
+  },
+  "prewarmRegression": {
+    "passed": true,
+    "results": [
+      {
+        "width": 390,
+        "cachedOpenMs": 1863,
+        "noLoadingFrame": true,
+        "requests": [
+          "prewarm-1",
+          "prewarm-2",
+          "prewarm-2"
+        ],
+        "debounce": true,
+        "silentFailure": true,
+        "pauseAndUnmount": true
+      },
+      {
+        "width": 1280,
+        "cachedOpenMs": 1864,
+        "noLoadingFrame": true,
+        "requests": [
+          "prewarm-1",
+          "prewarm-2",
+          "prewarm-2"
+        ],
+        "debounce": true,
+        "silentFailure": true,
+        "pauseAndUnmount": true
+      }
+    ],
+    "errors": []
+  },
+  "stemParser": {
+    "passed": true,
+    "realQuestionsRecovered": 12,
+    "fixtures": [
+      "cet6_2023-12_01",
+      "cet6_2022-06_01",
+      "cet6_2025-12_02"
+    ]
+  },
+  "visualInspection": {
+    "mobile": 390,
+    "desktop": 1280,
+    "inlineAndDrawer": true
+  }
+}
