@@ -56,6 +56,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_listening_question_controls.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_listening_sentence_loop.cjs",
     "passed": true
   },

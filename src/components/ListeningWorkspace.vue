@@ -31,6 +31,8 @@ import {
   MoreHorizontal,
   Repeat,
   Repeat1,
+  CircleHelp,
+  Languages,
   X
 } from 'lucide-vue-next'
 import {
@@ -64,6 +66,7 @@ const loopUnit = computed(() => loopMode.value === 'unit')
 const sentenceLoopId = ref<number | null>(null)
 const coachSentence = ref<ListeningTranscriptSentence | null>(null)
 const showTipsDrawer = ref(false)
+const showListeningStem = ref(false)
 const showTranscript = ref(store.contextView?.source.mode === 'listening')
 const questionSwipe = useQuestionSwipe({
   disabled: () => !!coachSentence.value || showTranscript.value || unitPickerOpen.value || moreMenuOpen.value || showTipsDrawer.value || store.globalLookupModal || customSelectionState.active || !!store.wrongReview || !!store.workspaceWrongChallenge || !!store.contextView,
@@ -1170,7 +1173,15 @@ function handleListeningTextSelection(sentenceText?: string) {
     </header>
     <div v-if="unitPickerOpen" class="unit-picker-backdrop" @click.self="unitPickerOpen = false"><section id="listening-unit-picker" ref="picker" class="listening-unit-picker" role="dialog" aria-modal="true" aria-labelledby="unit-picker-title"><header><h2 id="unit-picker-title">选择听力单元</h2><button aria-label="关闭单元选择" @click="unitPickerOpen = false"><X :size="20" /></button></header><section v-for="(sec, sIdx) in store.currentListeningPaper.sections" :key="sec.section_id" class="picker-section"><h3>{{ sec.title }}</h3><div><button v-for="(unit, uIdx) in sec.units" :key="unit.unit_id" class="unit-pill" :aria-pressed="store.currentListeningSectionIndex === sIdx && store.currentListeningUnitIndex === uIdx" @click="chooseUnit(sIdx, uIdx)"><strong>{{ unit.title }}</strong><span>{{ unit.questions.length }} 题 · {{ formatTime(unit.audio_start_ms) }} 开始</span></button></div></section></section></div>
     <template v-if="moreMenuOpen"><div class="more-menu-backdrop" @click="moreMenuOpen = false"></div><div id="listening-more-actions" class="listening-more-menu" aria-label="更多听力操作"><button :disabled="!!store.workspaceWrongChallenge || store.currentListeningSectionIndex === 0 && store.currentListeningUnitIndex === 0" @click="prevUnit(); moreMenuOpen = false">上一单元</button><button :disabled="!!store.workspaceWrongChallenge" @click="nextUnit(); moreMenuOpen = false">下一单元</button><button class="listen-reset-btn" :disabled="!store.listeningAnsweredCount || !!store.wrongReview" @click="store.resetListeningAttempt(); moreMenuOpen = false">重做本卷</button></div></template>
-    <nav class="unit-questions-bar" aria-label="本单元题号"><button v-for="q in unitQuestions" :key="q.number" class="q-pill-btn" :class="{ active: store.currentListeningQuestionNumber === q.number }" :aria-current="store.currentListeningQuestionNumber === q.number ? 'step' : undefined" @click="scrollToQuestion(q.number)">Q{{ q.number }}<span v-if="store.listeningAnswers[q.number] && !store.isWrongChallengeAnswering" class="q-status-dot" :class="store.listeningAnswers[q.number] === q.official_answer ? 'correct' : 'wrong'" :aria-label="store.listeningAnswers[q.number] === q.official_answer ? '回答正确' : '待订正'"></span></button></nav>
+    <nav class="unit-questions-bar" aria-label="本单元题号">
+      <div class="unit-question-pills">
+        <button v-for="q in unitQuestions" :key="q.number" class="q-pill-btn" :class="{ active: store.currentListeningQuestionNumber === q.number }" :aria-current="store.currentListeningQuestionNumber === q.number ? 'step' : undefined" @click="scrollToQuestion(q.number)">Q{{ q.number }}<span v-if="store.listeningAnswers[q.number] && !store.isWrongChallengeAnswering" class="q-status-dot" :class="store.listeningAnswers[q.number] === q.official_answer ? 'correct' : 'wrong'" :aria-label="store.listeningAnswers[q.number] === q.official_answer ? '回答正确' : '待订正'"></span></button>
+      </div>
+      <div class="bar-actions-right">
+        <button type="button" class="bar-toggle-btn" :class="{ active: showListeningStem }" :aria-pressed="showListeningStem" :aria-expanded="showListeningStem" :aria-controls="`listening-question-stem-${store.currentListeningQuestionNumber}`" :title="showListeningStem ? '隐藏题目' : '显示题目'" @click="showListeningStem = !showListeningStem"><CircleHelp :size="14" aria-hidden="true" /><span>题目</span></button>
+        <button type="button" class="bar-toggle-btn" :class="{ active: store.showTranslation }" :aria-pressed="store.showTranslation" :title="store.showTranslation ? '隐藏翻译' : '显示翻译'" @click="store.toggleTranslation()"><Languages :size="14" aria-hidden="true" /><span>翻译</span></button>
+      </div>
+    </nav>
 
     <!-- 弹窗/抽屉: 听力技巧与考场指引 -->
     <transition name="fade">
@@ -1243,15 +1254,19 @@ function handleListeningTextSelection(sentenceText?: string) {
           </div>
 
           <!-- ASR 录音问题提示 -->
-          <div class="q-stem-hint">
-            <span v-if="q.audio_stem" class="asr-stem">
-              🎙️ <strong>录音提问</strong>：{{ q.audio_stem }}
-            </span>
-            <span v-else class="asr-empty">
-              🎙️ 请听录音提问并选择最佳答案
-            </span>
-            <div v-if="store.showTranslation && q.audio_stem" class="option-translation stem-translation">{{ quizTranslations[quizTranslationKey(q.number, 'stem')] || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
-          </div>
+          <Transition name="question-stem">
+            <div v-if="showListeningStem" :id="`listening-question-stem-${q.number}`" class="q-stem-hint" role="region" aria-label="录音提问">
+              <div class="q-stem-content">
+                <span v-if="q.audio_stem" class="asr-stem">
+                  🎙️ <strong>录音提问</strong>：{{ q.audio_stem }}
+                </span>
+                <span v-else class="asr-empty">
+                  🎙️ 录音提问将在音频中播报
+                </span>
+                <div v-if="showListeningStem && store.showTranslation && q.audio_stem" class="option-translation stem-translation">{{ quizTranslations[quizTranslationKey(q.number, 'stem')] || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+              </div>
+            </div>
+          </Transition>
 
           <!-- 四个选项 -->
           <div class="options-group">
@@ -1509,8 +1524,12 @@ function handleListeningTextSelection(sentenceText?: string) {
 .compact-unit-meta { font-size: 10px; color: var(--ink-muted); line-height: 1.4; }
 .nav-icon-button { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--accent-olive); border-radius: 12px; }
 .nav-icon-button:hover { background: rgba(90,115,89,.06); }
-.unit-questions-bar { display: flex; align-items: center; gap: 10px; padding: 5px 16px 12px; min-height: 61px; flex-shrink: 0; background: var(--surface-subtle); }
-.q-pill-btn { display: inline-flex; justify-content: center; align-items: center; position: relative; min-height: 44px; min-width: 50px; padding: 9px 13px; border: 1px solid var(--border-whisper); border-radius: 12px; color: var(--ink-muted); font-size: 13px; background: transparent; }
+.unit-questions-bar { display: flex; align-items: center; gap: 10px; padding: 5px 16px 12px; min-height: 61px; min-width: 0; flex-shrink: 0; background: var(--surface-subtle); }
+.unit-question-pills { display: flex; align-items: center; gap: 8px; min-width: 0; overflow-x: auto; padding: 2px 1px; scrollbar-width: thin; }
+.bar-actions-right { display: flex; align-items: center; gap: 6px; margin-left: auto; flex-shrink: 0; }
+.bar-toggle-btn { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-height: 38px; padding: 7px 9px; border: 1px solid var(--border-whisper); border-radius: 11px; color: var(--ink-muted); background: transparent; font-size: 12px; line-height: 1.2; white-space: nowrap; transition: background-color .2s ease, color .2s ease, border-color .2s ease; }
+.bar-toggle-btn.active { color: var(--accent-olive); background: rgba(90,115,89,.12); background: color-mix(in srgb,var(--accent-olive) 12%,var(--surface-subtle)); border-color: color-mix(in srgb,var(--accent-olive) 45%,var(--border-whisper)); box-shadow: 0 2px 7px rgba(90,115,89,.08); }
+.q-pill-btn { display: inline-flex; justify-content: center; align-items: center; position: relative; min-height: 44px; min-width: 50px; flex-shrink: 0; padding: 9px 13px; border: 1px solid var(--border-whisper); border-radius: 12px; color: var(--ink-muted); font-size: 13px; background: transparent; }
 .q-pill-btn.active { background: var(--surface-card); color: var(--ink-primary); border-color: rgba(90,115,89,.25); font-weight: 600; box-shadow: 0 3px 12px rgba(90,115,89,.12); transform: translateY(-1px); }
 .q-status-dot { width: 5px; height: 5px; position: absolute; right: 5px; top: 6px; border-radius: 50%; }
 .q-status-dot.correct { background: var(--accent-olive); }
@@ -1526,7 +1545,10 @@ function handleListeningTextSelection(sentenceText?: string) {
 .answer-status-pill.correct { color: var(--accent-olive); }
 .answer-status-pill.wrong { color: var(--accent-terracotta); }
 .reveal-toggle-btn { min-height: 44px; padding: 6px; color: var(--ink-muted); font-size: 11px; }
-.q-stem-hint { margin: 0 0 16px; color: var(--ink-secondary); font-size: 13px; line-height: 1.6; }
+.q-stem-hint { display: grid; grid-template-rows: 1fr; margin: 0 0 16px; opacity: 1; color: var(--ink-secondary); font-size: 13px; line-height: 1.6; }
+.q-stem-content { min-height: 0; overflow: hidden; }
+.question-stem-enter-active, .question-stem-leave-active { transition: grid-template-rows .2s cubic-bezier(.4,0,.2,1), opacity .2s cubic-bezier(.4,0,.2,1), margin-bottom .2s cubic-bezier(.4,0,.2,1); }
+.question-stem-enter-from, .question-stem-leave-to { grid-template-rows: 0fr; opacity: 0; margin-bottom: 0; }
 .q-stem-hint strong { font-weight: 500; }
 .asr-empty { font-size: 11px; color: var(--ink-muted); }
 .options-group { display: grid; gap: 10px; }
@@ -1663,5 +1685,6 @@ function handleListeningTextSelection(sentenceText?: string) {
 .tips-list { padding-left: 18px; margin-top: 18px; }
 .tips-list li + li { margin-top: 14px; }
 @media (max-width: 360px) { .listening-slim-header { gap: 3px; padding-inline: 6px; } .compact-unit-title { font-size: 14px; } .compact-unit-meta { font-size: 9px; } .dock-left, .dock-right { gap: 4px; } .listening-action-dock { padding-inline: 8px; } .q-card-header { gap: 3px; } .q-status-box { gap: 3px; } }
-@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet { transition: none; } }
+@media (max-width: 600px) { .unit-questions-bar { gap: 8px; padding-inline: 10px; } .unit-question-pills { gap: 6px; } .bar-toggle-btn { padding-inline: 7px; } }
+@media (prefers-reduced-motion: reduce) { .listening-transcript-sheet, .question-stem-enter-active, .question-stem-leave-active, .bar-toggle-btn { transition: none; } }
 </style>

@@ -15,6 +15,7 @@
 | **ISSUE-004** | 划词释义 | 长按划词右下角范围小手柄（handle-right）残留清理 | `QUEUED` | 2026-10-15 | 任务 `cet6-selection-saved-and-handle-cleanup-20261015` |
 | **ISSUE-005** | 听力模块 | AI 逐句听音教练：音变拆解、IPA、意群与上下文追问 | `RESOLVED` | 2026-10-15 | `feat(listening): 实现单句循环精听与 AI 听音教练` |
 | **ISSUE-006** | 听力模块 | 无循环 / 篇章循环 / 单句循环三态精听 | `RESOLVED` | 2026-10-15 | 与 ISSUE-005 同批交付 |
+| **ISSUE-007** | 听力模块 | 听力题目切换栏新增「题目」与「翻译」按钮及联动逻辑 | `RESOLVED` | 2026-10-15 | 任务 `cet6-listening-question-and-trans-buttons-20261015` |
 
 ---
 
@@ -91,3 +92,22 @@
   - `tests/e2e/test_listening_coach.cjs`：390px / 1280px 使用真实 HTMLAudioElement 和可跳转音频，验证连续循环、目标迁移、徽标与暂停。
   - 既有 `tests/e2e/test_listening_unit_scrubber.cjs`：原文抽屉展开定位、单元内进度条、拖动取消、单元切换及缺失元数据回退回归通过。
   - 验收命令：`npm test`（37 项测试文件）、`npm run build`（TypeScript 与 Vite）；与 ISSUE-005 同批发布。
+
+---
+
+### [RESOLVED] ISSUE-007: 听力题目切换栏新增「题目」与「翻译」按钮及联动逻辑
+- **任务标识**：`cet6-listening-question-and-trans-buttons-20261015`。
+- **背景**：题干常驻会提前透露录音设问，并占用选项预读空间；原有翻译开关缺少题号栏内的直接入口，需要保证题干与其译文始终一起显隐。
+- **设计与实现**：
+  1. `ListeningWorkspace.vue` 的 `.unit-questions-bar` 分为左侧题号胶囊区与右侧 `.bar-actions-right`，增加含图标的「题目」「翻译」按钮。右侧固定同排，左侧可横向滚动；按钮高 38px，提供幽灵样式、品牌色激活态、tooltip、键盘焦点与 `aria-pressed`，题目按钮同时提供展开状态和区域关联。
+  2. 本地 `showListeningStem` 默认 `false`；新进入工作区不挂载题干区域。点击打开后展示录音提问，无题干时显示「🎙️ 录音提问将在音频中播报」。同一次工作区内切题保留开关选择。
+  3. 「翻译」复用 `store.toggleTranslation()` 与现有 `loadQuizTranslations`，题干译文置于题干折叠区内并要求两个开关均打开；选项译文只受翻译开关控制。翻译已开启时再打开题目，会直接呈现英文和缓存译文，未完成的请求显示加载状态并自动更新，无需再次切换翻译。
+  4. 四种组合：题目开 / 翻译开显示英文题干、题干译文与选项译文；题目关 / 翻译开仅显示选项译文；题目开 / 翻译关仅显示英文题干和英文选项；均关闭时只保留英文选项。
+  5. 折叠采用 CSS Grid 高度、透明度与间距过渡，关闭后卸载 DOM 并完全释放高度；适配减少动效偏好。新增控件颜色使用主题变量，兼容暗色配色。
+- **验证**：
+  - 新增 `tests/unit/test_listening_question_controls.cjs`，直接编译、挂载真实工作区 Vue SFC，在 Chromium 中验证四种组合的 DOM、关闭后高度归零、异步翻译联动、缓存复用、题干占位、切题、重新进入的默认状态、ARIA 关联以及暗色主题变量。
+  - 320px、390px、1280px 验证右侧按钮同排、38px 触控高度、不溢出，以及窄屏仅题号区横向滚动。
+  - 更新 `tests/e2e/test_interaction_eight.cjs` 的题干译文预期，覆盖真实应用中隐藏题干不泄露译文、打开题目时联动、关闭与重入隐藏及缓存复用。
+  - 验收命令：`npm test`（38 项测试文件）与 `npm run build`；发布脚本再次执行全量测试、TypeScript 检查与 Vite 构建。
+- **验证结论**：全量单测 38/38 通过；TypeScript 与 Vite 构建无报错、无警告；三种视口的真实 Vue DOM 验证覆盖四种显示组合、翻译联动与窄屏布局，均通过；390px / 1280px 完整应用交互回归 12 项通过，浏览器运行错误为 0。
+- **发布**：`scripts/sync_release.sh "feat(listening): 听力题目栏新增题目与翻译按钮及联动展示"`，提交并推送 GitHub。

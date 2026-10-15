@@ -1,19 +1,19 @@
 {
   "passed": true,
-  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "sha256": "dd4007fcb11ca40c70cedb4f84c045ba9d05397d6842eaaeaf5c2ccb09e3d468",
   "checks": [
     "390: no replacement button; persisted latest nondefault passage/question resumes after reload; completed passage can be reopened",
     "390: cloze action has readable white text on terracotta",
     "390: all three reading modes display paragraph fallback in first animation frame and replace it with delayed sentence translation",
     "390: wheel inactivity resumes smoothly after 3s; new interaction resets countdown; pause cancels timer and preserves scroll through timeupdate",
     "390: word short click seeks/plays; >8px touch scroll suppresses click and native tap highlight",
-    "390: crossing into next material selects its first question; global translation toggle displays Chinese stem and all four options; repeat and remount use cache",
+    "390: crossing into next material selects its first question; translation shows all four options and the Chinese stem only while its question is open; repeat and remount use cache",
     "1280: no replacement button; persisted latest nondefault passage/question resumes after reload; completed passage can be reopened",
     "1280: cloze action has readable white text on terracotta",
     "1280: all three reading modes display paragraph fallback in first animation frame and replace it with delayed sentence translation",
     "1280: wheel inactivity resumes smoothly after 3s; new interaction resets countdown; pause cancels timer and preserves scroll through timeupdate",
     "1280: word short click seeks/plays; >8px touch scroll suppresses click and native tap highlight",
-    "1280: crossing into next material selects its first question; global translation toggle displays Chinese stem and all four options; repeat and remount use cache"
+    "1280: crossing into next material selects its first question; translation shows all four options and the Chinese stem only while its question is open; repeat and remount use cache"
   ],
   "metrics": [
     {
@@ -33,7 +33,7 @@
         "height": 844
       },
       "fallback": {
-        "ms": 10.199999809265137,
+        "ms": 7.399999618530273,
         "text": "测试中文翻译。",
         "badge": "段落参考译文",
         "expected": "测试中文翻译。"
@@ -45,7 +45,7 @@
         "height": 844
       },
       "fallback": {
-        "ms": 6,
+        "ms": 6.699999809265137,
         "text": "长篇阅读段落参考中文。",
         "badge": "段落参考译文",
         "expected": "长篇阅读段落参考中文。"
@@ -57,7 +57,7 @@
         "height": 844
       },
       "fallback": {
-        "ms": 2.59999942779541,
+        "ms": 2.1999998092651367,
         "text": "仔细阅读段落参考中文。",
         "badge": "段落参考译文",
         "expected": "仔细阅读段落参考中文。"
@@ -80,7 +80,7 @@
         "height": 900
       },
       "fallback": {
-        "ms": 7.899999618530273,
+        "ms": 4.699999809265137,
         "text": "测试中文翻译。",
         "badge": "段落参考译文",
         "expected": "测试中文翻译。"
@@ -92,7 +92,7 @@
         "height": 900
       },
       "fallback": {
-        "ms": 2.8000001907348633,
+        "ms": 4.799999237060547,
         "text": "长篇阅读段落参考中文。",
         "badge": "段落参考译文",
         "expected": "长篇阅读段落参考中文。"
@@ -104,7 +104,7 @@
         "height": 900
       },
       "fallback": {
-        "ms": 4.800000190734863,
+        "ms": 9.40000057220459,
         "text": "仔细阅读段落参考中文。",
         "badge": "段落参考译文",
         "expected": "仔细阅读段落参考中文。"
