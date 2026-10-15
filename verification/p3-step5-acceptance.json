@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "390: homepage overview, empty guidance, four metrics, keyboard focus/Escape, explicit listening material and safe report return",
+    "390: 14 historical observations / 9 correct (64.3%); A primary at 33.3%, B advantage at 100%; legacy flags, blank exclusion, duplicate history and stale retests handled; three advice actions; weak-section practice and report return",
+    "390: stubborn batch updates pending 3→2 and repeated 2→1, original accuracy remains 64.3%; vocabulary shortcut; failed read retries safely; reload preserves report and conquest; historical attempts/notebook unchanged",
+    "1280: homepage overview, empty guidance, four metrics, keyboard focus/Escape, explicit listening material and safe report return",
+    "1280: 14 historical observations / 9 correct (64.3%); A primary at 33.3%, B advantage at 100%; legacy flags, blank exclusion, duplicate history and stale retests handled; three advice actions; weak-section practice and report return",
+    "1280: stubborn batch updates pending 3→2 and repeated 2→1, original accuracy remains 64.3%; vocabulary shortcut; failed read retries safely; reload preserves report and conquest; historical attempts/notebook unchanged"
+  ],
+  "errors": [],
+  "storage": "real Chromium IndexedDB, native write failure and reload persistence",
+  "audio": "seekable PCM fixture with native HTMLMediaElement",
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61"
+}

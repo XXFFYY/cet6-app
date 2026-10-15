@@ -1,0 +1,1826 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2020-09_01",
+  "meta": {
+    "title": "2020年9月英语六级真题(第1套) 听力理解",
+    "exam_session": "2020-09",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1576101
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2020-09/01/6ee7bbc83a0d6271c78f2b76b601eca3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 33450,
+      "audio_end_ms": 460400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 33450,
+          "audio_end_ms": 234720,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She can devote all her life to pursuing her passion.",
+                "B": "Her accumulated expertise helps her to achieve her goals.",
+                "C": "She can spread her academic ideas on a weekly TV show.",
+                "D": "Her research findings are widely acclaimed in the world."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 162410,
+              "audio_end_ms": 180010
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Provision of guidance for nuclear labs in Europe.",
+                "B": "Touring the globe to attend science TV shows.",
+                "C": "Overseeing two research groups at Oxford.",
+                "D": "Science education and scientific research."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 180010,
+              "audio_end_ms": 197190
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "A better understanding of a subject.",
+                "B": "A stronger will to meet challenges.",
+                "C": "A broader knowledge of related fields.",
+                "D": "A closer relationship with young people."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 197190,
+              "audio_end_ms": 216060
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "By applying the latest research methods.",
+                "B": "By making full use of the existing data.",
+                "C": "By building upon previous discoveries.",
+                "D": "By utilizing more powerful computers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 216060,
+              "audio_end_ms": 234720
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 34590,
+              "end_ms": 35530,
+              "text": "Conversation 1."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 36010,
+              "end_ms": 39390,
+              "text": "You are a professor of physics at the University of Oxford."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 39990,
+              "end_ms": 44090,
+              "text": "You're a senior advisor at the European Organization for Nuclear Research."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 44710,
+              "end_ms": 48470,
+              "text": "You also seem to tour the globe tirelessly, giving talks."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 49190,
+              "end_ms": 53230,
+              "text": "And, in addition, you have your own weekly TV show on science."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 54010,
+              "end_ms": 55810,
+              "text": "Where do you get the energy?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 56470,
+              "end_ms": 58790,
+              "text": "Oh, well, I just love what I do."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 59230,
+              "end_ms": 63490,
+              "text": "I'm extremely fortunate to have this life, doing what I love doing."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 64170,
+              "end_ms": 66790,
+              "text": "Professor, what exactly is your goal?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 67490,
+              "end_ms": 69170,
+              "text": "Why do you do all of this?"
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 69830,
+              "end_ms": 81210,
+              "text": "Well, as you said, I do have different things going on, but these I think can be divided into two groups: the education of science, and the further understanding of science."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 81770,
+              "end_ms": 84670,
+              "text": "Don't these two things get in the way of each other?"
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 85150,
+              "end_ms": 89770,
+              "text": "What I mean is, doesn't giving lectures take time away from the lab?"
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 90230,
+              "end_ms": 91350,
+              "text": "Not really, no."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 91870,
+              "end_ms": 96930,
+              "text": "I love teaching, and I don't mind spending more time doing that now than in the past."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 97610,
+              "end_ms": 102950,
+              "text": "Also, what I will say is that teaching a subject helps me comprehend it better myself."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 103650,
+              "end_ms": 114190,
+              "text": "I find that it furthers my own knowledge when I have to explain something clearly, when I have to aid others in understanding it, and when I have to answer questions about it."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 114190,
+              "end_ms": 123110,
+              "text": "Teaching at a high level can be very stimulating for anyone, no matter how much expertise they may already have in the field they are instructing."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 123110,
+              "end_ms": 131530,
+              "text": "Are there any scientific breakthroughs that you see on the near horizon, a significant discovery or invention we can expect soon?"
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 132190,
+              "end_ms": 137470,
+              "text": "The world is always conducting science, and there are constantly new things being discovered."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 137470,
+              "end_ms": 142210,
+              "text": "In fact, right now we have too much data sitting in computers."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 142970,
+              "end_ms": 149090,
+              "text": "For example, we have thousands of photos of planet Mars taken by telescopes that nobody has ever seen."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 149690,
+              "end_ms": 156290,
+              "text": "We have them, yet nobody has had time to look at them with their own eyes, let alone analyze them."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 157710,
+              "end_ms": 161830,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 162530,
+              "end_ms": 163590,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 164370,
+              "end_ms": 166830,
+              "text": "Why does the woman say she can be so energetic?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 180230,
+              "end_ms": 184230,
+              "text": "Question 2. What has the woman been engaged in?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 197250,
+              "end_ms": 198490,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 199250,
+              "end_ms": 203050,
+              "text": "What does the woman say about the benefit teaching brings to her?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 216130,
+              "end_ms": 217290,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 218430,
+              "end_ms": 222330,
+              "text": "How does the woman say new scientific breakthroughs can be made possible?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 234720,
+          "audio_end_ms": 460400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They can predict future events.",
+                "B": "They have no special meanings.",
+                "C": "They have cultural connotations.",
+                "D": "They cannot be easily explained."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 358400,
+              "audio_end_ms": 376010
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It was canceled due to bad weather.",
+                "B": "She overslept and missed the flight.",
+                "C": "She dreamed of a plane crash.",
+                "D": "It was postponed to the following day."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 376010,
+              "audio_end_ms": 394150
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They can be affected by people's childhood experiences.",
+                "B": "They may sometimes seem ridiculous to a rational mind.",
+                "C": "They usually result from people's unpleasant memories.",
+                "D": "They can have an impact as great as rational thinking. 第 1/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 394150,
+              "audio_end_ms": 412070
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "They call for scientific methods to interpret.",
+                "B": "They mirror their long-cherished wishes.",
+                "C": "They reflect their complicated emotions.",
+                "D": "They are often related to irrational feelings."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 412070,
+              "audio_end_ms": 460400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 32,
+              "start_ms": 235880,
+              "end_ms": 236940,
+              "text": "Conversation 2."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 237400,
+              "end_ms": 239980,
+              "text": "Do you think dreams have special meanings?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 240680,
+              "end_ms": 242240,
+              "text": "No, I don't think they do."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 242880,
+              "end_ms": 243700,
+              "text": "I don't either."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 244320,
+              "end_ms": 245240,
+              "text": "But some people do."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 245860,
+              "end_ms": 251420,
+              "text": "I would say people who believe that dreams have special meanings are superstitious, especially nowadays."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 252260,
+              "end_ms": 260060,
+              "text": "In the past, during the times of ancient Egypt, Greece, or China, people used to believe that dreams could foresee the future."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 260580,
+              "end_ms": 267860,
+              "text": "But today, with all the scientific knowledge that we have, I think it's much harder to believe in these sorts of things."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 268600,
+              "end_ms": 273080,
+              "text": "My grandmother is superstitious, and she thinks dreams can predict the future."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 273880,
+              "end_ms": 278120,
+              "text": "Once she dreamed that the flight she was due to take the following day crashed."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 278820,
+              "end_ms": 279740,
+              "text": "Can you guess what she did?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 280380,
+              "end_ms": 281620,
+              "text": "She didn't take that flight."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 282300,
+              "end_ms": 285000,
+              "text": "She didn't even bother to go to the airport the following day."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 285740,
+              "end_ms": 288440,
+              "text": "Instead, she took the same flight, but a week later."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 288440,
+              "end_ms": 290740,
+              "text": "And everything was fine, of course."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 291380,
+              "end_ms": 292760,
+              "text": "No plane ever crashed."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 293300,
+              "end_ms": 293980,
+              "text": "How funny."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 294660,
+              "end_ms": 298880,
+              "text": "Did you know that flying is actually safer than any other mode of transport?"
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 299480,
+              "end_ms": 301220,
+              "text": "It's been statistically proven."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 301720,
+              "end_ms": 303720,
+              "text": "People can be so irrational sometimes."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 304380,
+              "end_ms": 305660,
+              "text": "Yes, absolutely."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 306240,
+              "end_ms": 311220,
+              "text": "But even if we think they're ridiculous, emotions can be just as powerful as rational thinking."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 311840,
+              "end_ms": 312260,
+              "text": "Exactly."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 312900,
+              "end_ms": 316640,
+              "text": "People do all sorts of crazy things because of their irrational feelings."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 316640,
+              "end_ms": 323880,
+              "text": "But in fact, some psychologists believe that our dreams are the result of our emotions and memories from that day."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 324420,
+              "end_ms": 330860,
+              "text": "I think it was Sigmund Freud who said that children's dreams were usually simple representations of their wishes."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 331460,
+              "end_ms": 333120,
+              "text": "Things they wished would happen."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 333820,
+              "end_ms": 340000,
+              "text": "But in adults, dreams are much more complicated reflections of their more sophisticated sentiments."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 340600,
+              "end_ms": 347720,
+              "text": "Isn't it interesting how psychologists try to understand, using the scientific method, something as bizarre as dreams?"
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 348520,
+              "end_ms": 352320,
+              "text": "Psychology is like the rational study of irrational feelings."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 353720,
+              "end_ms": 357540,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 358780,
+              "end_ms": 359640,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 360600,
+              "end_ms": 362700,
+              "text": "What do both speakers think of dreams?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 376020,
+              "end_ms": 377140,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 377680,
+              "end_ms": 381100,
+              "text": "Why didn't the woman's grandmother take her scheduled flight?"
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 394320,
+              "end_ms": 395340,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 395920,
+              "end_ms": 398740,
+              "text": "What does the woman say about people's emotions?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 412100,
+              "end_ms": 413240,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 413740,
+              "end_ms": 418080,
+              "text": "What did psychologist Sigmund Freud say about adults' dreams?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 431440,
+              "end_ms": 433100,
+              "text": "Section B. Directions."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 433960,
+              "end_ms": 436300,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 437040,
+              "end_ms": 440520,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 441500,
+              "end_ms": 444860,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 446040,
+              "end_ms": 453520,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 454060,
+              "end_ms": 459160,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 460400,
+      "audio_end_ms": 853380,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 460400,
+          "audio_end_ms": 633760,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Radio waves.",
+                "B": "Sound waves.",
+                "C": "Robots.",
+                "D": "Satellites."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 578060,
+              "audio_end_ms": 598130
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It may be freezing fast beneath the glacier.",
+                "B": "It may have micro-organisms living in it.",
+                "C": "It may have certain rare minerals in it.",
+                "D": "It may be as deep as four kilometers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 598130,
+              "audio_end_ms": 615730
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Help understand life in freezing conditions.",
+                "B": "Help fmd new sources of fresh water.",
+                "C": "Provide information about other planets.",
+                "D": "Shed light on possible life in outer space."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 615730,
+              "audio_end_ms": 633760
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 77,
+              "start_ms": 460400,
+              "end_ms": 461180,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 462160,
+              "end_ms": 471600,
+              "text": "While some scientists explore the surface of Antarctica, others are learning more about a giant body of water four kilometers beneath the ice pack."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 472440,
+              "end_ms": 479520,
+              "text": "Scientists first discovered Lake Vostok in the 1970s by using radio waves that penetrate the ice."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 480200,
+              "end_ms": 486180,
+              "text": "Since then, they have used sound waves and even satellites to map this massive body of water."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 486180,
+              "end_ms": 486260,
+              "text": "water."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 486960,
+              "end_ms": 491340,
+              "text": "How does the water in Lake Vostok remain liquid beneath an ice sheet?"
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 492100,
+              "end_ms": 501520,
+              "text": "The thick glacier above acts like an insulating blanket and keeps the water from freezing, says Martin Siegert, a glaciologist from the University of Wales."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 502300,
+              "end_ms": 507540,
+              "text": "In addition, geothermal heat from deep within the earth may warm the hidden lake."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 508400,
+              "end_ms": 517540,
+              "text": "The scientists suspect that microorganisms may be living in Lake Vostok, closed off from the outside world for more than two million years."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 518300,
+              "end_ms": 524260,
+              "text": "Anything found there will be totally alien to what's on the surface of the earth, says Siegert."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 524260,
+              "end_ms": 530840,
+              "text": "Scientists are trying to find a way to drill into the ice and draw water samples without causing contamination."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 531600,
+              "end_ms": 534420,
+              "text": "Again, robots might be the solution."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 535140,
+              "end_ms": 540740,
+              "text": "If all goes as planned, a drill-shaped robot will melt through the surface ice."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 540740,
+              "end_ms": 549100,
+              "text": "When it reaches the lake, it will release another robot that can swim in the lake, take pictures, and look for signs of life."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 549760,
+              "end_ms": 558200,
+              "text": "The scientists hope their discoveries will shed light on life in outer space, which might exist in similar dark and airless conditions."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 559000,
+              "end_ms": 566060,
+              "text": "Recently, close-up pictures of Jupiter's moon, Europa, showed signs of water beneath its icy surface."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 566060,
+              "end_ms": 572520,
+              "text": "Once tested in Antarctica, robots could be sent to Europa to search for life there, too."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 573180,
+              "end_ms": 577220,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 578440,
+              "end_ms": 579220,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 579940,
+              "end_ms": 585260,
+              "text": "What did scientists first use to discover Lake Vostok in the 1970s?"
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 598320,
+              "end_ms": 599440,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 600180,
+              "end_ms": 602580,
+              "text": "What do scientists think about Lake Vostok?"
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 615820,
+              "end_ms": 616880,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 617760,
+              "end_ms": 620520,
+              "text": "What do the scientists hope their discoveries will do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 633760,
+          "audio_end_ms": 853380,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "He found there had been little research on their language.",
+                "B": "He was trying to preserve the languages of the Indian tribes.",
+                "C": "His contact with a social worker had greatly aroused his interest in the tribe.",
+                "D": "His meeting with Gonzalez had made him eager to learn more about the tribe."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 748040,
+              "audio_end_ms": 768310
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "He taught Copeland to speak the Tarahumaras language.",
+                "B": "He persuaded the Tarahumaras to accept Copeland's gifts.",
+                "C": "He recommended one of his best friends as an interpreter.",
+                "D": "He acted as an intermediary between Copeland and the villagers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 768310,
+              "audio_end_ms": 787000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Unpredictable.",
+                "B": "Unjustifiable.",
+                "C": "Laborious.",
+                "D": "Tedious. 第 2/12页"
+              },
+              "official_answer": "C",
+              "audio_start_ms": 787000,
+              "audio_end_ms": 806660
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Their appreciation of help from the outsiders.",
+                "B": "Their sense of sharing and caring.",
+                "C": "Their readiness to adapt to technology.",
+                "D": "Their belief in creating wealth for themselves."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 806660,
+              "audio_end_ms": 853380
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 101,
+              "start_ms": 635500,
+              "end_ms": 647480,
+              "text": "The idea to study the American Indian tribe Tarahumaras came to James Copeland in 1984, when he discovered that very little research had been done on their language."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 648160,
+              "end_ms": 653600,
+              "text": "He contacted a tribe member through a social worker who worked with the tribesmen in Mexico."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 654580,
+              "end_ms": 659380,
+              "text": "At first, the tribe member, named Gonzalez, was very reluctant to cooperate."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 660160,
+              "end_ms": 672820,
+              "text": "He told Copeland that no amount of money could buy his language, but after Copeland explained to him what he intended to do with his research and how it would benefit the Tarahumaras, Gonzalez agreed to help."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 673740,
+              "end_ms": 677140,
+              "text": "He took Copeland to his village and served as an intermediary."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 677980,
+              "end_ms": 684860,
+              "text": "Copeland says, Thanks to him, the Tarahumaras understood what our mission was and started trusting us."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 685860,
+              "end_ms": 690640,
+              "text": "Entering the world of the Tarahumaras has been a laborious project for Copeland."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 691440,
+              "end_ms": 696020,
+              "text": "To reach their homeland, he must drive two and a half days from Houston, Texas."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 696880,
+              "end_ms": 703820,
+              "text": "He loads up his vehicle with goods that the tribesmen can't easily get and gives the goods to them as a gesture of friendship."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 704680,
+              "end_ms": 710640,
+              "text": "The Tarahumaras, who don't believe in accumulating wealth, take the food and share it among themselves."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 711500,
+              "end_ms": 719260,
+              "text": "For Copeland, the experience has not only been academically satisfying, but also has enriched his life in several ways."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 720500,
+              "end_ms": 730660,
+              "text": "I see people rejecting technology and living a very hard, traditional life, which offers me another notion about the meaning of progress in the Western tradition, he says."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 731720,
+              "end_ms": 736900,
+              "text": "I experience the simplicity of living in nature that I would otherwise only be able to read about."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 737660,
+              "end_ms": 741660,
+              "text": "I see a lot of beauty in their sense of sharing and concern for each other."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 742820,
+              "end_ms": 747260,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 747260,
+              "end_ms": 749300,
+              "text": "Question 12: Why did James Copeland want to study the American Indian tribe Tarahumaras?"
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 750280,
+              "end_ms": 755320,
+              "text": "Why did James Copeland want to study the American Indian tribe Tarahumaras?"
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 768460,
+              "end_ms": 769740,
+              "text": "Question 13: How did Gonzalez help James Copeland?"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 770480,
+              "end_ms": 773640,
+              "text": "How did Gonzalez help James Copeland?"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 786820,
+              "end_ms": 787980,
+              "text": "Question 14: What does the speaker say about James Copeland's trip to the Tarahumaras' village?"
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 789020,
+              "end_ms": 793520,
+              "text": "What does the speaker say about James Copeland's trip to the Tarahumaras' village?"
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 806760,
+              "end_ms": 807840,
+              "text": "Question 15: What impresses James Copeland about the Tarahumaras tribe?"
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 808440,
+              "end_ms": 813100,
+              "text": "What impresses James Copeland about the Tarahumaras tribe?"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 826420,
+              "end_ms": 827440,
+              "text": "Section C"
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 827980,
+              "end_ms": 828620,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 828940,
+              "end_ms": 835600,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 836460,
+              "end_ms": 838560,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 839220,
+              "end_ms": 846640,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 847280,
+              "end_ms": 852360,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 853380,
+      "audio_end_ms": 1576101,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 853380,
+          "audio_end_ms": 1090500,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They tend to be silenced into submission.",
+                "B": "They find it hard to defend themselves.",
+                "C": "They will feel proud of being pioneers.",
+                "D": "They will feel somewhat encouraged."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1035480,
+              "audio_end_ms": 1053810
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "One who advocates violence in effecting change.",
+                "B": "One who craves for relentless transformations.",
+                "C": "One who acts in the interests of the oppressed.",
+                "D": "One who rebels against the existing social order."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1053810,
+              "audio_end_ms": 1071390
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They tried to effect social change by force.",
+                "B": "They disrupted the nation's social stability.",
+                "C": "They served as a driving force for progress.",
+                "D": "They did more harm than good to humanity."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1071390,
+              "audio_end_ms": 1090500
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 130,
+              "start_ms": 853380,
+              "end_ms": 856280,
+              "text": "Recording One. What is a radical?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 856940,
+              "end_ms": 882840,
+              "text": "It seems today that people are terrified of the term, particularly of having the label attached to them. Accusing individuals or groups of being radical often serves to silence them into submission, thereby maintaining the existing state of affairs, and more importantly, preserving the power of a select minority, who are mostly wealthy white males in Western society."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 883900,
+              "end_ms": 886700,
+              "text": "Feminism is a perfect example of this phenomenon."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 887300,
+              "end_ms": 896140,
+              "text": "The women's movement has been plagued by stereotypes, misrepresentations by the media, and accusations of man-hating and radicalism,"
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 896680,
+              "end_ms": 903820,
+              "text": "when the basic foundation of feminism is simply that women deserve equal rights in all facets of life."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 903820,
+              "end_ms": 922640,
+              "text": "When faced with the threat of being labeled radical, women back down from their worthy cause and consequently participate in their own oppression. It has gotten to the point that many women are afraid to call themselves feminists because of the stigma attached to the word."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 923300,
+              "end_ms": 934820,
+              "text": "If people refuse to be controlled and intimidated by stigmas, the stigmas lose all their power. Without fear on which to feed, such stigmas can only die."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 935480,
+              "end_ms": 943420,
+              "text": "To me, a radical is simply someone who rebels against the norm, or advocates a change in the existing state of affairs."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 944100,
+              "end_ms": 952580,
+              "text": "On closer inspection, it becomes clear that the norm is constantly evolving and therefore is not a constant entity."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 953160,
+              "end_ms": 963640,
+              "text": "So why then is deviation from the present situation such a threat when the state of affairs itself is unstable and subject to relentless transformation?"
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 964410,
+              "end_ms": 971100,
+              "text": "It all goes back to maintaining the power of those who have it and preventing the rise of those who don't."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 971800,
+              "end_ms": 983980,
+              "text": "In fact, when we look at the word radical in a historical context, nearly every figure we now hold up as a hero was considered a radical in his or her time."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 985030,
+              "end_ms": 987220,
+              "text": "Radicals are people who effect change."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 987220,
+              "end_ms": 990500,
+              "text": "They are the people about whom history is written."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 991480,
+              "end_ms": 993520,
+              "text": "Abolitionists were radicals."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 993700,
+              "end_ms": 996220,
+              "text": "Civil rights activists were radicals."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 996660,
+              "end_ms": 1002060,
+              "text": "Even the founders of our country, in their fight to win independence from England, were radicals."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1002560,
+              "end_ms": 1011860,
+              "text": "Their presence in history has changed the way our society functions, mainly by shifting the balance of power that previously existed."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1011860,
+              "end_ms": 1017400,
+              "text": "Of course, there are some radicals who have made a negative impact on humanity."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1018060,
+              "end_ms": 1022840,
+              "text": "But undeniably, there would simply be no progress without radicals."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1023400,
+              "end_ms": 1029780,
+              "text": "That being said, next time someone calls me a radical, I will accept that label with pride."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1030780,
+              "end_ms": 1034800,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1034800,
+              "end_ms": 1036700,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1037060,
+              "end_ms": 1040760,
+              "text": "What usually happens when people are accused of being radical?"
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1053960,
+              "end_ms": 1055140,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1056060,
+              "end_ms": 1058400,
+              "text": "What is the speaker's definition of a radical?"
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1071580,
+              "end_ms": 1072620,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1073280,
+              "end_ms": 1077340,
+              "text": "What does the speaker think of most radicals in American history?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1090500,
+          "audio_end_ms": 1313490,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Few of us can ignore changes in our immediate environment.",
+                "B": "It is impossible for us to be immune from outside influence.",
+                "C": "Few of us can remain unaware of what happens around us.",
+                "D": "It is important for us to keep in touch with our own world."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1256420,
+              "audio_end_ms": 1275400
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Make up his mind to start all over again.",
+                "B": "Stop making unfair judgments of others.",
+                "C": "Try to find a more exciting job somewhere else.",
+                "D": "Recognise the negative impact of his coworkers. 第 3/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1275400,
+              "audio_end_ms": 1295560
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They are quite susceptible to suicide.",
+                "B": "They improve people's quality of life.",
+                "C": "They suffer a great deal from ill health.",
+                "D": "They help people solve mental problems."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1295560,
+              "audio_end_ms": 1313490
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 158,
+              "start_ms": 1092300,
+              "end_ms": 1096680,
+              "text": "We are very susceptible to the influence of the people around us."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1097040,
+              "end_ms": 1104920,
+              "text": "For instance, you may have known somebody who has gone overseas for a year or so and has returned with an accent, perhaps."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1105960,
+              "end_ms": 1108260,
+              "text": "We become part of our immediate environment."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1109020,
+              "end_ms": 1118000,
+              "text": "None of us are immune to the influences of our own world, and let us not kid ourselves that we are untouched by the things and the people in our life."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1118600,
+              "end_ms": 1121680,
+              "text": "Fred goes off to his new job at a factory."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1122320,
+              "end_ms": 1127180,
+              "text": "Fred takes his 10-minute coffee break, but the other workers take half an hour."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1127900,
+              "end_ms": 1130080,
+              "text": "Fred says, What's the matter with you guys?"
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1131160,
+              "end_ms": 1134300,
+              "text": "Two weeks later, Fred is taking 20-minute breaks."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1135220,
+              "end_ms": 1137940,
+              "text": "A month later, Fred takes his half hour."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1138600,
+              "end_ms": 1141620,
+              "text": "Fred is saying, If you can't beat them, join them."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1142220,
+              "end_ms": 1152780,
+              "text": "Why should I work any harder than the...? The fascinating thing about being human is that generally we are unaware that there are changes taking place in our mentality."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1153440,
+              "end_ms": 1157780,
+              "text": "It is like returning to the city's smog after some weeks in fresh air."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1158620,
+              "end_ms": 1163060,
+              "text": "Only then do we realize that we have become accustomed to the nasty smells."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1164220,
+              "end_ms": 1167180,
+              "text": "Mix with critical people, and we learn to criticize."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1168100,
+              "end_ms": 1170840,
+              "text": "Mix with happy people, and we learn about happiness."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1171540,
+              "end_ms": 1178000,
+              "text": "What this means is that we need to decide what we want from life, and then choose our company accordingly."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1178700,
+              "end_ms": 1181800,
+              "text": "You may well say, That is going to take some effort."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1182380,
+              "end_ms": 1183500,
+              "text": "It may not be comfortable."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1184100,
+              "end_ms": 1186140,
+              "text": "I may offend some of my present company."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1186900,
+              "end_ms": 1188680,
+              "text": "Right, but it is your life."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1189660,
+              "end_ms": 1193060,
+              "text": "Fred may say, I'm always broke, frequently depressed."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1193620,
+              "end_ms": 1196050,
+              "text": "I'm going nowhere, and I never do anything exciting."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1196050,
+              "end_ms": 1196390,
+              "text": "Exciting?"
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1197010,
+              "end_ms": 1205590,
+              "text": "Then we discover that Fred's best friends are always broke, frequently depressed, going nowhere, and wishing that life was more exciting."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1206410,
+              "end_ms": 1207770,
+              "text": "This is not coincidence."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1208690,
+              "end_ms": 1211610,
+              "text": "Nor is it our business to stand in judgment of Fred."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1212330,
+              "end_ms": 1221130,
+              "text": "However, if Fred ever wants to improve his quality of life, the first thing he'll need to do is recognize what has been going on all these years."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1221650,
+              "end_ms": 1228930,
+              "text": "It's no surprise that doctors as a profession suffer a lot of ill health because they spend their lives around sick people."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1229910,
+              "end_ms": 1234930,
+              "text": "Psychiatrists have a higher incidence of suicide in their profession for related reasons."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1235790,
+              "end_ms": 1240390,
+              "text": "Traditionally, nine out of ten children whose parents smoke, smoke themselves."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1241250,
+              "end_ms": 1244530,
+              "text": "Obesity is in part an environmental problem."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1245250,
+              "end_ms": 1249930,
+              "text": "Successful people have successful friends, and so the story goes on."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1251010,
+              "end_ms": 1255550,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1256890,
+              "end_ms": 1257830,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1258590,
+              "end_ms": 1262150,
+              "text": "What does the speaker say about us as human beings?"
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1275520,
+              "end_ms": 1276700,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1277140,
+              "end_ms": 1282520,
+              "text": "What does the speaker say Fred should do first to improve his quality of life?"
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1295660,
+              "end_ms": 1296940,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1297520,
+              "end_ms": 1300460,
+              "text": "What does the speaker say about psychiatrists?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1313490,
+          "audio_end_ms": 1576101,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Few people can identify its texture.",
+                "B": "Few people can describe it precisely.",
+                "C": "Its real value is open to interpretation.",
+                "D": "Its importance is often over-estimated."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1493000,
+              "audio_end_ms": 1510580
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It has never seen any change.",
+                "B": "It has much to do with color.",
+                "C": "It is a well-protected government secret.",
+                "D": "It is a subject of study by many forgers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1510580,
+              "audio_end_ms": 1530420
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "People had little faith in paper money.",
+                "B": "They could last longer in circulation.",
+                "C": "It predicted their value would increase.",
+                "D": "They were more difficult to counterfeit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1530420,
+              "audio_end_ms": 1550470
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The stabilization of the dollar value.",
+                "B": "The issuing of government securities.",
+                "C": "A gold standard for American currency.",
+                "D": "A steady appreciation of the U.S. dollar."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1550470,
+              "audio_end_ms": 1576101
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 197,
+              "start_ms": 1313490,
+              "end_ms": 1319890,
+              "text": "Recording Three. Virtually every American can recognize a dollar bill at a mere glance."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1320330,
+              "end_ms": 1331470,
+              "text": "Many can identify it by its sound or texture, but few people indeed can accurately describe the world's most powerful, important currency."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1332330,
+              "end_ms": 1338110,
+              "text": "The American dollar bill is colored with black ink on one side and green on the other."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1338110,
+              "end_ms": 1344650,
+              "text": "The exact composition of the paper and ink is a closely guarded government secret."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1345450,
+              "end_ms": 1350410,
+              "text": "Despite its weighty importance, the dollar bill actually weighs little."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1351110,
+              "end_ms": 1355930,
+              "text": "It requires nearly 500 bills to tip the scales at a pound."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1356710,
+              "end_ms": 1362450,
+              "text": "Not only is the dollar bill lightweight, but it also has a brief lifespan."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1362450,
+              "end_ms": 1367430,
+              "text": "Few dollar bills survive longer than 18 months."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1368410,
+              "end_ms": 1375650,
+              "text": "The word dollar is taken from the German word thaler, the name for the world's most important currency in the 16th century."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1376370,
+              "end_ms": 1383770,
+              "text": "The thaler was a silver coin first minted in 1518 under the reign of Charles V, Emperor of Germany."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1384430,
+              "end_ms": 1390530,
+              "text": "The concept of paper money is a relatively recent innovation in the history of American currency."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1391070,
+              "end_ms": 1399210,
+              "text": "When the Constitution was signed, people had little regard for paper money because of its steadily decreasing value during the colonial era."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1399890,
+              "end_ms": 1405170,
+              "text": "Because of this lack of faith, the new American government minted only coins for common currency."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1405890,
+              "end_ms": 1419090,
+              "text": "Interest-bearing banknotes were issued at the same time, but their purpose was limited to providing money for urgent government crises, such as American involvement in the War of 1812."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1419910,
+              "end_ms": 1427770,
+              "text": "The first non-interest-bearing paper currency was authorized by Congress in 1862 at the height of the Civil War."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1428430,
+              "end_ms": 1435190,
+              "text": "At this point, citizens' old fears of devalued paper currency had calmed, and the dollar bill was born."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1435870,
+              "end_ms": 1440190,
+              "text": "The new green-colored paper money quickly earned the nickname greenback."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1441050,
+              "end_ms": 1450090,
+              "text": "Today, the American dollar bill is a product of the Federal Reserve and is issued from the 12 Federal Reserve Banks around the United States."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1450650,
+              "end_ms": 1457590,
+              "text": "The government keeps a steady supply of approximately 2 billion bills in circulation at all times."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1458610,
+              "end_ms": 1462670,
+              "text": "Controversy continues to surround the true value of the dollar bill."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1463190,
+              "end_ms": 1470490,
+              "text": "American history has seen generations of politicians argue in favor of a gold standard for American currency."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1470490,
+              "end_ms": 1477510,
+              "text": "However, for the present, the American dollar bill holds the value that is printed on it and little more."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1478170,
+              "end_ms": 1485570,
+              "text": "The only other guarantee on the bill is a Federal Reserve pledge as a confirmation in the form of government securities."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1486810,
+              "end_ms": 1491610,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1492910,
+              "end_ms": 1493970,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1494650,
+              "end_ms": 1497610,
+              "text": "What does the speaker say about the American dollar bill?"
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1510750,
+              "end_ms": 1511990,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1512550,
+              "end_ms": 1517470,
+              "text": "What does the speaker say about the exact composition of the American dollar bill?"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1530570,
+              "end_ms": 1531810,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1532770,
+              "end_ms": 1537330,
+              "text": "Why did the new American government mint only coins for common currency?"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1550570,
+              "end_ms": 1551970,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1552570,
+              "end_ms": 1556610,
+              "text": "What have generations of American politicians argued for?"
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1569630,
+              "end_ms": 1572390,
+              "text": "This is the end of Listening Comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2020-09_01/exam.pdf",
+    "meta_file": "papers/cet6_2020-09_01/meta.json",
+    "pdf_sha256": "a7b0eb8e0af8085c2bdff534b16a82e511fcd14348c3a5dfc9c9518566b82d55",
+    "meta_sha256": "fca6e3e77c8f2296203a7f663f6b674fbbd6ccc7cc116056e57c55964fe6d8d4",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "ce3493bc83c21bef3a4b60a0b4ec277b8345b0048d52c9163b1180683915c768",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2020-09_01/audio.mp3",
+    "generated_at": "2026-10-09T16:41:40.638419+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1576150,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:21:16.811072+00:00"
+  }
+}

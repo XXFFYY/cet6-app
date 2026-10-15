@@ -1,0 +1,8 @@
+{
+  "verified_at": "2026-10-13T11:48:20.400873+00:00",
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "status": 200,
+  "bytes": 5043403,
+  "sha256": "d04cd8212aff2f1a13f1a47a64f4c6ef8dde83c69c5abb19ac2d377080056523",
+  "matches_final_build": true
+}

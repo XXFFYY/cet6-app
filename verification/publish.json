@@ -1,0 +1,22 @@
+{
+  "backup": "/tmp/cet6-published-before-20261007-172929.tar.gz",
+  "source": "/home/ubuntu/cet6-app/dist/index.html",
+  "models": [
+    "gemini-3.8-flash-high"
+  ],
+  "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647",
+  "published": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    }
+  ]
+}

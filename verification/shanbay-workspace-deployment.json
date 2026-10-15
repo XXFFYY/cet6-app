@@ -1,0 +1,13 @@
+{
+  "published": true,
+  "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+  "sha256": "fface7e181297151dd96f8351dc6352372c26509de259d9f416261eadd30fd71",
+  "buildWarnings": 0,
+  "buildErrors": 0,
+  "checks": {
+    "shanbay-workspace-acceptance.json": true,
+    "hig-study-acceptance.json": true,
+    "vocabulary-ia-acceptance.json": true
+  },
+  "servedArtifactMatches": true
+}

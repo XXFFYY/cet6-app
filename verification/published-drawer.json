@@ -1,0 +1,38 @@
+{
+  "published": [
+    {
+      "name": "cet6-app.html",
+      "status": 200,
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    },
+    {
+      "name": "cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    },
+    {
+      "name": "cet6-master-demo.html",
+      "status": 200,
+      "sha256": "0ef27123982aed4df38f7146656619c3de309f90a7b9a4d7c3cc5822127c7647"
+    }
+  ],
+  "realDrawerTranslations": [
+    {
+      "text_en": " Tennessee's   technical   and   community   colleges   will   not   outsource  ( 外 包 )  management   of   their   facilities   to   a   private   company ,  a   decision   one   leader   said   was   bolstered   by   an   analysis   of   spending   at   each   campus .",
+      "translation_zh": "田纳西州的技术学院和社区学院将不会把后勤设施管理外包给私营公司，一位领导表示，对各校区支出的分析支持了这一决定。"
+    },
+    {
+      "text_en": " In   an   email   sent   Monday   to   college   presidents   in   the   Tennessee   Board   of   Regents   system ,  outgoing   Chancellor   John   Morgan   said   an   internal   analysis   showed   that   each   campus '  spending   on   facilities   management   fell   well   below   the   industry   standards   identified   by   the   state .",
+      "translation_zh": "在周一发送给田纳西州评议委员会系统内各大学校长的邮件中，即将离任的校长约翰·摩根表示，一项内部分析显示，各校区在设施管理方面的支出远低于该州确定的行业标准。"
+    }
+  ],
+  "singleRequests": [
+    {
+      "endpoint": "http://127.0.0.1:8080/api/cpa/v1/chat/completions",
+      "model": "gemini-3.8-flash-high",
+      "text_en": "Tennessee's technical and community colleges will not outsource ( 外 包 ) management of their facilities to a private company, a decision one leader said was bolstered by an analysis of spending at each campus."
+    }
+  ],
+  "pageErrors": [],
+  "failures": []
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-12_02",
+  "meta": {
+    "title": "2023年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2023-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1677479
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-12/02/688bf78bed3d689222eb0b5ed31278d1.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 141150,
+      "audio_end_ms": 543680,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 141150,
+          "audio_end_ms": 333280,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Spending their holidays in a novel way.",
+                "B": "Exploring more summer holiday resorts.",
+                "C": "Surfing online to check out the best deals.",
+                "D": "Renting a car instead of driving their own."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 261800,
+              "audio_end_ms": 279159
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He did not like to be locked into one place.",
+                "B": "He did not find holiday homes appealing.",
+                "C": "He was well travelled.",
+                "D": "He once owned a van."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 279159,
+              "audio_end_ms": 297580
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Generate their own electricity.",
+                "B": "Drive under any weather condition.",
+                "C": "Receive instructions via computers.",
+                "D": "Ensure the safety of passengers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 297580,
+              "audio_end_ms": 316100
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Riding one’s mountain bike on vacation.",
+                "B": "Slowing down in one’s increasingly hectic life",
+                "C": "Enjoying the freedom to choose where to go and work.",
+                "D": "Having one’s basic needs covered while away from home."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 316100,
+              "audio_end_ms": 333280
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 333280,
+          "audio_end_ms": 543680,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Her physical health has deteriorated these past few weeks.",
+                "B": "She has lagged behind most of her co-workers in output.",
+                "C": "Her job performance has worsened over the past month.",
+                "D": "She has missed several important appointments lately."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 441940,
+              "audio_end_ms": 459840
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Penalty for curtailed output.",
+                "B": "Some problems at home.",
+                "C": "Disturbance of her mind.",
+                "D": "Serious health issues."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 459840,
+              "audio_end_ms": 478140
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "The woman’s whole- hearted support.",
+                "B": "The woman’s work proficiency.",
+                "C": "His management capability.",
+                "D": "His engaging personality."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 478140,
+              "audio_end_ms": 496100
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "The man will help the woman get back to her usual self.",
+                "B": "The man will be back at his 100% in a couple of weeks.",
+                "C": "The woman will be off work on the next two Mondays.",
+                "D": "The woman will resume her work in two weeks."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 496100,
+              "audio_end_ms": 543680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 543680,
+      "audio_end_ms": 942130,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 543680,
+          "audio_end_ms": 721910,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It can have an impact on our moods and emotions.",
+                "B": "It can improve our financial status significantly.",
+                "C": "It can help us achieve better work performance.",
+                "D": "It can enable us to live a healthier and longer life."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 666770,
+              "audio_end_ms": 685100
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "One’s health tends to differ before and after marriage.",
+                "B": "The spouse’s level of education can impact one’s health.",
+                "C": "The wealthier one’s spouse is, the healthier one becomes.",
+                "D": "One’s health status is related to one’s social background."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 685100,
+              "audio_end_ms": 702790
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They had more education than their spouses.",
+                "B": "They had much in common with their spouses.",
+                "C": "They benefited a lot from their career achievements.",
+                "D": "They showed interest in their spouses’occupations."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 702790,
+              "audio_end_ms": 721910
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 721910,
+          "audio_end_ms": 942130,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Finding out the changing climate patterns.",
+                "B": "Identifying the cities’geological features.",
+                "C": "Forecasting flood risks accurately.",
+                "D": "Eliminating their root cause."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 836520,
+              "audio_end_ms": 855230
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To validate his hypothesis about the gravity of floods.",
+                "B": "To determine the frequency of high tides causing floods.",
+                "C": "To see the feasibility of his project on flooding.",
+                "D": "To improve his mathematical flooding model."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 855230,
+              "audio_end_ms": 876750
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "To forecast rapid floods in real time.",
+                "B": "To classify the flooding data processed.",
+                "C": "To study the consequences of high tides on flooded areas.",
+                "D": "To teach local citizens how to collect data of incoming floods."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 876750,
+              "audio_end_ms": 895310
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They tracked the rising tides with video-cameras.",
+                "B": "They set up Internet-connected water-level sensors.",
+                "C": "They used newly-developed supercomputing facilities.",
+                "D": "They observed the direction of water flow on the spot."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 895310,
+              "audio_end_ms": 942130
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 942130,
+      "audio_end_ms": 1677479,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 942130,
+          "audio_end_ms": 1170380,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "To debate the validity of current survey data.",
+                "B": "To argue about the value of a college degree.",
+                "C": "To account for the drastic decline in employment among men.",
+                "D": "To compare men without college degrees with those who have."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1110600,
+              "audio_end_ms": 1128710
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "The issue of changing job requirements.",
+                "B": "The increase in women taking up jobs.",
+                "C": "The impact of inflation.",
+                "D": "The factor of wages."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1128710,
+              "audio_end_ms": 1147880
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The sharp decline in marriage among men with no college degrees.",
+                "B": "The wage gap between those with college degrees and those without.",
+                "C": "More jobs requiring their holders to have a college degree nowadays.",
+                "D": "Men’s unwillingness to accept low wages in times of growing inflation."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1147880,
+              "audio_end_ms": 1170380
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1170380,
+          "audio_end_ms": 1401300,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "More and more people attach importance to protecting endangered animals.",
+                "B": "An increasing number of people demand to free animals being kept in cages.",
+                "C": "More and more people prioritize animal welfare when buying things to wear.",
+                "D": "An increasing number of people follow the latest trend of becoming vegetarians"
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1341820,
+              "audio_end_ms": 1362680
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Utilized a silk substitute made from mushrooms.",
+                "B": "Refrained from using chemicals in their products.",
+                "C": "Labelled all their products as vegan.",
+                "D": "Avoided the use of leather and fur."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1362680,
+              "audio_end_ms": 1381720
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Whether they can be regarded as ethical.",
+                "B": "Whether they can be considered sustainable.",
+                "C": "Whether they actually signify a substantial change.",
+                "D": "Whether they effectively protect animals at large."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1381720,
+              "audio_end_ms": 1401300
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1401300,
+          "audio_end_ms": 1677479,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "The belief is less prevalent that the world is going to hell.",
+                "B": "The environmental welfare has worsened in the world.",
+                "C": "The world has seen more violence in recent years.",
+                "D": "The era we live in is the most peaceful in history."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1588160,
+              "audio_end_ms": 1606400
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They did not wish to live in the previous century.",
+                "B": "They were convinced by the statistics presented to them.",
+                "C": "They believed the world was deteriorating.",
+                "D": "They were actually not in their right mind."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1606400,
+              "audio_end_ms": 1627100
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Our ancestors’influence.",
+                "B": "Our psychological biases.",
+                "C": "The current state of affairs.",
+                "D": "The subjectivity of mass media."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1627100,
+              "audio_end_ms": 1645180
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Paying attention to negative information.",
+                "B": "Calculating dangerous risks to our survival.",
+                "C": "Vacuuming up depressing or enraging stories.",
+                "D": "Spreading exciting news around us far and wide."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1645180,
+              "audio_end_ms": 1677479
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2023-12_02/meta.json",
+    "pdf_sha256": "9a37ebb2abd2e4b42cc12afd89b706fc971fa838b1a370dbdf04212f13936e25",
+    "meta_sha256": "53050c8e2884b8295c7112547c5399de79d40ef6555c28067061925a89b690d0",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

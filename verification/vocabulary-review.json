@@ -1,0 +1,339 @@
+{
+  "passed": 13,
+  "checks": [
+    "real IndexedDB works offline for new and legacy entries; concurrent ratings are atomic; recollection preserves all scheduling progress",
+    "overview, due filter, seven-stage distribution and per-word badges agree with the scheduling API",
+    "15-word default batch, exact target highlighting, hidden cloze answer, Space/Enter flip, mode switching, answer-first rating and background focus isolation work",
+    "a failed IndexedDB save keeps the card and counters intact, displays an error, and permits retry without losing the session",
+    "1/2/3 ratings save offline; forgotten and hard words return at the group end until good; progress counts unique words, key-repeat is ignored, completion previews the next review and restores focus",
+    "reload hydrates saved stages, due count, review counters and lapses from IndexedDB",
+    "zero-due notebooks allow early review, stage 5 advances to mastery, mastered words are excluded from due reviews and remain available for free review",
+    "missing context/meaning/review fields render safely; a 320px viewport has no horizontal overflow and the keyboard focus stays inside the review dialog",
+    "saved text is rendered safely, search has a distinct no-match state, deletion persists and review cannot recreate a deleted word",
+    "configured batch size survives page reload",
+    "390x844: long definitions scroll independently; all ratings stay fully visible and clickable in flashcard and cloze modes; screenshot saved",
+    "1280x850: long definitions scroll independently; all ratings stay fully visible and clickable in flashcard and cloze modes; screenshot saved",
+    "the full vocabulary review flow produces no page errors or AI requests"
+  ],
+  "pageErrors": [],
+  "aiRequests": [],
+  "startupReadingRequests": 0,
+  "indexedDB": "real Chromium, offline",
+  "viewportChecks": [
+    "390x844",
+    "320x568",
+    "1280x1000",
+    "1280x850"
+  ],
+  "testUrl": "http://127.0.0.1:44341",
+  "dockAcceptance": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "name": "mobile"
+      },
+      "beforeReveal": {
+        "footer": {
+          "top": 663.40625,
+          "bottom": 844,
+          "left": 18,
+          "right": 372,
+          "height": 180.59375
+        },
+        "buttons": [
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 18,
+            "right": 130.65625,
+            "height": 90,
+            "enabled": false,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 138.65625,
+            "right": 251.328125,
+            "height": 90,
+            "enabled": false,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 259.328125,
+            "right": 371.984375,
+            "height": 90,
+            "enabled": false,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 597,
+        "clientHeight": 585,
+        "scrollTop": 0,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "footerBottomPadding": "14px",
+        "overflow": false
+      },
+      "afterReveal": {
+        "footer": {
+          "top": 663.40625,
+          "bottom": 844,
+          "left": 18,
+          "right": 372,
+          "height": 180.59375
+        },
+        "buttons": [
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 18,
+            "right": 130.65625,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 138.65625,
+            "right": 251.328125,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 259.328125,
+            "right": 371.984375,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 2760,
+        "clientHeight": 585,
+        "scrollTop": 0,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "footerBottomPadding": "14px",
+        "overflow": false
+      },
+      "afterScroll": {
+        "footer": {
+          "top": 663.40625,
+          "bottom": 844,
+          "left": 18,
+          "right": 372,
+          "height": 180.59375
+        },
+        "buttons": [
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 18,
+            "right": 130.65625,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 138.65625,
+            "right": 251.328125,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 705.90625,
+            "bottom": 795.90625,
+            "left": 259.328125,
+            "right": 371.984375,
+            "height": 90,
+            "enabled": true,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 2760,
+        "clientHeight": 585,
+        "scrollTop": 2175,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "footerBottomPadding": "14px",
+        "overflow": false
+      },
+      "screenshot": "/home/ubuntu/cet6-app/verification/review-dock-mobile.png",
+      "flashcardAndCloze": "passed",
+      "ratingClickWithoutAutoScroll": "passed"
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 850,
+        "name": "desktop"
+      },
+      "beforeReveal": {
+        "footer": {
+          "top": 649.40625,
+          "bottom": 798,
+          "left": 312,
+          "right": 968,
+          "height": 148.59375
+        },
+        "buttons": [
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 312,
+            "right": 525.328125,
+            "height": 72,
+            "enabled": false,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 533.328125,
+            "right": 746.65625,
+            "height": 72,
+            "enabled": false,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 754.65625,
+            "right": 967.984375,
+            "height": 72,
+            "enabled": false,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 595,
+        "clientHeight": 533,
+        "scrollTop": 0,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 1280,
+          "height": 850
+        },
+        "footerBottomPadding": "0px",
+        "overflow": false
+      },
+      "afterReveal": {
+        "footer": {
+          "top": 649.40625,
+          "bottom": 798,
+          "left": 312,
+          "right": 968,
+          "height": 148.59375
+        },
+        "buttons": [
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 312,
+            "right": 525.328125,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 533.328125,
+            "right": 746.65625,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 754.65625,
+            "right": 967.984375,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 1787,
+        "clientHeight": 533,
+        "scrollTop": 42,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 1280,
+          "height": 850
+        },
+        "footerBottomPadding": "0px",
+        "overflow": false
+      },
+      "afterScroll": {
+        "footer": {
+          "top": 649.40625,
+          "bottom": 798,
+          "left": 312,
+          "right": 968,
+          "height": 148.59375
+        },
+        "buttons": [
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 312,
+            "right": 525.328125,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 533.328125,
+            "right": 746.65625,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          },
+          {
+            "top": 691.90625,
+            "bottom": 763.90625,
+            "left": 754.65625,
+            "right": 967.984375,
+            "height": 72,
+            "enabled": true,
+            "hit": true
+          }
+        ],
+        "scrollHeight": 1787,
+        "clientHeight": 533,
+        "scrollTop": 1254,
+        "dialogScrollTop": 0,
+        "viewport": {
+          "width": 1280,
+          "height": 850
+        },
+        "footerBottomPadding": "0px",
+        "overflow": false
+      },
+      "screenshot": "/home/ubuntu/cet6-app/verification/review-dock-desktop.png",
+      "flashcardAndCloze": "passed",
+      "ratingClickWithoutAutoScroll": "passed"
+    }
+  ]
+}

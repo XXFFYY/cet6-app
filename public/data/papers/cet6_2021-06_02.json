@@ -1,0 +1,167 @@
+{
+  "paper_id": "cet6_2021-06_02",
+  "title": "2021年6月英语六级真题(第2套)",
+  "exam_session": "2021-06",
+  "set_num": 2,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning.\n\nResearchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines.\n\nMost of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed.\n\nSome argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool.\n\nHuman beings have been drawing for 73,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees  (大猩猩) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw.\n\nSome researchers  argue  that  doodling  ( 涂  )  activates  the  brain's  so-called  default  circuit- essentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still.  Those who doodled remembered 29 percent more of the names than those who did not.\n\nThere's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color,  and angles but artists perceive these qualities more accurately than non-artists.  Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important.\n\nRather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget.",
+      "paragraphs": [
+        "We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning.",
+        "Researchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines.",
+        "Most of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed.",
+        "Some argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool.",
+        "Human beings have been drawing for 73,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees  (大猩猩) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw.",
+        "Some researchers  argue  that  doodling  ( 涂  )  activates  the  brain's  so-called  default  circuit- essentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still.  Those who doodled remembered 29 percent more of the names than those who did not.",
+        "There's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color,  and angles but artists perceive these qualities more accurately than non-artists.  Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important.",
+        "Rather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "What do people generally think about drawing?",
+          "options": {
+            "A": "It is a gift creative people are endowed with.",
+            "B": "It is a skill that is acquired with practice.",
+            "C": "It is an art form that is appreciated by all.",
+            "D": "It is an ability everyone should cultivate."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 47,
+          "stem": "What do we learn about designers and artists?",
+          "options": {
+            "A": "They are declining gradually in number.",
+            "B": "They are keen on changing shabby surroundings.",
+            "C": "They add beauty and charm to the world.",
+            "D": "They spend most of their lives drawing."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 48,
+          "stem": "What does Professor D. B. Dowd argue in his book?",
+          "options": {
+            "A": "Everybody is born with the capacity to draw.",
+            "B": "Drawing is a skill that requires special training.",
+            "C": "The value of drawing tends to be overestimated.",
+            "D": "Drawing should be redefined as a realistic illusion."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 49,
+          "stem": "What have some researchers found from one study about doodling?",
+          "options": {
+            "A": "It is a must for maintaining a base level of brain activity.",
+            "B": "It can turn something boring into something interesting.",
+            "C": "It is the most reliable stimulant to activate the brain.",
+            "D": "It helps improve concentration and memory."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 50,
+          "stem": "What is characteristic of people with drawing talent?",
+          "options": {
+            "A": "Sensitivity to cognitive stimulation.",
+            "B": "Subtlety of representation.",
+            "C": "Accuracy in categorization.",
+            "D": "Precision in visual perception."
+          },
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "The car has reshaped our cities.  It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads.\n\nFor all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems,  and navigation apps which will show a way around upcoming traffic jams.  This seems to be  one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion (堵塞) very quickly and suggest ways round it.\n\nThe problem comes when everyone is using a  navigation app which tells them to avoid everyone else using the same gadget.  Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them.\n\nThis new congestion teaches us two things.  The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go.  The efforts of millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before’ but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes’though even that much is never guaranteed.\n\nSimilar limits can be foreseen for the much greater advances promised by self~driving cars.  Last week’ one operated by the taxi company Uber struck and killed a woman pushing her bicycle across a wide road in Arizona.  This was the first recorded death involving a car which was supposed to be fully autonomous. Bxperts have said that it suggests a \"catastrophic failure\" of technology.\n\nIncreasingly’ even Silicon Valley has to acknowledge the costs of the intoxicating (令人 陶 醉 的) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us’and that thoughtful regulation is necessary for a better future.",
+      "paragraphs": [
+        "The car has reshaped our cities.  It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads.",
+        "For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems,  and navigation apps which will show a way around upcoming traffic jams.  This seems to be  one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion (堵塞) very quickly and suggest ways round it.",
+        "The problem comes when everyone is using a  navigation app which tells them to avoid everyone else using the same gadget.  Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them.",
+        "This new congestion teaches us two things.  The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go.  The efforts of millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before’ but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes’though even that much is never guaranteed.",
+        "Similar limits can be foreseen for the much greater advances promised by self~driving cars.  Last week’ one operated by the taxi company Uber struck and killed a woman pushing her bicycle across a wide road in Arizona.  This was the first recorded death involving a car which was supposed to be fully autonomous. Bxperts have said that it suggests a \"catastrophic failure\" of technology.",
+        "Increasingly’ even Silicon Valley has to acknowledge the costs of the intoxicating (令人 陶 醉 的) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us’and that thoughtful regulation is necessary for a better future."
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What does the author say about car advertisements?",
+          "options": {
+            "A": "They portray drivers who enjoy speed on the road.",
+            "B": "They present a false picture of the autonomy cars provide.",
+            "C": "They pursue individuality and originality in design concept.",
+            "D": "They overestimate the potential market of autonomous cars."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 52,
+          "stem": "What does the author imply about the various gadgets on cars?",
+          "options": {
+            "A": "They can help to alleviate traffic jams.",
+            "B": "Most of them are as effective as advertised.",
+            "C": ".Only some can be put to use under current traffic conditions.",
+            "D": "They are constantly upgraded to make driving easier and safer."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 53,
+          "stem": "What does the author say about the use of navigation apps?",
+          "options": {
+            "A": "It is likely to create traffic jamsin other places.",
+            "B": "It helps a great deal in easing traffjc congestion.",
+            "C": "It sharply reduces the incidence of traffic accidents.",
+            "D": ";It benefits those who are learning to drive."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 54,
+          "stem": "What does the author say about technology?",
+          "options": {
+            "A": "Its consequences are usually difficult to assess.",
+            "B": "It seldom delivers all the benefits as promised.",
+            "C": "It depends on the required knowledge for application.",
+            "D": "Its benefits are guaranteed by collective wisdom."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 55,
+          "stem": "What key message does the author try to convey in the passage?",
+          "options": {
+            "A": "The consequences of technological innovation need not be exaggerated.",
+            "B": "There is always a price to pay to develop techn,ology for a better world.",
+            "C": "Technological innovation should be properly reEulated.",
+            "D": "The culture of Silicon Valley ought not to be emulated."
+          },
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "path": "六级真题/2021.06/真题Word/2021.06六级真题第2套.docx",
+      "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+      "blob_sha": "e8b965a949925fdf53aba959a7eebc71a99822ea",
+      "sha256": "41deb97bdc2a19d0115a6d7fe1a9025a0d21b8209ac8567bdb7f431cf78d7662",
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2021.06/%E7%9C%9F%E9%A2%98Word/2021.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.docx"
+    },
+    "paragraph_source": {
+      "type": "github_word_xml",
+      "path": "六级真题/2021.06/真题Word/2021.06六级真题第2套.docx",
+      "unfinished_page_fragments_joined": true
+    },
+    "answer_evidence": {}
+  }
+}

@@ -1,0 +1,1832 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-12_02",
+  "meta": {
+    "title": "2025年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2025-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1554347
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-12/02/c4fd5c0ad42e7ff8603a7aa8eff7c992.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 36000,
+      "audio_end_ms": 459000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 36000,
+          "audio_end_ms": 231000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is absurdly expensive.",
+                "B": "It is appropriately priced.",
+                "C": "It brings shame on the university.",
+                "D": "It caters to students and teachers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 157200,
+              "audio_end_ms": 175000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They never really appeal to her.",
+                "B": "They are never actually good value.",
+                "C": "They are within students’budgets.",
+                "D": "They always come at a high speed."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 175000,
+              "audio_end_ms": 195000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "The food.",
+                "B": "The space.",
+                "C": "The speed.",
+                "D": "The environment."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 195000,
+              "audio_end_ms": 213000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "A complete refurnishing.",
+                "B": "A ruinous burning down.",
+                "C": "A substantial expansion.",
+                "D": "A massive renovation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 213000,
+              "audio_end_ms": 231000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 36000,
+              "end_ms": 42580,
+              "text": "Conversation 1. I must say I love our canteen. It's such a great meeting point."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42820,
+              "end_ms": 45900,
+              "text": "Yeah, it really is, both for students and teachers."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 46500,
+              "end_ms": 47600,
+              "text": "Shame about the food."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 48100,
+              "end_ms": 48660,
+              "text": "What do you mean?"
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 49060,
+              "end_ms": 50300,
+              "text": "I think the food is fine."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 50960,
+              "end_ms": 55680,
+              "text": "I would say the food is just okay, but the prices are absurd, don't you agree?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 56340,
+              "end_ms": 57360,
+              "text": "I don't, actually."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 57880,
+              "end_ms": 60400,
+              "text": "I personally think they're perfectly appropriate."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 61060,
+              "end_ms": 65100,
+              "text": "If it's overpriced, why does it get so frantically busy at lunchtimes?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 65100,
+              "end_ms": 67620,
+              "text": "Hmm, you make a good point."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 68280,
+              "end_ms": 70100,
+              "text": "I guess a lot of it is good value."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 70620,
+              "end_ms": 71780,
+              "text": "Maybe even most of it."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 72300,
+              "end_ms": 77560,
+              "text": "However, surely, six bucks for a slice of apple crumble is beyond most students' budgets."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 78260,
+              "end_ms": 80780,
+              "text": "Ah, yes, desserts are overpriced."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 80940,
+              "end_ms": 81600,
+              "text": "I'll give you that."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 82220,
+              "end_ms": 85600,
+              "text": "To be honest, I've forgotten about those as I never eat them."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 86120,
+              "end_ms": 89920,
+              "text": "I never really crave sweet things or any fancy delicacies."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 90860,
+              "end_ms": 93780,
+              "text": "What I always go for is their scrambled eggs."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 94320,
+              "end_ms": 95880,
+              "text": "They have such a great variety."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 96980,
+              "end_ms": 98320,
+              "text": "Yeah, those are good."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 98920,
+              "end_ms": 100560,
+              "text": "They also come out really fast."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 101280,
+              "end_ms": 104060,
+              "text": "Actually, that's one of the best things about the canteen."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 104600,
+              "end_ms": 105080,
+              "text": "The speed."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 105780,
+              "end_ms": 113460,
+              "text": "If I fancy something more substantial than a sandwich, but I don't have much time for lunch, the university canteen is always a good option."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 114220,
+              "end_ms": 116540,
+              "text": "The kitchen staff work at such a brisk pace."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 116960,
+              "end_ms": 119140,
+              "text": "They really deserve to be complimented for it."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 119140,
+              "end_ms": 125060,
+              "text": "Totally, and it's such a great environment, too, like the entire building is beautiful."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 125460,
+              "end_ms": 126460,
+              "text": "It is very nice."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 126780,
+              "end_ms": 129160,
+              "text": "The massive glass windows make all the difference."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 129680,
+              "end_ms": 130740,
+              "text": "I think they're so cool."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 131340,
+              "end_ms": 134540,
+              "text": "Apparently, they did a massive renovation a few years ago."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 134880,
+              "end_ms": 136160,
+              "text": "It cost them a pretty penny."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 136680,
+              "end_ms": 137520,
+              "text": "Yeah, I'm not surprised."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 138160,
+              "end_ms": 142280,
+              "text": "It's a very versatile space, suitable both for eating and relaxing."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 142800,
+              "end_ms": 143480,
+              "text": "And for working."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 143820,
+              "end_ms": 144200,
+              "text": "You're right."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 144780,
+              "end_ms": 145360,
+              "text": "Working, too."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 145880,
+              "end_ms": 148040,
+              "text": "I've used my laptop there once or twice."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 148040,
+              "end_ms": 151900,
+              "text": "And there's always a group project or meeting going on at the far end."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 153060,
+              "end_ms": 156880,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 157680,
+              "end_ms": 158360,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 159100,
+              "end_ms": 162040,
+              "text": "What does the woman say about the food at the canteen?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 175420,
+              "end_ms": 176420,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 177080,
+              "end_ms": 181680,
+              "text": "How does the woman feel about the canteen's sweet things or fancy delicacies?"
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 195060,
+              "end_ms": 196000,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 196680,
+              "end_ms": 200100,
+              "text": "What does the man say is one of the best things about the canteen?"
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 213460,
+              "end_ms": 214420,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 215000,
+              "end_ms": 217680,
+              "text": "What did the canteen undergo a few years ago?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 231000,
+          "audio_end_ms": 459000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They have a poor work ethic.",
+                "B": "They don’t get along with managers.",
+                "C": "They are struggling in the workplace.",
+                "D": "They aren’t as varied as their predecessors."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 352000,
+              "audio_end_ms": 372000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Learning about the way they adhere to their own values.",
+                "B": "Recognizing how they try to strike a work-life balance.",
+                "C": "Knowing how they struggle to connect with managers.",
+                "D": "Understanding the way they seek career advancement."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 372000,
+              "audio_end_ms": 392000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "In terms of the number of hours spent.",
+                "B": "By the amount of work they perform.",
+                "C": "In terms of the work done in 8 hours.",
+                "D": "By the quality of the work they do."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 392000,
+              "audio_end_ms": 411000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Those whose culture facilitates their advancement.",
+                "B": "Those allowing them to do projects of their choice.",
+                "C": "Those whose values align with their own.",
+                "D": "Those refraining from discrediting their perspectives."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 411000,
+              "audio_end_ms": 459000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 49,
+              "start_ms": 231000,
+              "end_ms": 233740,
+              "text": "Conversation 2. Hi, Tony."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 234500,
+              "end_ms": 238740,
+              "text": "Today we're talking about how managers can get along better with young people at work."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 239420,
+              "end_ms": 243260,
+              "text": "We often hear young people today have a poor work ethic."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 243660,
+              "end_ms": 245980,
+              "text": "That's not really justified though, is it?"
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 246660,
+              "end_ms": 247180,
+              "text": "Not really."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 247680,
+              "end_ms": 253520,
+              "text": "In reality, young people of this age group are as varied and multifaceted as any other generation."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 254260,
+              "end_ms": 259200,
+              "text": "Yeah, but if you are struggling to work with young people in your workplace, what can you do?"
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 259200,
+              "end_ms": 263260,
+              "text": "Well, it's essential to connect with them to learn about their values."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 263900,
+              "end_ms": 270160,
+              "text": "It's also really important to recognize the way young people want to balance their work life with their personal life."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 270800,
+              "end_ms": 276080,
+              "text": "So they generally don't want to defer happiness in return for career advancement?"
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 276700,
+              "end_ms": 277100,
+              "text": "Absolutely."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 277660,
+              "end_ms": 285120,
+              "text": "They are not willing to sacrifice their personal lives for their work lives, and this leads people to equate that with an unwillingness to work hard."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 285680,
+              "end_ms": 289000,
+              "text": "Right, but that couldn't be further from the truth, could it?"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 289360,
+              "end_ms": 298000,
+              "text": "Young people will work extremely hard during their defined work hours, but they expect to have their time off, like weekends and nights, free from work."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 298500,
+              "end_ms": 302540,
+              "text": "So how should managers go about assessing young people's productivity?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 303260,
+              "end_ms": 313800,
+              "text": "Generally, young people believe their productivity should not be measured by the number of hours they work, since someone can work for eight hours and accomplish next to nothing of significance for the company."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 314300,
+              "end_ms": 319520,
+              "text": "Instead, young people measure their productivity levels by the quality of the work they perform."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 320180,
+              "end_ms": 325540,
+              "text": "But we often hear that young people want to feel more than just being a part of a big machine."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 326280,
+              "end_ms": 329400,
+              "text": "Such a perspective can be hard to discredit, can't it?"
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 330160,
+              "end_ms": 332380,
+              "text": "It's important to legitimize their work."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 332980,
+              "end_ms": 338220,
+              "text": "Young workers want to work on projects that matter to themselves, the company, or the world at large."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 338800,
+              "end_ms": 343440,
+              "text": "They must feel the need to stay working at a company whose values align with their own."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 343440,
+              "end_ms": 345300,
+              "text": "Thanks for your advice."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 347280,
+              "end_ms": 350980,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 352040,
+              "end_ms": 358800,
+              "text": "Question 5: According to the woman, what view about today's young people is not really justified?"
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 372260,
+              "end_ms": 373200,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 374020,
+              "end_ms": 378500,
+              "text": "What does the man say is important for managers to get along better with young workers?"
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 391900,
+              "end_ms": 392880,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 393960,
+              "end_ms": 397780,
+              "text": "How do young people measure their productivity levels according to the man?"
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 411160,
+              "end_ms": 412040,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 413060,
+              "end_ms": 416360,
+              "text": "What companies does the man think would appeal to young workers?"
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 429820,
+              "end_ms": 430800,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 431480,
+              "end_ms": 432100,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 432660,
+              "end_ms": 434980,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 435720,
+              "end_ms": 439620,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 440400,
+              "end_ms": 444140,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 444820,
+              "end_ms": 452380,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 452880,
+              "end_ms": 458320,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 459000,
+      "audio_end_ms": 859000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 459000,
+          "audio_end_ms": 640500,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They may unconsciously help customers choose greener dishes.",
+                "B": "They may unintentionally encourage customers to eat meat.",
+                "C": "They raise customers’environmental awareness.",
+                "D": "They enable customers to eat in a healthy way."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 582400,
+              "audio_end_ms": 603000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "By inviting them to taste different kinds of food.",
+                "B": "By observing the eating behavior of strict vegetarians.",
+                "C": "By comparing participants eating vegetarian food frequently with those doing so rarely.",
+                "D": "By requiring participants to choose a meal as if they were feasting at a family gathering."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 603000,
+              "audio_end_ms": 621300
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They are less likely to choose a vegetarian dish.",
+                "B": "They find vegetarian dishes become more appealing.",
+                "C": "They tend to consume larger portions of unhealthy food.",
+                "D": "They are less likely to choose dishes recommended by chefs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 621300,
+              "audio_end_ms": 640500
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 87,
+              "start_ms": 459000,
+              "end_ms": 460200,
+              "text": "Passage 1."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 460760,
+              "end_ms": 469900,
+              "text": "Many restaurants are trying to persuade customers to eat more sustainably, moving away from environmentally unfriendly meat towards greener dishes."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 470640,
+              "end_ms": 483280,
+              "text": "Although it sounds counter-intuitive, restaurants which include specific vegetarian sections on their menus may be unintentionally encouraging customers to eat meat, a new study suggests."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 484460,
+              "end_ms": 498620,
+              "text": "Behavioral scientist Linda Bacon, one of the study's authors, said, Restaurants can have a positive impact on the environment by encouraging their customers to choose more plant-based food and less meat."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 499280,
+              "end_ms": 511040,
+              "text": "However, our findings suggest that while certain restaurant menu designs can encourage some consumers to make pro-environmental food choices, they can have the opposite effect on others."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 512260,
+              "end_ms": 520680,
+              "text": "The study involved 750 people, half of whom frequently ate vegetarian food, and half of whom rarely ate it."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 521420,
+              "end_ms": 523080,
+              "text": "No vegetarians were included."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 524490,
+              "end_ms": 529060,
+              "text": "They were given different menus and asked to choose a meal as if they were eating out with friends."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 530320,
+              "end_ms": 542630,
+              "text": "Placing vegetarian dishes in a separate section did not have a significant effect on the choices made by infrequent vegetarian food eaters, but it did have a notable effect on the frequent eaters,"
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 543830,
+              "end_ms": 548370,
+              "text": "lowering their chance of picking a vegetarian option by 56%."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 548370,
+              "end_ms": 565190,
+              "text": "The researchers also discovered that presenting a vegetarian dish as the chef's recommendation, or including a more appealing description of a non-meat meal, led to a greater proportion of infrequent vegetarian eaters choosing a vegetarian option."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 566230,
+              "end_ms": 576530,
+              "text": "But again, these altered menu designs backfired with those who ate vegetarian food more frequently, leading them to be less likely to choose a vegetarian dish."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 577770,
+              "end_ms": 581910,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 582690,
+              "end_ms": 583370,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 584310,
+              "end_ms": 589470,
+              "text": "What does a new study suggest about restaurants including vegetarian sections on their menus?"
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 602780,
+              "end_ms": 603620,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 604440,
+              "end_ms": 608080,
+              "text": "How was the study carried out on 750 participants?"
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 621480,
+              "end_ms": 622360,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 623160,
+              "end_ms": 627500,
+              "text": "How do altered menu designs affect frequent eaters of vegetarian food?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 640500,
+          "audio_end_ms": 859000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They have found a solution to the global problem of air pollution.",
+                "B": "They have managed to freeze polluting particles to around –18 °C.",
+                "C": "They have been seeking a way to prevent pollutants from penetrating indoors.",
+                "D": "They have been cooperating closely on developing a new type of air-conditioner."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 753000,
+              "audio_end_ms": 774300
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They can be costly and inefficient.",
+                "B": "They are constantly being perfected.",
+                "C": "They are by-products of health research.",
+                "D": "They can save over 40,000 lives each year."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 774300,
+              "audio_end_ms": 795000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They keep their windows closed.",
+                "B": "They spend a lot more time indoors.",
+                "C": "They make more use of air-conditioners.",
+                "D": "They try various ways to purify indoor air."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 795000,
+              "audio_end_ms": 814000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It shows the importance of eliminating indoor pollution.",
+                "B": "It may change the way of future environmental research.",
+                "C": "It demonstrates the fruitful cooperation between UK and Chinese scientists.",
+                "D": "It may make household appliances serve an additional air cleaner function."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 814000,
+              "audio_end_ms": 859000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 106,
+              "start_ms": 642700,
+              "end_ms": 652500,
+              "text": "Nottingham Trent University and the Chinese Academy of Sciences have been trying to find a way to prevent deadly outdoor air pollution from penetrating indoors."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 653240,
+              "end_ms": 665020,
+              "text": "They found that if pollution is frozen to around minus 18°C in a condensing tube, the particles gather together and fall to the bottom, allowing fresh clean air to pass through."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 665840,
+              "end_ms": 669060,
+              "text": "Their method was able to remove 99% of pollutants."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 669660,
+              "end_ms": 678240,
+              "text": "It is hoped that the work could pave the way for simple modification of air conditioning units so that they can also clean polluted indoor air."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 679420,
+              "end_ms": 688920,
+              "text": "Outdoor air pollution in cities is a global problem, whether it be haze plaguing Kolkata or poor air impacting the health of children in London schools."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 690020,
+              "end_ms": 698960,
+              "text": "While there are some existing technologies to purify indoor air, they can be inefficient, expensive or produce harmful by-products."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 699000,
+              "end_ms": 709320,
+              "text": "When outdoor air quality is poor, people tend to spend even more time indoors, but outdoor pollution also leads to indoor pollution and people still suffer."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 710220,
+              "end_ms": 715260,
+              "text": "It is estimated that pollution is linked to over 40,000 early deaths in Britain each year."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 716300,
+              "end_ms": 729480,
+              "text": "Professor Gang Pan of the Chinese Academy of Sciences said, We have shown in our experiments that simply by circulating polluted air through a small freezing chamber, we can remove most of the fine particles and gas pollutants."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 730160,
+              "end_ms": 738960,
+              "text": "Our study makes it possible to add an air cleaner option to household appliances in areas which might experience extremely poor air conditions."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 739460,
+              "end_ms": 747020,
+              "text": "By controlling indoor air pollution and improving air quality in this way, this work could be greatly beneficial to public health."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 747980,
+              "end_ms": 752440,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 753320,
+              "end_ms": 761160,
+              "text": "Question 12: What does the passage say about Nottingham Trent University and the Chinese Academy of Sciences?"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 774620,
+              "end_ms": 775700,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 776400,
+              "end_ms": 781560,
+              "text": "What do we learn from the passage about existing technologies to purify indoor air?"
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 794880,
+              "end_ms": 795960,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 796920,
+              "end_ms": 800300,
+              "text": "What do people tend to do when outdoor air quality is poor?"
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 813700,
+              "end_ms": 814760,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 815520,
+              "end_ms": 821040,
+              "text": "What did Professor Gang Pan of the Chinese Academy of Sciences say about their study?"
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 834380,
+              "end_ms": 835380,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 836020,
+              "end_ms": 836620,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 837100,
+              "end_ms": 843000,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 843800,
+              "end_ms": 845620,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 846420,
+              "end_ms": 852500,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 853120,
+              "end_ms": 858040,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 859000,
+      "audio_end_ms": 1554347,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 859000,
+          "audio_end_ms": 1088000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It distinguishes different species of animals.",
+                "B": "It reflects distinct traits in animal behavior.",
+                "C": "It demonstrates animals’ability to recognize themselves.",
+                "D": "It gauges the level of intelligence of various animal species."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1032400,
+              "audio_end_ms": 1050000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It meets few of the behavioral criteria set in the mirror test.",
+                "B": "It behaves similarly to animals capable of self-recognition.",
+                "C": "It removes marks from itself to show self-awareness.",
+                "D": "It matches children over 18 months in intelligence."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1050000,
+              "audio_end_ms": 1070000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They have conclusively established the criteria of animal intelligence.",
+                "B": "They have advanced the concept of self-awareness to a higher level.",
+                "C": "They incorporate more perspectives than one.",
+                "D": "They raise more questions than answers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1070000,
+              "audio_end_ms": 1088000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 131,
+              "start_ms": 859000,
+              "end_ms": 860260,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 861540,
+              "end_ms": 866700,
+              "text": "Research recently carried out by my team suggests that fish may be self-aware."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 867560,
+              "end_ms": 871920,
+              "text": "A certain species of fish recently passed the well-known mirror test."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 872460,
+              "end_ms": 876400,
+              "text": "This is a test that demonstrates self-recognition in animals."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 877680,
+              "end_ms": 884960,
+              "text": "Only a few animals, such as humans, apes, dolphins, and some birds, can recognize themselves in a mirror,"
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 884960,
+              "end_ms": 894200,
+              "text": "and only these animals capable of self-recognition will attempt to remove marks placed on their skin after noticing them in the reflection."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 895640,
+              "end_ms": 899600,
+              "text": "This ability suggests a level of higher intelligence and awareness."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 900400,
+              "end_ms": 903580,
+              "text": "This is not shown by children until around 18 months."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 905220,
+              "end_ms": 919740,
+              "text": "Until now, no fish has demonstrated the ability, but our experiments show the fish in question will scrape up against hard surfaces to remove marks placed on its body by our researchers, after viewing itself in a mirror."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 921840,
+              "end_ms": 930620,
+              "text": "The behaviors we observe leave little doubt that this fish behaviorally fulfills all criteria of the mirror test as originally laid out."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 932440,
+              "end_ms": 939880,
+              "text": "The fish in our study never attempted to remove the marks when no mirror was present, or when the marks were just placed on the mirror."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 941100,
+              "end_ms": 948480,
+              "text": "Unmarked fish also did not attempt to remove marks from themselves when interacting with a marked fish on the other side of a window."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 949640,
+              "end_ms": 960960,
+              "text": "These results show either that fish are self-aware, or that the mirror test, which is considered to be the gold standard test used to denote higher intelligence, may be flawed."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 962340,
+              "end_ms": 974900,
+              "text": "What is less clear is whether these behaviors should be considered as evidence that fish are self-aware, even though in the past these same behaviors have been interpreted as self-awareness in so many other animals."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 975860,
+              "end_ms": 983620,
+              "text": "Depending on your position, you might reject the interpretation that these behaviors in a fish satisfy passing the test at all."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 984360,
+              "end_ms": 986700,
+              "text": "But on what objective basis can you do this,"
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 987000,
+              "end_ms": 992780,
+              "text": "when the behaviors they show are so functionally similar to those of other species that have passed the test?"
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 993660,
+              "end_ms": 997460,
+              "text": "Results from our research raise more questions than answers."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 998180,
+              "end_ms": 1004880,
+              "text": "What if self-awareness develops like an onion, building layer upon layer, rather than appearing all at once?"
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1005780,
+              "end_ms": 1013040,
+              "text": "Perhaps, in order to explore self-awareness further, we should stop looking at responses to the mirror as a decisive test."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1013680,
+              "end_ms": 1026280,
+              "text": "Only with a richer theory of the self and a larger test battery will we be able to determine all of the various levels of self-awareness, including where exactly fish fit in."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1027820,
+              "end_ms": 1031960,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1034500,
+              "end_ms": 1036760,
+              "text": "Question 16. What do we learn about the well-known mirror test?"
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1050140,
+              "end_ms": 1051240,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1051780,
+              "end_ms": 1056640,
+              "text": "What does the study by the speaker's team show about the fish they experimented with?"
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1069880,
+              "end_ms": 1070920,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1071520,
+              "end_ms": 1074860,
+              "text": "What does the speaker say about the results of their research?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1088000,
+          "audio_end_ms": 1324000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Small children are even more keen on screens than their elders.",
+                "B": "Both parents and children preferred to read electronic books.",
+                "C": "Parents differed from children in reading behavior.",
+                "D": "Children reading electronic books learned more."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1264200,
+              "audio_end_ms": 1283000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They came to conflicting conclusions.",
+                "B": "They were based on small samples.",
+                "C": "They yielded unanticipated findings.",
+                "D": "They were focused on younger kids."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1283000,
+              "audio_end_ms": 1303000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Those that prove simple enough for them to comprehend.",
+                "B": "Those that produce both audio and visual effects on them.",
+                "C": "Those that draw their attention to the educational content.",
+                "D": "Those that contribute to their increased interest in reading."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1303000,
+              "audio_end_ms": 1324000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 158,
+              "start_ms": 1090560,
+              "end_ms": 1097040,
+              "text": "Reading with a young child is important, but does it matter whether you read from an electronic book or traditional print?"
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1097620,
+              "end_ms": 1101600,
+              "text": "As any parent knows, small children are generally keen on screens."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1102300,
+              "end_ms": 1114040,
+              "text": "So the finding from a new study that very young children enjoy electronic books more than printed picture books may not come as a huge surprise, but the following additional findings might."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1114880,
+              "end_ms": 1124260,
+              "text": "Both parents and children behaved differently when reading electronic versus printed picture books, and the children who read the electronic books learned more."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1125800,
+              "end_ms": 1137400,
+              "text": "Previous studies of young children have suggested that electronic books, which incorporate extra features, such as dictionaries and images that depict story events, may have advantages over print."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1138480,
+              "end_ms": 1148040,
+              "text": "In fact, multiple studies have found that electronic books support story comprehension and vocabulary gains beyond what is provided by printed books."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1148640,
+              "end_ms": 1159420,
+              "text": "But there's also work suggesting that children sometimes invest less mental effort in learning from electronic books, and that parents talk less about content when sharing such books."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1160790,
+              "end_ms": 1167900,
+              "text": "The study we're looking at today aims to give us a better understanding of how good electronic books are for young children."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1168660,
+              "end_ms": 1175660,
+              "text": "For this study, researchers videoed children aged 17 to 26 months reading with one of their parents."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1176480,
+              "end_ms": 1185560,
+              "text": "Each parent-and-child pair was randomly assigned to read either two educational electronic books or two printed books with the same content."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1186520,
+              "end_ms": 1193840,
+              "text": "While the parent read the words in the printed books aloud, the electronic books had audio of voice actors reading the text."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1193840,
+              "end_ms": 1202940,
+              "text": "The researchers found that parents who read the printed books pointed more frequently to pages than parents who read the electronic books."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1203440,
+              "end_ms": 1205680,
+              "text": "But the opposite was true for the children."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1206460,
+              "end_ms": 1215160,
+              "text": "Children who read the electronic books also commented more on the content and learned more new words than the children who read printed books."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1215860,
+              "end_ms": 1220600,
+              "text": "This greater learning is ascribed to greater engagement with the electronic books."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1221680,
+              "end_ms": 1225800,
+              "text": "It's important to note that the electronic books in the study were simple."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1226440,
+              "end_ms": 1232600,
+              "text": "While they included background music, animation and sound effects, there were no other extra features."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1233200,
+              "end_ms": 1240660,
+              "text": "It's also important to note that there's research on older children finding that electronic books don't always bolster learning."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1241780,
+              "end_ms": 1243900,
+              "text": "Parents and educators need to beware."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1244780,
+              "end_ms": 1249440,
+              "text": "Extra features in electronic books may increase children's participation with them."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1249440,
+              "end_ms": 1257360,
+              "text": "However, if these features don't draw attention to the educational content, they may not serve as a supportive feature."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1259160,
+              "end_ms": 1263320,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1264440,
+              "end_ms": 1265340,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1265340,
+              "end_ms": 1269660,
+              "text": "What finding from the new study might come as a huge surprise?"
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1283460,
+              "end_ms": 1284480,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1285120,
+              "end_ms": 1289800,
+              "text": "What do we learn about previous studies of young children reading electronic books?"
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1303320,
+              "end_ms": 1304420,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1305020,
+              "end_ms": 1310740,
+              "text": "What extra features should be included in electronic books to bolster children's learning?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1324000,
+          "audio_end_ms": 1554347,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Regret having wasted much time in making them.",
+                "B": "Think how different we could have made them.",
+                "C": "Keep ourselves from regretting them.",
+                "D": "Live with them for the time being."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1476200,
+              "audio_end_ms": 1495000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It has made us the person we are now.",
+                "B": "It has been made with a lot of thinking.",
+                "C": "It stems from our valuable knowledge.",
+                "D": "It benefits us greatly one way or another."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1495000,
+              "audio_end_ms": 1514000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Challenging things to do.",
+                "B": "Beautiful things to share.",
+                "C": "Choices to make.",
+                "D": "Lessons to learn."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1514000,
+              "audio_end_ms": 1532000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Foreseeing the possibility for regret later.",
+                "B": "Making proper use of the lessons learned.",
+                "C": "Perfecting the decision-making strategies.",
+                "D": "Seeing them as obstacles to moving forward."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1532000,
+              "audio_end_ms": 1554347
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 186,
+              "start_ms": 1324000,
+              "end_ms": 1325140,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1326560,
+              "end_ms": 1328220,
+              "text": "Let me be honest with you."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1328940,
+              "end_ms": 1332500,
+              "text": "If you're living your life full of regrets, you're wasting your time."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1333380,
+              "end_ms": 1337980,
+              "text": "Why would you go through life regretting the very decisions that made you who you are today?"
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1338860,
+              "end_ms": 1343920,
+              "text": "There are plenty of unfavorable decisions we've made, but does that mean we should regret them?"
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1344440,
+              "end_ms": 1344720,
+              "text": "No."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1345620,
+              "end_ms": 1350860,
+              "text": "I've had many moments where I sit and think about all the things I wish I could have done differently."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1351600,
+              "end_ms": 1356900,
+              "text": "However, just because things could be different, it doesn't necessarily mean they would be better."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1357840,
+              "end_ms": 1363740,
+              "text": "You don't have to continually be thinking of all your past decisions and whether or not you made the right one."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1364440,
+              "end_ms": 1368800,
+              "text": "You can't go back and change anything, so what's the point in worrying about it?"
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1369600,
+              "end_ms": 1375580,
+              "text": "Every single decision you've ever made, positive or negative, has made you the person you are today."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1376440,
+              "end_ms": 1381100,
+              "text": "We want to go back and change parts of our past, but what would be the benefit of that?"
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1381840,
+              "end_ms": 1385360,
+              "text": "We would have lost the valuable knowledge from the lessons we learned."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1386580,
+              "end_ms": 1391160,
+              "text": "There are reasons you make the choices you do, and that tells us about who you are."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1392020,
+              "end_ms": 1396140,
+              "text": "So when it comes to any decision in life, be unapologetically yourself."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1397000,
+              "end_ms": 1400100,
+              "text": "Because at the end of the day, it was you who made that decision."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1401340,
+              "end_ms": 1408080,
+              "text": "With less time spent focused on regrets, you'll finally have time to focus on the more essential things in life."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1408760,
+              "end_ms": 1413640,
+              "text": "In any situation, you grow more as a person with every decision you make."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1414400,
+              "end_ms": 1419580,
+              "text": "Life is full of lessons to learn, so we can't let regret stop us from moving forward."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1420500,
+              "end_ms": 1428680,
+              "text": "We don't know if we've made the right or wrong choice until after it's already been made, so it can be easy to start regretting your decision."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1428680,
+              "end_ms": 1428800,
+              "text": "Then,"
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1429600,
+              "end_ms": 1434340,
+              "text": "but if the decision has already been made, what's the purpose of dwelling on it?"
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1434960,
+              "end_ms": 1435800,
+              "text": "There isn't one."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1436580,
+              "end_ms": 1438320,
+              "text": "All you can do is move forward."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1439140,
+              "end_ms": 1442380,
+              "text": "You can't let yourself sit there and worry about every past choice."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1442960,
+              "end_ms": 1444060,
+              "text": "We aren't all perfect."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1445660,
+              "end_ms": 1450200,
+              "text": "Whenever you make a decision, there will always be a possibility for regret later."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1450700,
+              "end_ms": 1452460,
+              "text": "But that's how life is supposed to be."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1453100,
+              "end_ms": 1454900,
+              "text": "You will make poor decisions in life."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1455240,
+              "end_ms": 1455780,
+              "text": "We all do."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1456720,
+              "end_ms": 1460020,
+              "text": "But it's what you do with the lessons learned that matters."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1460960,
+              "end_ms": 1463160,
+              "text": "Think about every decision you've ever made."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1463600,
+              "end_ms": 1464820,
+              "text": "Were they always the best?"
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1465220,
+              "end_ms": 1465820,
+              "text": "Of course not."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1466440,
+              "end_ms": 1468880,
+              "text": "But look at how far you've come since then."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1470600,
+              "end_ms": 1475500,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1475500,
+              "end_ms": 1477440,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1477940,
+              "end_ms": 1481640,
+              "text": "What should we do with the unfavorable decisions we've made?"
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1494940,
+              "end_ms": 1496020,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1496880,
+              "end_ms": 1500740,
+              "text": "What does the speaker say about every single decision we've ever made?"
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1514020,
+              "end_ms": 1515160,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1515800,
+              "end_ms": 1518480,
+              "text": "What is life full of according to the speaker?"
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1531760,
+              "end_ms": 1532840,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1533660,
+              "end_ms": 1537980,
+              "text": "What is said to be of real importance when we make poor decisions in life?"
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1551280,
+              "end_ms": 1553560,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2025-12_02/meta.json",
+    "pdf_sha256": "b103d8f0a56418713e5c7ff4a185b234b0b86578a8c2211f4261810e92006fd1",
+    "meta_sha256": "f06fc957b50d6921a3900c65b617bc70402969876a296c5fa508c2a147db7e79",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "5a2caec3ec34cabfa200385b37677789b4a92870b5bec4892f104a2699a6d794",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2025-12_02/audio.mp3",
+    "generated_at": "2026-10-09T17:38:27.447327+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1554390,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:30:39.476601+00:00"
+  }
+}

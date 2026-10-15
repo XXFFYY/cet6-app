@@ -1,0 +1,387 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "80b678e4fdf6115bd0917fedd33405390044981d12ae3c79d6c10d620bda74b3",
+  "metrics": [
+    {
+      "engine": "chromium",
+      "stages": [
+        {
+          "name": "dashboard/navigation",
+          "controlNodes": 57,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "nested whitelist/inputs/icons",
+          "controlNodes": 62,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "vocabulary hub",
+          "controlNodes": 255,
+          "whiteNodes": 1,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "recall word and rating controls",
+          "controlNodes": 277,
+          "whiteNodes": 3,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "revealed senses/examples",
+          "controlNodes": 297,
+          "whiteNodes": 8,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "batch summary/expanded meaning",
+          "controlNodes": 311,
+          "whiteNodes": 8,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "notebook word/definition/context",
+          "controlNodes": 146,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "hidden review card stays a control",
+          "controlNodes": 180,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "revealed review copy body",
+          "controlNodes": 170,
+          "whiteNodes": 7,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "reading text/custom lookup and option cards",
+          "controlNodes": 1080,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "reading explanation",
+          "controlNodes": 1086,
+          "whiteNodes": 3,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "AI answer and editable notes",
+          "controlNodes": 1086,
+          "whiteNodes": 5,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "custom word selection popover",
+          "controlNodes": 1152,
+          "whiteNodes": 10,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "Section A blanks/word bank",
+          "controlNodes": 705,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "Section B tabs/matching choices",
+          "controlNodes": 2534,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening navigation/player/scrubber",
+          "controlNodes": 168,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening transcript custom lookup",
+          "controlNodes": 1298,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening translation outside playback button",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "320px responsive controls",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "1280px responsive controls",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        }
+      ],
+      "nativeCopyWorks": true,
+      "controlSelectionBlocked": true,
+      "reviewCopyDoesNotFlip": true,
+      "customLookupHandlesPreserved": true
+    },
+    {
+      "engine": "webkit",
+      "stages": [
+        {
+          "name": "dashboard/navigation",
+          "controlNodes": 57,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "nested whitelist/inputs/icons",
+          "controlNodes": 62,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "vocabulary hub",
+          "controlNodes": 255,
+          "whiteNodes": 1,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "recall word and rating controls",
+          "controlNodes": 276,
+          "whiteNodes": 3,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "revealed senses/examples",
+          "controlNodes": 297,
+          "whiteNodes": 8,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "batch summary/expanded meaning",
+          "controlNodes": 311,
+          "whiteNodes": 8,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "notebook word/definition/context",
+          "controlNodes": 146,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "hidden review card stays a control",
+          "controlNodes": 180,
+          "whiteNodes": 4,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "revealed review copy body",
+          "controlNodes": 170,
+          "whiteNodes": 7,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "reading text/custom lookup and option cards",
+          "controlNodes": 1080,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "reading explanation",
+          "controlNodes": 1086,
+          "whiteNodes": 3,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "AI answer and editable notes",
+          "controlNodes": 1086,
+          "whiteNodes": 5,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "custom word selection popover",
+          "controlNodes": 1152,
+          "whiteNodes": 10,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "Section A blanks/word bank",
+          "controlNodes": 705,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "Section B tabs/matching choices",
+          "controlNodes": 2534,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening navigation/player/scrubber",
+          "controlNodes": 168,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening transcript custom lookup",
+          "controlNodes": 1298,
+          "whiteNodes": 0,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "listening translation outside playback button",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "320px responsive controls",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        },
+        {
+          "name": "1280px responsive controls",
+          "controlNodes": 1298,
+          "whiteNodes": 43,
+          "calloutSupported": false,
+          "webkitSelectSupported": true,
+          "blocked": [],
+          "denied": []
+        }
+      ],
+      "nativeCopyWorks": true,
+      "controlSelectionBlocked": true,
+      "reviewCopyDoesNotFlip": true,
+      "customLookupHandlesPreserved": true
+    }
+  ],
+  "errors": [],
+  "calloutLimit": "Desktop Chromium/WebKit do not expose -webkit-touch-callout. Both engines validate native selection and prefixed user-select; the built CSS includes callout:none/default. iPhone system menus are not hardware-tested."
+}

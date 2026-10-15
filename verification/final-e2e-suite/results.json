@@ -1,0 +1,74 @@
+[
+  {
+    "suite": "tests/e2e/test_ai_followup_markdown.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_audio_session.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_confusing_words.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_context_anchor_follow.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_interaction_eight.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_listening_explanation.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_listening_hig_layout.cjs",
+    "exit": 1
+  },
+  {
+    "suite": "tests/e2e/test_listening_natural_gestures.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_listening_stability.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_listening_typography.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_listening_unit_scrubber.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_p3_step3_batch.cjs",
+    "exit": 1
+  },
+  {
+    "suite": "tests/e2e/test_p3_step5_weakness_analysis.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_question_swipe.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_shanbay_interleaved.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_text_selection_whitelist.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_transition_cooldown.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/e2e/test_vocabulary_books.cjs",
+    "exit": 0
+  }
+]

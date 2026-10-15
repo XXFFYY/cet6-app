@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-12_01",
+  "meta": {
+    "title": "2023年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2023-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1565656
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-12/01/3cd8a0dc9ba42bb9f50761fe5c777626.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 38900,
+      "audio_end_ms": 455990,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 38900,
+          "audio_end_ms": 227240,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is clear that he is expected to enjoy a healthy life.",
+                "B": "There is nothing wrong with his digestive system.",
+                "C": "There is some indication of an issue with his blood circulation.",
+                "D": "He doesn’t know he has long been suffering from poor health."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 153810,
+              "audio_end_ms": 171850
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Mistaking symptoms of illness for stress.",
+                "B": "Complaining they are being overworked.",
+                "C": "Being unaware of the stress they are under.",
+                "D": "Suffering from illness without recognising it."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 171850,
+              "audio_end_ms": 191260
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Prescribe some medication for him.",
+                "B": "Give him another physical check-up.",
+                "C": "Explain to him the common consequence of stress.",
+                "D": "Buy some sleeping pills for him from the drugstore."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 191260,
+              "audio_end_ms": 208730
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It calls for responsible management.",
+                "B": "It proves to be quite profitable.",
+                "C": "It is remarkably promising.",
+                "D": "It is full of competition."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 208730,
+              "audio_end_ms": 227240
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 227240,
+          "audio_end_ms": 455990,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "To avoid being in the limelight.",
+                "B": "To seek medical help for his injury.",
+                "C": "To pursue a less competitive career.",
+                "D": "To stay away from his hostile teammates."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 352650,
+              "audio_end_ms": 371540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It has ups and downs.",
+                "B": "It proves rewarding.",
+                "C": "It does not last long.",
+                "D": "It is not so profitable."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 371540,
+              "audio_end_ms": 390460
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "He was a financial advisor.",
+                "B": "He suffered from poor health.",
+                "C": "He became a basketball coach.",
+                "D": "He was back in the news."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 390460,
+              "audio_end_ms": 409140
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Study issues of public health.",
+                "B": "Alleviate the obesity problem",
+                "C": "Raise sufficient public funding.",
+                "D": "Train young basketball players."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 409140,
+              "audio_end_ms": 455990
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 455990,
+      "audio_end_ms": 853710,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 455990,
+          "audio_end_ms": 631460,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "When she started teaching at Edinburgh University in Scotland.",
+                "B": "While she was doing her doctoral studies on American Literature.",
+                "C": "After publishing her first novel Behind the Scenes at the Museum.",
+                "D": "After winning the 1986 Woman’s Own Short Story Competition."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 575970,
+              "audio_end_ms": 594580
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "The themes of love and loss.",
+                "B": "The code of human behaviour.",
+                "C": "The sins and flaws of eccentrics.",
+                "D": "The manners of fashionable circles."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 594580,
+              "audio_end_ms": 611570
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They are usually ignorant of complex human relations.",
+                "B": "They successfully imitate the manners of celebrities.",
+                "C": "They often get rewarded instead of being punished.",
+                "D": "They are generally looked down upon in society."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 611570,
+              "audio_end_ms": 631460
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 631460,
+          "audio_end_ms": 853710,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It is what members use to alleviate tension in a team.",
+                "B": "It is what employers are increasing seeking after.",
+                "C": "It is conducive to getting over a recession.",
+                "D": "It is necessary for learning a new task."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 747490,
+              "audio_end_ms": 768270
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Make better choices.",
+                "B": "Follow innovative ideas.",
+                "C": "Achieve recognition duly.",
+                "D": "Accumulate work experience."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 768270,
+              "audio_end_ms": 789130
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Workers show more emotional intelligence.",
+                "B": "Workers use brains more than muscles.",
+                "C": "People usually work flexible hours.",
+                "D": "People often work in teams."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 789130,
+              "audio_end_ms": 807910
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Leave the group as soon as possible.",
+                "B": "Anticipate setbacks well in advance.",
+                "C": "Decide on new priorities speedily.",
+                "D": "Stick to original goals confidently."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 807910,
+              "audio_end_ms": 853710
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 853710,
+      "audio_end_ms": 1565656,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 853710,
+          "audio_end_ms": 1092260,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "What differentiates people from animals.",
+                "B": "Why philosophers disagree with scientists.",
+                "C": "Where humans’great cognitive capacity originates.",
+                "D": "When being creative becomes a biological mandate."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1038190,
+              "audio_end_ms": 1056230
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It is what tells apart two adjacent generations.",
+                "B": "It is what sharpens our appetite for novelty.",
+                "C": "It is something only geniuses can achieve.",
+                "D": "It is something every human being can do."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1056230,
+              "audio_end_ms": 1074190
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It seeks inspiration for novel inventions.",
+                "B": "It constantly absorbs new information.",
+                "C": "It uses existing ideas to create new ones.",
+                "D": "It repeats precedent on a regular basis."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1074190,
+              "audio_end_ms": 1092260
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1092260,
+          "audio_end_ms": 1315310,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Dogs know when their owners are not feeling well.",
+                "B": "Dogs have the cognition for telling right from wrong.",
+                "C": "Dogs have an aptitude for developing skills to interact with humans.",
+                "D": "Dogs know when their human companions can no longer stand them."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1256370,
+              "audio_end_ms": 1277120
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They can readily detect different ill smells of viruses.",
+                "B": "They can easily tell what bacteria cause odor change.",
+                "C": "They are particularly sensitive to strange smells.",
+                "D": "They have an extremely powerful sense of smell."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1277120,
+              "audio_end_ms": 1296280
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It can ensure owners suffer fewer chronic diseases.",
+                "B": "It can benefit owners both physically and mentally.",
+                "C": "It can reduce owners’risk of getting cancer or diabetes.",
+                "D": "It can alert owners to the seriousness of their conditions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1296280,
+              "audio_end_ms": 1315310
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1315310,
+          "audio_end_ms": 1565656,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Crack down on courses like science, technology, engineering and math.",
+                "B": "Restrict the ability of creative arts courses to recruit new students.",
+                "C": "Look at how to reform technical and vocational education.",
+                "D": "Ensure creative arts students get better value for money."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1487550,
+              "audio_end_ms": 1505690
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Seemingly reasonable.",
+                "B": "Clearly well-grounded.",
+                "C": "Extremely irrational.",
+                "D": "Apparently simplistic."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1505690,
+              "audio_end_ms": 1523420
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "A high proportion of them haven’t tried to save money.",
+                "B": "Most of them never hope to buy a house or to retire.",
+                "C": "Forty percent of them earn less than £25,000 a year.",
+                "D": "The majority of them have fairly well-paying jobs."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1523420,
+              "audio_end_ms": 1542990
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The context of a bank balance.",
+                "B": "Britain’s economy as a whole.",
+                "C": "The specific degree a student earns.",
+                "D": "Britain’s defective educational system."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1542990,
+              "audio_end_ms": 1565656
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2023-12_01/meta.json",
+    "pdf_sha256": "9b17a246c154b45216f679fc5bc8f1e83ce6d68782bda2fefa3cb4e5654dc203",
+    "meta_sha256": "3deb87a9a68983d1bc9d7c4e7b370ede98fec8cf9883b6593556bffc313865bc",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

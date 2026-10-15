@@ -1,0 +1,41 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const {buildSync}=require('esbuild');const root=path.resolve(__dirname,'../..');
+const compiled=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export {seedShanbayInitialProgress,localStudyDate,shanbayStatus,shanbayFrequency,createShanbaySession,advanceShanbaySession,continueShanbayBatch,reviewWeakShanbayWords,shanbayExampleParts,plainShanbayExample} from './src/services/shanbay';export {createShanbayAudioPlayer} from './src/services/shanbayAudio';"},bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
+const audios=[],utterances=[],timers=new Map();let timerId=0,pending=false;
+class FakeAudio {constructor(url){this.url=url;audios.push(this);}play(){return pending?new Promise((resolve,reject)=>{this.reject=reject;}):Promise.resolve();}pause(){this.paused=true;}removeAttribute(){this.unloaded=true;}load(){}}
+const env={module:{exports:{}},exports:{},URL,Date,AbortController,Audio:FakeAudio,SpeechSynthesisUtterance:class{constructor(text){this.text=text;}},window:{navigator:{onLine:true},speechSynthesis:{cancel(){},getVoices:()=>[{lang:'en-US',localService:true}],speak:u=>utterances.push(u)}},setTimeout:(fn,ms)=>{timers.set(++timerId,{fn,ms});return timerId;},clearTimeout:id=>timers.delete(id)};
+vm.runInNewContext(compiled,env);const api=env.module.exports,checks=[],book=JSON.parse(fs.readFileSync(path.join(root,'public/data/shanbay_cet6_core_1854.json')));
+(async()=>{
+const counts={unlearned:0,learning:0,mastered:0};book.words.forEach(w=>counts[api.shanbayStatus(w,{})]++);assert.deepEqual(counts,{unlearned:1854,learning:0,mastered:0});assert.equal(book.words.filter(w=>w.category==='simple').length,144);
+for(const size of [10,15,20,30]){const s=api.createShanbaySession(book,{},size);assert.equal(s.wordIds.length,size);assert.equal(new Set(s.wordIds).size,size);assert.ok(s.wordIds.every(id=>api.shanbayStatus(book.words.find(w=>w.vocabulary_id===id),{})==='unlearned'));}
+checks.push('Status selector reads persisted progress only; absent progress never masquerades as account history');
+const seedAt=new Date(2026,9,11,10,30).getTime(),assetBefore=JSON.stringify(book),initial=api.seedShanbayInitialProgress(book,seedAt),seedCounts={mastered:0,learning:0,unlearned:0};
+assert.equal(Object.keys(initial).length,464);
+for(const word of book.words){seedCounts[api.shanbayStatus(word,initial)]++;const entry=initial[word.vocabulary_id];if(word.category==='unlearned'){assert.equal(entry,undefined);continue;}const mastered=word.category==='simple';assert.equal(entry.vocabularyId,word.vocabulary_id);assert.equal(entry.status,mastered?'mastered':'learning');assert.equal(entry.proficiency,mastered?4:1);assert.equal(entry.reviewCount,mastered?4:1);assert.equal(entry.lastRating,mastered?'good':'hard');assert.equal(entry.lastStudiedAt,mastered?seedAt:seedAt-86400000);assert.equal(entry.nextReviewAt,mastered?seedAt+15*86400000:seedAt);assert.equal(entry.scheduleVersion,2);assert.equal(entry.lastPromotedDate,mastered?api.localStudyDate(seedAt):undefined);}
+assert.deepEqual(seedCounts,{mastered:144,learning:320,unlearned:1390});assert.equal(JSON.stringify(book),assetBefore);assert.equal(Math.round(464/1854*100),25);
+checks.push('All 464 official records map exactly to mastered 144 / learning 320, without creating unlearned records or mutating the asset');
+
+const known=book.words.find(w=>w.category==='simple'),due={[known.vocabulary_id]:{vocabularyId:known.vocabulary_id,status:'mastered',nextReviewAt:0,lastStudiedAt:1,reviewCount:1,proficiency:1,lastRating:'good'}};assert.equal(api.createShanbaySession(book,due,10).wordIds[0],known.vocabulary_id);assert.equal(api.shanbayFrequency(book.words[0]),33);
+checks.push('Due local reviews take priority over new words; frequency comes from real exam records');
+let session=api.createShanbaySession(book,{},1,book.words[0].vocabulary_id);const original=JSON.stringify(session);
+session=api.advanceShanbaySession({...session,revealed:true,rating:'again',attempts:1});assert.equal(session.completedIds.length,0);assert.equal(session.checkpointReview,false);session=api.continueShanbayBatch(session);
+for(let pass=1;pass<=3;pass++){session=api.advanceShanbaySession({...session,revealed:true,rating:'good',attempts:session.attempts+1});assert.equal(session.threePassTracker[book.words[0].vocabulary_id].passCount,pass);if(pass<3){assert.equal(session.queueIds.length,1);session=api.continueShanbayBatch(session)}}assert.equal(session.queueIds.length,0);assert.equal(session.completedIds.length,1);assert.equal(JSON.parse(original).revealed,false);
+checks.push('Single-word again extends future groups until three consecutive good recalls; the source queue remains immutable');
+let checkpoint={...api.createShanbaySession(book,{},40),revealed:true,rating:'good'};
+for(let i=0;i<10;i++){checkpoint=api.advanceShanbaySession(checkpoint);if(i<9)checkpoint={...checkpoint,revealed:true,rating:'good'};}
+assert.equal(checkpoint.checkpointReview,true);assert.equal(checkpoint.checkpointBatchIds.length,10);assert.equal(checkpoint.queueIds.length,30);
+checkpoint=api.continueShanbayBatch(checkpoint);assert.equal(checkpoint.checkpointReview,false);assert.equal(checkpoint.checkpointBatchIds.length,0);assert.equal(checkpoint.checkpointBatchIndex,2);assert.equal(checkpoint.queueIds.length,30);
+checks.push('Ten completed words pause before the next card; continuing clears the checkpoint and increments its group index');
+const sentence=book.words[0].examples[0].content_en,parts=api.shanbayExampleParts(sentence,book.words[0].word);assert.ok(parts.some(p=>p.isTarget&&p.text==='satisfaction'));assert.equal(parts.map(p=>p.text).join(''),api.plainShanbayExample(sentence));assert.equal(api.shanbayExampleParts('<img src=x onerror=alert(1)><vocab>word</vocab>','word')[0].text,'<img src=x onerror=alert(1)>');
+checks.push('Vocab markers preserve exact sentence and inflections as text tokens; untrusted HTML never becomes markup');
+const states=[],player=api.createShanbayAudioPlayer(s=>states.push(s));const us='https://media-audio1.baydn.com/us.mp3',uk='https://media-audio1.baydn.com/uk.mp3';
+player.play([us,us,uk],'word');assert.equal(audios.at(-1).url,us);audios.at(-1).onerror();assert.equal(audios.at(-1).url,uk);audios.at(-1).onplaying();assert.equal(states.at(-1),'playing');audios.at(-1).onended();assert.equal(states.at(-1),'idle');assert.equal(timers.size,0);
+checks.push('Native player deduplicates official links, tries US before UK, clears loading timers and ended state');
+player.play(['https://dict.youdao.com/dictvoice?audio=economy&type=2'],'economy');assert.equal(audios.at(-1).url,'https://dict.youdao.com/dictvoice?audio=economy&type=2');player.stop();
+const beforeUnsafe=audios.length;player.play(['https://dict.youdao.com.evil.test/dictvoice?audio=economy&type=2']);assert.equal(audios.length,beforeUnsafe);player.stop();
+checks.push('Youdao dictionary recordings are supported for imported books; lookalike hosts are rejected');
+pending=true;player.play([us],'old');const old=audios.at(-1);player.play([uk],'new');old.reject(new Error('late'));await Promise.resolve();assert.equal(utterances.length,0);assert.equal(audios.at(-1).url,uk);assert.ok(old.paused&&old.unloaded);player.stop();pending=true;const spokenBefore=utterances.length;player.play([us],'race');const race=audios.at(-1);race.onerror();race.reject(new Error('same failed source'));await Promise.resolve();assert.equal(utterances.length,spokenBefore+1);player.stop();pending=false;
+player.play([us],'word');audios.at(-1).onerror();assert.equal(utterances.at(-1).text,'word');assert.equal(states.at(-1),'fallback');const before=utterances.length;player.play([us]);audios.at(-1).onerror();assert.equal(states.at(-1),'error');assert.equal(utterances.length,before);player.play(['javascript:alert(1)']);assert.equal(states.at(-1),'error');player.stop();
+checks.push('Old-card failures cannot speak over new audio; word-only speech fallback works, sentences/unsafe URLs never synthesize');
+console.log(JSON.stringify({passed:checks.length,checks},null,2));
+})().catch(e=>{console.error(e);process.exitCode=1;});

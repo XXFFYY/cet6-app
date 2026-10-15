@@ -1,0 +1,14 @@
+[
+  {
+    "kind": "word",
+    "http_status": 200,
+    "content_type": "audio/mpeg",
+    "length": "11181"
+  },
+  {
+    "kind": "example",
+    "http_status": 200,
+    "content_type": "audio/mpeg",
+    "length": "108288"
+  }
+]

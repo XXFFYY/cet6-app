@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-06_01",
+  "meta": {
+    "title": "2024年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2024-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1549764
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-06/01/4f782fc458c5faa46d18e905df453fec.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35210,
+      "audio_end_ms": 458090,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35210,
+          "audio_end_ms": 226120,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Read numerous comments users put online.",
+                "B": "Blended all his food without using a machine.",
+                "C": "Searched for the state-of-the-art models of blenders.",
+                "D": "Did thorough research on the price of kitchen appliances."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 154976,
+              "audio_end_ms": 172940
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Eating any blended food.",
+                "B": "Buying a blender herself.",
+                "C": "Using machines to do her cooking.",
+                "D": "Making soups and juices for herself."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 172940,
+              "audio_end_ms": 190230
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Cooking every meal creatively in the kitchen.",
+                "B": "Paying due attention to his personal hygiene.",
+                "C": "Eating breakfast punctually every morning.",
+                "D": "Making his own fresh fruit juice regularly."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 190230,
+              "audio_end_ms": 207720
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "One-tenth of it is sugar.",
+                "B": "It looks healthy and attractive.",
+                "C": "One’s fancy may be tickled by it.",
+                "D": "It contains an assortment of nutrients."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 207720,
+              "audio_end_ms": 226120
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 226120,
+          "audio_end_ms": 458090,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "How he has made himself popular as the mayor of Berkton.",
+                "B": "How the residents will turn Berkton into a tourist attraction.",
+                "C": "How charming he himself considers the village of Berkton to be.",
+                "D": "How he has led people of Berkton to change the village radically."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 352146,
+              "audio_end_ms": 371060
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It was developed only to a limited extent.",
+                "B": "It was totally isolated as a sleepy village.",
+                "C": "It was relatively unknown to the outside.",
+                "D": "It was endowed with rare natural resources."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 371060,
+              "audio_end_ms": 388660
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "All the properties in Berkton were designed by the same architect.",
+                "B": "The majority of residents lived in harmony with their neighbours.",
+                "C": "The majority of residents enjoyed cosy housing conditions.",
+                "D": "All the houses in Berkton looked aesthetically similar."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 388660,
+              "audio_end_ms": 409000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "They have helped boost the local economy.",
+                "B": "They have made the residents unusually proud.",
+                "C": "They have contributed considerably to its popularity.",
+                "D": "They have brought happiness to everyone in the village."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 409000,
+              "audio_end_ms": 458090
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 458090,
+      "audio_end_ms": 838000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 458090,
+          "audio_end_ms": 629570,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They have created the smallest remote-controlled walking robot in the world.",
+                "B": "They are going to publish their research findings in the journal Science Robotics.",
+                "C": "They are the first to build a robot that can bend, crawl, walk, turn and even jump.",
+                "D": "They are engaged in research on a remote-controlled robot which uses special power."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 573854,
+              "audio_end_ms": 593270
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It changes its shape by complex hardware.",
+                "B": "It is operated by a special type of tiny motor.",
+                "C": "It moves from one place to another by memory.",
+                "D": "It is powered by the elastic property of its body."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 593270,
+              "audio_end_ms": 611200
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Replace humans in exploratory tasks.",
+                "B": "Perform tasks in tightly confined spaces.",
+                "C": "Explore the structure of clogged arteries.",
+                "D": "Assist surgeons in highly complex surgery."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 611200,
+              "audio_end_ms": 629570
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 629570,
+          "audio_end_ms": 838000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "She threw up in the bathroom.",
+                "B": "She slept during the entire ride.",
+                "C": "She dozed off for a few minutes.",
+                "D": "She boasted of her marathon race."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 738140,
+              "audio_end_ms": 757110
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They are mostly immune to cognitive impairment.",
+                "B": "They can sleep soundly during a rough ride at sea.",
+                "C": "They are genetically determined to need less sleep.",
+                "D": "They constitute about 13 percent of the population."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 757110,
+              "audio_end_ms": 775550
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Whether there is a way to reach elite status.",
+                "B": "Whether it is possible to modify one’s genes.",
+                "C": "Whether having a baby impacts one’s passion.",
+                "D": "Whether one can train themselves to sleep less."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 775550,
+              "audio_end_ms": 794360
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It is in fact quite possible to nurture a passion for sleep.",
+                "B": "Babies can severely disrupt their parents’sleep patterns.",
+                "C": "Being forced to rise early differs from being an early bird.",
+                "D": "New parents are forced to jump out of bed at the crack of dawn."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 794360,
+              "audio_end_ms": 838000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 838000,
+      "audio_end_ms": 1549764,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 838000,
+          "audio_end_ms": 1065450,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "We have poor awareness of how many controversial issues are being debated",
+                "B": "No one knows better than yourself what you are thinking about at the moment.",
+                "C": "No one can change your opinions more than those who speak in a convincing tone.",
+                "D": "We are likely to underestimate how much we can be swayed by a convincing article."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1006270,
+              "audio_end_ms": 1026800
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Their belief about physical punishment changed.",
+                "B": "Their memory pushed them toward a current belief.",
+                "C": "The memory of their initial belief came back to them.",
+                "D": "Their experiences of physical punishment haunted them."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1026800,
+              "audio_end_ms": 1047050
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They apparently have little to do with moderate beliefs.",
+                "B": "They don’t reflect the changes of view on physical punishment.",
+                "C": "They may not apply to changes to extreme or deeply held beliefs.",
+                "D": "They are unlikely to alter people’s position without more evidence."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1047050,
+              "audio_end_ms": 1065450
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1065450,
+          "audio_end_ms": 1293000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "American moms have been increasingly inclined to live alone.",
+                "B": "The American population has been on the rise in the past 25 years.",
+                "C": "American motherhood has actually been on the decline.",
+                "D": "The fertility rates in America have in fact been falling sharply."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1234640,
+              "audio_end_ms": 1254000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "More new mothers tend to take greater care of their children.",
+                "B": "More new mothers are economically able to raise children.",
+                "C": "A larger proportion of women take pride in their children.",
+                "D": "A larger proportion of women really enjoy motherhood."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1254000,
+              "audio_end_ms": 1273940
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "The meaning of motherhood has changed considerably.",
+                "B": "More and more mothers go shopping to treat themselves.",
+                "C": "More mothers have adult children celebrating the holiday.",
+                "D": "The number of American mothers has been growing steadily."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1273940,
+              "audio_end_ms": 1293000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1293000,
+          "audio_end_ms": 1549764,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Add to indoor toxic pollutants.",
+                "B": "Absorb poisonous chemicals.",
+                "C": "Beautify the home environment.",
+                "D": "Soak up surrounding moisture."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1463960,
+              "audio_end_ms": 1483770
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "NASA did experiments in sealed containers resembling the super insulated offices of 1970s.",
+                "B": "It was based on experiments under conditions unlike those in most homes or offices.",
+                "C": "NASA conducted tests in outer space whose environment is different from ours.",
+                "D": "It drew its conclusion without any contrastive data from other experiments."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1483770,
+              "audio_end_ms": 1504540
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Natural ventilation proves much more efficient for cleaning the air than houseplants.",
+                "B": "Houseplants disperse chemical compounds more quickly with people moving around.",
+                "C": "Natural ventilation turns out to be most effective with doors and windows wide open.",
+                "D": "Houseplants in a normal environment rarely have any adverse impact on the air."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1504540,
+              "audio_end_ms": 1524900
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The root cause for misinterpretations of scientific findings.",
+                "B": "The difficulty in understanding what’s actually happening.",
+                "C": "The steps to be taken in arriving at any conclusion with certainty.",
+                "D": "The necessity of continually reexamining and challenging findings."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1524900,
+              "audio_end_ms": 1549764
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2024-06_01/meta.json",
+    "pdf_sha256": "4a0f39536c2a6747a1e535d46a0aa7de069e2a1b4d893ebf4ffb1d177d8aafea",
+    "meta_sha256": "d77fb2f8a338a59a163680f115d42beba9b3486a777a3a36015977b166e13302",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

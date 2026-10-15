@@ -1,0 +1,47 @@
+{
+  "task": "cet6-webaudio-unmute-and-no-island-20261012",
+  "implementationPublished": true,
+  "sha256": "bf862f067b03a4664480b5a0914e8ecaea17eab08b278bca52ce26e4aa3ee368",
+  "build": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": {
+    "webaudio-unit-acceptance.json": {
+      "passed": true,
+      "checks": 129,
+      "suites": 15
+    },
+    "webaudio-chromium-local-acceptance.json": {
+      "passed": true,
+      "sha256": "bf862f067b03a4664480b5a0914e8ecaea17eab08b278bca52ce26e4aa3ee368"
+    },
+    "webaudio-webkit-local-acceptance.json": {
+      "passed": true,
+      "sha256": "bf862f067b03a4664480b5a0914e8ecaea17eab08b278bca52ce26e4aa3ee368"
+    },
+    "webaudio-chromium-live.json": {
+      "passed": true,
+      "sha256": "bf862f067b03a4664480b5a0914e8ecaea17eab08b278bca52ce26e4aa3ee368"
+    },
+    "webaudio-webkit-live.json": {
+      "passed": true,
+      "sha256": "bf862f067b03a4664480b5a0914e8ecaea17eab08b278bca52ce26e4aa3ee368"
+    }
+  },
+  "publication": "2026-10-12T15:52:45.653465+00:00",
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "earlierPassingRegressions": [
+    "verify_study_p4 (explicit HTMLAudio fallback)",
+    "verify_study_p4_step3 (explicit HTMLAudio fallback)",
+    "verify_vocabulary_ia",
+    "test_vocabulary_books",
+    "test_transition_cooldown",
+    "test_listening_stability"
+  ],
+  "remainingDeviceAcceptance": [
+    "Physical iPhone Silent switch speaker output",
+    "Dynamic Island and lock-screen behavior"
+  ],
+  "fallbackLimit": "HTMLAudio fallback may expose system media controls."
+}

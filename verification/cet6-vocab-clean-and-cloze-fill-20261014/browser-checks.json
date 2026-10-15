@@ -1,0 +1,10 @@
+{
+  "passed": 4,
+  "checks": [
+    "390: long press bank with no selected blank and passage selection save a complete sentence with both answers and the original sentence ID",
+    "390: clean front/back, 400 ms 3D flip, reverse pill, Space/Enter, copy interaction, cloze, rating persistence, reduced motion and visible rating controls",
+    "1280: long press bank with no selected blank and passage selection save a complete sentence with both answers and the original sentence ID",
+    "1280: clean front/back, 400 ms 3D flip, reverse pill, Space/Enter, copy interaction, cloze, rating persistence, reduced motion and visible rating controls"
+  ],
+  "pageErrors": []
+}

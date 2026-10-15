@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2020-12_02",
+  "meta": {
+    "title": "2020年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2020-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1600213
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2020-12/02/ff0be307a2186a914edb2610a8c4505f.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39400,
+      "audio_end_ms": 477800,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39400,
+          "audio_end_ms": 239490,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "A driving test.",
+                "B": "A video game.",
+                "C": "Traffic routes.",
+                "D": "Cargo logistics."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 167100,
+              "audio_end_ms": 183700
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He found it instructive and realistic.",
+                "B": "He bought it when touring Europe.",
+                "C": "He was really drawn to its other versions.",
+                "D": "He introduced it to his brother last year."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 183700,
+              "audio_end_ms": 201840
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Traveling all over the country.",
+                "B": "Driving from one city to another.",
+                "C": "The details in the driving simulator.",
+                "D": "The key role of the logistics industry."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 201840,
+              "audio_end_ms": 219510
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Clearer road signs.",
+                "B": "More people driving safely.",
+                "C": "Stricter traffic rules.",
+                "D": "More self-driving trucks on the road."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 219510,
+              "audio_end_ms": 239490
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 239490,
+          "audio_end_ms": 477800,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It isn't. so enjoyable as he expected.",
+                "B": "It isn't so motivating as he believed.",
+                "C": "It doesn't enable him to earn as much money as he used to.",
+                "D": "It doesn't seem to offer as much freedom as he anticipated."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 377010,
+              "audio_end_ms": 395209
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Not all of them care about their employees'behaviors.",
+                "B": "Few of them are aware of their employees'feelings.",
+                "C": "Few of them offer praise and reward to their employees.",
+                "D": "Not all of them know how to motivate their employees."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 395209,
+              "audio_end_ms": 412200
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Job satisfaction.",
+                "B": "Self-awareness.",
+                "C": "Autonomy.",
+                "D": "Money."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 412200,
+              "audio_end_ms": 431080
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "The importance of cultivating close relationships with clients.",
+                "B": "The need for getting recommendations from their managers.",
+                "C": "The advantages of permanent full-time employment.",
+                "D": "The way to explore employees'interests and talents."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 431080,
+              "audio_end_ms": 477800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 477800,
+      "audio_end_ms": 874840,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 477800,
+          "audio_end_ms": 646800,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Consumers visualize their activities in different weather.",
+                "B": "Good weather triggers consumers'desire to go shopping.",
+                "C": "Weather conditions influence consumers'buying behavior.",
+                "D": "Consumers'mental states change with the prices of goods."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 590260,
+              "audio_end_ms": 607590
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Active consumption.",
+                "B": "Direct correlation.",
+                "C": "Individual association.",
+                "D": "Mental visualization."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 607590,
+              "audio_end_ms": 627020
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Enabling them to simplify their mathematical formulas.",
+                "B": "Helping them determine what to sell and at what price.",
+                "C": "Enabling them to sell their products at a higher price.",
+                "D": "Helping them advertise a greater variety of products."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 627020,
+              "audio_end_ms": 646800
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 646800,
+          "audio_end_ms": 874840,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "A naturally ventilated office is more comfortable.",
+                "B": "A cool office will boost employees'productivity.",
+                "C": "Office air-conditioning should follow guidebooks.",
+                "D": "Air-conditioning improves ventilation in the office."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 768040,
+              "audio_end_ms": 786470
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "People in their comfort zone of temperature are more satisfied with their productivity.",
+                "B": "People in different countries vary in their tolerance to uncomfortable temperatures.",
+                "C": "Twenty-two degrees is the optimal temperature for office workers.",
+                "D": "There is a range of temperatures for people to feel comfortable."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 786470,
+              "audio_end_ms": 808300
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It will have no negative impact on work.",
+                "B": "It will be immediately noticeable.",
+                "C": "It will sharply decrease work efficiency.",
+                "D": "It will cause a lot of discomfort."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 808300,
+              "audio_end_ms": 828590
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They tend to favor lower temperatures.",
+                "B": "They suffer from rapid temperature changes.",
+                "C": "They are not bothered by temperature extremes.",
+                "D": "They become less sensitive to high temperatures."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 828590,
+              "audio_end_ms": 874840
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 874840,
+      "audio_end_ms": 1600213,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 874840,
+          "audio_end_ms": 1122310,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It overlooked the possibility that emotions may be controlled.",
+                "B": "It ignored the fact that emotions are personal and subjective.",
+                "C": "It classified emotions simply as either positive or negative.",
+                "D": "It measured positive and negative emotions independently."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1065570,
+              "audio_end_ms": 1084420
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Sitting alone without doing anything seemed really distressing.",
+                "B": "Solitude adversely affected the participants'mental well-being.",
+                "C": "Sitting alone for 15 minutes made the participants restless.",
+                "D": "Solitude had a reductive effect on high-arousal emotions."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1084420,
+              "audio_end_ms": 1102650
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It proved hard to depict objectively.",
+                "B": "lt went hand in hand with sadness.",
+                "C": "It helped increase low-arousal emotions.",
+                "D": "It tended to intensify negative emotions."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1102650,
+              "audio_end_ms": 1122310
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1122310,
+          "audio_end_ms": 1347220,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It uses up much less energy than it does in deep thinking.",
+                "B": "It remains inactive without burning calories noticeably..",
+                "C": "It continues to bum up calories to help us stay in shape.",
+                "D": "It consumes almost a quarter of the body's total energy."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1291080,
+              "audio_end_ms": 1309400
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Much of the consumption has nothing to do with conscious activities.",
+                "B": "It has something to do with the difficulty of the activities in question.",
+                "C": "Energy usage devoted to active learning accounts for a big part of it.",
+                "D": "A significant amount of it is for performing difficult cognitive tasks."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1309400,
+              "audio_end_ms": 1328010
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It is believed to remain basically constant.",
+                "B": "It is a prerequisite for any mental activity.",
+                "C": "It is conducive to relieving mental exhaustion.",
+                "D": "It is thought to be related to food consumption."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1328010,
+              "audio_end_ms": 1347220
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1347220,
+          "audio_end_ms": 1600213,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Job candidates rarely take it seriously.",
+                "B": "Job seekers tend to have a ready answer.",
+                "C": "Job seekers often feel at a loss where to start in answering it.",
+                "D": "Job candidates can respond freely due to its open-ended nature."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1516010,
+              "audio_end_ms": 1536090
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Follow their career coaches'guidelines.",
+                "B": "Strive to take control of their narrative.",
+                "C": "Do their best to impress the interviewer.",
+                "D": "Repeat the information on their resume."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1536090,
+              "audio_end_ms": 1554460
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "To reflect on their past achievements as well as failures.",
+                "B": "To produce examples for different interview questions.",
+                "C": "To discuss important details they are going to present.",
+                "D": "To identify a broad general strength to elaborate on."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1554460,
+              "audio_end_ms": 1575000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Getting acquainted with the human resources personnel.",
+                "B": "Finding out why the company provides the job opening.",
+                "C": "Figuring out what benefits the company is able to offer them.",
+                "D": "Tailoring their expectations to the company's long-term goal."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1575000,
+              "audio_end_ms": 1600213
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2020-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2020-12_02/meta.json",
+    "pdf_sha256": "5e84132e4e813a8b21db98a423e28955aaaf7454d0cd771dc32affe0514cd2be",
+    "meta_sha256": "9b4a03571354be284b890442eac2f923000326948b65070455db08b881ac0363",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": [
+        {
+          "number": 5,
+          "label": "C",
+          "extracted_text": "It does�'t enable him to earn as much money as he used to.",
+          "corrected_text": "It doesn't enable him to earn as much money as he used to.",
+          "verification": "visually_checked_local_pdf",
+          "source": "papers/cet6_2020-12_02/exam.pdf page 1, rendered using pdftoppm",
+          "reason": "The PDF text layer has a replacement character for n; the rendered option clearly reads doesn't."
+        }
+      ]
+    }
+  }
+}

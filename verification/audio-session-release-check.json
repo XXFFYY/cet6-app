@@ -1,0 +1,30 @@
+{
+  "automatedChecksPassed": true,
+  "unitFiles": 12,
+  "unitChecks": 102,
+  "reviewChecks": 14,
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "audioSessionLocal": true,
+  "audioSessionPublic": true,
+  "listeningStability": true,
+  "listeningUnit": true,
+  "studyAudio": true,
+  "vocabularyIA": true,
+  "shortAudioRequestedMode": "ambient",
+  "listeningRequestedMode": "playback",
+  "silentContextSingleton": true,
+  "backgroundSuspensionAndForegroundResume": true,
+  "publicPreview": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "c54fdf567125be2cbb422f3f2bb204bc97f41a5c0b4b13a583a4ad8e35794d86",
+  "platformAcceptance": {
+    "iPhoneHardwareTested": false,
+    "dynamicIslandVerified": false,
+    "volumeButtonRoutingGuaranteed": false,
+    "thirdPartyMusicCoexistenceVerified": false,
+    "silentSwitchVerified": false
+  },
+  "platformNotes": "Completely silent output is not an audible/active session under the W3C Audio Session draft; websites cannot guarantee hardware volume-key routing or iOS Now Playing behavior. Ambient follows the iOS Silent switch.",
+  "specification": "https://www.w3.org/TR/audio-session/#audiocontext",
+  "documentation": "docs/task_audio_session_20261012.md"
+}

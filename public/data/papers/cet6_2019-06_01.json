@@ -1,0 +1,169 @@
+{
+  "paper_id": "cet6_2019-06_01",
+  "title": "2019年6月英语六级真题(第1套)",
+  "exam_session": "2019-06",
+  "set_num": 1,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI) will be “either the best, or the worst thing, ever to happen to humanity”, and praised the creation of an academic institute dedicated to researching the future of intelligence as “ crucial to the future of our civilisation and our species”.\n\nHawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence (LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research. “We spend a great deal of time study in history,” Hawking said, “which, let’s face it, is mostly the history of stupidity. So it’s a welcome change that people are studying instead the future of intelligence.”\n\nWhile the world-renowned physicist has often been cautious about AI, raising concerns that humanity could be the architect of its own destruction if it creates a super-intelligence with a will of its own, he was also quick to highlight the positives that AI research can bring. “The potential benefits of creating intelligence are huge,” he said. “We cannot predict what we might achieve when our own minds are amplified by AI. Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one —industrialisation. And surely we will aim to finally eradicate disease and poverty. And every aspect of our lives will be transformed. In short, success in creating AI could be the biggest event in the history of our civilisation.”\n\nHuw Price, the centre’s academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university’s Centre for Existential Risk. That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus.\n\nAI pioneer Margaret Boden, professor of cognitive science at the University of Sussex, praised the progress of such discussions. As recently as 2009, she said, the topic wasn’t taken seriously, even among AI researchers. “AI is hugely exciting,” she said, “but it has limitations, which present grave dangers given uncritical use.”\n\nThe academic community is not alone in warning about the potential dangers of AI as well as the potential benefits. A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk, have also expressed their concerns about the damage that a super-intelligent AI could do to humanity.",
+      "paragraphs": [
+        "Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI) will be “either the best, or the worst thing, ever to happen to humanity”, and praised the creation of an academic institute dedicated to researching the future of intelligence as “ crucial to the future of our civilisation and our species”.",
+        "Hawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence (LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research. “We spend a great deal of time study in history,” Hawking said, “which, let’s face it, is mostly the history of stupidity. So it’s a welcome change that people are studying instead the future of intelligence.”",
+        "While the world-renowned physicist has often been cautious about AI, raising concerns that humanity could be the architect of its own destruction if it creates a super-intelligence with a will of its own, he was also quick to highlight the positives that AI research can bring. “The potential benefits of creating intelligence are huge,” he said. “We cannot predict what we might achieve when our own minds are amplified by AI. Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one —industrialisation. And surely we will aim to finally eradicate disease and poverty. And every aspect of our lives will be transformed. In short, success in creating AI could be the biggest event in the history of our civilisation.”",
+        "Huw Price, the centre’s academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university’s Centre for Existential Risk. That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus.",
+        "AI pioneer Margaret Boden, professor of cognitive science at the University of Sussex, praised the progress of such discussions. As recently as 2009, she said, the topic wasn’t taken seriously, even among AI researchers. “AI is hugely exciting,” she said, “but it has limitations, which present grave dangers given uncritical use.”",
+        "The academic community is not alone in warning about the potential dangers of AI as well as the potential benefits. A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk, have also expressed their concerns about the damage that a super-intelligent AI could do to humanity."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "What did Stephen Hawking think of artificial intelligence?",
+          "options": {
+            "A": "It would be vital to the progress of human civilisation.",
+            "B": "It might be a blessing or a disaster in the making.",
+            "C": "It might present challenges as well as opportunities.",
+            "D": "It would be a significant expansion of human intelligence."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 47,
+          "stem": "What did Hawking say about the creation of the LCFI?",
+          "options": {
+            "A": "It would accelerate the progress of AI research.",
+            "B": "It would mark a step forward in the AI industry.",
+            "C": "It was extremely important to the destiny of humankind.",
+            "D": "It was an achievement of multi-disciplinary collaboration."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 48,
+          "stem": "What did Hawking say was a welcome change in AI research?",
+          "options": {
+            "A": "The shift of research focus from the past to the future.",
+            "B": "The shift of research from theory to implementation.",
+            "C": "The greater emphasis on the negative impact of AI.",
+            "D": "The increasing awareness of mankind’s past stupidity."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 49,
+          "stem": "What concerns did Hawking raise about AI?",
+          "options": {
+            "A": "It may exceed human intelligence sooner or later.",
+            "B": "It may ultimately over-amplify the human mind.",
+            "C": "Super-intelligence may cause its own destruction.",
+            "D": "Super-intelligence may eventually ruin mankind."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 50,
+          "stem": "What do we learn about some entrepreneurs from the technology industry?",
+          "options": {
+            "A": "They are much influenced by the academic community.",
+            "B": "They are most likely to benefit from AI development.",
+            "C": "They share the same concerns about AI as academics.",
+            "D": "They believe they can keep AI under human control."
+          },
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "The market for products designed specifically for older adults could reach $30 billion by next year, and startups (初创公司) want in on the action. What they sometimes lack is feedback from the people who they hope will use their products. So Brookdale, the country’s largest owner of retirement communities, has been inviting a few select entrepreneurs just to move in for a few days, show off their products and hear what the residents have to say.\n\nThat’s what brought Dayle Rodriguez, 28, all the way from England to the dining room of Brookdale South Bay in Torrance, California. Rodriguez is the community and marketing manager for a company called Sentab. The startup’s product, SentabTV, enables older adults who may not be comfortable with computers to access email, video chat and social media using just their televisions and a remote control.\n\n“It’s nothing new, it’s nothing too complicated and it’s natural because lots of people haveTV remotes,” says Rodriguez.\n\nBut none of that is the topic of conversation in the Brookdale dining room. Instead, Rodriguez solicits residents’ advice on what he should get on his cheeseburger and how he should spend the afternoon. Playing cards was on the agenda, as well as learning to play mahjong (麻将).\n\nRodriguez says it’s important that residents here don’t feel like he’s selling them something. “I’ve had more feedback in a passive approach,” he says. “Playing pool, playing cards, having dinner, having lunch,” all work better “than going through a survey of questions. When they get to know me and to trust me, knowing for sure I’m not selling them something—there’ll be more honest feedback from them.”\n\nRodriguez is just the seventh entrepreneur to move into one of Brookdale’s 1,100 senior living communities. Other new products in the program have included a kind of full-body blow dryer and specially designed clothing that allows people with disabilities to dress and undress themselves.\n\nMary Lou Busch, 93, agreed to try the Sentab system. She tells Rodriguez that it might be good for someone, but not for her. “I have the computer and FaceTime, which I talk with my family on, ”she explains. She also has an iPad and a smartphone. “So I do pretty much everything I need to do.”\n\nTo be fair, if Rodriguez had wanted feedback from some more technophobic (害怕技术的) seniors, he might have ended up in the wrong Brookdale community. This one is located in the heart of Southern California’s aerospace corridor. Many residents have backgrounds in engineering, business and academic circles.\n\nBut Rodriguez says he’s still learning something important by moving into this Brookdale community: “People are more tech-proficient than we thought.”\n\nAnd besides, where else would he learn to play mahjong?",
+      "paragraphs": [
+        "The market for products designed specifically for older adults could reach $30 billion by next year, and startups (初创公司) want in on the action. What they sometimes lack is feedback from the people who they hope will use their products. So Brookdale, the country’s largest owner of retirement communities, has been inviting a few select entrepreneurs just to move in for a few days, show off their products and hear what the residents have to say.",
+        "That’s what brought Dayle Rodriguez, 28, all the way from England to the dining room of Brookdale South Bay in Torrance, California. Rodriguez is the community and marketing manager for a company called Sentab. The startup’s product, SentabTV, enables older adults who may not be comfortable with computers to access email, video chat and social media using just their televisions and a remote control.",
+        "“It’s nothing new, it’s nothing too complicated and it’s natural because lots of people haveTV remotes,” says Rodriguez.",
+        "But none of that is the topic of conversation in the Brookdale dining room. Instead, Rodriguez solicits residents’ advice on what he should get on his cheeseburger and how he should spend the afternoon. Playing cards was on the agenda, as well as learning to play mahjong (麻将).",
+        "Rodriguez says it’s important that residents here don’t feel like he’s selling them something. “I’ve had more feedback in a passive approach,” he says. “Playing pool, playing cards, having dinner, having lunch,” all work better “than going through a survey of questions. When they get to know me and to trust me, knowing for sure I’m not selling them something—there’ll be more honest feedback from them.”",
+        "Rodriguez is just the seventh entrepreneur to move into one of Brookdale’s 1,100 senior living communities. Other new products in the program have included a kind of full-body blow dryer and specially designed clothing that allows people with disabilities to dress and undress themselves.",
+        "Mary Lou Busch, 93, agreed to try the Sentab system. She tells Rodriguez that it might be good for someone, but not for her. “I have the computer and FaceTime, which I talk with my family on, ”she explains. She also has an iPad and a smartphone. “So I do pretty much everything I need to do.”",
+        "To be fair, if Rodriguez had wanted feedback from some more technophobic (害怕技术的) seniors, he might have ended up in the wrong Brookdale community. This one is located in the heart of Southern California’s aerospace corridor. Many residents have backgrounds in engineering, business and academic circles.",
+        "But Rodriguez says he’s still learning something important by moving into this Brookdale community: “People are more tech-proficient than we thought.”",
+        "And besides, where else would he learn to play mahjong?"
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What does the passage say about the startups?",
+          "options": {
+            "A": "They never lose time in upgrading products for seniors.",
+            "B": "They want to have a share of the seniors’ goods market.",
+            "C": "They invite seniors to their companies to try their products.",
+            "D": "They try to profit from promoting digital products to seniors."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 52,
+          "stem": "Some entrepreneurs have been invited to Brookdale to",
+          "options": {
+            "A": "have an interview with potential customers",
+            "B": "conduct a survey of retirement communities",
+            "C": "collect residents’ feedback on their products",
+            "D": "show senior residents how to use IT products"
+          },
+          "answer": "C"
+        },
+        {
+          "number": 53,
+          "stem": "What do we know about SentabTV?",
+          "options": {
+            "A": "It is a TV program catering to the interest of the elderly.",
+            "B": "It is a digital TV which enjoys popularity among seniors.",
+            "C": "It is a TV specially designed for seniors to view programs.",
+            "D": "It is a communication system via TV instead of a computer."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 54,
+          "stem": "What does Rodriguez say is important in promoting products?",
+          "options": {
+            "A": "Winning trust from prospective customers.",
+            "B": "Knowing the likes and dislikes of customers.",
+            "C": "Demonstrating their superiority on the spot.",
+            "D": "Responding promptly to customer feedback."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 55,
+          "stem": "What do we learn about the seniors in the Brookdale community?",
+          "options": {
+            "A": "Most of them are interested in using the Sentab.",
+            "B": "They are quite at ease with high-tech products.",
+            "C": "They have much in common with seniors elsewhere.",
+            "D": "Most of them enjoy a longer life than average people."
+          },
+          "answer": "B"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "path": "六级真题/2019.06/真题Word/2019年06月六级真题（第1套）.docx",
+      "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+      "blob_sha": "c7400fc1379ef619a3126838cc766ab2203b0dc9",
+      "sha256": "129daedf283acd327e3e74a145ee8b53f239f603cb914e3cfdbef2fbe1e42402",
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2019.06/%E7%9C%9F%E9%A2%98Word/2019%E5%B9%B406%E6%9C%88%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%EF%BC%88%E7%AC%AC1%E5%A5%97%EF%BC%89.docx"
+    },
+    "paragraph_source": {
+      "type": "github_word_xml",
+      "path": "六级真题/2019.06/真题Word/2019年06月六级真题（第1套）.docx",
+      "unfinished_page_fragments_joined": true
+    },
+    "answer_evidence": {}
+  }
+}

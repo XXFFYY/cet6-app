@@ -1,0 +1,45 @@
+{
+  "passed": 7,
+  "checks": [
+    "Section A renders the first two sentences separately and keeps [26] within the third sentence",
+    "Section A sentence 1 and sentence 2 each open only their own complete sentence",
+    "clicking either side of [26] opens the same complete sentence and shares its translation cache",
+    "blank pills still select and fill answers; the sentence retains its full canonical placeholder text",
+    "Section B splits paragraph [A] into three full sentences and keeps whole-paragraph translation outside the drawer",
+    "Section B clicks highlight exactly one sentence and send only that sentence for translation",
+    "drawer scrolling and mobile width remain correct for both sections"
+  ],
+  "singleSentenceRequests": [
+    {
+      "single": true,
+      "text": "Imagine you and a stranger are sitting on a couch.",
+      "model": "gemini-3.8-flash-high"
+    },
+    {
+      "single": true,
+      "text": "How close would you sit to them?",
+      "model": "gemini-3.8-flash-high"
+    },
+    {
+      "single": true,
+      "text": "It turns out that how much of a [26] zone you prefer may reveal a lot about your personality.",
+      "model": "gemini-3.8-flash-high"
+    },
+    {
+      "single": true,
+      "text": "The cost of a mortgage or rents, meeting monthly utility bills, paying for a new car — all headaches most people get to worry about from their 20s.",
+      "model": "gemini-3.8-flash-high"
+    },
+    {
+      "single": true,
+      "text": "But while some may struggle to pay their bills after a few too many nights out at the start of the month, others will have a tightly followed plan for their repayments.",
+      "model": "gemini-3.8-flash-high"
+    },
+    {
+      "single": true,
+      "text": "So what is the difference between the shrewd saver and the more reckless spender?",
+      "model": "gemini-3.8-flash-high"
+    }
+  ],
+  "pageErrors": []
+}

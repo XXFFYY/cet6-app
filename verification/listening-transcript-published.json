@@ -1,0 +1,239 @@
+{
+  "published_at": "2026-10-09T11:29:26.957852+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261009-112926-web",
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "82a17af9f4030d1da0dd7967a8a07edfe52599bc4d42885e844f37f24858c554",
+      "bytes": 3057714,
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "http_status": 200
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "82a17af9f4030d1da0dd7967a8a07edfe52599bc4d42885e844f37f24858c554",
+      "bytes": 3057714,
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "http_status": 200
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "82a17af9f4030d1da0dd7967a8a07edfe52599bc4d42885e844f37f24858c554",
+      "bytes": 3057714,
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "http_status": 200
+    }
+  ],
+  "assets": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon.svg",
+      "sha256": "7db7e77d98119cf34e8b8e4c9cd8526837beba80f070fdf7248c633e2d7a00d0",
+      "bytes": 10144
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/apple-touch-icon.png",
+      "sha256": "308357cee6c97b8a565d787e54c9f4b1e1adf8bc21218fba06ccde2ef3304083",
+      "bytes": 18814
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-192.png",
+      "sha256": "e41745b3fbc3ef1fe03046373f199846385a1fd7e65a89a06dda6e535afb564f",
+      "bytes": 20618
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-512.png",
+      "sha256": "2beaa7c25a18dcc8643e60720f286d93f7e28bfa68009155e1adc80ab3a46c75",
+      "bytes": 69834
+    }
+  ],
+  "data_validation": {
+    "paper_id": "cet6_2026-06_02",
+    "units": [
+      {
+        "unit_id": "conversation_1",
+        "sentences": 33,
+        "start_ms": 36640,
+        "end_ms": 206220,
+        "metadata_sha256": "be019f86127fabea99d4f029fb7094ae153154cf8d661695b1902433d024b6ee"
+      },
+      {
+        "unit_id": "conversation_2",
+        "sentences": 50,
+        "start_ms": 219860,
+        "end_ms": 443700,
+        "metadata_sha256": "7005312b34a2d310009eb123ee62a0a123034df93e34c7b199c1c213cbe6d3b3"
+      },
+      {
+        "unit_id": "passage_1",
+        "sentences": 25,
+        "start_ms": 444000,
+        "end_ms": 618860,
+        "metadata_sha256": "292687334c467af683cffb95c3bb7c4472cc05b1268bb945f30457eb0e88ec85"
+      },
+      {
+        "unit_id": "passage_2",
+        "sentences": 29,
+        "start_ms": 634400,
+        "end_ms": 851260,
+        "metadata_sha256": "97f0d135ea5c8c4a9a5a238f22d47344aa9c6b6a95202d3ac67588c22cbbbd3d"
+      },
+      {
+        "unit_id": "recording_1",
+        "sentences": 26,
+        "start_ms": 852700,
+        "end_ms": 1063260,
+        "metadata_sha256": "9a7c135d11dd369418041bf74297ac317416ebeb8f14fb084b2a91a1c2e00261"
+      },
+      {
+        "unit_id": "recording_2",
+        "sentences": 27,
+        "start_ms": 1076000,
+        "end_ms": 1308780,
+        "metadata_sha256": "3a0b2f2ca7bea9c060364206332b31f42d0353bdf46bcb9c7f2182dcbdb2f139"
+      },
+      {
+        "unit_id": "recording_3",
+        "sentences": 26,
+        "start_ms": 1322000,
+        "end_ms": 1567460,
+        "metadata_sha256": "cdcc984e9b638fd2bfc10c5aa20959bd0eef76d819631edbd93da8dc2768bb7c"
+      }
+    ],
+    "total_sentences": 216,
+    "all_timestamps_in_unit_bounds": true,
+    "recognized_question_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "original_unit_metadata_unchanged": true,
+    "provenance": {
+      "audio_sha256": "371a41a95fabd02e2f48dbbae524733e73300ec52a709413864d6a9918b557a6",
+      "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+      "config": {
+        "model": "Systran/faster-whisper-base",
+        "device": "cpu",
+        "compute_type": "int8",
+        "language": "en",
+        "beam_size": 5,
+        "word_timestamps": true,
+        "vad_filter": false,
+        "condition_on_previous_text": false,
+        "temperature": 0.0,
+        "silence_split_seconds": 2.5,
+        "silence_rms_threshold": 0.002
+      },
+      "faster_whisper_version": "1.2.1",
+      "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2026-06_02/audio.mp3",
+      "generated_at": "2026-10-09T11:23:42.017463+00:00",
+      "review_status": "machine_transcribed",
+      "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+      "source_duration_ms": 1568810
+    },
+    "bundle_matches_public_json": true
+  },
+  "browser_validation": {
+    "passed": 9,
+    "checks": [
+      "single-file bundle contains the exact pilot transcript without fetching public JSON; transcript starts collapsed",
+      "clicking from paused audio seeks and plays; native timeupdate advances the highlighted sentence",
+      "highlight uses start-inclusive/end-exclusive timestamps and clears in real audio gaps",
+      "following playback smoothly brings an off-screen current sentence into the transcript viewport",
+      "manual wheel scrolling suspends follow without fighting playback; continue-follow restores the current sentence",
+      "keyboard and real touch scrolling also suspend automatic follow",
+      "sentence clicks restore follow, and collapsing the transcript does not interrupt audio playback",
+      "all seven real-audio units render their own transcript and allow seeking and starting playback at a sentence",
+      "papers without transcript data keep the original answering/player flow and show no stale pilot sentences"
+    ],
+    "testedUnits": [
+      {
+        "unit_id": "conversation_1",
+        "sentences": 33,
+        "clicked_sentence_id": 3
+      },
+      {
+        "unit_id": "conversation_2",
+        "sentences": 50,
+        "clicked_sentence_id": 35
+      },
+      {
+        "unit_id": "passage_1",
+        "sentences": 25,
+        "clicked_sentence_id": 85
+      },
+      {
+        "unit_id": "passage_2",
+        "sentences": 29,
+        "clicked_sentence_id": 109
+      },
+      {
+        "unit_id": "recording_1",
+        "sentences": 26,
+        "clicked_sentence_id": 139
+      },
+      {
+        "unit_id": "recording_2",
+        "sentences": 27,
+        "clicked_sentence_id": 165
+      },
+      {
+        "unit_id": "recording_3",
+        "sentences": 26,
+        "clicked_sentence_id": 192
+      }
+    ],
+    "native_audio_duration_ms": 1568809.75,
+    "media": "actual pilot MP3 and native HTMLAudioElement",
+    "pageErrors": [],
+    "transcriptJsonRequests": [],
+    "testUrl": "http://127.0.0.1:8080/files/cet6-app.html",
+    "screenshots": [
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/listening-transcript-mobile.png",
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/listening-transcript-desktop.png"
+    ]
+  },
+  "seek_regression": {
+    "passed": 9,
+    "checks": [
+      "click-to-seek updates real paused audio and store; the 20px hit area keeps a 6px track",
+      "secondary-button input does not seek or enter dragging",
+      "captured drag outside the row ignores live timeupdate while real playback continues and the handle stays visible",
+      "an unrelated pointer cannot move or finish the active drag",
+      "drag clamps to both ends and release commits the final seek without pausing playback or retaining capture",
+      "unexpected capture loss exits preview mode instead of leaving the slider stuck",
+      "native duration is used when store metadata is missing; unknown duration cannot produce an invalid seek",
+      "real touch drag/cancel commits the preview and touch tapping seeks on a 390px viewport",
+      "switching papers clears an active drag before the new audio loads"
+    ],
+    "pageErrors": [],
+    "media": "real HTMLAudioElement with a seekable 120-second PCM fixture",
+    "viewports": [
+      "1280x850",
+      "390x844"
+    ]
+  },
+  "public_json_matches_source": true,
+  "audio_range_status": 206
+}

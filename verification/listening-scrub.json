@@ -1,0 +1,20 @@
+{
+  "passed": 9,
+  "checks": [
+    "click-to-seek updates real paused audio and store; the 20px hit area keeps a 6px track",
+    "secondary-button input does not seek or enter dragging",
+    "captured drag outside the row ignores live timeupdate while real playback continues and the handle stays visible",
+    "an unrelated pointer cannot move or finish the active drag",
+    "drag clamps to both ends and release commits the final seek without pausing playback or retaining capture",
+    "unexpected capture loss exits preview mode instead of leaving the slider stuck",
+    "native duration is used when store metadata is missing; unknown duration cannot produce an invalid seek",
+    "real touch drag/cancel commits the preview and touch tapping seeks on a 390px viewport",
+    "switching papers clears an active drag before the new audio loads"
+  ],
+  "pageErrors": [],
+  "media": "real HTMLAudioElement with a seekable 120-second PCM fixture",
+  "viewports": [
+    "1280x850",
+    "390x844"
+  ]
+}

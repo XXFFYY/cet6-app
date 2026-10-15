@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "390: v1 IndexedDB upgraded without losing legacy vocabulary",
+    "390: actual A/B/C word selection saves sentence, paper, mode, Passage 2 and details locator",
+    "390: actual transcript lookup saves audio seconds, sentence ID and original English",
+    "390: repeated collection retains review schedule and three deduplicated contexts",
+    "390: source highlights target word; list restores search; review restores session, queue/retries, progress, ungraded back face, cloze mode; audio seeks paused and sentence playback stops at its end; anchors unchanged; legacy snapshot only",
+    "390: unavailable paper stays in review; stale sentence shows saved snapshot with safe return",
+    "1280: v1 IndexedDB upgraded without losing legacy vocabulary",
+    "1280: actual A/B/C word selection saves sentence, paper, mode, Passage 2 and details locator",
+    "1280: actual transcript lookup saves audio seconds, sentence ID and original English",
+    "1280: repeated collection retains review schedule and three deduplicated contexts",
+    "1280: source highlights target word; list restores search; review restores session, queue/retries, progress, ungraded back face, cloze mode; audio seeks paused and sentence playback stops at its end; anchors unchanged; legacy snapshot only",
+    "1280: unavailable paper stays in review; stale sentence shows saved snapshot with safe return"
+  ],
+  "errors": [],
+  "audio": "seekable PCM fixture with native HTMLMediaElement",
+  "indexedDB": "real Chromium v1 to v2 migration",
+  "sha256": "41599c8cca0f61ea15cb8ad72c1dc8c381d0d73373ee5ff1d01d58e77f3a00eb"
+}

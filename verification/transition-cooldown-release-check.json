@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "unitFiles": 11,
+  "unitChecks": 91,
+  "reviewChecks": 14,
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "rapidClicksLocal": true,
+  "rapidClicksPublic": true,
+  "vocabularyIA": true,
+  "studyAudioAndLayout": true,
+  "publicMaxOptimisticRenderMs": 13,
+  "publicCooldownRangeMs": [
+    320.6,
+    320.9
+  ],
+  "atomicRollbackAndRetry": true,
+  "staleRevisionPreserved": true,
+  "normalAndReducedMotion": true,
+  "publicPreview": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "8bbc529fc84b59411a6cc4ed11ccff47838b9401eab1d94107907fe23bb89851"
+}

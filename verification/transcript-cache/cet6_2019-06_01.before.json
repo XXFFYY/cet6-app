@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-06_01",
+  "meta": {
+    "title": "2019年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2019-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1653408
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-06/01/ba5011b7d1c8166193661e995e9ec54c.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40260,
+      "audio_end_ms": 479720,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40260,
+          "audio_end_ms": 233600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "A six- month-long negotiation.",
+                "B": "Preparations for the party.",
+                "C": "A project with a troublesome client.",
+                "D": "Gift wrapping for the colleagues."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 163500,
+              "audio_end_ms": 181440
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Take wedding photos.",
+                "B": "Advertise her company.",
+                "C": "Start a small business.",
+                "D": "Throw a celebration party."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 181440,
+              "audio_end_ms": 198460
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Hesitant.",
+                "B": "Nervous.",
+                "C": "Flattered.",
+                "D": "Surprised."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 198460,
+              "audio_end_ms": 216440
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Start her own bakery.",
+                "B": "Improve her baking skill.",
+                "C": "Share her cooking experience.",
+                "D": "Prepare food for the wedding."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 216440,
+              "audio_end_ms": 233600
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 233600,
+          "audio_end_ms": 479720,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They have to spend more time studying.",
+                "B": "They have to participate in club activities.",
+                "C": "They have to be more responsible for what they do.",
+                "D": "They have to choose a specific academic discipline."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 370560,
+              "audio_end_ms": 390340
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Get ready for a career.",
+                "B": "Make a lot of friends.",
+                "C": "Set a long-term goal.",
+                "D": "Behave like adults."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 390340,
+              "audio_end_ms": 409120
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Those who share her academic interests.",
+                "B": "Those who respect her student commitments.",
+                "C": "Those who can help her when she is in need.",
+                "D": "Those who go to the same clubs as she does."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 409120,
+              "audio_end_ms": 428580
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Those helpful for tapping their potential.",
+                "B": "Those conducive to improving their social skills.",
+                "C": "Those helpful for cultivating individual interests.",
+                "D": "Those conducive to their academic studies."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 428580,
+              "audio_end_ms": 479720
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 479720,
+      "audio_end_ms": 900640,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 479720,
+          "audio_end_ms": 668580,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They break away from traditional ways of thinking.",
+                "B": "They are prepared to work harder than anyone else.",
+                "C": "They are good at refining old formulas.",
+                "D": "They bring their potential into full play."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 613240,
+              "audio_end_ms": 631800
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They contributed to the popularity of skiing worldwide.",
+                "B": "They resulted in a brandnew style of skiing techniques.",
+                "C": "They promoted the scientific use of skiing poles.",
+                "D": "They made explosive news in the sports world."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 631800,
+              "audio_end_ms": 649780
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "He was recognized as a genius in the world of sports.",
+                "B": "He competed in all major skiing events in the world.",
+                "C": "He won three gold medals in one Winter Olympics.",
+                "D": "He broke three world skiing records in three years."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 649780,
+              "audio_end_ms": 668580
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 668580,
+          "audio_end_ms": 900640,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They appear restless.",
+                "B": "They lose consciousness.",
+                "C": "They become upset.",
+                "D": "They die almost instantly."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 797440,
+              "audio_end_ms": 817280
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It has an instant effect on your body chemistry.",
+                "B": "It keeps returning to you every now and then.",
+                "C": "It leaves you with a long-lasting impression.",
+                "D": "It contributes to the shaping of you mind."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 817280,
+              "audio_end_ms": 835280
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "To succeed while feeling irritated.",
+                "B": "To feel happy without good health.",
+                "C": "To be free from frustration and failure.",
+                "D": "To enjoy good health while in dark moods."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 835280,
+              "audio_end_ms": 852740
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They are closely connected.",
+                "B": "They function in a similar way.",
+                "C": "They are too complex to understand.",
+                "D": "They reinforce each other constantly."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 852740,
+              "audio_end_ms": 900640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 900640,
+      "audio_end_ms": 1653408,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 900640,
+          "audio_end_ms": 1136420,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They differ in their appreciation of music.",
+                "B": "They focus their attention on different things.",
+                "C": "They finger the piano keys in different ways.",
+                "D": "They choose different pieces of music to play."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1077780,
+              "audio_end_ms": 1097620
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They manage to cooperate well with their teammates.",
+                "B": "They use effective tactics to defeat their competitors.",
+                "C": "They try hard to meet the spectators’expectations.",
+                "D": "They attach great importance to high performance."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1097620,
+              "audio_end_ms": 1117120
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It marks a breakthrough in behavioral science.",
+                "B": "It adopts a conventional approach to research.",
+                "C": "It supports a piece of conventional wisdom.",
+                "D": "It gives rise to controversy among experts."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1117120,
+              "audio_end_ms": 1136420
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1136420,
+          "audio_end_ms": 1370100,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "People’s envy of slim models.",
+                "B": "People’s craze for good health.",
+                "C": "The increasing range of fancy products.",
+                "D": "The great variety of slimming products."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1311780,
+              "audio_end_ms": 1331360
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They appear vigorous.",
+                "B": "They appear strange.",
+                "C": "They look charming.",
+                "D": "They look unhealthy."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1331360,
+              "audio_end_ms": 1350840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Culture and upbringing.",
+                "B": "Wealth and social status.",
+                "C": "Peer pressure.",
+                "D": "Media influence."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1350840,
+              "audio_end_ms": 1370100
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1370100,
+          "audio_end_ms": 1653408,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "The relation between hair and skin.",
+                "B": "The growing interest in skin studies.",
+                "C": "The color of human skin.",
+                "D": "The need of skin protection."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1568980,
+              "audio_end_ms": 1586840
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The necessity to save energy.",
+                "B": "Adaptation to the hot environment.",
+                "C": "The need to breathe with ease.",
+                "D": "Dramatic climate changes on earth."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1586840,
+              "audio_end_ms": 1608840
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Leaves and grass.",
+                "B": "Man-made shelter.",
+                "C": "Their skin coloring.",
+                "D": "Hair on their skin."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1608840,
+              "audio_end_ms": 1628720
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Their genetic makeup began to change.",
+                "B": "Their communities began to grow steadily.",
+                "C": "Their children began to mix with each other.",
+                "D": "Their pace of evolution began to quicken."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1628720,
+              "audio_end_ms": 1653408
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-06_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "d0fef5ac68380432db24bb88b4fd2027fb2adaa17f4290ab2c0d8d8f25b5ddd8",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2019-06_01/meta.json",
+    "pdf_sha256": "1f18741247bd9b6e9cf9755a708e0df32d57f939c924bcef68b55eed5ae66773",
+    "meta_sha256": "adfe7d02d22b89deffdbc744da0b3fa075d38dfaaa4518846f3a51f7019fd7cd",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

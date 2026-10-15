@@ -1,0 +1,30 @@
+{
+  "published": true,
+  "sha256": "54cb26fdfffc89e67843bb344cef13c22ed83824bc25a82c3209ad67c67560b7",
+  "files": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-workspace.html",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-demo.html",
+      "verified": true
+    }
+  ],
+  "reviewTests": 14,
+  "strategyTests": 11,
+  "shanbayTests": 7,
+  "studyTests": 4,
+  "iaUnitTests": 4,
+  "e2e": [
+    "batchResize",
+    "vocabularyIA",
+    "studyHIG"
+  ],
+  "legacy40PreferenceRecovery": true,
+  "consoleErrors": 0
+}

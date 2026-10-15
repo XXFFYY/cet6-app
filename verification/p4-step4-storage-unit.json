@@ -1,0 +1,89 @@
+{
+  "passed": 8,
+  "checks": [
+    "Level 3: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact",
+    "Level 3: a failed undo rolls back the progress/session pair and preserves a retryable context",
+    "Level 3: cold undo -> good 4 -> hard 3 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected",
+    "Level 4: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact",
+    "Level 4: a failed undo rolls back the progress/session pair and preserves a retryable context",
+    "Level 4: cold undo -> good 4 -> hard 4 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected",
+    "A repeated word also resets on again, while its undo restores good 4/hard 3 from the first immutable snapshot without double-counting",
+    "Three booked successes close the queue without prematurely restoring forgotten mastery or trapping the learner"
+  ],
+  "metrics": [
+    {
+      "level": 3,
+      "initial": {
+        "vocabularyId": "strict-3",
+        "proficiency": 0,
+        "status": "learning",
+        "reviewCount": 9,
+        "lastRating": "again",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1792117052897,
+        "lastPromotedDate": "2026-10-14",
+        "relearningStep": 0,
+        "scheduleVersion": 2
+      },
+      "good": {
+        "vocabularyId": "strict-3",
+        "proficiency": 4,
+        "status": "mastered",
+        "reviewCount": 9,
+        "lastRating": "good",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1792635452897,
+        "lastPromotedDate": "2026-10-15",
+        "scheduleVersion": 2
+      },
+      "hard": {
+        "vocabularyId": "strict-3",
+        "proficiency": 3,
+        "status": "learning",
+        "reviewCount": 9,
+        "lastRating": "hard",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1792117052897,
+        "lastPromotedDate": "2026-10-14",
+        "scheduleVersion": 2
+      }
+    },
+    {
+      "level": 4,
+      "initial": {
+        "vocabularyId": "strict-4",
+        "proficiency": 0,
+        "status": "learning",
+        "reviewCount": 9,
+        "lastRating": "again",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1792117052897,
+        "lastPromotedDate": "2026-10-14",
+        "relearningStep": 0,
+        "scheduleVersion": 2
+      },
+      "good": {
+        "vocabularyId": "strict-4",
+        "proficiency": 4,
+        "status": "mastered",
+        "reviewCount": 9,
+        "lastRating": "good",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1793326652897,
+        "lastPromotedDate": "2026-10-15",
+        "scheduleVersion": 2
+      },
+      "hard": {
+        "vocabularyId": "strict-4",
+        "proficiency": 4,
+        "status": "learning",
+        "reviewCount": 9,
+        "lastRating": "hard",
+        "lastStudiedAt": 1792030652897,
+        "nextReviewAt": 1792117052897,
+        "lastPromotedDate": "2026-10-14",
+        "scheduleVersion": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "passed": true,
+  "browser": "webkit",
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "94ce69d26491911831dbc803f7272f4c51d4bb87e91a71d521417274ace46c53",
+  "responses": [
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Fc45748adc2ec6c553fcbaf07816c09cd.62118c62e5174e20da1898d1d85a81f2.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Fd056f8d71a2b2393c9d112f2d2a65025.e2a824efd118f94068c687748f7e50f4.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F3824a7d3e12ef0f306ea51068ef0b901.40b0cf596385efc164da2b0428f4a3ba.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Fbcaad49382f350e22f2b5c070593a6fd.bcaad49382f350e22f2b5c070593a6fd.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F92e45676442e7484d5ff31e5a56a27c7.c37629306b244338b8c52de174443462.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F90003f53437cb9693e7d792975523f4e.9bac829d0a2e935597d90709f94580ee.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Fe4dadc3aa7ef5fa3bf19b8356fbab32e.b925a2ad606de164daa7df639a5959ab.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F6eae510701678c8e5798d9e97859f11e.b7800bcc4fed5776550459c368d8fe3a.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F377fe5329c3e24878024d2b6e5ce6f9b.9bad4d9c66abbdc48ec0633f2f7f19d0.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Ftkdghk%2Ff068ccb656d897b91ac433f887138093.ca83cce3a735f1136d41caf4dcc9bc1e.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F682d0f77d44f9b4ad672461c1a61ff4a.682d0f77d44f9b4ad672461c1a61ff4a.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F2259ff3971614b7f71f691cfd437e9ab.2259ff3971614b7f71f691cfd437e9ab.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2Fd14974d943f49e6dfcfcebbd63848035.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fdict.youdao.com%2Fdictvoice%3Faudio%3Deconomy%26type%3D2",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2Fdb260b6981b2cdd2f617b5d0c3ce018b.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2Ff479d845446126bbe9fac72281c1d2f2.f479d845446126bbe9fac72281c1d2f2.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2F30fe0a6a9435611b2d37b3e73deda112.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F6e0b988d731d2d76f506f7198b9b8e33.6e0b988d731d2d76f506f7198b9b8e33.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2Fb2c46ff9c0dcb8cf6e1154a477ecafdd.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F8e4455f3b718b70dfe68752b1c486bc9.8e4455f3b718b70dfe68752b1c486bc9.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2Fd947f7dbdfb5ac6bf70a749219164a38.mp3",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fabc_pub_audio%2F8fae1d97d5d88b4a7971610fdefb3734.8fae1d97d5d88b4a7971610fdefb3734.aac",
+      "status": 200
+    },
+    {
+      "url": "http://82.157.95.75:8080/api/audio-proxy?url=https%3A%2F%2Fmedia-audio1.baydn.com%2Fwords_pub_audio%2F7a9cab2773cf0819a84aa08b8eaeb9d2.mp3",
+      "status": 200
+    }
+  ],
+  "audit": {
+    "contexts": 1,
+    "state": "running",
+    "plays": [
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 38102,
+        "stopped": true
+      },
+      {
+        "type": "playback",
+        "state": "none",
+        "metadata": null,
+        "nonzero": true,
+        "samples": 62445
+      }
+    ],
+    "mediaPlays": [],
+    "mediaState": "none",
+    "metadata": null
+  },
+  "errors": [],
+  "deviceLimit": "Real public proxy/MP3, native decodeAudioData and BufferSource tested. AudioSession is shimmed; iPhone Silent switch, audible speaker output and Dynamic Island require physical-device acceptance."
+}

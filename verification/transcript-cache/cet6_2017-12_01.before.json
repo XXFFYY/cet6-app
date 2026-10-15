@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2017-12_01",
+  "meta": {
+    "title": "2017年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2017-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1601709
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2017-12/01/cf3341e8a9baf7e8fed6c7ab4e1fbea3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 38720,
+      "audio_end_ms": 449360,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 38720,
+          "audio_end_ms": 231920,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "They reward businesses that eliminate food waste.",
+                "B": "They prohibit the sale of foods that have gone stale.",
+                "C": "They facilitate the donation of unsold foods to the needy.",
+                "D": "They forbid businesses to produce more foods than needed."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 159780,
+              "audio_end_ms": 176660
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It imposed penalties on businesses that waste food.",
+                "B": "It passed a law aiming to stop overproduction.",
+                "C": "It voted against food import from outside Europe.",
+                "D": "It prohibited the promotion of bulk food sales."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 176660,
+              "audio_end_ms": 196280
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It has warmed its people against possible food shortage.",
+                "B": "It has penalized businesses that keep overproducing foods.",
+                "C": "It has started a nationwide campaign against food waste.",
+                "D": "It has banned supermarkets from dumping edible foods."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 196280,
+              "audio_end_ms": 213180
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "The confusion over food expiration labels.",
+                "B": "The surplus resulting from overproduction.",
+                "C": "Americans'habit of buying food in bulk.",
+                "D": "A lack of regulation on food consumption."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 213180,
+              "audio_end_ms": 231920
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 231920,
+          "audio_end_ms": 449360,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It has started a week-long promotion campaign.",
+                "B": "It has just launched its annual anniversary sales.",
+                "C": "It offers regular weekend sales all the year round.",
+                "D": "It specializes in the sale of ladies designer dresses."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 342780,
+              "audio_end_ms": 360780
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Price reductions for its frequent customers.",
+                "B": "Coupons for customers with bulk purchases.",
+                "C": "Free delivery of purchases for senior customers.",
+                "D": "Price adjustments within seven days of purchase."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 360780,
+              "audio_end_ms": 379520
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Mail a gift card to her.",
+                "B": "Allow her to buy on credit.",
+                "C": "Credit it to her account.",
+                "D": "Give her some coupons."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 379520,
+              "audio_end_ms": 397200
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Refunding for goods returned.",
+                "B": "Free installing of appliances.",
+                "C": "Prolonged goods warranty.",
+                "D": "Complimentary tailoring."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 397200,
+              "audio_end_ms": 449360
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 449360,
+      "audio_end_ms": 843620,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 449360,
+          "audio_end_ms": 613800,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They are thin, tall, and unlike real human beings.",
+                "B": "They have more than twenty different hair textures.",
+                "C": "They have twenty-four different body shapes in total.",
+                "D": "They represent people from virtually all walks of life."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 560920,
+              "audio_end_ms": 577980
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They do not reflect young girls’aspirations.",
+                "B": "They are not sold together with the original.",
+                "C": "Their flat feet do not appeal to adolescents.",
+                "D": "Their body shapes have not changed much."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 577980,
+              "audio_end_ms": 596380
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "In toy stores.",
+                "B": "In shopping malls.",
+                "C": "On the Internet.",
+                "D": "At Barbie shops."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 596380,
+              "audio_end_ms": 613800
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 613800,
+          "audio_end_ms": 843620,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Moveable metal type began to be used in printing.",
+                "B": "Chinese printing technology was first introduce.",
+                "C": "The earliest known book was published.",
+                "D": "Metal type was imported from Korea."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 741700,
+              "audio_end_ms": 760080
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It had more than a hundred printing presses.",
+                "B": "It was the biggest printer in the 16th century.",
+                "C": "It helped the German people become literate.",
+                "D": "It produced some 20 million volumes in total."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 760080,
+              "audio_end_ms": 779840
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It pushed handwritten books out of circulation.",
+                "B": "It boosted the circulation of popular works.",
+                "C": "It made writing a very profitable career.",
+                "D": "It provided readers with more choices."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 779840,
+              "audio_end_ms": 797080
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It accelerated the extinction of the Latin language.",
+                "B": "It standardized the publication of grammar books.",
+                "C": "It turned translation into a welcome profession.",
+                "D": "It promoted the growth of national languages."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 797080,
+              "audio_end_ms": 843620
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 843620,
+      "audio_end_ms": 1601709,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 843620,
+          "audio_end_ms": 1073180,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They get bored after working for a period of time.",
+                "B": "They spend an average of one year finding a job.",
+                "C": "They become stuck in the same job for decades.",
+                "D": "They choose a job without thinking it through."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1014860,
+              "audio_end_ms": 1033000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "See if there will be chances for promotion.",
+                "B": "Find out what job choices are available.",
+                "C": "Watch a film about ways of job hunting.",
+                "D": "Decide which job is most attractive to you."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1033000,
+              "audio_end_ms": 1053160
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The qualifications you have.",
+                "B": "The pay you are going to get.",
+                "C": "The culture of your target company.",
+                "D": "The work environment you will be in."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1053160,
+              "audio_end_ms": 1073180
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1073180,
+          "audio_end_ms": 1349680,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is as important as Christmas for African-Americans.",
+                "B": "It is a cultural festival founded for African-Americans.",
+                "C": "It is an ancient festival celebrated by African-Americans.",
+                "D": "It is a religious festival celebrated by African-Americans."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1276560,
+              "audio_end_ms": 1294160
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "To urge African-Americans to do more for society.",
+                "B": "To call on African-Americans to worship their gods.",
+                "C": "To help African-Americans to realize their goals.",
+                "D": "To remind African-Americans of their sufferings."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1294160,
+              "audio_end_ms": 1313460
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Faith in self-determination.",
+                "B": "The first fruits of the harvest.",
+                "C": "Unity and cooperative economics.",
+                "D": "Creative work and achievement."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1313460,
+              "audio_end_ms": 1330720
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "They recite a principle.",
+                "B": "They take a solemn oath.",
+                "C": "They drink wine from the unity cup.",
+                "D": "They call out their ancestors’names."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1330720,
+              "audio_end_ms": 1349680
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1349680,
+          "audio_end_ms": 1601709,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "It is one of the world’s most healthy diets.",
+                "B": "It contains large amounts of dairy products.",
+                "C": "It began to impact the world in recent years.",
+                "D": "It consists mainly of various kinds of seafood."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1541060,
+              "audio_end_ms": 1560120
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It involved 13, 000 researchers from Asia, Europe and America.",
+                "B": "It was conducted in seven Mid-Eastern countries in the 1950s.",
+                "C": "It is regarded as one of the greatest researches of its kind.",
+                "D": "It has drawn the attention of medical doctors the world over."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1560120,
+              "audio_end_ms": 1577740
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They care much about their health.",
+                "B": "They eat foods with little fat.",
+                "C": "They use little oil in cooking.",
+                "D": "They have lower mortality rates."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1577740,
+              "audio_end_ms": 1601709
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2017-12_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "8d67db3c207c9fdb0dbf08bc02225faeb545b870c6d0682e52f12ed322404d11",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2017-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2017-12_01/meta.json",
+    "pdf_sha256": "b97eed17980d88068daac1f0c10d90e5ac6645a25bab10328029368b587d9b03",
+    "meta_sha256": "d62e5243bda1e5bcbf738846047418d7644f6953b8847264b53c0e3bfe192f9e",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "browser": "chromium",
+  "url": "http://127.0.0.1:33275/files/cet6-app.html",
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "allDayTargets": 162,
+      "allCached": 162,
+      "allDayRequests": 22,
+      "maxConcurrent": 2,
+      "hardFilter": true,
+      "lateResponseIsolated": true,
+      "skeleton": true,
+      "pronunciation": true,
+      "localCacheOfflineReload": true,
+      "emptyAndUnavailable": true,
+      "responsive320AX5": true,
+      "readOnly": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "allDayTargets": 162,
+      "allCached": 162,
+      "allDayRequests": 22,
+      "maxConcurrent": 2,
+      "hardFilter": true,
+      "lateResponseIsolated": true,
+      "skeleton": true,
+      "pronunciation": true,
+      "localCacheOfflineReload": true,
+      "emptyAndUnavailable": true,
+      "responsive320AX5": true,
+      "readOnly": true
+    }
+  ],
+  "errors": [],
+  "provider": "Controlled CPA responses for deterministic UI/queue/offline checks; live provider has a separate smoke test"
+}

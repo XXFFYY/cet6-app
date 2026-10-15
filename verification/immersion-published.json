@@ -1,0 +1,378 @@
+{
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "passed": 28,
+  "flowCount": 33,
+  "checks": [
+    {
+      "name": "HTTP 200 and served HTML matches the single-file build",
+      "sha256": "624bd03f5c0443281fb15d0fde1dd0b5e14aa2aee3debd5e7ac1cd77735ccd09",
+      "bytes": 4339651
+    },
+    {
+      "name": "Cold start is dashboard with bottom navigation and an empty stack",
+      "viewport": "320x740"
+    },
+    {
+      "name": "All three reading modes, continue, dashboard listening and both practice tabs return home",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Reading and listening restore library filters, scroll and the two-level stack",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Library bottom-edge scroll survives the expanding navigation animation",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Vocabulary practice uses the same stack and restores browsing navigation",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Duplicate jumps are ignored, practice tabs retain source, brand resets history and empty back falls home",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Reload restores the selected paper and reading mode while starting at dashboard with a clean stack",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Late asynchronous listening restoration cannot undo an immediate back action",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Reduced-motion mode supports immersion and return",
+      "viewport": "320x740"
+    },
+    {
+      "name": "Cold start is dashboard with bottom navigation and an empty stack",
+      "viewport": "390x844"
+    },
+    {
+      "name": "All three reading modes, continue, dashboard listening and both practice tabs return home",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Reading and listening restore library filters, scroll and the two-level stack",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Library bottom-edge scroll survives the expanding navigation animation",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Vocabulary practice uses the same stack and restores browsing navigation",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Duplicate jumps are ignored, practice tabs retain source, brand resets history and empty back falls home",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Reload restores the selected paper and reading mode while starting at dashboard with a clean stack",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Late asynchronous listening restoration cannot undo an immediate back action",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Reduced-motion mode supports immersion and return",
+      "viewport": "390x844"
+    },
+    {
+      "name": "Cold start is dashboard with bottom navigation and an empty stack",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "All three reading modes, continue, dashboard listening and both practice tabs return home",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Reading and listening restore library filters, scroll and the two-level stack",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Library bottom-edge scroll survives the expanding navigation animation",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Vocabulary practice uses the same stack and restores browsing navigation",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Duplicate jumps are ignored, practice tabs retain source, brand resets history and empty back falls home",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Reload restores the selected paper and reading mode while starting at dashboard with a clean stack",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Late asynchronous listening restoration cannot undo an immediate back action",
+      "viewport": "1280x850"
+    },
+    {
+      "name": "Reduced-motion mode supports immersion and return",
+      "viewport": "1280x850"
+    }
+  ],
+  "flows": [
+    {
+      "viewport": "320x740",
+      "entry": ".section-pill-btn >> text=选词填空 A",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".section-pill-btn >> text=长篇匹配 B",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".section-pill-btn >> text=仔细阅读 C",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".continue-card",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".module-card:has-text(\"真题听力训练\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"精读\")",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"听力\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "320x740",
+      "entry": "filtered library",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "320x740",
+      "entry": "filtered library",
+      "nav": "listening",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "320x740",
+      "entry": "last filtered library paper",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 812,
+      "scrollAfter": 812
+    },
+    {
+      "viewport": "320x740",
+      "entry": "vocabulary",
+      "nav": "reading",
+      "returnedTo": "vocabulary → dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".section-pill-btn >> text=选词填空 A",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".section-pill-btn >> text=长篇匹配 B",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".section-pill-btn >> text=仔细阅读 C",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".continue-card",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".module-card:has-text(\"真题听力训练\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"精读\")",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"听力\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "390x844",
+      "entry": "filtered library",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "390x844",
+      "entry": "filtered library",
+      "nav": "listening",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "390x844",
+      "entry": "last filtered library paper",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 524,
+      "scrollAfter": 524
+    },
+    {
+      "viewport": "390x844",
+      "entry": "vocabulary",
+      "nav": "reading",
+      "returnedTo": "vocabulary → dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".section-pill-btn >> text=选词填空 A",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".section-pill-btn >> text=长篇匹配 B",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".section-pill-btn >> text=仔细阅读 C",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".continue-card",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".module-card:has-text(\"真题听力训练\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"精读\")",
+      "nav": "reading",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": ".bottom-tab-bar .tab-item:has-text(\"听力\")",
+      "nav": "listening",
+      "returnedTo": "dashboard",
+      "reclaimedPx": 71
+    },
+    {
+      "viewport": "1280x850",
+      "entry": "filtered library",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "1280x850",
+      "entry": "filtered library",
+      "nav": "listening",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 0,
+      "scrollAfter": 0
+    },
+    {
+      "viewport": "1280x850",
+      "entry": "last filtered library paper",
+      "nav": "reading",
+      "returnedTo": "library → dashboard",
+      "reclaimedPx": 71,
+      "scrollBefore": 306,
+      "scrollAfter": 306
+    },
+    {
+      "viewport": "1280x850",
+      "entry": "vocabulary",
+      "nav": "reading",
+      "returnedTo": "vocabulary → dashboard",
+      "reclaimedPx": 71
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "transitionMs": 180,
+  "translationAPI": "stubbed; navigation and audio use the real app",
+  "builtHtmlBytes": 4339651,
+  "sha256": "624bd03f5c0443281fb15d0fde1dd0b5e14aa2aee3debd5e7ac1cd77735ccd09",
+  "testedAt": "2026-10-10T01:57:54.012Z"
+}

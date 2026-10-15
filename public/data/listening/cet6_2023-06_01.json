@@ -1,0 +1,1838 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-06_01",
+  "meta": {
+    "title": "2023年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2023-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1652076
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-06/01/6ac0886c52e6366fa2d6a5373ee718cf.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 34690,
+      "audio_end_ms": 472770,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 34690,
+          "audio_end_ms": 233400,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It was spacious and tranquil.",
+                "B": "It was warm and comfortable.",
+                "C": "It was shabby and solitary.",
+                "D": "It was tiny and noisy."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 158380,
+              "audio_end_ms": 176800
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "She no longer hates people talking loudly in the dorm.",
+                "B": "She misses her roommates she used to complain about.",
+                "C": "She begins to enjoy the movies she once found irritating.",
+                "D": "She finds the crowded dorm as cozy as her new apartment."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 176800,
+              "audio_end_ms": 195110
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He found the apartment perfectly furnished.",
+                "B": "He had a feeling of despair and frustration.",
+                "C": "He had a similar feeling to the woman’s.",
+                "D": "He felt the new place was like paradise."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 195110,
+              "audio_end_ms": 215400
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Go to see the woman’s apartment.",
+                "B": "Make a phone call to his parents.",
+                "C": "Buy some furniture for the woman.",
+                "D": "Decorate the woman’s apartment."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 215400,
+              "audio_end_ms": 233400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 34690,
+              "end_ms": 38750,
+              "text": "Hi Lee, how's the new apartment?"
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 39390,
+              "end_ms": 39910,
+              "text": "It's okay."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 40770,
+              "end_ms": 40890,
+              "text": "What?"
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 41450,
+              "end_ms": 48530,
+              "text": "How can it be just okay when last week you were thrilled about the place and kept posting photos of it online?"
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 49030,
+              "end_ms": 55230,
+              "text": "Well, last week when I moved in, the apartment seemed cozy, just the right size for one person."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 55810,
+              "end_ms": 59770,
+              "text": "But now it just seems tiny, shabby and solitary."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 60550,
+              "end_ms": 62710,
+              "text": "Ah, that's the problem."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 62710,
+              "end_ms": 65930,
+              "text": "You miss your roommates from university, don't you?"
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 66490,
+              "end_ms": 75850,
+              "text": "I'm going to sound like an idiot, because I used to complain to you all the time about how crowded our dormitory room was, and about all the things they did to irritate me."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 76290,
+              "end_ms": 81870,
+              "text": "Like watching movies late at night without headphones, or talking loudly early in the morning."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 82510,
+              "end_ms": 84270,
+              "text": "But now I miss them terribly."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 84930,
+              "end_ms": 87330,
+              "text": "Of course you do, that's perfectly normal."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 87910,
+              "end_ms": 107930,
+              "text": "When I got my first place, I remember thinking I couldn't wait to live by myself, and get away from my juvenile roommates and all their annoying habits, but then I began missing them and feeling lonely, and thinking that our dormitory was like paradise, even though there were six of us guys in one small room."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 108510,
+              "end_ms": 110770,
+              "text": "I thought it was just me who felt like that."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 111290,
+              "end_ms": 124170,
+              "text": "Look, you lived at home with us, and then you had three roommates, and this is your first time living alone, so it's hard, but your first apartment is a milestone in your life."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 124690,
+              "end_ms": 126210,
+              "text": "And you should celebrate it."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 126790,
+              "end_ms": 128150,
+              "text": "Tell me about the apartment."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 128730,
+              "end_ms": 130410,
+              "text": "Actually, it's not bad."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 130930,
+              "end_ms": 132510,
+              "text": "In fact, it's pretty adorable."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 132910,
+              "end_ms": 135870,
+              "text": "Now that I have decorated it, and it has everything I need."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 136490,
+              "end_ms": 139410,
+              "text": "I have a kitchen to cook in and a bathroom all to myself."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 140110,
+              "end_ms": 146790,
+              "text": "And then, another room with my bed at one end and a sofa, a small table and chairs at the other end."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 147710,
+              "end_ms": 152830,
+              "text": "That does sound adorable, and I can't wait to see it, and neither can Mom and Dad."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 154070,
+              "end_ms": 157670,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 158530,
+              "end_ms": 159250,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 159250,
+              "end_ms": 163170,
+              "text": "What was the woman's first impression of the apartment?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 176710,
+              "end_ms": 177670,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 178370,
+              "end_ms": 181590,
+              "text": "Why does the woman say she is going to sound like an idiot?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 195010,
+              "end_ms": 196110,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 196910,
+              "end_ms": 201770,
+              "text": "What do we learn about the man when he left the dormitory to live on his own?"
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 214950,
+              "end_ms": 216090,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 216830,
+              "end_ms": 220130,
+              "text": "What does the man say he can't wait to do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 233400,
+          "audio_end_ms": 472770,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He works as a literary critic.",
+                "B": "He hosts an educational program.",
+                "C": "He has initiated a university reform.",
+                "D": "He has published a book recently."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 371230,
+              "audio_end_ms": 389370
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It fails to keep up with the radical changes of society.",
+                "B": "It fails to ensure universities get sufficient resources.",
+                "C": "It has not prepared young people for the job market.",
+                "D": "It has not fostered the growth of the arts disciplines."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 389370,
+              "audio_end_ms": 409870
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "More of the budget should go to science and technology.",
+                "B": "The underfunded music discipline should be prioritized.",
+                "C": "Subdisciplines like sculpture should get more funding.",
+                "D": "Literature should get as much funding as engineering."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 409870,
+              "audio_end_ms": 428520
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Build a prosperous nation.",
+                "B": "Make skilled professionals.",
+                "C": "Create ingenious artists.",
+                "D": "Cultivate better citizens."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 428520,
+              "audio_end_ms": 472770
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 33,
+              "start_ms": 233400,
+              "end_ms": 234900,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 236100,
+              "end_ms": 238080,
+              "text": "Welcome to our program Book Talk."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 238860,
+              "end_ms": 248360,
+              "text": "Our guest today is Frank Jones, a critic of our education system, and the author of a new book, How to Reform Our Universities."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 248700,
+              "end_ms": 249820,
+              "text": "Hello, Susan."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 250700,
+              "end_ms": 254900,
+              "text": "Frank, you support radically changing universities in America."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 255440,
+              "end_ms": 265900,
+              "text": "Yes, I believe that the purpose of higher education is to prepare young people to enter the workforce, and that our current system fails to do this."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 266560,
+              "end_ms": 272020,
+              "text": "We're allocating too many resources to disciplines that don't match the needs of employers."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 272680,
+              "end_ms": 276100,
+              "text": "I think your attitude to education is a bit cynical, Frank."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 276860,
+              "end_ms": 286250,
+              "text": "Surely, the purpose of university is to prepare young people to participate fully in civic life, rather than just to find well-paid jobs."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 287020,
+              "end_ms": 292700,
+              "text": "Susan, many young graduates struggle to find any job, let alone a good one."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 293220,
+              "end_ms": 297200,
+              "text": "The job market is grim, particularly for students who study the arts."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 297740,
+              "end_ms": 308220,
+              "text": "I agree that it isn't easy for young people to find work, but you propose closing down all departments that aren't directly related to science and technology."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 308840,
+              "end_ms": 310420,
+              "text": "Is that really the solution?"
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 311120,
+              "end_ms": 312620,
+              "text": "You're overstating my point."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 313360,
+              "end_ms": 319280,
+              "text": "My argument is that we need to use more of our budget on areas like science and engineering."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 319880,
+              "end_ms": 324560,
+              "text": "To do that, we need to take money from subjects like literature and music."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 325240,
+              "end_ms": 326720,
+              "text": "But the arts have value."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 327040,
+              "end_ms": 328880,
+              "text": "They're an important part of our culture."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 329680,
+              "end_ms": 343020,
+              "text": "Studying literature or music or sculpture might not result in a job in that area, but it helps young people to think about the world in a deeper way, which makes them better citizens and makes for a better society."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 343540,
+              "end_ms": 346900,
+              "text": "I agree that the arts are valuable to society."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 347480,
+              "end_ms": 354800,
+              "text": "But it's naive to think that not only the most talented but all students should study them at university level."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 355700,
+              "end_ms": 365580,
+              "text": "The arts are very competitive and most graduates will end up with a great deal of debt obtaining a degree that has little value on the job market."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 366800,
+              "end_ms": 371060,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 371600,
+              "end_ms": 372720,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 373360,
+              "end_ms": 375900,
+              "text": "What do we learn from the conversation about the man?"
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 389280,
+              "end_ms": 390360,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 390740,
+              "end_ms": 396160,
+              "text": "What does the man believe is the problem with the current American system of higher education?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 409820,
+              "end_ms": 410820,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 411640,
+              "end_ms": 415040,
+              "text": "How should the education budget be allocated, according to the man?"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 428440,
+              "end_ms": 429320,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 429800,
+              "end_ms": 432140,
+              "text": "What does the woman say the arts can do?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 445580,
+              "end_ms": 446420,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 447100,
+              "end_ms": 447720,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 448120,
+              "end_ms": 450200,
+              "text": "In this section, you'll hear two passages."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 450920,
+              "end_ms": 454620,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 455280,
+              "end_ms": 458820,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 459460,
+              "end_ms": 466360,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 466840,
+              "end_ms": 471600,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 472770,
+      "audio_end_ms": 911460,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 472770,
+          "audio_end_ms": 652430,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is quite common.",
+                "B": "It is rarely noticed.",
+                "C": "It seldom annoys people.",
+                "D": "It occurs when one is alone."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 594690,
+              "audio_end_ms": 614500
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Seeing things in black and white.",
+                "B": "Engaging in regular contemplation.",
+                "C": "Having a special understanding of creativity.",
+                "D": "Knowing how to make their mental batteries work."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 614500,
+              "audio_end_ms": 633430
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Engaging in intense activity.",
+                "B": "Fantasizing in one’s down time.",
+                "C": "Working on a particular project.",
+                "D": "Reflecting during one’s relaxation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 633430,
+              "audio_end_ms": 652430
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 71,
+              "start_ms": 474610,
+              "end_ms": 479590,
+              "text": "Do you ever have the annoying feeling that you don't have time to really think anymore?"
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 480370,
+              "end_ms": 481250,
+              "text": "You're not alone."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 481970,
+              "end_ms": 488770,
+              "text": "A variety of factors have conspired to rob us of time for reflection about ourselves and our lives."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 489650,
+              "end_ms": 493310,
+              "text": "Today, our preoccupied minds are rarely silent."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 494130,
+              "end_ms": 498830,
+              "text": "The average person receives hundreds of texts and voice messages a day."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 499490,
+              "end_ms": 508970,
+              "text": "And holidays for many of us are action-packed weeks more likely full of family activities than opportunities for tranquillity and contemplation."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 509750,
+              "end_ms": 513910,
+              "text": "Regular reflection, however, underlies all great professionals."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 514630,
+              "end_ms": 522770,
+              "text": "It's a prerequisite for you to recharge your mental batteries, see things in a new light, and tap into your creativity."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 523530,
+              "end_ms": 531730,
+              "text": "Almost all of the great advisors that I have studied have found ways to get away from it all and contemplate their life and work."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 532630,
+              "end_ms": 543070,
+              "text": "Some researchers in the field of creativity, in fact, believe that insight occurs during the reflection and relaxation that follows a period of intense activity."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 544270,
+              "end_ms": 549510,
+              "text": "Schedule time for reflection about your work, or a particular project you're engaged in."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 550270,
+              "end_ms": 552450,
+              "text": "I usually block out half an hour."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 553270,
+              "end_ms": 554470,
+              "text": "Don't answer the phone."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 555090,
+              "end_ms": 556570,
+              "text": "Push your papers to the side."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 556570,
+              "end_ms": 562530,
+              "text": "Sketch, make lists, draw mind maps of ideas that come to you."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 563250,
+              "end_ms": 566070,
+              "text": "At the end, write down any emerging ideas."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 567390,
+              "end_ms": 570490,
+              "text": "When you're alone, stop worrying and think."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 571330,
+              "end_ms": 579390,
+              "text": "A lot of our downtime is spent worrying about troublesome things in our lives, or fantasizing about how we'd like our lives to be."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 580350,
+              "end_ms": 585550,
+              "text": "Revisit things during moments of relaxation after a period of intense work."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 585550,
+              "end_ms": 588310,
+              "text": "This is when we are the most creative."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 590050,
+              "end_ms": 593910,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 594790,
+              "end_ms": 595510,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 596190,
+              "end_ms": 600870,
+              "text": "What do we learn about the feeling that one doesn't have time to think anymore?"
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 614410,
+              "end_ms": 615310,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 615950,
+              "end_ms": 619730,
+              "text": "What trait do all great professionals share?"
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 633350,
+              "end_ms": 634250,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 635110,
+              "end_ms": 639310,
+              "text": "What do some researchers believe is conducive to creative ideas?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 652430,
+          "audio_end_ms": 911460,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Farmers helped Native Americans grow crops.",
+                "B": "There were expansive university campuses.",
+                "C": "There existed post offices.",
+                "D": "Migrants found gold there."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 804420,
+              "audio_end_ms": 823520
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It helped to boost the economy in the American West.",
+                "B": "It provided job opportunities for many gold seekers.",
+                "C": "It extended the influence of the federal government.",
+                "D": "It kept people in the deserts and plains connected."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 823520,
+              "audio_end_ms": 843430
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It employed Native Americans to work as postmen.",
+                "B": "It commissioned private wagons to carry the mail.",
+                "C": "It subsidized the locals who acted as postmasters.",
+                "D": "It centralized postal services in its remote areas."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 843430,
+              "audio_end_ms": 864710
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "He analyzed interactive maps of mail routes.",
+                "B": "He read a large collection of books on the topic.",
+                "C": "He examined its historical trends with data science.",
+                "D": "He collected data about its impact on local business."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 864710,
+              "audio_end_ms": 911460
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 98,
+              "start_ms": 652430,
+              "end_ms": 659250,
+              "text": "Passage Two: Even before Colorado was a state, it had post offices."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 659870,
+              "end_ms": 666410,
+              "text": "The first opened in 1859 in a settlement founded by migrants searching for gold."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 667250,
+              "end_ms": 669630,
+              "text": "Life could be unpredictable out west."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 670490,
+              "end_ms": 677510,
+              "text": "Gold failed to appear, drought ruined farmers, and settlers clashed with Native Americans."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 677510,
+              "end_ms": 683870,
+              "text": "On the settlement's location now stands a sprawling university campus."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 684510,
+              "end_ms": 690090,
+              "text": "Amid all the changes, one feature remained constant: the Postal Service."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 691230,
+              "end_ms": 695210,
+              "text": "The maps tracing America's westward expansion are telling."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 696070,
+              "end_ms": 706210,
+              "text": "In 1864, there were few postal branches on land controlled by Native Americans, which still accounted for most of the West."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 707250,
+              "end_ms": 711510,
+              "text": "Over the next 25 years, post offices grew quickly."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 712410,
+              "end_ms": 719270,
+              "text": "Colonization of the West could be regarded as a result of big government rather than pioneers."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 720550,
+              "end_ms": 728630,
+              "text": "As federal subsidies and land grants tempted people into the deserts and plains, the post kept them connected."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 729610,
+              "end_ms": 739670,
+              "text": "In the mid-19th century, the Post Office Department was far from a centralized bureaucracy to keep up with migration patterns."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 740610,
+              "end_ms": 743730,
+              "text": "Postal services were added to existing businesses."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 745170,
+              "end_ms": 748950,
+              "text": "The federal government commissioned private wagons to carry the mail."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 749750,
+              "end_ms": 755150,
+              "text": "Short-term contracts were granted to local businessmen to act as postmasters."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 755950,
+              "end_ms": 763910,
+              "text": "These partnerships enabled the mail to quickly follow migrants, helping knit together remote parts of the country."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 765150,
+              "end_ms": 771350,
+              "text": "Mr. Blevins, a digital historian, wrote a book on the history of the US Postal Service."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 772130,
+              "end_ms": 776430,
+              "text": "He used data science to analyze historical trends."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 777190,
+              "end_ms": 783450,
+              "text": "Most strikingly, he built an accompanying website complete with interactive maps."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 783450,
+              "end_ms": 791270,
+              "text": "They show readers how, within a generation, the postal service helped colonize a continent."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 792010,
+              "end_ms": 798050,
+              "text": "These online interactive maps illustrate the formative power of snail mail."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 799350,
+              "end_ms": 803550,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 804470,
+              "end_ms": 805390,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 805910,
+              "end_ms": 809910,
+              "text": "What does the passage say about Colorado before it became a state?"
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 823450,
+              "end_ms": 824570,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 825450,
+              "end_ms": 829810,
+              "text": "How did the Postal Service contribute to America's westward expansion?"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 843350,
+              "end_ms": 844450,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 845270,
+              "end_ms": 851150,
+              "text": "What did the federal government do to meet the increasing demand for the Postal Service in the West?"
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 864630,
+              "end_ms": 865710,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 866530,
+              "end_ms": 870190,
+              "text": "What did Mr. Blevins do to study the history of the U.S."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 870510,
+              "end_ms": 871230,
+              "text": "Postal Service?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 884830,
+              "end_ms": 885790,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 886530,
+              "end_ms": 894370,
+              "text": "Directions: In this section, you will hear three recordings of lectures or talks, followed by three or four questions."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 895170,
+              "end_ms": 897530,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 898210,
+              "end_ms": 904990,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 905450,
+              "end_ms": 910010,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 911460,
+      "audio_end_ms": 1652076,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 911460,
+          "audio_end_ms": 1148450,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Higher levels of anxiety may improve people’s memory.",
+                "B": "Some experiences are easier to remember than others.",
+                "C": "Most people tend to remember things selectively.",
+                "D": "Simple thing may leave a deep impression on one’s memory."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1092560,
+              "audio_end_ms": 1110800
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They classified the participants’mindset.",
+                "B": "They showed some photos to the participants.",
+                "C": "They measured the participants’anxiety levels.",
+                "D": "They tested the size of the participants’vocabulary."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1110800,
+              "audio_end_ms": 1129450
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Anxiety has become a serious problem for an increasing number of people.",
+                "B": "Extreme levels of anxiety can adversely affect cognitive performance.",
+                "C": "People diagnosed with anxiety disorder may forget things selectively.",
+                "D": "There is no direct correlation between memory and levels of anxiety."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1129450,
+              "audio_end_ms": 1148450
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 134,
+              "start_ms": 911460,
+              "end_ms": 912380,
+              "text": "Recording 1."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 913220,
+              "end_ms": 917680,
+              "text": "In last week's lecture, we discussed reasons why people forget things."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 918340,
+              "end_ms": 923380,
+              "text": "This week, we will discuss a surprising reason why we might remember some things."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 924160,
+              "end_ms": 924760,
+              "text": "Anxiety."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 925860,
+              "end_ms": 928180,
+              "text": "Think about something as simple as buying a coffee."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 928900,
+              "end_ms": 933040,
+              "text": "That may not seem like an experience that would make a deep impression on your memory."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 933780,
+              "end_ms": 935440,
+              "text": "But anxiety could change that."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 936340,
+              "end_ms": 946800,
+              "text": "In fact, a new study suggests that people with higher anxiety levels might remember certain information better than people with lower anxiety levels."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 947970,
+              "end_ms": 957240,
+              "text": "That's because higher levels of anxiety may make people more susceptible to negative feelings, putting them in a more negative state of mind."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 957920,
+              "end_ms": 962120,
+              "text": "That in turn may make them able to better remember some events."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 963250,
+              "end_ms": 965760,
+              "text": "Let's take a closer look at that new study now."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 965760,
+              "end_ms": 972860,
+              "text": "In the study, the researchers started by giving 80 undergraduate students an anxiety test."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 973450,
+              "end_ms": 977940,
+              "text": "The test measured the participants' anxiety levels over the preceding two weeks."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 979180,
+              "end_ms": 985660,
+              "text": "Then, to test memory, the participants were shown a series of neutral words one at a time."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 986460,
+              "end_ms": 998080,
+              "text": "Some of the words were printed onto photos of negative scenes, meaning images that could affect their emotions negatively, such as a photo of a car accident or a cemetery."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 998760,
+              "end_ms": 1005460,
+              "text": "The rest of the words were printed onto photos of neutral scenes, such as a photo of a lake or trees."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1006660,
+              "end_ms": 1012380,
+              "text": "Neutral words included words like table or desk that don't elicit emotion."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1013360,
+              "end_ms": 1022800,
+              "text": "Later, the participants were asked to think back to the words they were shown earlier, which caused them to re-enter either a negative or neutral mindset."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1023710,
+              "end_ms": 1030820,
+              "text": "The participants were then presented with another set of neutral words, and their memory of these new words was tested."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1031810,
+              "end_ms": 1043080,
+              "text": "The researchers found that the new words presented to people in a negative mindset were better remembered by people with higher levels of anxiety than those with lower levels of anxiety."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1043080,
+              "end_ms": 1057800,
+              "text": "In other words, when highly anxious individuals took in otherwise emotionally neutral information that was presented to them, it became colored by their negative mindset, making them remember the information better."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1058440,
+              "end_ms": 1062780,
+              "text": "But these same effects were not seen in people with low levels of anxiety."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1063880,
+              "end_ms": 1076360,
+              "text": "Previous studies have found that extreme levels of anxiety, such as those experienced by people diagnosed with an anxiety disorder, can be quite detrimental to memory and cognitive performance."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1077160,
+              "end_ms": 1086460,
+              "text": "But the highly anxious people in this study represent individuals who are managing their anxiety, and for whom anxiety is not a serious problem."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1087460,
+              "end_ms": 1091700,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1092680,
+              "end_ms": 1093660,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1093660,
+              "end_ms": 1097400,
+              "text": "What does the speaker say the new study suggests?"
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1110780,
+              "end_ms": 1112000,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1112600,
+              "end_ms": 1116140,
+              "text": "What did researchers do first in the new study?"
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1129380,
+              "end_ms": 1130440,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1131080,
+              "end_ms": 1134840,
+              "text": "What do we learn from previous studies about anxiety?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1148450,
+          "audio_end_ms": 1391970,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They compare products from different companies before making a choice.",
+                "B": "They get information from other consumers’postings and comments.",
+                "C": "They lose patience when their phone call is not promptly answered.",
+                "D": "They expect to get instantaneous responses to their inquiry."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1334780,
+              "audio_end_ms": 1352780
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Giving them rewards on the spot.",
+                "B": "Broadening their scope of interest.",
+                "C": "Speaking directly to their emotions.",
+                "D": "Focusing on the details of the product."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1352780,
+              "audio_end_ms": 1372290
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Change the rules of the game in the market every year.",
+                "B": "Keep up with the latest technological developments.",
+                "C": "Learn from technological innovators to do business.",
+                "D": "Make greater efforts to build up consumers’confidence."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1372290,
+              "audio_end_ms": 1391970
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 165,
+              "start_ms": 1148450,
+              "end_ms": 1149130,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1150290,
+              "end_ms": 1155730,
+              "text": "Over the past 20 years, the internet has gradually become a dominant feature of our lives."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1156330,
+              "end_ms": 1163290,
+              "text": "It has changed how we communicate with each other, and it has definitely transformed the way we do business with each other."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1164190,
+              "end_ms": 1166870,
+              "text": "Marketing has also changed in a number of ways."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1168030,
+              "end_ms": 1176450,
+              "text": "For instance, in the past consumers had to call a phone number and patiently wait on hold in order to get the information they wanted."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1177110,
+              "end_ms": 1179870,
+              "text": "Today they want the information immediately."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1180630,
+              "end_ms": 1187890,
+              "text": "They'll go to the company's social media page and post comments and questions, expecting to receive an immediate response."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1188870,
+              "end_ms": 1195810,
+              "text": "If they don't get their questions answered soon, they'll move on to another company that will answer them quickly."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1196950,
+              "end_ms": 1200910,
+              "text": "Marketing departments today need to follow technological development."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1200910,
+              "end_ms": 1206090,
+              "text": "For example, this year's smartphone is smarter than last year's."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1206610,
+              "end_ms": 1208950,
+              "text": "Self-driving cars are now on the road."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1209630,
+              "end_ms": 1218910,
+              "text": "Marketers have to do research on which technologies are coming into being; otherwise, they risk being left behind in the virtual dust."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1219930,
+              "end_ms": 1223890,
+              "text": "Marketing has also changed due to the importance of video."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1224670,
+              "end_ms": 1229450,
+              "text": "People don't just want to read text, they want to watch things happening."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1229450,
+              "end_ms": 1238110,
+              "text": "Companies now have to explore how they can use video on a consistent basis to share information about their businesses."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1239090,
+              "end_ms": 1243170,
+              "text": "Fortunately, it's extremely easy to shoot something these days."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1243890,
+              "end_ms": 1245590,
+              "text": "All you need is a smartphone."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1246910,
+              "end_ms": 1248550,
+              "text": "But what's the result of all this?"
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1249730,
+              "end_ms": 1251370,
+              "text": "Shorter attention spans."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1252250,
+              "end_ms": 1255670,
+              "text": "We aren't the same people that we were 20 years ago."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1256510,
+              "end_ms": 1265270,
+              "text": "Not only have we grown accustomed to getting the information we want instantaneously, our attention spans are much shorter."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1266270,
+              "end_ms": 1272170,
+              "text": "If something doesn't capture our attention within a few seconds, we're on to the next piece of content."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1273230,
+              "end_ms": 1283830,
+              "text": "Marketers need to figure out ways to speak directly to the customer's emotions, and they need to figure out how to do that as quickly as possible."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1284810,
+              "end_ms": 1288210,
+              "text": "Once people are emotionally engaged, they'll stick with you."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1289290,
+              "end_ms": 1296190,
+              "text": "If marketing has changed this much in the past 20 years, imagine what the next 20 years will bring."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1296970,
+              "end_ms": 1305950,
+              "text": "In a recent survey, only 9% of marketers could say with confidence that their marketing efforts were actually working."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1306630,
+              "end_ms": 1313190,
+              "text": "Their confidence is being shaken because the rules of the game change every year."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1313790,
+              "end_ms": 1323410,
+              "text": "That's why it's important for marketers to pay attention to the latest technological developments and consider collaborating with technological innovators."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1323970,
+              "end_ms": 1328450,
+              "text": "That way they'll be moving at the same pace as the tech industry."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1329530,
+              "end_ms": 1334010,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1334950,
+              "end_ms": 1335810,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1335810,
+              "end_ms": 1339090,
+              "text": "What does the speaker say about today's consumers?"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1352690,
+              "end_ms": 1353770,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1354590,
+              "end_ms": 1358730,
+              "text": "How do marketers capture consumers' attention as quickly as possible?"
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1372210,
+              "end_ms": 1373350,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1374190,
+              "end_ms": 1378210,
+              "text": "What does the speaker suggest marketers do to meet future challenges?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1391970,
+          "audio_end_ms": 1652076,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "People have only one social engagement per week.",
+                "B": "Working together enhances friendship.",
+                "C": "Few people have devoted friends.",
+                "D": "Friendships benefit work."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1570100,
+              "audio_end_ms": 1588150
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The impact of friends on people’s self-esteem.",
+                "B": "How supportive friends can be in the workplace.",
+                "C": "How to boost one’s sense of value and worthiness.",
+                "D": "The role of family ties in people’s mental well-being."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1588150,
+              "audio_end_ms": 1609000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They show little interest in their friends’work.",
+                "B": "They tend to be much more difficult to make.",
+                "C": "They are more trustworthy and reliable.",
+                "D": "They increase people’s job satisfaction."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1609000,
+              "audio_end_ms": 1629380
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Allow employees to have a flexible work schedule.",
+                "B": "Encourage employees to be friends with colleagues.",
+                "C": "Help employees balance work and family responsibilities.",
+                "D": "Organize activities to nourish friendships outside of work."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1629380,
+              "audio_end_ms": 1652076
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 201,
+              "start_ms": 1391970,
+              "end_ms": 1392910,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1393790,
+              "end_ms": 1412810,
+              "text": "You might be surprised to learn that the benefits of friendships extend beyond people's social life and into their work, which is interesting when considering the extent to which people sacrifice friendships, or at least the time they spend with friends, because of the extended hours they're devoting to work."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1413490,
+              "end_ms": 1419810,
+              "text": "Just last week, I was remarking to a colleague that I'm content with only one social engagement per week."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1420370,
+              "end_ms": 1424650,
+              "text": "But according to recent research, that's evidently not enough."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1425850,
+              "end_ms": 1438110,
+              "text": "In an initial study of more than 700 respondents, scholars from an American university analyzed the impact that friends, as opposed to family, have on self-esteem and well-being."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1439090,
+              "end_ms": 1441450,
+              "text": "Friends came out substantially on top."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1441450,
+              "end_ms": 1448930,
+              "text": "That's because to be someone's mate is a voluntary act, unlike family who people rarely get to choose."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1449810,
+              "end_ms": 1460430,
+              "text": "The researchers found that when people choose to cultivate and maintain supportive friendships with an individual, it means that the person is valued and worthy of their limited time."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1461210,
+              "end_ms": 1465530,
+              "text": "Such sentiments of value and worthiness boost our self-esteem."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1466410,
+              "end_ms": 1470330,
+              "text": "The second study comprised more than 300 participants."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1470330,
+              "end_ms": 1477970,
+              "text": "It proved that the better we feel about ourselves, the more likely we'll perform our job confidently and competently."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1478490,
+              "end_ms": 1484750,
+              "text": "This follow-up study found that non-work friends even improve people's job satisfaction."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1485270,
+              "end_ms": 1494790,
+              "text": "They have as much of an impact on how much they love their jobs as do the friends they have at work, despite not actually being at our place of work."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1494790,
+              "end_ms": 1501630,
+              "text": "These types of friends tend to be our preferred outlet for venting about work-related matters."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1502290,
+              "end_ms": 1506070,
+              "text": "This is an avenue that may not be available at the office."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1507230,
+              "end_ms": 1519170,
+              "text": "So even though friendships can be easy to neglect when confronted by pressures at work, or even pressures at home, neglecting our friends can turn out to be harmful and counterproductive."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1519170,
+              "end_ms": 1534190,
+              "text": "That's why, when determining how to create a better work-life balance, we need to consider not only how to balance work and family demands, but also how to cultivate and sustain supportive friendships."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1534930,
+              "end_ms": 1542650,
+              "text": "It's for this reason that managers should never discriminate when it comes to requests from employees for flexible work arrangements."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1542650,
+              "end_ms": 1553070,
+              "text": "It's irrelevant whether their need for a desired schedule is due to, say, parenting responsibilities or a craving to hang out with a best mate."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1553790,
+              "end_ms": 1559110,
+              "text": "What matters is the opportunity to engage in a nourishing activity outside of work."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1559790,
+              "end_ms": 1563150,
+              "text": "That will definitely have a follow-on effect at work."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1563990,
+              "end_ms": 1569030,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1569030,
+              "end_ms": 1571210,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1571650,
+              "end_ms": 1574610,
+              "text": "What does the speaker say is interesting?"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1588090,
+              "end_ms": 1589470,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1590010,
+              "end_ms": 1595610,
+              "text": "What did researchers from an American university analyze in their initial study?"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1609070,
+              "end_ms": 1610430,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1611110,
+              "end_ms": 1615730,
+              "text": "What did the second study find about non-work friends?"
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1629290,
+              "end_ms": 1630710,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1631270,
+              "end_ms": 1634930,
+              "text": "What does the speaker suggest managers do?"
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1648310,
+              "end_ms": 1650690,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2023-06_01/meta.json",
+    "pdf_sha256": "1fb42ed5a9f077740d7cb5259b3d1c890d3d9810d216b7fd7139592534a1e9b5",
+    "meta_sha256": "a878cea0a43ec57cd5bb938d937a60184f9408eb5a6ac58dfdc8d3e3c904f855",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "ce649f02b5452aaeb4932109933b0c08e1bcef9d2703d2e87189ba5910f8224b",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2023-06_01/audio.mp3",
+    "generated_at": "2026-10-09T17:09:45.369456+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1652167,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:25:40.451044+00:00"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "sha256": "0451acccba2bbe489b776a80982608bc80bdcd31faea0148a9da77126aa64b58",
+  "checks": [
+    "390: busy tail pauses exactly at ten, blocks an eleventh advance, restores summary after reload and preserves retries through the next ten",
+    "390: only two words repeated ten times still trigger the checkpoint; next group resets the count and keeps both words",
+    "390: overlapping current-round reservations cannot extend a group beyond ten and no pending word is lost",
+    "390: a queue finishing after three advances immediately shows its final checkpoint",
+    "390: legacy fourteen-advance state is gated immediately on hydration and resets only after continuing",
+    "1280: busy tail pauses exactly at ten, blocks an eleventh advance, restores summary after reload and preserves retries through the next ten",
+    "1280: only two words repeated ten times still trigger the checkpoint; next group resets the count and keeps both words",
+    "1280: overlapping current-round reservations cannot extend a group beyond ten and no pending word is lost",
+    "1280: a queue finishing after three advances immediately shows its final checkpoint",
+    "1280: legacy fourteen-advance state is gated immediately on hydration and resets only after continuing"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "tailAdvanceCount": 10,
+      "repeatedAdvanceCount": 10,
+      "repeatedUniqueWords": 2
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "tailAdvanceCount": 10,
+      "repeatedAdvanceCount": 10,
+      "repeatedUniqueWords": 2
+    }
+  ],
+  "errors": [],
+  "fixtures": "real production UI clicks and native IndexedDB; audio and unrelated confusing-word requests mocked"
+}

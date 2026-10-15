@@ -1,0 +1,1844 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-12_01",
+  "meta": {
+    "title": "2024年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2024-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1664964
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-12/01/cadfc0eecf09e1fb0a318baada5411f0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35550,
+      "audio_end_ms": 475690,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35550,
+          "audio_end_ms": 248470,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Preparing for a job interview.",
+                "B": "Writing a work report together.",
+                "C": "Going through a couple of issues the company faces.",
+                "D": "Discussing the woman’s annual performance review."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 175500,
+              "audio_end_ms": 193550
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "The overall culture of the company.",
+                "B": "The instruction from her supervisor.",
+                "C": "The honesty of the manager.",
+                "D": "The recognition of her merits."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 193550,
+              "audio_end_ms": 210990
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Her inadequate language proficiency.",
+                "B": "Her inability to interact with colleagues properly.",
+                "C": "Her inappropriate behavior at company meetings.",
+                "D": "Her simplistic approach to dealing with others."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 210990,
+              "audio_end_ms": 229660
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "To avoid offending the recipients.",
+                "B": "To show her unique writing style.",
+                "C": "To save time.",
+                "D": "To be frank."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 229660,
+              "audio_end_ms": 248470
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 35550,
+              "end_ms": 41850,
+              "text": "Conversation 1. Okay then, this here is your yearly performance review."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42290,
+              "end_ms": 47390,
+              "text": "You've been with the company for three years and under my direct supervision for the past 12 months."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 48170,
+              "end_ms": 52790,
+              "text": "Your report is mostly good, but there are a couple of issues we must discuss."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 53670,
+              "end_ms": 55710,
+              "text": "The report is yours to take with you."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 56170,
+              "end_ms": 61990,
+              "text": "We'll go through the main points together now, and you can comb through it in greater detail later."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 62890,
+              "end_ms": 64790,
+              "text": "Do you have any questions before we start?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 64790,
+              "end_ms": 65770,
+              "text": "No, sir."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 66390,
+              "end_ms": 67770,
+              "text": "I'll get straight to it then."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 68650,
+              "end_ms": 71390,
+              "text": "It is evident that you are a hard worker."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 72330,
+              "end_ms": 74570,
+              "text": "You are punctual and industrious."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 75270,
+              "end_ms": 79350,
+              "text": "Furthermore, you have strong analytical skills and attention to detail."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 80030,
+              "end_ms": 85290,
+              "text": "The company, myself included, are happy with your productivity and overall performance."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 85890,
+              "end_ms": 86510,
+              "text": "Thank you."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 86770,
+              "end_ms": 88150,
+              "text": "I appreciate the recognition."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 88970,
+              "end_ms": 92150,
+              "text": "Do you agree then with this depiction so far?"
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 92150,
+              "end_ms": 98790,
+              "text": "Yeah, it's a little simplistic perhaps, but that's to be expected from this kind of evaluation."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 99450,
+              "end_ms": 99930,
+              "text": "Sure."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 100730,
+              "end_ms": 102370,
+              "text": "Would you want to add anything?"
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 103190,
+              "end_ms": 106850,
+              "text": "Your comments can be added to the report if you wish."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 107450,
+              "end_ms": 108430,
+              "text": "Oh, there's no need."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 108750,
+              "end_ms": 110510,
+              "text": "It's a flattering portrayal, really."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 110930,
+              "end_ms": 111410,
+              "text": "Thank you, though."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 112590,
+              "end_ms": 113230,
+              "text": "Okay."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 113910,
+              "end_ms": 116830,
+              "text": "This leads me to the not-so-good part."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 117710,
+              "end_ms": 124410,
+              "text": "This mostly centers around one behavioral aspect: your ability to work with others."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 124910,
+              "end_ms": 125330,
+              "text": "I see."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 126410,
+              "end_ms": 134770,
+              "text": "Yes, as you already know, over the last several months there have been some complaints raised about your communication style."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 135350,
+              "end_ms": 138810,
+              "text": "Of course, we already had like three meetings about this."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 139350,
+              "end_ms": 144070,
+              "text": "Look, all I'm going to say is that it was never my intention to offend anyone."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 144070,
+              "end_ms": 150590,
+              "text": "Simply put, I don't like to write long emails, because, frankly, I think they're a waste of time."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 151690,
+              "end_ms": 153090,
+              "text": "Conciseness is efficiency."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 153870,
+              "end_ms": 159590,
+              "text": "I feel that writing long emails hurts that same productivity you praised me for just a minute ago."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 160430,
+              "end_ms": 163170,
+              "text": "And I already apologized if anyone was offended."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 163950,
+              "end_ms": 169270,
+              "text": "But to be perfectly honest, I think anyone who was offended was being a little too sensitive."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 170730,
+              "end_ms": 174890,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 174890,
+              "end_ms": 180290,
+              "text": "Question 1. What are the speakers most probably doing?"
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 193490,
+              "end_ms": 194450,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 194850,
+              "end_ms": 197710,
+              "text": "What does the woman say she appreciates?"
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 210910,
+              "end_ms": 211930,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 212750,
+              "end_ms": 216390,
+              "text": "What has given rise to some complaints about the woman?"
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 229590,
+              "end_ms": 230610,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 231550,
+              "end_ms": 234810,
+              "text": "Why doesn't the woman like to write long emails?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 248470,
+          "audio_end_ms": 475690,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Provide medical service to the community.",
+                "B": "Make healthcare in her hometown the best.",
+                "C": "Obtain a doctoral degree in internal medicine.",
+                "D": "Have a profound impact on people around her."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 375000,
+              "audio_end_ms": 393800
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They have constantly urged her to study hard.",
+                "B": "They have worked hard to finance her education.",
+                "C": "They have tried to create a positive learning environment.",
+                "D": "They have pursued the family’s dreams together with her."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 393800,
+              "audio_end_ms": 411970
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "It is a key medical branch conducive to realizing her dreams.",
+                "B": "It connects many other specialties with its broad coverage.",
+                "C": "It has a long history in the man’s prestigious institution.",
+                "D": "It is a medical branch both of her parents specialize in."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 411970,
+              "audio_end_ms": 431180
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Problematic.",
+                "B": "Competitive.",
+                "C": "Inconsistent.",
+                "D": "Trustworthy."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 431180,
+              "audio_end_ms": 475690
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 43,
+              "start_ms": 248470,
+              "end_ms": 249770,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 251230,
+              "end_ms": 254310,
+              "text": "So tell me, why do you wish to study medicine?"
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 255110,
+              "end_ms": 256750,
+              "text": "I've always wanted to be a doctor."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 257330,
+              "end_ms": 263330,
+              "text": "I come from a small town where healthcare was never the best, and I think that had a profound effect on me."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 264090,
+              "end_ms": 269130,
+              "text": "As a child, I remember thinking how great it would be to serve the community and cure people."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 269990,
+              "end_ms": 274810,
+              "text": "What other people or events in your life have shaped your interest in becoming a doctor?"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 274810,
+              "end_ms": 277030,
+              "text": "Well, that's hard to say."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 277570,
+              "end_ms": 280330,
+              "text": "I would certainly say my parents have been a key factor."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 280830,
+              "end_ms": 285410,
+              "text": "They always pushed me to study hard, and I certainly wouldn't be here without their support."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 286630,
+              "end_ms": 290930,
+              "text": "I guess I was also immensely fortunate to have good teachers and friends around me."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 291670,
+              "end_ms": 298970,
+              "text": "At the end of the day, I've always been surrounded by a positive environment conducive to my working hard and pursuing my dreams."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 299870,
+              "end_ms": 303150,
+              "text": "Is there any medical branch that you would like to specialize in?"
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 303150,
+              "end_ms": 304790,
+              "text": "I haven't decided yet."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 305390,
+              "end_ms": 306670,
+              "text": "It's still early days."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 307310,
+              "end_ms": 310750,
+              "text": "However, if I had to say, internal medicine."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 311410,
+              "end_ms": 312930,
+              "text": "Why internal medicine?"
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 313650,
+              "end_ms": 321290,
+              "text": "I know it's no picnic, but I find it the most intriguing because it covers so much and ties together so many other specialties."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 321890,
+              "end_ms": 322610,
+              "text": "Thank you."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 323030,
+              "end_ms": 326290,
+              "text": "Now I'd like to address your academic history and projected grades."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 327010,
+              "end_ms": 334850,
+              "text": "We like to think of ourselves as a prestigious institution with a highly competitive and promising student body."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 335890,
+              "end_ms": 341570,
+              "text": "As you know, to get into our programs, you need at least an 85% score in the entrance exam."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 342450,
+              "end_ms": 343670,
+              "text": "Do you think you can attain this?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 344370,
+              "end_ms": 345630,
+              "text": "I think so, yes."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 346410,
+              "end_ms": 349770,
+              "text": "I'm looking at your school grades now, and I'll be honest."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 350530,
+              "end_ms": 352230,
+              "text": "It's a bit of a mixed bag."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 352730,
+              "end_ms": 358570,
+              "text": "You do get top grades here and there, but you are not very, shall we say, consistent."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 359490,
+              "end_ms": 364410,
+              "text": "I see no problem in making you a conditional offer, but consider yourself warned."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 365090,
+              "end_ms": 368110,
+              "text": "Our entrance exam is, to use your own words,"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 368770,
+              "end_ms": 369470,
+              "text": "no picnic."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 370790,
+              "end_ms": 374390,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 374390,
+              "end_ms": 376090,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 376650,
+              "end_ms": 380210,
+              "text": "What does the woman say she has always wanted to do since childhood?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 393710,
+              "end_ms": 394670,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 395350,
+              "end_ms": 398410,
+              "text": "What do we learn about the woman's parents from the conversation?"
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 411930,
+              "end_ms": 412850,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 413530,
+              "end_ms": 417630,
+              "text": "Why does the woman say she wants to choose internal medicine as her specialty?"
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 431090,
+              "end_ms": 431990,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 432490,
+              "end_ms": 435050,
+              "text": "How does the man describe the woman's school grades?"
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 448850,
+              "end_ms": 449730,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 450350,
+              "end_ms": 450990,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 451450,
+              "end_ms": 453830,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 454450,
+              "end_ms": 457850,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 458470,
+              "end_ms": 461530,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 462190,
+              "end_ms": 469130,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 469670,
+              "end_ms": 474630,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 475690,
+      "audio_end_ms": 882000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 475690,
+          "audio_end_ms": 641890,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "To prevent hackers from cracking our secret codes.",
+                "B": "To show that all the guidelines are being followed.",
+                "C": "To provide evidence that passwords are forgotten.",
+                "D": "To convince our computer that we are human."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 581000,
+              "audio_end_ms": 601970
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Put an end to the hacking phenomenon.",
+                "B": "Help people remember their passwords.",
+                "C": "Reduce the intricacy of the password itself.",
+                "D": "Explain the need for different email accounts."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 601970,
+              "audio_end_ms": 622050
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Innovate technologies to ensure the safety of users’accounts.",
+                "B": "Provide incentives for the application of creative passwords.",
+                "C": "Explore the possibility of using simpler secret codes.",
+                "D": "Take steps to encourage users to log in more often."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 622050,
+              "audio_end_ms": 641890
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 88,
+              "start_ms": 475690,
+              "end_ms": 476630,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 477470,
+              "end_ms": 482570,
+              "text": "Logging into your email account can sometimes feel like trying to hack into the Pentagon."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 483290,
+              "end_ms": 501410,
+              "text": "If you follow all of the guidelines, you need to use a different password for every one of your accounts, use an incomprehensible variety of letters, numbers, and symbols, sign up for two-step verification, and change every password every time one of them is compromised."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 502270,
+              "end_ms": 514110,
+              "text": "More often than not, you then have to choose photos that include a street sign, as this apparently provides solid evidence to your computer that you are, in fact, a human being."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 515490,
+              "end_ms": 520530,
+              "text": "It's no small wonder most of us forget our passwords more often than our keys."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 521950,
+              "end_ms": 534790,
+              "text": "Now, a new peer-reviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget our passwords in order to help put an end to this frustrating phenomenon."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 535870,
+              "end_ms": 547810,
+              "text": "Their findings suggest that how likely you are to remember your password has less to do with the intricacy of the password itself, and more to do with how often you anticipate using it."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 548650,
+              "end_ms": 563610,
+              "text": "Which is to say, you are far more likely to remember a complicated password if you know you'll frequently be using it to log into an account, than you are to remember a simple password for an account that you don't expect to log into very often."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 564910,
+              "end_ms": 574810,
+              "text": "The researchers advise websites to include more of an incentive for users to log in more often in order to help them remember their secret codes."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 575910,
+              "end_ms": 580070,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 580070,
+              "end_ms": 581670,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 582530,
+              "end_ms": 588430,
+              "text": "Why do we often have to choose photos that include a street sign to log into our email accounts?"
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 601910,
+              "end_ms": 602870,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 603430,
+              "end_ms": 608730,
+              "text": "What do researchers at a university in Finland aim to do in their new study?"
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 622030,
+              "end_ms": 622970,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 623930,
+              "end_ms": 628330,
+              "text": "What do the researchers advise websites to do at the end of the passage?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 641890,
+          "audio_end_ms": 882000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Her work no longer interested her.",
+                "B": "Her training app did not fit her.",
+                "C": "Her fitness fell into a slump.",
+                "D": "Her business deteriorated."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 776500,
+              "audio_end_ms": 795540
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Help users keep track of their fitness levels.",
+                "B": "Design personalised training programmes.",
+                "C": "Strengthen ties among users worldwide.",
+                "D": "Select well-qualified human coaches."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 795540,
+              "audio_end_ms": 815550
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They are never repeated.",
+                "B": "They help enrich her life.",
+                "C": "They are of no extreme intensity.",
+                "D": "They keep her focused on her goal."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 815550,
+              "audio_end_ms": 835240
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They will not be able to take the place of human personal trainers.",
+                "B": "They will not be able to comprehend some of the profiles users put in.",
+                "C": "They cannot lead to optimal results with their mathematical approach.",
+                "D": "They cannot match humans in arranging meticulous workout schedules."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 835240,
+              "audio_end_ms": 882000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 104,
+              "start_ms": 641890,
+              "end_ms": 642790,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 643350,
+              "end_ms": 647850,
+              "text": "Four years ago, Jenny Weiner was in a fitness slump."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 648410,
+              "end_ms": 651250,
+              "text": "She wanted to improve her physical and mental health."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 652050,
+              "end_ms": 657030,
+              "text": "However, her workouts lacked intensity without a proper training programme to follow."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 657730,
+              "end_ms": 664550,
+              "text": "When she went to the gym, her daily ritual predominantly involved easy exercise options like jogging."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 665310,
+              "end_ms": 668990,
+              "text": "She avoided more formidable exercises like lifting weights."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 669650,
+              "end_ms": 673210,
+              "text": "A personal trainer who might push her was out of the question."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 674110,
+              "end_ms": 676590,
+              "text": "The extravagant cost was just unaffordable."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 677530,
+              "end_ms": 681290,
+              "text": "She then discovered the fitness phone app Freeletics."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 681850,
+              "end_ms": 690130,
+              "text": "To use the app, you first input your profile about your previous training experiences and preferences, as well as your desired goals."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 690890,
+              "end_ms": 697250,
+              "text": "A virtual coach then uses that information to suggest a personalised training regime."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 698330,
+              "end_ms": 711730,
+              "text": "After the workout, the app's artificial intelligence software system uses feedback from Ms. Weiner and its other 53 million users around the world to adjust future training sessions."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 712940,
+              "end_ms": 715910,
+              "text": "Now Ms. Weiner finds the workouts exciting."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 716470,
+              "end_ms": 719110,
+              "text": "This is because no two are ever the same."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 719770,
+              "end_ms": 724350,
+              "text": "As a result, the app has helped her to lose more than 25 kilograms."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 724350,
+              "end_ms": 724630,
+              "text": "Apps—"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 725410,
+              "end_ms": 730290,
+              "text": "the app's mathematical approach can arrange a more meticulous workout schedule."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 731090,
+              "end_ms": 733190,
+              "text": "This has led to optimal results."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 734270,
+              "end_ms": 739690,
+              "text": "However, some experts think that apps cannot replace human personal trainers."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 740330,
+              "end_ms": 743130,
+              "text": "An app cannot understand human behaviour."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 743750,
+              "end_ms": 748510,
+              "text": "It will not comprehend that there are competing interests outside of health and fitness."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 749330,
+              "end_ms": 754070,
+              "text": "Additionally, a human trainer can add compassion to the workout."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 754630,
+              "end_ms": 757730,
+              "text": "He can also make exercise fun and sustainable."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 758670,
+              "end_ms": 762810,
+              "text": "Trainers can monitor whether a person is doing exercises correctly."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 763530,
+              "end_ms": 765990,
+              "text": "This can safeguard against injuries."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 766810,
+              "end_ms": 770390,
+              "text": "An app cannot perceive such subtleties."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 771910,
+              "end_ms": 775910,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 775910,
+              "end_ms": 777590,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 778010,
+              "end_ms": 782130,
+              "text": "What was the problem Jenny Weiner encountered four years ago?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 795510,
+              "end_ms": 796630,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 797570,
+              "end_ms": 802070,
+              "text": "What can the fitness phone app Freeletics do according to the passage?"
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 815550,
+              "end_ms": 816630,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 817410,
+              "end_ms": 821750,
+              "text": "Why does the passage say Jenny Weiner now finds the workouts exciting?"
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 835190,
+              "end_ms": 836290,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 836830,
+              "end_ms": 841670,
+              "text": "What do some experts think of fitness apps like Freeletics?"
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 855070,
+              "end_ms": 856030,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 856630,
+              "end_ms": 864770,
+              "text": "Directions: In this section, you will hear three recordings of lectures or talks, followed by three or four questions."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 865510,
+              "end_ms": 868190,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 868670,
+              "end_ms": 875830,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 876230,
+              "end_ms": 880850,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 882000,
+      "audio_end_ms": 1664964,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 882000,
+          "audio_end_ms": 1143000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "All societies are built upon the cornerstones of basic values.",
+                "B": "Everyone everywhere demonstrates seven character traits.",
+                "C": "All societies are kept together by seven basic moral rules.",
+                "D": "Everyone everywhere shares a universal moral standard."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1084000,
+              "audio_end_ms": 1103660
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Ascertain whether deferring to authority was confined to right-wing people.",
+                "B": "Find out whether different societies had different versions of morality.",
+                "C": "Make clear whether all societies faced the same moral issues.",
+                "D": "Find out whether left-wing people still had a group loyalty."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1103660,
+              "audio_end_ms": 1122000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Make independent descriptions of cultures around the world.",
+                "B": "Strive to understand the basic differences between peoples.",
+                "C": "Appreciate the foundational value of the existing data.",
+                "D": "Carry out systematic field studies to gather new data."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1122000,
+              "audio_end_ms": 1143000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 144,
+              "start_ms": 882000,
+              "end_ms": 883080,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 884400,
+              "end_ms": 894520,
+              "text": "All societies are held together by seven universal moral rules, which include deferring to superiors and respecting the property of others, Oxford University has concluded."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 895500,
+              "end_ms": 901100,
+              "text": "Although many cultures are moving towards more liberal, less hierarchical organisations,"
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 901900,
+              "end_ms": 911400,
+              "text": "the new research suggests that traditional power structures and basic values of charity and brotherhood are the cornerstones of successful societies."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 912120,
+              "end_ms": 920280,
+              "text": "The huge study of 60 different cultures around the world found that all communities operate under seven basic moral codes."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 921100,
+              "end_ms": 934560,
+              "text": "Those universal rules are: help your family, help your group, return favours, be brave, defer to superiors, divide resources fairly, and respect the property of others."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 935600,
+              "end_ms": 950080,
+              "text": "The character traits held for every kind of community, be they traditional hunter-gatherers or advanced civilizations, helping to uphold civilized society and foster social cooperation, researchers found."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 951140,
+              "end_ms": 961140,
+              "text": "Everyone everywhere shares a common moral code, said Dr. Oliver Scott Curry, lead author and senior researcher at Oxford."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 962200,
+              "end_ms": 969440,
+              "text": "These seven moral rules appear to be universal across cultures because people face the same social problems."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 970620,
+              "end_ms": 983020,
+              "text": "Even if some of these traits look right-wing or conservative, for example, deferring to authority, left-wing people will still have a group loyalty and deference to someone or something."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 984060,
+              "end_ms": 989140,
+              "text": "This shows there really is more that unites us than divides us."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 990120,
+              "end_ms": 1004940,
+              "text": "The study, published in Current Anthropology, is the largest and most comprehensive and widespread survey of morals ever conducted and aimed to find out whether different societies had different versions of morality."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1005940,
+              "end_ms": 1015100,
+              "text": "The team accessed the world's best archives to analyse accounts from more than 600 sources of 60 societies around the world."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1015800,
+              "end_ms": 1024940,
+              "text": "They found that the seven rules were considered morally good in all societies and were observed across all continents, religions, and politics."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1026020,
+              "end_ms": 1030560,
+              "text": "However, some communities valued certain rules more highly than others."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1031920,
+              "end_ms": 1044160,
+              "text": "Dr. Curry hopes that this research helps to promote mutual understanding between people of different cultures, an appreciation of what we have in common, and how and why we differ."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1045040,
+              "end_ms": 1055680,
+              "text": "Co-author Professor Harvey Whitehouse said social scientists should now set about testing the theory in the field rather than relying on old data."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1056520,
+              "end_ms": 1060960,
+              "text": "This study was based on historical descriptions of cultures around the world, he said."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1061700,
+              "end_ms": 1067260,
+              "text": "These descriptions were made independent of and prior to the theory we're testing."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1068160,
+              "end_ms": 1078020,
+              "text": "In future, if social scientists are serious about testing theories of morality, they will need to gather new data more systematically out in the field."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1079160,
+              "end_ms": 1083360,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1084360,
+              "end_ms": 1085220,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1086100,
+              "end_ms": 1090020,
+              "text": "What do we learn from the conclusion of the Oxford University researchers?"
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1103640,
+              "end_ms": 1104740,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1105320,
+              "end_ms": 1108760,
+              "text": "What did the new study by Oxford researchers aim to do?"
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1122180,
+              "end_ms": 1123120,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1124160,
+              "end_ms": 1129280,
+              "text": "What does Harvey Whitehouse think social scientists should do to test theories of morality?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1143000,
+          "audio_end_ms": 1366450,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They might be the most important part of our eating experience.",
+                "B": "They can activate our brain functions in a most direct fashion.",
+                "C": "They can be viewed as the windows to our soul.",
+                "D": "They could mislead us in more ways than one."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1311000,
+              "audio_end_ms": 1329480
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It attracts food companies’growing attention.",
+                "B": "It adversely impacts one’s eating experience.",
+                "C": "It invariably determines how food sells.",
+                "D": "It changes the way people taste food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1329480,
+              "audio_end_ms": 1348100
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Enhance the taste.",
+                "B": "Make predictions.",
+                "C": "Identify distinct flavors.",
+                "D": "Enrich the eating experience."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1348100,
+              "audio_end_ms": 1366450
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 171,
+              "start_ms": 1143000,
+              "end_ms": 1144180,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1145260,
+              "end_ms": 1148280,
+              "text": "When it comes to food, color is money."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1148980,
+              "end_ms": 1157160,
+              "text": "Food companies know that better color gives better prices, so they ensure that their products are attractive in color to bolster earnings."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1158760,
+              "end_ms": 1164460,
+              "text": "Oranges, for example, have to meet specific color standards, and oranges are just the beginning."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1165300,
+              "end_ms": 1174100,
+              "text": "There are color standards for foods, including French fries, tomatoes, pumpkins, olives, honey, and cherries."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1174880,
+              "end_ms": 1177140,
+              "text": "The attention to color is for good reason."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1178020,
+              "end_ms": 1183940,
+              "text": "For all the talk of the tongue, our eyes really might be the most important part of the eating experience."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1185080,
+              "end_ms": 1198640,
+              "text": "A great number of our brain functions are dedicated to processing vision, while only a percent or two is given over to taste faculties, and the result is that color actually changes how we taste food."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1200240,
+              "end_ms": 1204880,
+              "text": "Scientists have demonstrated many times the importance of color to taste."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1205420,
+              "end_ms": 1214540,
+              "text": "In a 1980s study, for example, test participants were asked to name the flavor of the beverage they were drinking without being able to see that beverage."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1215400,
+              "end_ms": 1219060,
+              "text": "Only one in five was able to identify it as orange."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1219820,
+              "end_ms": 1226220,
+              "text": "But when they were allowed to see what they were drinking, which was orange in color, each of them identified the orange flavor."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1226820,
+              "end_ms": 1234820,
+              "text": "And when a drink that was lime flavor was colored orange, nearly half of respondents identified the flavor of the beverage as orange."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1235600,
+              "end_ms": 1238640,
+              "text": "None made that mistake when the beverage was green in color."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1239760,
+              "end_ms": 1245940,
+              "text": "What's happening when someone fails to identify the flavor of a beverage they can't see, or that has an abnormal color?"
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1246840,
+              "end_ms": 1251840,
+              "text": "Is it that participants can't discern what the flavor is, and so rely on visual cues?"
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1252700,
+              "end_ms": 1255920,
+              "text": "Or does color actually change the experience of taste?"
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1257000,
+              "end_ms": 1260680,
+              "text": "The key to these questions is the effect of color on expectation."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1261840,
+              "end_ms": 1264180,
+              "text": "The brain makes predictions using color."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1264740,
+              "end_ms": 1269220,
+              "text": "These predictions rely on expectations that come from experience."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1270080,
+              "end_ms": 1275160,
+              "text": "Research shows that we're all born liking sweet things and desire to eat them."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1275800,
+              "end_ms": 1281760,
+              "text": "But we aren't born knowing what the sweet things we crave look like, so we need to learn this over time."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1282960,
+              "end_ms": 1292320,
+              "text": "The brain gets information from the environment, and we learn, for example, that fruits go from green and sour to red and ripe and sweet."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1293100,
+              "end_ms": 1304140,
+              "text": "Thus, if we see a green berry, we equate its color with a sour taste, and just looking at a red fruit will activate our expectations that it will taste sweet and delicious."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1305360,
+              "end_ms": 1310260,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1310260,
+              "end_ms": 1312280,
+              "text": "Question 19. What does the speaker say about our eyes?"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1313180,
+              "end_ms": 1316040,
+              "text": "What does the speaker say about our eyes?"
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1329440,
+              "end_ms": 1334900,
+              "text": "Question 20. What does color actually do according to this lecture?"
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1348220,
+              "end_ms": 1349380,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1349900,
+              "end_ms": 1352880,
+              "text": "What does the brain use color to do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1366450,
+          "audio_end_ms": 1664964,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Social status.",
+                "B": "Financial resources.",
+                "C": "Meaning.",
+                "D": "Happiness."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1580660,
+              "audio_end_ms": 1600420
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Their effect on people’s happiness has long been overstated.",
+                "B": "Their influence on people’s life varies with social contexts.",
+                "C": "They can affect people’s experience of meaning.",
+                "D": "They can ensure people’s overall well-being."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1600420,
+              "audio_end_ms": 1621300
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It used questions totally different from those in their first study.",
+                "B": "It focused on the sense of meaning of French participants.",
+                "C": "It analysed cases from a daily poll of US residents.",
+                "D": "It examined data collected from multiple countries."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1621300,
+              "audio_end_ms": 1641000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They might have more access to external sources of happiness.",
+                "B": "They might focus on an individual sense of satisfaction or meaning.",
+                "C": "They might be less easily affected by a community’s overall feeling.",
+                "D": "They might be less adversely impacted by failure to achieve a purpose."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1641000,
+              "audio_end_ms": 1664964
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 201,
+              "start_ms": 1366450,
+              "end_ms": 1373070,
+              "text": "Searching for meaning is something many of us experience throughout our lives."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1373530,
+              "end_ms": 1382770,
+              "text": "For some, this meaning is religious, some political, and some interpersonal, and having a sense of meaning can bring us happiness."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1383690,
+              "end_ms": 1389550,
+              "text": "A new study looks at the relationship between meaning and happiness in the context of financial resources."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1389550,
+              "end_ms": 1407090,
+              "text": "Rhia Catapano from the University of Toronto and colleagues find meaning is a far weaker predictor of happiness for rich people than poorer people, suggesting economic resources can impact how we experience meaning."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1408170,
+              "end_ms": 1414770,
+              "text": "The team analyzed data from over 500,000 people across 123 countries."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1414770,
+              "end_ms": 1423870,
+              "text": "The first study used data from a daily poll of US residents collected between 2013 and 2015."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1424650,
+              "end_ms": 1429030,
+              "text": "Well-being was tracked using measures of positive affect—"
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1429970,
+              "end_ms": 1438670,
+              "text": "whether during the day before they were surveyed, participants had smiled or laughed a lot, or experienced a lot of happiness."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1439890,
+              "end_ms": 1454170,
+              "text": "Meaning was measured through a daily purpose index, which explored the extent to which participants felt that they like what they do every day and are motivated to achieve their goals."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1455130,
+              "end_ms": 1458030,
+              "text": "Finally, income levels were assessed."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1459010,
+              "end_ms": 1473610,
+              "text": "The results showed that the correlation between meaning and happiness was strongest among those in lower-income brackets, but as income levels increased, the correlation became weaker."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1474310,
+              "end_ms": 1478150,
+              "text": "The second study looked at worldwide data."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1478690,
+              "end_ms": 1487230,
+              "text": "Happiness was measured using the same questions as in the first study, while meaning was measured using the single question:"
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1488050,
+              "end_ms": 1491570,
+              "text": "Do you feel your life has an important purpose or meaning?"
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1491570,
+              "end_ms": 1498890,
+              "text": "Again, the strength of the relationship between meaning and happiness depended on participants' income."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1499690,
+              "end_ms": 1507210,
+              "text": "Meaning had a greater influence on happiness for those on lower incomes compared to those in higher brackets."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1508010,
+              "end_ms": 1522070,
+              "text": "In the final study, French participants indicated the extent to which they felt they led a purposeful and meaningful life, and how much they considered themselves a happy person."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1523010,
+              "end_ms": 1537090,
+              "text": "Finally, rather than using specific income brackets, they placed themselves on a social ladder, representing where they stand in society with regard to wealth, education, and career."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1537850,
+              "end_ms": 1542610,
+              "text": "The results from the study duplicated those of the first two."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1543790,
+              "end_ms": 1553030,
+              "text": "So, overall, meaning and happiness had a stronger relationship in those with fewer resources than those with more."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1553690,
+              "end_ms": 1565590,
+              "text": "This might be the case because richer individuals have more access to other sources of happiness, many of which will be external, like lack of stress or community."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1565590,
+              "end_ms": 1574210,
+              "text": "Thus, a focus on an internal sense of satisfaction, purpose, or meaning is less important."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1575430,
+              "end_ms": 1579690,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1580650,
+              "end_ms": 1581870,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1582390,
+              "end_ms": 1586830,
+              "text": "What does the speaker say many of us search for throughout our lives?"
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1600370,
+              "end_ms": 1601570,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1602450,
+              "end_ms": 1607330,
+              "text": "What do Rhia Catapano and colleagues find about economic resources?"
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1621270,
+              "end_ms": 1622490,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1622990,
+              "end_ms": 1627590,
+              "text": "What do we learn about Rhia Catapano and colleagues' second study?"
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1641210,
+              "end_ms": 1642370,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1643190,
+              "end_ms": 1648330,
+              "text": "Why do meaning and happiness have a weaker relationship in those with more resources?"
+            },
+            {
+              "sentence_id": 232,
+              "start_ms": 1661870,
+              "end_ms": 1664110,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2024-12_01/meta.json",
+    "pdf_sha256": "f57dccaa559f5bcff40b16c2d5c271bcc0abfeb9052aa9469751fdb37d7e60e6",
+    "meta_sha256": "01b547a40ff89152816c9ac9d8d066f77d3d26f67cef220b2dbc42fabb8777d9",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "5546ef5986a12846befb11e4f6d61b435f7d93f175dc558104c5a43f24da4eb9",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2024-12_01/audio.mp3",
+    "generated_at": "2026-10-09T17:25:26.694164+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1664993,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:28:30.585935+00:00"
+  }
+}

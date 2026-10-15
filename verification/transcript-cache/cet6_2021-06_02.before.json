@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-06_02",
+  "meta": {
+    "title": "2021年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2021-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1702160
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-06/02/47fe4ade5918d1af86328525fa59993a.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 42070,
+      "audio_end_ms": 504700,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 42070,
+          "audio_end_ms": 255750,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Weird.",
+                "B": "Efficient.",
+                "C": "Tolerant.",
+                "D": "Toxic."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 183320,
+              "audio_end_ms": 201500
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They are arrogant.",
+                "B": "They are ignorant.",
+                "C": "They are ambitious.",
+                "D": "They are accommodating."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 201500,
+              "audio_end_ms": 219180
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "They can think big.",
+                "B": "They can air their views.",
+                "C": "They can break conventions.",
+                "D": "They can work flexible hours."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 219180,
+              "audio_end_ms": 237579
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It can alter people's mindsets.",
+                "B": "It can lead to new discoveries.",
+                "C": "It enables people to learn and grow.",
+                "D": "It is conducive to critical thinking."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 237579,
+              "audio_end_ms": 255750
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 255750,
+          "audio_end_ms": 504700,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He kept looking for the best place to stay.",
+                "B": "He met many tourists from other countries.",
+                "C": "He had a great time sightseeing and relaxing.",
+                "D": "He managed to visit a different city each day."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 397659,
+              "audio_end_ms": 415490
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Prioritize what is essential to their best advantage.",
+                "B": "Stretch out the process in search of the optimal.",
+                "C": "Deliberate the consequences that may occur.",
+                "D": "Take all relevant factors into consideration."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 415490,
+              "audio_end_ms": 434560
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Time pressure.",
+                "B": "Tight budget.",
+                "C": "Modern technology.",
+                "D": "Fierce competition."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 434560,
+              "audio_end_ms": 453460
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Research as many different options as possible.",
+                "B": "Avoid going over the same options repeatedly.",
+                "C": "Focus on what is practical.",
+                "D": "Trust their gut instinct."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 453460,
+              "audio_end_ms": 504700
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 504700,
+      "audio_end_ms": 922920,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 504700,
+          "audio_end_ms": 686490,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is beneficial to poor as well as rich communities.",
+                "B": "It is conducive to children's future development.",
+                "C": "It is welcome to parents but not to children.",
+                "D": "It is not of much help to younger children."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 630740,
+              "audio_end_ms": 649330
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It may put some students in remote areas at a disadvantage.",
+                "B": "It gives the majority of students ready access to their teachers.",
+                "C": "It effectively improves the learning quality of students in rural areas.",
+                "D": "It can bridge the learning gap between kids of different backgrounds."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 649330,
+              "audio_end_ms": 668410
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Diligent students tend to do their homework independently.",
+                "B": "The focus of homework should always be on school subjects.",
+                "C": "Doing homework exerts a positive effect on kids'personality development.",
+                "D": "The benefits of doing homework vary widely from individual to individual."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 668410,
+              "audio_end_ms": 686490
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 686490,
+          "audio_end_ms": 922920,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It was something he apologized for later.",
+                "B": "It was ridiculed by the New York Times.",
+                "C": "It was a forty-nine-year plan.",
+                "D": "It was considered visionary."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 820100,
+              "audio_end_ms": 839940
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It was of great significance to rocket science.",
+                "B": "It was completed in the state of New Mexico.",
+                "C": "It was somehow delayed about 12 minutes.",
+                "D": "It failed due to a sudden change of weather."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 839940,
+              "audio_end_ms": 858970
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "A laboratory and test range was already set up there.",
+                "B": "Its climate was ideal for year-round rocket launching.",
+                "C": "A weather expert invited him to go there for his mission.",
+                "D": "Its remote valleys were appealing to him and his family."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 858970,
+              "audio_end_ms": 875950
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "He won an award from the US government for his work.",
+                "B": "He gained recognition from rocket scientists worldwide.",
+                "C": "He was granted over 200 patents in rocket technology.",
+                "D": "He boosted the military strength of the United States."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 875950,
+              "audio_end_ms": 922920
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 922920,
+      "audio_end_ms": 1702160,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 922920,
+          "audio_end_ms": 1184950,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It requires entrepreneurial experience.",
+                "B": "It is usually financially rewarding.",
+                "C": "It can be quite frustrating.",
+                "D": "It can be rather risky."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1126580,
+              "audio_end_ms": 1145220
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It contributes to rapid business expansion.",
+                "B": "It inspires willingness to make sacrifices.",
+                "C": "It reduces conflict among team members.",
+                "D": "It encourages creation and innovation."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1145220,
+              "audio_end_ms": 1164830
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They have unrealistic expectations.",
+                "B": "They often work without any pay.",
+                "C": "Few can find willing investors.",
+                "D": "Many are idealistic dreamers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1164830,
+              "audio_end_ms": 1184950
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1184950,
+          "audio_end_ms": 1420800,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They have better dietary habits.",
+                "B": "They bear fewer social responsibilities.",
+                "C": "They are born with a stronger ability to socialize.",
+                "D": "They are better able to survive or handle disease."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1363910,
+              "audio_end_ms": 1383940
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They have a limited reproductive ability.",
+                "B": "They depend on adequate sleep to thrive.",
+                "C": "They keep dividing throughout one's life.",
+                "D": "They strengthen with regular exercise."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1383940,
+              "audio_end_ms": 1402630
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "The process of ageing can ultimately be brought under control.",
+                "B": "Improved health care for the elderly will contribute to longevity.",
+                "C": "Prevention of heart disease and stroke will increase life expectancy.",
+                "D": "The resolution of age-related diseases will solve the mystery of ageing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1402630,
+              "audio_end_ms": 1420800
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1420800,
+          "audio_end_ms": 1702160,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They are reluctant to follow instructions.",
+                "B": "They fail to answer emails promptly.",
+                "C": "They cannot understand directives.",
+                "D": "They do not show due respect."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1621330,
+              "audio_end_ms": 1640540
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They have not been trained to follow the rules.",
+                "B": "They are not satisfied with the management.",
+                "C": "They want to avoid unnecessary losses.",
+                "D": "They find their voice go unheeded."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1640540,
+              "audio_end_ms": 1660820
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "When they are on good terms with their managers.",
+                "B": "When they find their job goals easily attainable.",
+                "C": "When they find their supervisors helpful.",
+                "D": "When they are financially motivated."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1660820,
+              "audio_end_ms": 1681450
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They are a useless tool for managers to change employee behavior.",
+                "B": "They prove to be a good means for managers to give instructions.",
+                "C": "They should be reserved for urgent communication.",
+                "D": "They are seldom used for sharing confidential data."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1681450,
+              "audio_end_ms": 1702160
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2021-06_02/meta.json",
+    "pdf_sha256": "74c5561c6589fff5379447f07327cdfc28d7a988e2b8915af7fbbb6746069b2b",
+    "meta_sha256": "180e530046c3c7c49e774efc628eeb093665949cef91a297807b003232c232f0",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

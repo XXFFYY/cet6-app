@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": [
+    "320: exact original English, 14.5px/normal/1.6 typography, natural spaces and whole words, compact bilingual sizing; lookup, expand/shrink, touch handles, highlight/save and sentence playback pass",
+    "390: exact original English, 14.5px/normal/1.6 typography, natural spaces and whole words, compact bilingual sizing; lookup, expand/shrink, touch handles, highlight/save and sentence playback pass",
+    "1280: exact original English, 14.5px/normal/1.6 typography, natural spaces and whole words, compact bilingual sizing; lookup, expand/shrink, touch handles, highlight/save and sentence playback pass"
+  ],
+  "errors": [],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "fontSize": "14.5px",
+      "lineHeight": "23.2px",
+      "whiteSpace": "normal",
+      "overflowWrap": "break-word",
+      "wordBreak": "normal",
+      "padding": "8px 10px",
+      "gap": "10px",
+      "numberFont": "10px",
+      "timeFont": "10px",
+      "broken": [],
+      "checkedWords": 408,
+      "maxWordGap": 5.625,
+      "wordGapSamples": 327,
+      "horizontalOverflow": false,
+      "translation": {
+        "font": "12.5px",
+        "line": "18.75px"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fontSize": "14.5px",
+      "lineHeight": "23.2px",
+      "whiteSpace": "normal",
+      "overflowWrap": "break-word",
+      "wordBreak": "normal",
+      "padding": "8px 10px",
+      "gap": "10px",
+      "numberFont": "10px",
+      "timeFont": "10px",
+      "broken": [],
+      "checkedWords": 408,
+      "maxWordGap": 5.625,
+      "wordGapSamples": 335,
+      "horizontalOverflow": false,
+      "translation": {
+        "font": "12.5px",
+        "line": "18.75px"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 850
+      },
+      "fontSize": "14.5px",
+      "lineHeight": "23.2px",
+      "whiteSpace": "normal",
+      "overflowWrap": "break-word",
+      "wordBreak": "normal",
+      "padding": "8px 10px",
+      "gap": "10px",
+      "numberFont": "10px",
+      "timeFont": "10px",
+      "broken": [],
+      "checkedWords": 408,
+      "maxWordGap": 5.625,
+      "wordGapSamples": 361,
+      "horizontalOverflow": false,
+      "translation": {
+        "font": "12.5px",
+        "line": "18.75px"
+      }
+    }
+  ],
+  "audio": "1800s seekable PCM fixture; native HTMLMediaElement",
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7"
+}

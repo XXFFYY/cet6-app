@@ -1,0 +1,1 @@
+exports.longPress=async(page,locator,duration=1050)=>{await locator.scrollIntoViewIfNeeded();const r=await locator.boundingBox();if(!r)throw new Error('Long-press target has no visible bounds');await page.mouse.move(r.x+r.width/2,r.y+r.height/2);await page.mouse.down();try{await page.waitForTimeout(duration)}finally{await page.mouse.up()}};

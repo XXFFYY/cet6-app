@@ -1,0 +1,16 @@
+[
+  {
+    "url": "http://82.157.95.75:8080/files/cet6-app.html",
+    "status": 200,
+    "bytes": 4512237,
+    "matches_build": true,
+    "sha256": "85620da7f0f1849c66b6209e1ed50188296693143f55602b34bcee26fe4061a6"
+  },
+  {
+    "url": "http://82.157.95.75:8080/data/shanbay_cet6_core_1854.json",
+    "status": 200,
+    "bytes": 6143773,
+    "matches_build": true,
+    "sha256": "456cd4ee7852194f2695f26a22091c4a3647f3ffe780277a2fa8b66ba994db03"
+  }
+]

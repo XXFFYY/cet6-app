@@ -1,0 +1,26 @@
+[
+  {
+    "url": "http://127.0.0.1:8080/files/cet6-app.html",
+    "status": 200,
+    "bytes": 4336411,
+    "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+  },
+  {
+    "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+    "status": 200,
+    "bytes": 4336411,
+    "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+  },
+  {
+    "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+    "status": 200,
+    "bytes": 4336411,
+    "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+  },
+  {
+    "url": "http://82.157.95.75:8080/files/cet6-app.html",
+    "status": 200,
+    "bytes": 4336411,
+    "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+  }
+]

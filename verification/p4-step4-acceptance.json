@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "sha256": "8353efdcf8b96d923747cb9a267f19c53043c5156d9b7b6024b192856928a099",
+  "checks": [
+    "390: actual unknown -> 0, cold/error retry undo -> good 4 and assisted hard 3 without snapshot/count pollution; repeated success closes queue; five real persisted due rounds at 1/2/4/7/15 days restore mastery only on round 5",
+    "1280: actual unknown -> 0, cold/error retry undo -> good 4 and assisted hard 3 without snapshot/count pollution; repeated success closes queue; five real persisted due rounds at 1/2/4/7/15 days restore mastery only on round 5"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "goodUndoBaseline": {
+        "vocabularyId": "snxxa",
+        "status": "learning",
+        "proficiency": 3,
+        "reviewCount": 8,
+        "lastRating": "good",
+        "lastStudiedAt": 1791652670325,
+        "nextReviewAt": 1791739070325,
+        "lastPromotedDate": "2026-10-11",
+        "scheduleVersion": 2
+      },
+      "hardUndoBaseline": {
+        "vocabularyId": "bkbhp",
+        "status": "learning",
+        "proficiency": 3,
+        "reviewCount": 8,
+        "lastRating": "good",
+        "lastStudiedAt": 1791652674482,
+        "nextReviewAt": 1791739074482,
+        "lastPromotedDate": "2026-10-11",
+        "scheduleVersion": 2
+      },
+      "rounds": [
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 1,
+          "status": "learning",
+          "reviewCount": 10,
+          "lastRating": "good",
+          "lastStudiedAt": 1791825475563,
+          "nextReviewAt": 1791998275563,
+          "lastPromotedDate": "2026-10-13",
+          "relearningStep": 1,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 2,
+          "status": "learning",
+          "reviewCount": 11,
+          "lastRating": "good",
+          "lastStudiedAt": 1791998275563,
+          "nextReviewAt": 1792343875563,
+          "lastPromotedDate": "2026-10-15",
+          "relearningStep": 2,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 3,
+          "status": "learning",
+          "reviewCount": 12,
+          "lastRating": "good",
+          "lastStudiedAt": 1792343875563,
+          "nextReviewAt": 1792948675563,
+          "lastPromotedDate": "2026-10-19",
+          "relearningStep": 3,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 4,
+          "status": "learning",
+          "reviewCount": 13,
+          "lastRating": "good",
+          "lastStudiedAt": 1792948675563,
+          "nextReviewAt": 1794244675563,
+          "lastPromotedDate": "2026-10-26",
+          "relearningStep": 4,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 4,
+          "status": "mastered",
+          "reviewCount": 14,
+          "lastRating": "good",
+          "lastStudiedAt": 1794244675563,
+          "nextReviewAt": 1795540675563,
+          "lastPromotedDate": "2026-11-10",
+          "relearningStep": 5,
+          "scheduleVersion": 2
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "goodUndoBaseline": {
+        "vocabularyId": "snxxa",
+        "status": "learning",
+        "proficiency": 3,
+        "reviewCount": 8,
+        "lastRating": "good",
+        "lastStudiedAt": 1791652681551,
+        "nextReviewAt": 1791739081551,
+        "lastPromotedDate": "2026-10-11",
+        "scheduleVersion": 2
+      },
+      "hardUndoBaseline": {
+        "vocabularyId": "bkbhp",
+        "status": "learning",
+        "proficiency": 3,
+        "reviewCount": 8,
+        "lastRating": "good",
+        "lastStudiedAt": 1791652686140,
+        "nextReviewAt": 1791739086140,
+        "lastPromotedDate": "2026-10-11",
+        "scheduleVersion": 2
+      },
+      "rounds": [
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 1,
+          "status": "learning",
+          "reviewCount": 10,
+          "lastRating": "good",
+          "lastStudiedAt": 1791825487191,
+          "nextReviewAt": 1791998287191,
+          "lastPromotedDate": "2026-10-13",
+          "relearningStep": 1,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 2,
+          "status": "learning",
+          "reviewCount": 11,
+          "lastRating": "good",
+          "lastStudiedAt": 1791998287191,
+          "nextReviewAt": 1792343887191,
+          "lastPromotedDate": "2026-10-15",
+          "relearningStep": 2,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 3,
+          "status": "learning",
+          "reviewCount": 12,
+          "lastRating": "good",
+          "lastStudiedAt": 1792343887191,
+          "nextReviewAt": 1792948687191,
+          "lastPromotedDate": "2026-10-19",
+          "relearningStep": 3,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 4,
+          "status": "learning",
+          "reviewCount": 13,
+          "lastRating": "good",
+          "lastStudiedAt": 1792948687191,
+          "nextReviewAt": 1794244687191,
+          "lastPromotedDate": "2026-10-26",
+          "relearningStep": 4,
+          "scheduleVersion": 2
+        },
+        {
+          "vocabularyId": "ubpaa",
+          "proficiency": 4,
+          "status": "mastered",
+          "reviewCount": 14,
+          "lastRating": "good",
+          "lastStudiedAt": 1794244687191,
+          "nextReviewAt": 1795540687191,
+          "lastPromotedDate": "2026-11-10",
+          "relearningStep": 5,
+          "scheduleVersion": 2
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

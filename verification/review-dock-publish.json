@@ -1,0 +1,52 @@
+{
+  "published_at": "2026-10-09T08:28:23.331841+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261009-082823-web",
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3",
+      "bytes": 3014755,
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "http_status": 200,
+      "served_sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3"
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3",
+      "bytes": 3014755,
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "http_status": 200,
+      "served_sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3"
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3",
+      "bytes": 3014755,
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "http_status": 200,
+      "served_sha256": "f0c8023b2d51720cbfc9b331193a56546934042268e03bb98df481b9a8744ce3"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon.svg",
+      "sha256": "7db7e77d98119cf34e8b8e4c9cd8526837beba80f070fdf7248c633e2d7a00d0",
+      "bytes": 10144
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/apple-touch-icon.png",
+      "sha256": "308357cee6c97b8a565d787e54c9f4b1e1adf8bc21218fba06ccde2ef3304083",
+      "bytes": 18814
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-192.png",
+      "sha256": "e41745b3fbc3ef1fe03046373f199846385a1fd7e65a89a06dda6e535afb564f",
+      "bytes": 20618
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-512.png",
+      "sha256": "2beaa7c25a18dcc8643e60720f286d93f7e28bfa68009155e1adc80ab3a46c75",
+      "bytes": 69834
+    }
+  ]
+}

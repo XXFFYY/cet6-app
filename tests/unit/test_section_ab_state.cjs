@@ -1,0 +1,31 @@
+const assert=require('node:assert/strict'),http=require('node:http'),path=require('node:path'),{buildSync}=require('esbuild');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright'),root=path.resolve(__dirname,'../..');
+const code=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"import * as storage from './src/services/storage';import {createPinia,setActivePinia} from 'pinia';import {usePaperStore} from './src/stores/paperStore';setActivePinia(createPinia());window.abFixture={...storage,store:usePaperStore()};"},write:false,bundle:true,format:'iife',platform:'browser'}).outputFiles[0].text;
+(async()=>{let server,browser;try{
+  server=http.createServer((req,res)=>res.end('<!doctype html><title>A/B state storage</title>'));await new Promise(r=>server.listen(0,'127.0.0.1',r));
+  browser=await chromium.launch({headless:true,args:['--no-sandbox']});const page=await browser.newPage();await page.goto(`http://127.0.0.1:${server.address().port}`);await page.addScriptTag({content:code});
+  const r=await page.evaluate(async()=>{
+    const f=window.abFixture,s=f.store,db=await f.getDB();s.currentPaper={paper_id:'fixture-a',units:[]};
+    s.sectionAAnswers={26:'A'};s.sectionBAnswers={36:'B'};s.sectionAShowResult=true;s.sectionBShowResult=true;await s.persistSectionAB();
+    const initial=await f.getSectionABAnswers('fixture-a'),local=JSON.parse(localStorage.getItem('cet6_sec_ab_fixture-a'));
+    s.sectionAShowResult=false;s.sectionBShowResult=false;s.sectionAAnswers={};s.sectionBAnswers={};await s.loadSectionABAnswers('fixture-a');
+    const restored={a:s.sectionAShowResult,b:s.sectionBShowResult};s.selectSectionBAnswer(36,'D');const locked=s.sectionBAnswers[36];
+    s.currentPaper={paper_id:'fixture-b',units:[]};await s.loadSectionABAnswers('fixture-b');const empty={a:s.sectionAShowResult,b:s.sectionBShowResult};
+    s.currentPaper={paper_id:'fixture-a',units:[]};await s.loadSectionABAnswers('fixture-a');s.resetSectionA();await s.persistSectionAB();const resetA=await f.getSectionABAnswers('fixture-a');
+    s.resetSectionB();await s.persistSectionAB();localStorage.removeItem('cet6_sec_ab_fixture-a');await s.loadSectionABAnswers('fixture-a');const resetB=await f.getSectionABAnswers('fixture-a');
+    const legacy={attempt_id:'ab_fixture-a',paper_id:'fixture-a',mode:'practice',start_time:1,answers:{secA_26:{question_id:'secA_26',selected_option_id:'C',timestamp:1,is_correct:false}}};await db.put('attempts',legacy);await s.loadSectionABAnswers('fixture-a');const legacyRead={a:s.sectionAShowResult,b:s.sectionBShowResult,answer:s.sectionAAnswers[26]};
+    await f.saveSectionABAnswers('fixture-a',{26:'A'},{36:'B'},{sectionAShowResult:true,sectionBShowResult:true,updatedAt:10});
+    localStorage.setItem('cet6_sec_ab_fixture-a',JSON.stringify({sectionA:{},sectionB:{},sectionAShowResult:false,sectionBShowResult:false,updatedAt:20}));await s.loadSectionABAnswers('fixture-a');const newerLocal={answers:Object.keys(s.sectionAAnswers).length,a:s.sectionAShowResult};
+    await f.saveSectionABAnswers('fixture-a',{},{},{sectionAShowResult:false,sectionBShowResult:false,updatedAt:30});
+    localStorage.setItem('cet6_sec_ab_fixture-a',JSON.stringify({sectionA:{26:'A'},sectionB:{36:'B'},sectionAShowResult:true,sectionBShowResult:true,updatedAt:20}));await s.loadSectionABAnswers('fixture-a');const newerDb={answers:Object.keys(s.sectionAAnswers).length,a:s.sectionAShowResult};
+    const get=IDBObjectStore.prototype.get;IDBObjectStore.prototype.get=function(key){if(key==='ab_fixture-a')throw Error('Injected read failure');return get.call(this,key)};
+    await s.loadSectionABAnswers('fixture-a');IDBObjectStore.prototype.get=get;const fallback={a:s.sectionAShowResult,b:s.sectionBShowResult};
+    const set=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw Error('Injected localStorage failure')};s.sectionAShowResult=false;s.sectionBShowResult=false;await s.persistSectionAB();Storage.prototype.setItem=set;const dbOnly=await f.getSectionABAnswers('fixture-a');
+    return{initial,local,restored,locked,empty,resetA,resetB,legacyRead,newerLocal,newerDb,fallback,dbOnly};
+  });
+  assert.equal(r.initial.sectionAShowResult,true);assert.equal(r.initial.sectionBShowResult,true);assert.equal(r.local.sectionAShowResult,true);assert.deepEqual(r.restored,{a:true,b:true});assert.equal(r.locked,'B');assert.deepEqual(r.empty,{a:false,b:false});
+  assert.equal(r.resetA.sectionAShowResult,false);assert.equal(r.resetA.sectionBShowResult,true);assert.deepEqual(r.resetA.sectionA,{});assert.deepEqual(r.resetA.sectionB,{36:'B'});
+  assert.equal(r.resetB.sectionBShowResult,false);assert.deepEqual(r.resetB.sectionB,{});assert.equal(r.resetB.exists,true);assert.deepEqual(r.legacyRead,{a:false,b:false,answer:'C'});
+  assert.deepEqual(r.newerLocal,{answers:0,a:false});assert.deepEqual(r.newerDb,{answers:0,a:false});assert.deepEqual(r.fallback,{a:true,b:true});assert.equal(r.dbOnly.sectionAShowResult,false);assert.equal(r.dbOnly.sectionBShowResult,false);
+  console.log(JSON.stringify({passed:5,checks:['Both storage layers restore checked A/B state; checked B cannot be edited','Paper switching isolates state and section resets preserve the other section','Legacy answer-only records default to unchecked','Newest snapshot wins and empty reset records cannot resurrect stale answers','DB read failure uses local state; localStorage write failure still saves to DB']},null,2));
+}finally{await browser?.close();await new Promise(r=>server?server.close(r):r())}})().catch(e=>{console.error(e);process.exitCode=1});

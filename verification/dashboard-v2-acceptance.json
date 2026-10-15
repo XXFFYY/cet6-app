@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:46549/files/cet6-app.html",
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "checks": [
+    "390: three accessible tabs, no overflow, resources focus ownership, native cold passage/question resume, full word finish/check-in/dismiss to Dashboard, completed word Hero without a planned vocabulary row, and runnable Again survive reload",
+    "1280: three accessible tabs, no overflow, resources focus ownership, native cold passage/question resume, full word finish/check-in/dismiss to Dashboard, completed word Hero without a planned vocabulary row, and runnable Again survive reload"
+  ],
+  "errors": []
+}

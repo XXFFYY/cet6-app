@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2026-06_02",
+  "meta": {
+    "title": "2026年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2026-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1568810
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2026-06/02/b403c159d3f2a7d5a018111d8ef5a4b0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 36000,
+      "audio_end_ms": 444000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 36000,
+          "audio_end_ms": 219000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Celebrate his 10th wedding anniversary.",
+                "B": "Celebrate his promotion in Barcelona.",
+                "C": "Give his wife a pleasant surprise.",
+                "D": "Ask for leave to visit Barcelona."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 150000,
+              "audio_end_ms": 167000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He is unable to find some inexpensive accommodation.",
+                "B": "There are few warm places to go at this time of the year.",
+                "C": "There is so much for him to do before going on vacation.",
+                "D": "He is afraid Barcelona may not be so fabulous as expected."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 167000,
+              "audio_end_ms": 185000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Rent a car to drive into the city and scenic spots so as to save the expenses on transportation.",
+                "B": "Spend a couple of nights in a glamorous hotel and the rest of the week in inexpensive places.",
+                "C": "Find all-inclusive accommodation to eliminate the need to pay for food and drinks.",
+                "D": "Stay in a hotel away from the coast where the accommodation is less expensive."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 185000,
+              "audio_end_ms": 202000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "She is sure to like the cathedral.",
+                "B": "She is a romantic at heart.",
+                "C": "She is no good at logistics.",
+                "D": "She is scared of heights."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 202000,
+              "audio_end_ms": 219000
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 219000,
+          "audio_end_ms": 444000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They often share each other’s experiences.",
+                "B": "They enjoy interacting with patients.",
+                "C": "They always do things tricky.",
+                "D": "They are both pharmacists."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 346000,
+              "audio_end_ms": 362000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "The doctor ended up admitting his mistake.",
+                "B": "The patient consulted another doctor.",
+                "C": "The patient actually took her advice.",
+                "D": "The doctor double-checked with her."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 362000,
+              "audio_end_ms": 380000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "A proposal for applying flu shots more effectively.",
+                "B": "A new medication therapy management program.",
+                "C": "A novel strategy to persuade stubborn patients.",
+                "D": "A therapy for patients with similar conditions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 380000,
+              "audio_end_ms": 397400
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Inability to send text messages.",
+                "B": "Distrust in pharmaceutical experts.",
+                "C": "Medication non-adherence.",
+                "D": "Need for constant reminding."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 397400,
+              "audio_end_ms": 444000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 444000,
+      "audio_end_ms": 852000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 444000,
+          "audio_end_ms": 632000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Accomplish their goals.",
+                "B": "View things positively.",
+                "C": "Overstate their importance.",
+                "D": "Dominate job interviews."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 570000,
+              "audio_end_ms": 589000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It reflects a strong sense of obligation to others.",
+                "B": "It signifies a universal model of motivation.",
+                "C": "It may differ in various cultures.",
+                "D": "It may have been underestimated."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 589000,
+              "audio_end_ms": 610200
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It was under-investigated.",
+                "B": "It was more predictable.",
+                "C": "It was taken for granted.",
+                "D": "It was more subtle."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 610200,
+              "audio_end_ms": 632000
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 632000,
+          "audio_end_ms": 852000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It is any incidental happening in plants and animals or ice crystals.",
+                "B": "It is any basic physical or chemical work in designing substances.",
+                "C": "It is any symmetrical and colorful stripes or spots on organisms.",
+                "D": "It is any regularly repeated arrangement of shapes or colors."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 751000,
+              "audio_end_ms": 769200
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Materials undergoing certain processes.",
+                "B": "Materials exposed to various natural forces.",
+                "C": "Materials impacted by any change of molecules.",
+                "D": "Materials going through extremely radical transformations."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 769200,
+              "audio_end_ms": 787000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "The beauty of molecular clustering.",
+                "B": "The way for appreciating patterns.",
+                "C": "The creation of patterns.",
+                "D": "The factors affecting clusters."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 787000,
+              "audio_end_ms": 806000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "A pattern by accident.",
+                "B": "Patterns for specific purposes.",
+                "C": "Patterns with random imperfections.",
+                "D": "A pattern with artificial intervention."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 806000,
+              "audio_end_ms": 852000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 852000,
+      "audio_end_ms": 1568810,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 852000,
+          "audio_end_ms": 1076000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Eliminating all the old habits at once.",
+                "B": "Making a permanent lifestyle change.",
+                "C": "Realizing all the life goals one has set.",
+                "D": "Improving multiple areas of one’s life."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1019200,
+              "audio_end_ms": 1037000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They were more likely to implement a particular behavior.",
+                "B": "They were more likely to make plans for their future.",
+                "C": "They tended to be committed to a single goal.",
+                "D": "They tended to focus on one thing at a time."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1037000,
+              "audio_end_ms": 1056000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The ability to make the process automatic.",
+                "B": "A practical timetable for implementation.",
+                "C": "A lot of conscious effort to remember to do it.",
+                "D": "Concentration on the benefits it will provide."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1056000,
+              "audio_end_ms": 1076000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1076000,
+          "audio_end_ms": 1322000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It resembles that of Earth in many inconceivable ways.",
+                "B": "It has a haze much thicker than previously believed.",
+                "C": "It is 333.4 °F cooler than earlier estimates.",
+                "D": "It is far beyond any quick measurements."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1266000,
+              "audio_end_ms": 1285000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "The accumulation of solid particles in the air.",
+                "B": "The distribution of gases in its atmosphere.",
+                "C": "The clouds of particles reflecting sun rays.",
+                "D": "The aggravated effects of climate change."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1285000,
+              "audio_end_ms": 1304000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "If spectrums of light can be better detected by telescope.",
+                "B": "If Pluto’s hazy atmosphere can be more easily observed.",
+                "C": "If Pluto’s hazy atmosphere scatters strong sunlight.",
+                "D": "If the light from the telescope confirms their idea."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1304000,
+              "audio_end_ms": 1322000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1322000,
+          "audio_end_ms": 1568810,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Parents can play a decisive role in cultivating their children’s musical talent.",
+                "B": "Children are embarrassed by parents’failure to appreciate their music.",
+                "C": "Parents can mould their 8- to 10-year-old children’s music taste.",
+                "D": "Children aged 8 to 10 are old enough to produce poetic lyrics."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1486000,
+              "audio_end_ms": 1505000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They start to show their own musical preference.",
+                "B": "They tend to be more influenced by their peers.",
+                "C": "They tend to gravitate away from their homes.",
+                "D": "They are more open to new genres of music."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1505000,
+              "audio_end_ms": 1523000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Enabling children to be receptive to music experts’suggestions.",
+                "B": "Helping children develop the ability to manage their emotions.",
+                "C": "Familiarising children with different schools of music.",
+                "D": "Introducing children to a variety of musical styles."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1523000,
+              "audio_end_ms": 1544000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "By enhancing children’s appreciation of their music.",
+                "B": "By pushing their music hard enough upon children.",
+                "C": "By attending their concerts and live music events with children.",
+                "D": "By introducing their music to children as early as possible."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1544000,
+              "audio_end_ms": 1568810
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2026-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2026-06_02/meta.json",
+    "pdf_sha256": "7616f631dd8758925e8a17f68cf826d38a7d5104177420b3334df87a4387555e",
+    "meta_sha256": "ae63f07eec256b1c3ffd8cbe396a416884faf5c9e6c9c2007de35fa05f984171",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

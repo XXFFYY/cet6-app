@@ -1,0 +1,1903 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-12_01",
+  "meta": {
+    "title": "2019年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2019-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1682965
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-12/01/55ddc6d3e19795e127eee680e426d3d0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 37560,
+      "audio_end_ms": 486720,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 37560,
+          "audio_end_ms": 252400,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Magazine reporter.",
+                "B": "Fashion designer.",
+                "C": "Website designer.",
+                "D": "Features editor."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 182640,
+              "audio_end_ms": 198960
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Designing sports clothing.",
+                "B": "Consulting fashion experts.",
+                "C": "Answering daily emails.",
+                "D": "Interviewing job-seekers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 198960,
+              "audio_end_ms": 216720
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It is challenging.",
+                "B": "It is fascinating.",
+                "C": "It is tiresome.",
+                "D": "It is fashionable."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 216720,
+              "audio_end_ms": 234560
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Her persistence.",
+                "B": "Her experience.",
+                "C": "Her competence.",
+                "D": "Her confidence."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 234560,
+              "audio_end_ms": 252400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 37560,
+              "end_ms": 38700,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 40000,
+              "end_ms": 46260,
+              "text": "Today, our guest is Rosie Mullender, who works as a features editor for a fashion magazine."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 46840,
+              "end_ms": 53140,
+              "text": "Hi Rosie, you're features editor at one of the most widely read women's magazines in the UK."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 53940,
+              "end_ms": 56980,
+              "text": "What kind of responsibilities does that job entail?"
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 57780,
+              "end_ms": 66260,
+              "text": "We spend our days looking at ideas from journalists, writing copy for the magazine and website, and editing."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 66260,
+              "end_ms": 72880,
+              "text": "We do random things like asking people in the street questions and testing sports clothing."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 73440,
+              "end_ms": 78000,
+              "text": "We also do less tangible things like understanding what our readers want."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 78440,
+              "end_ms": 81600,
+              "text": "It's certainly varied and sometimes bizarre."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 82540,
+              "end_ms": 86760,
+              "text": "During your working day, what kind of work might you typically do?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 87520,
+              "end_ms": 95840,
+              "text": "My day mainly incorporates responding to emails, writing and editing stories, and coming up with new feature ideas."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 96800,
+              "end_ms": 103400,
+              "text": "How does the job of features editor differ from that of fashion editor or other editorial positions?"
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 104300,
+              "end_ms": 113400,
+              "text": "The features team deals with articles such as careers, reports, confidence, and confessions—everything except fashion and beauty."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 113960,
+              "end_ms": 118640,
+              "text": "A lot of people believe that working at a magazine is a glamorous job."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 119160,
+              "end_ms": 122360,
+              "text": "Is this an accurate representation of what you do?"
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 122360,
+              "end_ms": 128720,
+              "text": "I'd say it's glamorous to an extent, but not in the way it's portrayed in films."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 129240,
+              "end_ms": 136080,
+              "text": "We do have our moments, such as interviewing celebrities and attending parties, which is a huge thrill."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 136780,
+              "end_ms": 143040,
+              "text": "Ultimately though, we're the same as our readers, but working in a job we're all very lucky to have."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 143540,
+              "end_ms": 147980,
+              "text": "Did you have to overcome any difficulties to reach this point in your career?"
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 148540,
+              "end_ms": 150060,
+              "text": "How did you manage to do this?"
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 150060,
+              "end_ms": 155100,
+              "text": "I had to be really persistent, and it was very hard work."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 155660,
+              "end_ms": 163920,
+              "text": "After three years of working in a petrol station and doing unpaid work, I still hadn't managed to get an entry-level job."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 164560,
+              "end_ms": 168480,
+              "text": "I was lucky that my last desperate attempt led to a job."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 169100,
+              "end_ms": 176220,
+              "text": "I told myself that all experiences make you a better journalist in the long run, and luckily I was right."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 177240,
+              "end_ms": 181580,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 181580,
+              "end_ms": 185680,
+              "text": "Question 1. What is the woman's profession?"
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 198760,
+              "end_ms": 199800,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 200420,
+              "end_ms": 203240,
+              "text": "What is one of the woman's main responsibilities?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 216520,
+              "end_ms": 217660,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 218380,
+              "end_ms": 221380,
+              "text": "What do many people think about the woman's job?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 234360,
+              "end_ms": 235420,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 236260,
+              "end_ms": 239200,
+              "text": "What helped the woman to get her current position?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 252400,
+          "audio_end_ms": 486720,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It is enjoyable.",
+                "B": "It is educational.",
+                "C": "It is divorced from real life.",
+                "D": "It is adapted from a drama."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 381480,
+              "audio_end_ms": 400660
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "All the roles are played by famous actors and actresses.",
+                "B": "It is based on the real-life experiences of some celebrities.",
+                "C": "Its plots and events reveal a lot about Frankie's actual life.",
+                "D": "It is written, directed, edited and produced by Frankie himself."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 400660,
+              "audio_end_ms": 419400
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Go to the theater and enjoy it.",
+                "B": "Recommend it to her friends.",
+                "C": "Watch it with the man.",
+                "D": "Download and watch it. 第 1/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 419400,
+              "audio_end_ms": 438660
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It has drawn criticisms from scientists.",
+                "B": "It has been showing for over a decade.",
+                "C": "It is a ridiculous piece of satire.",
+                "D": "It is against common sense."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 438660,
+              "audio_end_ms": 486720
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 32,
+              "start_ms": 252400,
+              "end_ms": 253720,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 254840,
+              "end_ms": 257040,
+              "text": "Are you watching any good shows these days?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 257840,
+              "end_ms": 258800,
+              "text": "Actually, yes."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 259580,
+              "end_ms": 262300,
+              "text": "I'm watching a great satire called Frankie."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 262880,
+              "end_ms": 263840,
+              "text": "I think you'd like it."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 264280,
+              "end_ms": 264680,
+              "text": "Really?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 265200,
+              "end_ms": 266000,
+              "text": "What's it about?"
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 267000,
+              "end_ms": 269200,
+              "text": "It's about a real guy named Frankie."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 269800,
+              "end_ms": 277640,
+              "text": "He's a famous comedian in New York, and the show's a mixture of comedy and drama loosely depicting his life."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 277640,
+              "end_ms": 278980,
+              "text": "I'm sorry."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 279540,
+              "end_ms": 283700,
+              "text": "Do you mean to say it's a real-life series about a real person?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 284300,
+              "end_ms": 285740,
+              "text": "It's non-fiction, is it?"
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 286620,
+              "end_ms": 288080,
+              "text": "No, not really."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 288300,
+              "end_ms": 288440,
+              "text": "No."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 288800,
+              "end_ms": 293040,
+              "text": "It's fiction, as what happens in every episode is made up."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 293520,
+              "end_ms": 298460,
+              "text": "However, the lead role is a comedian by the name Frankie, and he plays himself."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 298960,
+              "end_ms": 304240,
+              "text": "So Frankie in both real life and in the TV show lives in New York City,"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 304700,
+              "end_ms": 308500,
+              "text": "is a comic, is divorced, and has two little daughters."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 309260,
+              "end_ms": 315800,
+              "text": "All those things are true, but aside from him, all his friends and family are played by actors,"
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 316740,
+              "end_ms": 320280,
+              "text": "and the plots and events that take place are also invented."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 320840,
+              "end_ms": 322800,
+              "text": "Oh, I think I see now."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 323340,
+              "end_ms": 325800,
+              "text": "That sounds like a very original concept."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 325800,
+              "end_ms": 327380,
+              "text": "Yes, it is."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 327900,
+              "end_ms": 336220,
+              "text": "In fact, the whole show is written, directed, edited, and produced by him, and it's very funny and has won many awards."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 337040,
+              "end_ms": 337780,
+              "text": "That's cool."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 338340,
+              "end_ms": 339900,
+              "text": "I will try to download it."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 340200,
+              "end_ms": 343040,
+              "text": "I'm watching a comedy called The Big Bang Theory."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 343540,
+              "end_ms": 345320,
+              "text": "It's a huge hit around the world."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 345860,
+              "end_ms": 346260,
+              "text": "Oh, yes."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 346640,
+              "end_ms": 349060,
+              "text": "I've heard of it, but never actually watched it."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 349400,
+              "end_ms": 351460,
+              "text": "Well, then you should check it out."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 351800,
+              "end_ms": 353380,
+              "text": "It's also very funny."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 353780,
+              "end_ms": 357560,
+              "text": "It's about four male scientists and a female waitress."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 358020,
+              "end_ms": 361500,
+              "text": "The men are very socially awkward, but very bright,"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 361960,
+              "end_ms": 366240,
+              "text": "and this is contrasted by the lady's social skills and common sense."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 367000,
+              "end_ms": 375240,
+              "text": "The show has been running for over 10 years, and some of the actors are practically global superstars, now that they're such famous celebrities."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 376460,
+              "end_ms": 380600,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 380600,
+              "end_ms": 382420,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 382660,
+              "end_ms": 387300,
+              "text": "What does the man think of the satire Frankie he recently watched?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 400520,
+              "end_ms": 401540,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 402120,
+              "end_ms": 406080,
+              "text": "What does the man say is special about the satire Frankie?"
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 419200,
+              "end_ms": 420240,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 421060,
+              "end_ms": 425260,
+              "text": "What does the woman say she will do with the satire Frankie?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 438460,
+              "end_ms": 439520,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 440420,
+              "end_ms": 444780,
+              "text": "What does the woman say about the comedy The Big Bang Theory?"
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 457980,
+              "end_ms": 458940,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 459620,
+              "end_ms": 460280,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 460780,
+              "end_ms": 463300,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 464100,
+              "end_ms": 467920,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 468760,
+              "end_ms": 471980,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 472780,
+              "end_ms": 480320,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 480860,
+              "end_ms": 486700,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 486720,
+      "audio_end_ms": 899420,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 486720,
+          "audio_end_ms": 664220,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They are likely to get injured when moving too fast.",
+                "B": "They believe in team spirit for good performance.",
+                "C": "They need to keep moving to avoid getting hurt.",
+                "D": "They have to learn how to avoid body contact."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 606100,
+              "audio_end_ms": 625000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They do not have many years to live after retirement.",
+                "B": "They tend to live a longer life with early retirement.",
+                "C": "They do not start enjoying life until full retirement.",
+                "D": "They keep themselves busy even after retirement."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 625000,
+              "audio_end_ms": 644360
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It prevents us from worrying.",
+                "B": "It slows down our aging process.",
+                "C": "It enables us to accomplish more in life.",
+                "D": "It provides us with more chances to learn."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 644360,
+              "audio_end_ms": 664220
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 84,
+              "start_ms": 487820,
+              "end_ms": 488860,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 489860,
+              "end_ms": 494440,
+              "text": "Related to the use it or lose it law is the keep moving principle."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 495000,
+              "end_ms": 497400,
+              "text": "We learn about stagnation from nature."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 498100,
+              "end_ms": 500900,
+              "text": "A river that stops moving gets smelly."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 501340,
+              "end_ms": 506200,
+              "text": "The same thing happens to people who stop moving, either mentally or physically."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 507040,
+              "end_ms": 513760,
+              "text": "Those who play contact sports know that the player who usually gets hurt the most is the one who is standing still."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 514520,
+              "end_ms": 523960,
+              "text": "Of course, you'll need some time to catch your breath every so often, but the essential message is keep moving, extending, and learning."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 525000,
+              "end_ms": 530400,
+              "text": "Ships last a lot longer when they go to sea than when they stay in the harbor."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 531440,
+              "end_ms": 532840,
+              "text": "The same is true for airplanes."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 533440,
+              "end_ms": 536080,
+              "text": "You don't preserve an airplane by keeping it on the ground."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 536700,
+              "end_ms": 539320,
+              "text": "You preserve it by keeping it in service."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 539320,
+              "end_ms": 539520,
+              "text": "service."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 539720,
+              "end_ms": 544440,
+              "text": "We also get to live a long, healthy life by staying in service."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 545320,
+              "end_ms": 552520,
+              "text": "Longevity statistics reveal that the average person doesn't last very long after retirement."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 553140,
+              "end_ms": 555600,
+              "text": "The moral here is, don't retire."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 556280,
+              "end_ms": 567840,
+              "text": "If a fellow says, I'm 94 years old, and I've worked all my life, we need to realize that is how he got to be 94, by staying involved."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 568660,
+              "end_ms": 573540,
+              "text": "George Bernard Shaw won a Nobel Prize when he was nearly seventy."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 574160,
+              "end_ms": 584640,
+              "text": "Benjamin Franklin produced some of his best writings at the age of eighty-four, and Pablo Picasso put brush to canvas right through his eighties."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 585320,
+              "end_ms": 587620,
+              "text": "Isn't the issue how old we think we are?"
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 588540,
+              "end_ms": 594800,
+              "text": "A bonus with the keep moving principle is that while we keep moving, we don't have a chance to worry."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 595440,
+              "end_ms": 599120,
+              "text": "Hence we avoid the dreaded paralysis by analysis."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 600340,
+              "end_ms": 601300,
+              "text": "Questions 9"
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 601300,
+              "end_ms": 604880,
+              "text": "to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 606040,
+              "end_ms": 606820,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 607740,
+              "end_ms": 611620,
+              "text": "What does the speaker say about players of contact sports?"
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 624800,
+              "end_ms": 625860,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 626740,
+              "end_ms": 631140,
+              "text": "What do longevity statistics reveal about the average person?"
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 644180,
+              "end_ms": 645140,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 645880,
+              "end_ms": 651000,
+              "text": "What bonus does the keep moving principle bring us according to the speaker?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 664220,
+          "audio_end_ms": 899420,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It tends to dwell upon their joyous experiences.",
+                "B": "It wanders for almost half of their waking time.",
+                "C": "It has trouble concentrating after a brain injury.",
+                "D": "It tends to be affected by their negative feelings."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 796260,
+              "audio_end_ms": 814520
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To find how happiness relates to daydreaming.",
+                "B": "To observe how one's mind affects one's behavior.",
+                "C": "To see why daydreaming impacts what one is doing.",
+                "D": "To study the relation between health and daydreaming. 第 2/12页"
+              },
+              "official_answer": "A",
+              "audio_start_ms": 814520,
+              "audio_end_ms": 833060
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It helps them make good decisions.",
+                "B": "It helps them tap their potentials.",
+                "C": "It contributes to their creativity.",
+                "D": "It contributes to clear thinking."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 833060,
+              "audio_end_ms": 852680
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Subjects with clear goals in mind outperformed those without clear goals.",
+                "B": "The difference in performance between the two groups was insignificant.",
+                "C": "Non-daydreamers were more focused on their tasks than daydreamers.",
+                "D": "Daydreamers did better than non-daydreamers in task performance."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 852680,
+              "audio_end_ms": 899420
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 113,
+              "start_ms": 664220,
+              "end_ms": 664940,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 665940,
+              "end_ms": 672460,
+              "text": "In 2014, one in 16 Americans visited the hospital emergency room for home injuries."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 673120,
+              "end_ms": 676800,
+              "text": "One of the main causes of these accidents, a wandering mind."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 677500,
+              "end_ms": 682520,
+              "text": "By one estimate, people daydream through nearly half of their waking hours."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 683400,
+              "end_ms": 690300,
+              "text": "Psychologists have recently focused on the tendency to think about something other than the task one is doing."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 691040,
+              "end_ms": 698060,
+              "text": "For one experiment, researchers developed an app to analyze the relationship between daydreaming and happiness."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 698680,
+              "end_ms": 711300,
+              "text": "They found that the average person's mind wandered most frequently, about 65% of the time, during personal activities, such as brushing their teeth and combing their hair."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 712040,
+              "end_ms": 718700,
+              "text": "Respondents' minds tended to wander more when they felt upset, rather than happy."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 719260,
+              "end_ms": 724840,
+              "text": "Yet they were more likely to wander toward pleasant topics than unpleasant ones."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 726040,
+              "end_ms": 728160,
+              "text": "How do daydreams affect daydreamers?"
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 728960,
+              "end_ms": 732160,
+              "text": "A wandering mind leaves us vulnerable when driving."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 732880,
+              "end_ms": 739060,
+              "text": "In one study, researchers interviewed 955 people involved in traffic accidents."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 739780,
+              "end_ms": 743960,
+              "text": "The majority of them reported having daydreamed just before the accident."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 743960,
+              "end_ms": 748780,
+              "text": "Yet, other research suggests that daydreaming has benefits."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 749360,
+              "end_ms": 756200,
+              "text": "Researchers have found that it gives us a chance to think about our goals, and it also seems to increase creativity."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 756940,
+              "end_ms": 769480,
+              "text": "In one experiment, 145 undergraduates completed four unusual-uses tasks, each requiring them to list as many uses as possible for an everyday object."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 769480,
+              "end_ms": 769660,
+              "text": "a brick."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 770400,
+              "end_ms": 779740,
+              "text": "After the first pair of tasks was completed, one group of participants was assigned an undemanding activity intended to cause their minds to wander."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 780640,
+              "end_ms": 788960,
+              "text": "When all the participants proceeded to the second pair of tasks, the daydreamers performed 40% better than the others."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 790020,
+              "end_ms": 795300,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 795300,
+              "end_ms": 797240,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 797820,
+              "end_ms": 801240,
+              "text": "What does the passage say about people's mind?"
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 814340,
+              "end_ms": 815580,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 816260,
+              "end_ms": 819600,
+              "text": "For what purpose did the researchers develop the new app?"
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 832860,
+              "end_ms": 834140,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 835020,
+              "end_ms": 839180,
+              "text": "How does daydreaming benefit people according to some researchers?"
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 852520,
+              "end_ms": 853600,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 854180,
+              "end_ms": 860000,
+              "text": "What was the finding of the experiment with the 145 undergraduates?"
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 873120,
+              "end_ms": 874800,
+              "text": "Section C, Directions."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 875440,
+              "end_ms": 882820,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 883520,
+              "end_ms": 885600,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 886200,
+              "end_ms": 893320,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 893780,
+              "end_ms": 899300,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 899420,
+      "audio_end_ms": 1682965,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 899420,
+          "audio_end_ms": 1145220,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They are the oldest buildings in Europe.",
+                "B": "They are part of the Christian tradition.",
+                "C": "They are renovated to attract tourists.",
+                "D": "They are in worsening condition."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1088400,
+              "audio_end_ms": 1107680
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They have a history of 14 centuries.",
+                "B": "They are 40 metres tall on average.",
+                "C": "They are without foundations.",
+                "D": "They consist of several storeys."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1107680,
+              "audio_end_ms": 1126900
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Wood was harmonious with nature.",
+                "B": "Wooden buildings kept the cold out.",
+                "C": "Timber was abundant in Scandinavia.",
+                "D": "The Vikings liked wooden structures."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1126900,
+              "audio_end_ms": 1145220
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 146,
+              "start_ms": 900580,
+              "end_ms": 901780,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 902840,
+              "end_ms": 910700,
+              "text": "Dating from as far back as the 12th century, they are claimed to be the rarest historic buildings in Western Europe."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 911280,
+              "end_ms": 923140,
+              "text": "These buildings offer vital insights into Scandinavia's Viking past, but now, with only 30 wooden churches remaining and their condition deteriorating,"
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 923640,
+              "end_ms": 927840,
+              "text": "experts are working to preserve the structures for future generations."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 928600,
+              "end_ms": 936480,
+              "text": "Some of these spectacular churches are no more than small buildings, barely 4 meters wide and 6 meters tall."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 937240,
+              "end_ms": 947520,
+              "text": "Others are much larger structures that soar up to 40 meters into the cold air. Most consist of timber frames that rest on stone blocks."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 948320,
+              "end_ms": 951140,
+              "text": "This means that they have no foundations."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 952200,
+              "end_ms": 962320,
+              "text": "Although many of the churches appear from the outside to be complex structures, they normally feature only a single storey, but numerous different roof levels."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 963400,
+              "end_ms": 970960,
+              "text": "Staff from the Norwegian government have carried out conservation work on 10 of the churches over the past two years."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 972020,
+              "end_ms": 976020,
+              "text": "Most of these churches date from between the 12th and 14th centuries."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 976780,
+              "end_ms": 979620,
+              "text": "Other churches were conserved in previous years."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 980380,
+              "end_ms": 986340,
+              "text": "So far, specialists have worked to add preservative materials to the churches' exteriors."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 987000,
+              "end_ms": 992560,
+              "text": "They also replaced rotting roofs and halted the sinking of the churches into the ground."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 993520,
+              "end_ms": 1001080,
+              "text": "In two cases, huge machines have been used to lift the buildings up to 30 centimeters into the air."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1001720,
+              "end_ms": 1008020,
+              "text": "This was accomplished so that the team could examine and repair the churches' original medieval stone blocks."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1008820,
+              "end_ms": 1015440,
+              "text": "The team plans to return to around a dozen of the buildings to assess progress and consider further action."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1016180,
+              "end_ms": 1022120,
+              "text": "The earliest free-standing wooden church was probably built in Norway in around 1080."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1022900,
+              "end_ms": 1028020,
+              "text": "However, the largest known wooden churches were built from the 1130s onwards."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1028780,
+              "end_ms": 1038440,
+              "text": "This period was one of inter-elite rivalry, in which nobles sought to increase their influence by funding the construction of churches and other buildings."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1038440,
+              "end_ms": 1051760,
+              "text": "The reason for constructing the buildings from wood is probably that ideally proportioned, straight and slender timber was available in large quantities in Scandinavia's vast pine forests."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1052740,
+              "end_ms": 1059860,
+              "text": "As wood was so plentiful, it was cheaper to use than the stone used in the buildings of other European cultures."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1060740,
+              "end_ms": 1070860,
+              "text": "The area's shipbuilding tradition, partly established by the Vikings, also meant that sophisticated carpentry was a major aspect of the local culture."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1071600,
+              "end_ms": 1081460,
+              "text": "The complex style of the medieval wooden church carvings and the skills used to make them almost certainly derived from the ancient Viking tradition."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1082480,
+              "end_ms": 1087540,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1090100,
+              "end_ms": 1094180,
+              "text": "What does the speaker say about the Viking wooden churches?"
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1107560,
+              "end_ms": 1108740,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1109440,
+              "end_ms": 1113300,
+              "text": "What is special about most of the Viking wooden churches?"
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1126700,
+              "end_ms": 1127720,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1128620,
+              "end_ms": 1131900,
+              "text": "Why were the Viking churches constructed from wood?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1145220,
+          "audio_end_ms": 1399180,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Similarities between human babies and baby animals.",
+                "B": "Cognitive features of different newly born mammals.",
+                "C": "Adults'influence on children.",
+                "D": "Abilities of human babies. 第 3/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1343540,
+              "audio_end_ms": 1361560
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They can distinguish a happy tune from a sad one.",
+                "B": "They love happy melodies more than sad ones.",
+                "C": "They fall asleep easily while listening to music.",
+                "D": "They are already sensitive to beats and rhythms."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1361560,
+              "audio_end_ms": 1381240
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Infants'facial expressions.",
+                "B": "Babies'emotions.",
+                "C": "Babies'interaction with adults.",
+                "D": "Infants'behaviors."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1381240,
+              "audio_end_ms": 1399180
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 175,
+              "start_ms": 1145220,
+              "end_ms": 1146020,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1146620,
+              "end_ms": 1153840,
+              "text": "In last week's lecture, we discussed the characteristics of the newly-born offspring of several mammals."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1154560,
+              "end_ms": 1162440,
+              "text": "You probably remember that human infants are less developed physically than other mammals of the same age."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1163040,
+              "end_ms": 1172400,
+              "text": "But in today's lecture, we'll look at three very interesting studies that hint at the surprising abilities of human babies."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1172400,
+              "end_ms": 1185700,
+              "text": "In the first study, three-year-olds watched two videos shown side by side, each featuring a different researcher, one of whom they'd met once, two years earlier."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1186300,
+              "end_ms": 1191780,
+              "text": "The children spent longer watching the video showing the researcher they hadn't met."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1192380,
+              "end_ms": 1199840,
+              "text": "This is consistent with young children's usual tendency to look longer at things that aren't familiar."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1200460,
+              "end_ms": 1202720,
+              "text": "And really, this is amazing."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1203320,
+              "end_ms": 1211160,
+              "text": "It suggests the children remembered the researcher they'd met just one time when they were only one year old."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1211600,
+              "end_ms": 1223040,
+              "text": "Of course, as most of us forget memories from our first few years as we grow older, these early long-term memories will likely be lost in subsequent years."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1224220,
+              "end_ms": 1226200,
+              "text": "Our second study is about music."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1226840,
+              "end_ms": 1234020,
+              "text": "For this study, researchers played music to babies through speakers located on either side of a human face."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1234880,
+              "end_ms": 1239620,
+              "text": "They waited until the babies got bored and averted their gaze from the face."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1240460,
+              "end_ms": 1246740,
+              "text": "And then they changed the mood of the music, either from sad to happy or the other way around."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1246740,
+              "end_ms": 1260580,
+              "text": "This mood-switch made no difference to the three-month-olds, but for the nine-month-olds it was enough to renew their interest, and they started looking again in the direction of the face."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1261440,
+              "end_ms": 1268660,
+              "text": "This suggests that babies of that age can tell the difference between a happy melody and a sad tune."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1268660,
+              "end_ms": 1274920,
+              "text": "Our final study is from 1980, but it's still relevant today."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1275520,
+              "end_ms": 1282160,
+              "text": "In fact, it's one of the most famous pieces of research about infant emotion ever published."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1283040,
+              "end_ms": 1289740,
+              "text": "The study involved ordinary adults watching video clips of babies nine months or younger."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1290400,
+              "end_ms": 1302300,
+              "text": "In the video clips, the babies made various facial expressions in response to real-life events, including playful interactions and painful ones."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1303160,
+              "end_ms": 1310140,
+              "text": "The adult observers were able to reliably discern an assortment of emotions on the babies' faces."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1310960,
+              "end_ms": 1320400,
+              "text": "These emotions included interest, joy, surprise, sadness, anger, disgust, contempt, and fear."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1320400,
+              "end_ms": 1348060,
+              "text": "Next week, we'll be looking at this last study more closely. In fact, we will be viewing some of the video clips from that study and together see how well we do in discerning the babies' emotions. Questions 19 to 21 are based on the recording you have just heard. Question 19: What are the three interesting studies about?"
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1361380,
+              "end_ms": 1362560,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1363340,
+              "end_ms": 1367780,
+              "text": "What does the second study find about nine-month-old babies?"
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1381080,
+              "end_ms": 1382320,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1383120,
+              "end_ms": 1385740,
+              "text": "What is the 1980 study about?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1399180,
+          "audio_end_ms": 1682965,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "It may harm the culture of today's workplace.",
+                "B": "It may hinder individual career advancement.",
+                "C": "It may result in unwillingness to take risks.",
+                "D": "It may put too much pressure on team members."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1600040,
+              "audio_end_ms": 1619200
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They can hardly give expression to their original views.",
+                "B": "They can become less motivated to do projects of their own.",
+                "C": "They may find it hard to get their contributions recognized.",
+                "D": "They may eventually lose their confidence and creativity."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1619200,
+              "audio_end_ms": 1639660
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They can enlarge their professional circle.",
+                "B": "They can get chances to engage in research.",
+                "C": "They can make the best use of their expertise.",
+                "D": "They can complete the project more easily."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1639660,
+              "audio_end_ms": 1658260
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "It may cause lots of arguments in a team.",
+                "B": "It may prevent making a timely decision.",
+                "C": "It may give rise to a lot of unnecessary expenses.",
+                "D": "It may deprive a team of business opportunities."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1658260,
+              "audio_end_ms": 1682965
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 202,
+              "start_ms": 1399180,
+              "end_ms": 1400300,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1401300,
+              "end_ms": 1405620,
+              "text": "Today I'd like to talk about the dangers of being too collaborative."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1406800,
+              "end_ms": 1410700,
+              "text": "Being a good team player is an essential skill in our modern workplace."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1411480,
+              "end_ms": 1418560,
+              "text": "The ability to work well with others and collaborate on projects is a sought-after ability in nearly every position."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1419340,
+              "end_ms": 1427360,
+              "text": "However, placing too much emphasis on being a good team player can negatively affect your career growth."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1428520,
+              "end_ms": 1431560,
+              "text": "Don't be overly focused on gaining consensus."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1432500,
+              "end_ms": 1435560,
+              "text": "Don't be too concerned with the opinions of others."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1436320,
+              "end_ms": 1444120,
+              "text": "This can hinder your ability to make decisions, speak up, and gain recognition for your individual skills and strengths."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1444880,
+              "end_ms": 1460660,
+              "text": "Some people are too subordinate to others' opinions, too focused on decision consensus, too silent about their own points of view, too agreeable to take things on when they don't have time or energy."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1461380,
+              "end_ms": 1471400,
+              "text": "This leads to building a brand of under-confident, submissive, low-impact non-leaders, and hampers their growth and career advancement."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1472540,
+              "end_ms": 1479440,
+              "text": "Collaboration certainly makes your individual competencies and contributions more difficult for outsiders to identify."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1480200,
+              "end_ms": 1484140,
+              "text": "Collaborative projects mean you're sharing the spotlight with others."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1484940,
+              "end_ms": 1490260,
+              "text": "Outsiders may then find it difficult to determine your contributions and strengths."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1490980,
+              "end_ms": 1495320,
+              "text": "This may end up costing you opportunities for promotions or pay raises."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1496280,
+              "end_ms": 1503080,
+              "text": "You certainly shouldn't ditch teamwork, but how can you avoid the hazards of being an over-collaborator?"
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1504020,
+              "end_ms": 1506700,
+              "text": "Working in a team can have huge benefits."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1506700,
+              "end_ms": 1506920,
+              "text": "Teammates."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1507060,
+              "end_ms": 1511980,
+              "text": "Your team may have repeated successes and often gain recognition."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1512600,
+              "end_ms": 1517900,
+              "text": "You'll then have more opportunities to expand your professional network than if you worked alone."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1518640,
+              "end_ms": 1531440,
+              "text": "However, finding a balance between team efforts and individual projects that give you independent recognition is important for making a name for yourself and providing opportunities for advancement."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1531440,
+              "end_ms": 1535280,
+              "text": "Be selective in who you work with."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1535720,
+              "end_ms": 1541100,
+              "text": "This will maximize the benefits and minimize the downsides of being a team player."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1541720,
+              "end_ms": 1544960,
+              "text": "Collaborate with people who have complementary expertise."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1545560,
+              "end_ms": 1549320,
+              "text": "Select projects where there's potential for mutual benefit."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1550040,
+              "end_ms": 1556100,
+              "text": "Perhaps you're bringing your unique knowledge and getting access to someone else's professional network."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1556700,
+              "end_ms": 1560520,
+              "text": "Or maybe you're able to learn a new skill by working with someone."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1561320,
+              "end_ms": 1567680,
+              "text": "Seek out your teammates purposefully rather than jumping on every new group project opportunity."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1568440,
+              "end_ms": 1574120,
+              "text": "When we are too collaborative, we want everyone to agree with a decision before we proceed."
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1574880,
+              "end_ms": 1580580,
+              "text": "This can create unnecessary delays as you hold meetings trying to achieve a consensus."
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1580580,
+              "end_ms": 1592680,
+              "text": "It's fine to be collaborative when seeking input, but put a deadline on the input stage and arrive at a decision, even if it's a decision that doesn't have consensus."
+            },
+            {
+              "sentence_id": 232,
+              "start_ms": 1593820,
+              "end_ms": 1599200,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 233,
+              "start_ms": 1600000,
+              "end_ms": 1601240,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 234,
+              "start_ms": 1601240,
+              "end_ms": 1605900,
+              "text": "What does the speaker say about being over-collaborative?"
+            },
+            {
+              "sentence_id": 235,
+              "start_ms": 1619000,
+              "end_ms": 1620300,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 236,
+              "start_ms": 1621020,
+              "end_ms": 1626060,
+              "text": "What does the speaker say about people engaged in collaborative projects?"
+            },
+            {
+              "sentence_id": 237,
+              "start_ms": 1639460,
+              "end_ms": 1640840,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 238,
+              "start_ms": 1641580,
+              "end_ms": 1644920,
+              "text": "How do people benefit from working in a team?"
+            },
+            {
+              "sentence_id": 239,
+              "start_ms": 1658060,
+              "end_ms": 1659420,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 240,
+              "start_ms": 1660280,
+              "end_ms": 1666080,
+              "text": "Why is it undesirable to spend too much time trying to reach consensus?"
+            },
+            {
+              "sentence_id": 241,
+              "start_ms": 1679380,
+              "end_ms": 1682180,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-12_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "1d2251ffdf9e14957d4ebcb22c9e47dffbecd416dd67d94b90040d0287bee927",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2019-12_01/meta.json",
+    "pdf_sha256": "d3674c2e941ae2b4fe2af81258b3d54aad39bb9ef8339a124f95124400b07993",
+    "meta_sha256": "2d9ffe3661bb3894bca0922de655e69002db11a843ee01b40982d26b9af39212",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "1d2251ffdf9e14957d4ebcb22c9e47dffbecd416dd67d94b90040d0287bee927",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2019-12_01/audio.mp3",
+    "generated_at": "2026-10-09T16:33:41.341770+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1682936,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:19:38.522413+00:00"
+  }
+}

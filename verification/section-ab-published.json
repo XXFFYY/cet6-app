@@ -1,0 +1,52 @@
+{
+  "published": [
+    {
+      "name": "cet6-app.html",
+      "status": 200,
+      "sha256": "7581cccf2ed0efb5fe4159054d0792b42f0e6daee24324d86c9bd155e3f2ddf3"
+    },
+    {
+      "name": "cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "7581cccf2ed0efb5fe4159054d0792b42f0e6daee24324d86c9bd155e3f2ddf3"
+    },
+    {
+      "name": "cet6-master-demo.html",
+      "status": 200,
+      "sha256": "7581cccf2ed0efb5fe4159054d0792b42f0e6daee24324d86c9bd155e3f2ddf3"
+    }
+  ],
+  "requests": [
+    {
+      "endpoint": "http://127.0.0.1:8080/api/cpa/v1/chat/completions",
+      "model": "gemini-3.8-flash-high",
+      "text_en": "It turns out that how much of a [26] zone you prefer may reveal a lot about your personality."
+    },
+    {
+      "endpoint": "http://127.0.0.1:8080/api/cpa/v1/chat/completions",
+      "model": "gemini-3.8-flash-high",
+      "text_en": "But while some may struggle to pay their bills after a few too many nights out at the start of the month, others will have a tightly followed plan for their repayments."
+    }
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "requested_model": "gemini-3.8-flash-high",
+      "response_model": "gemini-3.8-flash-n",
+      "text_en": "It turns out that how much of a [26] zone you prefer may reveal a lot about your personality.",
+      "translation_zh": "事实证明，你偏好何种程度的[26]区域，可能会在很大程度上揭示你的性格特征。"
+    },
+    {
+      "status": 200,
+      "requested_model": "gemini-3.8-flash-high",
+      "response_model": "gemini-3.8-flash-n",
+      "text_en": "But while some may struggle to pay their bills after a few too many nights out at the start of the month, others will have a tightly followed plan for their repayments.",
+      "translation_zh": "虽然有些人可能在月初频繁外出消遣后难以支付账单，但另一些人则会严格遵循自己的还款计划。"
+    }
+  ],
+  "drawerTranslations": {
+    "sectionA": "事实证明，你偏好何种程度的[26]区域，可能会在很大程度上揭示你的性格特征。",
+    "sectionB": "虽然有些人可能在月初频繁外出消遣后难以支付账单，但另一些人则会严格遵循自己的还款计划。"
+  },
+  "pageErrors": []
+}

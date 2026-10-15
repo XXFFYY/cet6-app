@@ -1,0 +1,1694 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2022-12_01",
+  "meta": {
+    "title": "2022年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2022-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1635637
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2022-12/01/f776ffcc0b2536b4af8670977b538bce.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 33980,
+      "audio_end_ms": 461300,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 33980,
+          "audio_end_ms": 228730,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She hasn’t started writing it.",
+                "B": "She hasn’t decided on a topic.",
+                "C": "She is proofreading the first draft.",
+                "D": "She is working on the references."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 158190,
+              "audio_end_ms": 175420
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He lent many books to the man for reference.",
+                "B": "He offered the man advice on resource hunting.",
+                "C": "He published a lot in a number of reputable journals.",
+                "D": "He told the man to be selective when using e-resources."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 175420,
+              "audio_end_ms": 192900
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He didn’t think her dissertation topic viable.",
+                "B": "He wasn’t interested in her dissertation topic.",
+                "C": "He didn’t want her to rush through her dissertation.",
+                "D": "He wasn’t specific about the length of her dissertation."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 192900,
+              "audio_end_ms": 210510
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Change her research methodology.",
+                "B": "Narrow down her dissertation topic.",
+                "C": "Consult her professor more.",
+                "D": "Follow the man’s advice."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 210510,
+              "audio_end_ms": 228730
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 33980,
+              "end_ms": 37540,
+              "text": "Conversation One. How's your dissertation going?"
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 38160,
+              "end_ms": 42580,
+              "text": "I'm proofreading my first draft, and will submit it to my professor tomorrow."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 43200,
+              "end_ms": 45800,
+              "text": "Oh, I haven't even started writing mine yet."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 46480,
+              "end_ms": 50160,
+              "text": "So I'm really worried about finishing by the end of next semester."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 50800,
+              "end_ms": 53000,
+              "text": "You mean you haven't even begun yours yet?"
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 53760,
+              "end_ms": 55720,
+              "text": "The final draft is due in five months."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 56280,
+              "end_ms": 62840,
+              "text": "Of course I've started it, but I can't get to the writing yet, as I haven't found enough resources to use,"
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 62840,
+              "end_ms": 65060,
+              "text": "so I'm still researching the topic."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 65780,
+              "end_ms": 68540,
+              "text": "Maybe the problem is the way you're doing your research."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 69180,
+              "end_ms": 73180,
+              "text": "I started by talking to my professor about where to look for information."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 73820,
+              "end_ms": 80340,
+              "text": "And based on that, I found books in the library and a lot of reputable journal articles on the Internet."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 81040,
+              "end_ms": 88860,
+              "text": "I've tried all that, but don't have enough to write the dissertation, as my department's minimum length is 70 pages."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 89560,
+              "end_ms": 105180,
+              "text": "I think the problem is that my topic isn't viable, and honestly, my professor did warn me at the beginning that I might not be able to find enough material, but I was so interested in the topic that I didn't let his advice deter me."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 105800,
+              "end_ms": 108200,
+              "text": "Well, I suggest you find a new topic."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 108800,
+              "end_ms": 113460,
+              "text": "After all, our professors are here to guide us, so it's best to listen to them."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 113460,
+              "end_ms": 124040,
+              "text": "In retrospect, I wish I had listened to him, but I didn't, and now I don't want to give up my topic, as I've already invested so much time and energy."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 124680,
+              "end_ms": 130920,
+              "text": "If you're committed to your current topic, maybe you could make some adjustments, rather than abandoning it completely."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 131840,
+              "end_ms": 132600,
+              "text": "What is your topic?"
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 133120,
+              "end_ms": 137480,
+              "text": "It's depictions of femininity in folklore from the south of the country."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 138180,
+              "end_ms": 139340,
+              "text": "That's pretty narrow."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 139340,
+              "end_ms": 145940,
+              "text": "You could find more material if you made the topic broader, maybe by including other kinds of depictions."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 146440,
+              "end_ms": 148440,
+              "text": "Broadening the topic is a great idea."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 149080,
+              "end_ms": 152300,
+              "text": "I'll start by including folklore from other regions of the country."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 153560,
+              "end_ms": 157440,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 157440,
+              "end_ms": 159100,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 159500,
+              "end_ms": 161940,
+              "text": "What does the woman say about her dissertation?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 175460,
+              "end_ms": 176380,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 176960,
+              "end_ms": 179300,
+              "text": "What does the man say about his professor?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 192940,
+              "end_ms": 193900,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 194620,
+              "end_ms": 196840,
+              "text": "What does the woman say about her professor?"
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 210480,
+              "end_ms": 211500,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 212040,
+              "end_ms": 215280,
+              "text": "What do we learn the woman will do to complete her dissertation?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 228730,
+          "audio_end_ms": 461300,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He has translated 12 books.",
+                "B": "He is a well-known nutritionist.",
+                "C": "His books sell well worldwide.",
+                "D": "His latest book sold a million copies."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 362370,
+              "audio_end_ms": 380230
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "The desire of Americans to try exotic cuisines.",
+                "B": "The demand for information about food safety.",
+                "C": "The fact that over half of Americans are overweight.",
+                "D": "The fact that science books are difficult to read."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 380230,
+              "audio_end_ms": 398000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "The general public.",
+                "B": "Those who are overweight.",
+                "C": "Those who want to lose weight.",
+                "D": "The medical community."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 398000,
+              "audio_end_ms": 416440
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Switch to a vegetarian diet.",
+                "B": "Follow a personalized diet.",
+                "C": "Adhere to doctors’advice.",
+                "D": "Cut carbohydrate intake."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 416440,
+              "audio_end_ms": 461300
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 33,
+              "start_ms": 228730,
+              "end_ms": 241010,
+              "text": "Conversation Two. Today, on Book Talk, we're lucky enough to host John Robbins and discuss his new book, Why Americans Are Fat and How We Can Lose Weight."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 241590,
+              "end_ms": 249610,
+              "text": "John isn't just a respected writer, he's also one of the rare celebrity authors writing about science today."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 250110,
+              "end_ms": 253830,
+              "text": "Thanks for having me, Rebecca, but I'm hardly a celebrity."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 253830,
+              "end_ms": 265090,
+              "text": "That's very modest of you to say, considering that your four books have sold a total of seven million copies worldwide, and they've been translated into twelve different languages."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 266010,
+              "end_ms": 268910,
+              "text": "What makes people so fascinated with your work?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 269430,
+              "end_ms": 279270,
+              "text": "Well, people read my books because more than 60% of Americans are overweight or obese, and other countries are facing similar problems."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 279930,
+              "end_ms": 283030,
+              "text": "Basically, we all want to know how to fix things."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 283030,
+              "end_ms": 284290,
+              "text": "We certainly do."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 284890,
+              "end_ms": 292830,
+              "text": "I've read your new book and it's fabulous, especially when it comes to the way you make difficult science easy for laymen to understand."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 293550,
+              "end_ms": 295150,
+              "text": "That's no small achievement."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 295890,
+              "end_ms": 305890,
+              "text": "I'm glad to hear you find my work accessible, because I was worried when I wrote it that discussing the science might make the book more suited for a specialist audience."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 306610,
+              "end_ms": 315390,
+              "text": "My last book was written primarily for the medical community, but this time I want to help ordinary people take control of their weight."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 316030,
+              "end_ms": 318190,
+              "text": "And how do you suggest they do that?"
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 318670,
+              "end_ms": 322830,
+              "text": "Can you give us the basics of your advice for people who want to lose weight?"
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 323410,
+              "end_ms": 330510,
+              "text": "Briefly, I argue that every person needs to consider their metabolism and eat what suits their body's needs."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 331490,
+              "end_ms": 333650,
+              "text": "I don't advocate one single diet."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 334450,
+              "end_ms": 340410,
+              "text": "Some people should eat more carbohydrates than others, and different people need different amounts of protein and fat."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 340410,
+              "end_ms": 349210,
+              "text": "But you do have some recommendations for everyone, including eating ten servings of vegetables and three of fruit a day."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 349950,
+              "end_ms": 356770,
+              "text": "We'll talk about those recommendations next, but now we need to take a short break for a message from our sponsor."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 357670,
+              "end_ms": 361530,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 362390,
+              "end_ms": 366830,
+              "text": "Question 5. What does the woman say about the man in her introduction?"
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 380270,
+              "end_ms": 381270,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 381830,
+              "end_ms": 384510,
+              "text": "What has motivated the man to write his books?"
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 397990,
+              "end_ms": 399030,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 399630,
+              "end_ms": 403070,
+              "text": "Who does the man say his last book was mainly written for?"
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 416450,
+              "end_ms": 417450,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 417930,
+              "end_ms": 420490,
+              "text": "What does the man recommend people do?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 433890,
+              "end_ms": 434790,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 435270,
+              "end_ms": 435750,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 436370,
+              "end_ms": 438610,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 439230,
+              "end_ms": 442690,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 443270,
+              "end_ms": 446750,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 447350,
+              "end_ms": 454570,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 454950,
+              "end_ms": 460230,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 461300,
+      "audio_end_ms": 879600,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 461300,
+          "audio_end_ms": 648000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "The rate of their growth increased dramatically.",
+                "B": "The growth of their new brain cells doubled.",
+                "C": "They began to show signs of depression.",
+                "D": "They began to get irritated and restless."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 589510,
+              "audio_end_ms": 610000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "To avoid them in the future.",
+                "B": "To warn others against them.",
+                "C": "To make good sense of them.",
+                "D": "To reflect on their causes."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 610000,
+              "audio_end_ms": 630000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Produce a surprising healing effect.",
+                "B": "Weaken one’s immunity in the long run.",
+                "C": "Make people more susceptible to illness.",
+                "D": "Provide protection against mental illnesses."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 630000,
+              "audio_end_ms": 648000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 67,
+              "start_ms": 463700,
+              "end_ms": 472280,
+              "text": "Stress is often depicted as negative, but research shows that moderate amounts of it can be beneficial for your brain and your body."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 473420,
+              "end_ms": 475480,
+              "text": "First, the benefits for the brain."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 476580,
+              "end_ms": 481680,
+              "text": "Studies have shown that short periods of stress can actually bolster cognitive functioning."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 482600,
+              "end_ms": 490980,
+              "text": "Researchers discovered that placing rats in a stressful situation for just a few hours doubled the growth of new brain cells."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 491940,
+              "end_ms": 495900,
+              "text": "The rats also did better on a memory test later on."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 496900,
+              "end_ms": 499760,
+              "text": "Scientists think the same thing happens in humans."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 501280,
+              "end_ms": 504080,
+              "text": "But how does stress improve memory?"
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 504900,
+              "end_ms": 505740,
+              "text": "It's simple."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 506560,
+              "end_ms": 510060,
+              "text": "When your brain cells multiply, your memory can improve."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 510060,
+              "end_ms": 520120,
+              "text": "Viewed from a biological perspective, this makes sense, because animals that are better at remembering dangerous situations can avoid them in the future."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 521260,
+              "end_ms": 529540,
+              "text": "If an animal encounters a predator and escapes, for example, it's important to remember where and when that encounter happened."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 530820,
+              "end_ms": 534020,
+              "text": "Experts assert that the same principle applies to humans."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 535140,
+              "end_ms": 538720,
+              "text": "Now, let's turn to how stress benefits the body."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 538720,
+              "end_ms": 546480,
+              "text": "This may come as a surprise to laymen, but experts say that stress can keep you from getting sick."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 547580,
+              "end_ms": 551480,
+              "text": "Scientists concede that chronic stress can make you more prone to illness."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 552340,
+              "end_ms": 562260,
+              "text": "But research shows that short periods of stress can actually provide some protection against getting sick, because it increases your immune functioning."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 563120,
+              "end_ms": 573800,
+              "text": "One study shows that rats that experienced brief stress had a surge of immune cell response, which makes the immune system better prepared to fight illness."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 574960,
+              "end_ms": 583320,
+              "text": "For humans, there is even evidence that experiencing stress before getting vaccinated could help make vaccines more effective."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 585000,
+              "end_ms": 588640,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 588640,
+              "end_ms": 590540,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 591060,
+              "end_ms": 596540,
+              "text": "What did researchers discover about rats placed briefly in a stressful situation?"
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 610020,
+              "end_ms": 611040,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 611780,
+              "end_ms": 616540,
+              "text": "Why do people tend to have clearer memories of dangerous situations they have encountered?"
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 629880,
+              "end_ms": 630840,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 631800,
+              "end_ms": 634700,
+              "text": "What do scientists believe chronic stress can do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 648000,
+          "audio_end_ms": 879600,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Placing their own interests over their staff’s.",
+                "B": "Being overwhelmed by their daily routines.",
+                "C": "Lacking the ability to relate to their staff.",
+                "D": "Spending too much time handing email."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 779000,
+              "audio_end_ms": 797180
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Their leadership may be challenged.",
+                "B": "Their companies may go bankrupt.",
+                "C": "Unexpected events may occur.",
+                "D": "Major problems may result."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 797180,
+              "audio_end_ms": 815250
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Keep an eye on their employees.",
+                "B": "Motivate and inspire their team.",
+                "C": "Sacrifice some of the immediate goals.",
+                "D": "Have greater ambition in overall planning."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 815250,
+              "audio_end_ms": 834680
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Cultivate self-control.",
+                "B": "Filter their email boxes.",
+                "C": "Respond only after work.",
+                "D": "Check only when necessary."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 834680,
+              "audio_end_ms": 879600
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 92,
+              "start_ms": 648400,
+              "end_ms": 649120,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 649640,
+              "end_ms": 656140,
+              "text": "For many managers and people who work in leadership positions, dealing with emails is a dilemma."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 656780,
+              "end_ms": 672320,
+              "text": "It's likely the unpredictable, uncontrollable, and ongoing nature of day-to-day email in terms of volume, importance, and urgency contributes to their levels of anxiety, and to diminished leadership skills."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 672840,
+              "end_ms": 679960,
+              "text": "That's because it's not unusual for many leaders to prioritize email management over people management."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 680400,
+              "end_ms": 685600,
+              "text": "An obsession with managing their inbox prevents them from dealing with their employees."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 686960,
+              "end_ms": 699620,
+              "text": "As a result, they ignore the issues that might only be mild problems at first, until, unfortunately, they inevitably transform into a major problem or crisis by virtue of neglect."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 700940,
+              "end_ms": 720120,
+              "text": "As leaders, they are expected to motivate and inspire their team in pursuit of longer-term strategic goals, and also, less ambitiously but more practically, to monitor their daily output, to set clear expectations, and to give regular feedback."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 720920,
+              "end_ms": 729200,
+              "text": "When presented with a choice between the appeal of their inbox and other more important activities, studies show many sacrifice the latter."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 730040,
+              "end_ms": 734260,
+              "text": "Daily email demands have a negative impact on their goal progress."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 735120,
+              "end_ms": 742720,
+              "text": "This is because leaders must divert resources from other tasks to check, filter, and respond to emails."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 743360,
+              "end_ms": 747920,
+              "text": "The solution is cultivating self-control, which is like a muscle."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 748780,
+              "end_ms": 752540,
+              "text": "It can be strengthened or improved over time through exercise."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 753680,
+              "end_ms": 761380,
+              "text": "Some suggestions include making space in your diary for the only periods during which you'll be checking emails,"
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 762600,
+              "end_ms": 772640,
+              "text": "setting a timer for yourself so you don't become distracted by your inbox for too long, turning off email alerts so you're not interrupted by them."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 773960,
+              "end_ms": 778000,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 778000,
+              "end_ms": 779820,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 780260,
+              "end_ms": 783760,
+              "text": "What does the speaker say is a common problem with managers?"
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 797220,
+              "end_ms": 798280,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 799080,
+              "end_ms": 801920,
+              "text": "What may happen when managers ignore minor problems?"
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 815280,
+              "end_ms": 816320,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 816920,
+              "end_ms": 821320,
+              "text": "What are leaders expected to do in pursuing their strategic goals?"
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 834740,
+              "end_ms": 835800,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 836260,
+              "end_ms": 840320,
+              "text": "How can a manager best avoid being distracted by email?"
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 853620,
+              "end_ms": 854700,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 855220,
+              "end_ms": 855800,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 856280,
+              "end_ms": 862240,
+              "text": "In this section, you will hear three recordings of lectures or talks, followed by three or four questions."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 862960,
+              "end_ms": 864840,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 865440,
+              "end_ms": 872640,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 873040,
+              "end_ms": 878240,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 879600,
+      "audio_end_ms": 1635637,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 879600,
+          "audio_end_ms": 1145410,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "The key to increasing healthy food supply.",
+                "B": "The best way to improve marketing research.",
+                "C": "The impact of advertisements on consumption.",
+                "D": "The importance of the appearance of food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1088000,
+              "audio_end_ms": 1107130
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "By focusing on the nutrients in different foods.",
+                "B": "By emphasizing the diversity of food.",
+                "C": "By stressing pleasing aesthetics of food.",
+                "D": "By winning the support of marketing professors."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1107130,
+              "audio_end_ms": 1125670
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They can attract customers with the healthy qualities of their products.",
+                "B": "They can boost sales of healthy foods by making them visually appealing.",
+                "C": "They can turn to marketing professors for advice.",
+                "D": "They can rely on advertising for sales promotion."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1125670,
+              "audio_end_ms": 1145410
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 121,
+              "start_ms": 879600,
+              "end_ms": 880560,
+              "text": "Recording 1."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 881690,
+              "end_ms": 886180,
+              "text": "In last week's lecture, we talked about the problems caused by poor eating habits,"
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 886900,
+              "end_ms": 891080,
+              "text": "focusing on how medical professionals are trying to solve these problems."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 892080,
+              "end_ms": 897480,
+              "text": "Today, we'll continue with the topic, but focus on research from a different field:"
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 898360,
+              "end_ms": 903340,
+              "text": "marketing. Now, what can marketing tell us about improving nutrition?"
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 903340,
+              "end_ms": 912880,
+              "text": "Well, a team of marketing professors has studied the importance of the visual aspect of food, and how that influences food choices."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 914060,
+              "end_ms": 923880,
+              "text": "Those marketing experts assert that the impact of the appearance of food is greater than we might presume, and might hold the key to encouraging better eating."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 924700,
+              "end_ms": 928460,
+              "text": "So, how important is the appearance of food?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 929240,
+              "end_ms": 941380,
+              "text": "Research shows that just seeing an appealing photograph of a hamburger in an advertisement, for example, can cause individuals to imagine the taste or smell of that hamburger."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 942000,
+              "end_ms": 945620,
+              "text": "This can make them more likely to purchase and consume it."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 946560,
+              "end_ms": 951500,
+              "text": "Of course, that's the point of advertisements, so isn't that a good thing?"
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 952640,
+              "end_ms": 968400,
+              "text": "Well, the marketing professors argue that this is actually a problem because the combination of pleasing aesthetics of and easy access to unhealthy foods, such as hamburgers and pizza, may be contributing to a worldwide health crisis."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 969340,
+              "end_ms": 978900,
+              "text": "In fact, statistics show that 39% of all adults in the world weigh too much, and another 13% are obese."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 979900,
+              "end_ms": 998100,
+              "text": "Now, as we discussed last time, medical professionals have tried to fight the obesity epidemic by focusing on the nutrients found in different foods, emphasizing things like carbohydrate, fat, sugar and calorie content, but they've had limited success."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 999340,
+              "end_ms": 1010820,
+              "text": "The marketing professors believe that the real solution to obesity is making food look appealing and focusing on the pleasure of both looking at and eating that food."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 1010820,
+              "end_ms": 1016100,
+              "text": "That pleasure can be used as a tool to promote healthy food choices."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 1017320,
+              "end_ms": 1030160,
+              "text": "In fact, the research done by the team showed that associating healthy food with pleasant images, experiences, and emotions led to greater interest in purchasing or eating it."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 1031040,
+              "end_ms": 1037220,
+              "text": "This is a better strategy, they claim, than reminding consumers that a certain food is good for them."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 1037220,
+              "end_ms": 1039580,
+              "text": "But, are they right?"
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 1040820,
+              "end_ms": 1046220,
+              "text": "Well, the researchers cited a marketing campaign designed to reverse the sales decline of carrots."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 1047220,
+              "end_ms": 1055920,
+              "text": "The campaign didn't emphasize the carrots' healthy qualities, but embraced their beauty and the pleasure derived from eating them."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 1056740,
+              "end_ms": 1063380,
+              "text": "For example, the ads focused on the bright, beautiful orange color, and crisp texture of the carrots,"
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 1063380,
+              "end_ms": 1063560,
+              "text": "rather than their nutritional benefits."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 1064100,
+              "end_ms": 1070060,
+              "text": "The campaign led to an impressive increase in product sales of more than 10%."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 1070500,
+              "end_ms": 1081200,
+              "text": "The researchers believe that other companies could bolster sales of healthy foods with similar ads, depicting their products as attractive and a source of pleasure."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 1082760,
+              "end_ms": 1086900,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1086900,
+              "end_ms": 1088980,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1089520,
+              "end_ms": 1093860,
+              "text": "What does the speaker say a team of marketing professors has studied?"
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1107180,
+              "end_ms": 1108300,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1109000,
+              "end_ms": 1112140,
+              "text": "How have medical professionals tried to fight obesity?"
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1125720,
+              "end_ms": 1126720,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1127520,
+              "end_ms": 1132040,
+              "text": "What can other companies learn from the example of the carrot promotion campaign?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1145410,
+          "audio_end_ms": 1364830,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It has witnessed a spectacular surge in demand.",
+                "B": "It has met much criticism from environmentalists.",
+                "C": "It has seen more small businesses offering environment-friendly products.",
+                "D": "It has experienced increasingly fierce competition among global companies."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1308130,
+              "audio_end_ms": 1327170
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Consumers now know much more about technology.",
+                "B": "Their mass production has sharply reduced the price.",
+                "C": "Consumers tend to favor all that is novel.",
+                "D": "Their quality has been greatly improved."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1327170,
+              "audio_end_ms": 1345240
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Purchasing only this kind of products for home cleaning.",
+                "B": "Writing positive comments about them on social media.",
+                "C": "Demonstrating on TV how effective these products are.",
+                "D": "Telling one another about their incomparable virtues."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1345240,
+              "audio_end_ms": 1364830
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 153,
+              "start_ms": 1147910,
+              "end_ms": 1153630,
+              "text": "The household cleaning products industry really began to take off in the 1950s."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1154230,
+              "end_ms": 1165530,
+              "text": "Prior to that, resourceful housewives, who had grown up in a less prosperous era, relied on substances that they used in their kitchens, such as vinegar used to clean windows."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1166590,
+              "end_ms": 1174930,
+              "text": "Today, the household cleaning products industry is worth billions of dollars a year and is dominated by large global companies."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1175810,
+              "end_ms": 1188850,
+              "text": "In recent years, however, many countries have witnessed a surge in the number of small businesses and companies offering more environment-friendly cleaning products, and they're doing good business, too."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1190190,
+              "end_ms": 1196670,
+              "text": "One reason for this is that consumers are becoming more aware of environment and sustainability issues."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1197430,
+              "end_ms": 1202130,
+              "text": "They also want to make their home a safe place, free from toxic chemicals."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1203210,
+              "end_ms": 1209730,
+              "text": "The third reason is people's awareness of and knowledge about technology has never been greater."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1211230,
+              "end_ms": 1224330,
+              "text": "In the past, people might have been skeptical of a new product claimed to be able to achieve amazing cleaning results, but they now have faith in technology's ability to do what was once thought impossible."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1226010,
+              "end_ms": 1236870,
+              "text": "There is perhaps no better example of this than a patented cloth sold by one company, which remarkably uses only water rather than traditional cleaning products."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1237810,
+              "end_ms": 1243010,
+              "text": "The company claims its cloth lifts, traps and removes dirt and bacteria."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1244390,
+              "end_ms": 1253170,
+              "text": "And considering that people don't see these products in shops or advertised on TV or in the press, it has been a pretty steep rise."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1253170,
+              "end_ms": 1261190,
+              "text": "Many of the people behind these companies began testing the viability of their products by selling them at local markets."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1262070,
+              "end_ms": 1271230,
+              "text": "Then, in many cases, customers are doing the marketing for these products by leaving threads of comments on social media praising their virtues."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1272410,
+              "end_ms": 1282290,
+              "text": "There are also TV shows and books dedicated to maintaining home tidiness and cleanliness, and the benefits of having a clean home."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1283030,
+              "end_ms": 1290910,
+              "text": "Having a safe and clean home might be one thing people feel they can control in an increasingly out-of-control world."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1291810,
+              "end_ms": 1294370,
+              "text": "And there are social media celebrities."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1295190,
+              "end_ms": 1302550,
+              "text": "One woman in Britain has become a social media sensation with more than 2 million followers for her cleaning tips page."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1303090,
+              "end_ms": 1307370,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1308370,
+              "end_ms": 1309150,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1309150,
+              "end_ms": 1313750,
+              "text": "What does the speaker say about the cleaning products industry in recent years?"
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1327190,
+              "end_ms": 1328190,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1328670,
+              "end_ms": 1331890,
+              "text": "Why are newly developed cleaning products selling well?"
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1345290,
+              "end_ms": 1346390,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1347190,
+              "end_ms": 1351450,
+              "text": "What are some customers doing to help promote non-traditional cleaning products?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1364830,
+          "audio_end_ms": 1635637,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Increasing cleaners’workload.",
+                "B": "Blocking the fountains’works.",
+                "C": "Breaking a time-honored ritual.",
+                "D": "Polluting the fountains’water."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1554300,
+              "audio_end_ms": 1574400
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They are occasionally retrieved by curious tourists.",
+                "B": "They are regularly donated to charity organizations.",
+                "C": "They are mostly used for the fountains’maintenance.",
+                "D": "They are usually used as wages for fountain cleaners."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1574400,
+              "audio_end_ms": 1594520
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It is invested in a series of businesses.",
+                "B": "It is used exclusively for its maintenance.",
+                "C": "It is used to run a supermarket for the needy.",
+                "D": "It is estimated to be about $40,000 a month."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1594520,
+              "audio_end_ms": 1614480
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "He was arrested for stealing money from four fountain cleaners.",
+                "B": "He was sentenced to 34 years’imprisonment.",
+                "C": "He collected rare coins from around the world.",
+                "D": "He stole a lot of money from a fountain with a magnetic stick."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1614480,
+              "audio_end_ms": 1635637
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 177,
+              "start_ms": 1364830,
+              "end_ms": 1370890,
+              "text": "Recording Three. Throwing spare change into a fountain is a time-honored ritual."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1371770,
+              "end_ms": 1375250,
+              "text": "Throw a penny into the water, and your wish might come true."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1376150,
+              "end_ms": 1384330,
+              "text": "But all that money has to go somewhere, otherwise the growing piles of pennies, quarters, and euros could clog up the fountains' works."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1385410,
+              "end_ms": 1388470,
+              "text": "Today, I'm going to talk about where all the coins go."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1389370,
+              "end_ms": 1397150,
+              "text": "Well, the coins collected can go to all sorts of different places, from fountain maintenance to charity or public service."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1398170,
+              "end_ms": 1411310,
+              "text": "In New York City, for example, coins collected from fountains in public parks often go towards the fountain's maintenance itself, though entrepreneurs who don't mind getting their hands wet often get to it first."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1412070,
+              "end_ms": 1417430,
+              "text": "There are over 50 beautiful decorative display fountains in New York City parks."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1418070,
+              "end_ms": 1421370,
+              "text": "They are cleaned by the parks' staff every few weeks."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1422350,
+              "end_ms": 1430570,
+              "text": "But most of the coins have already been removed by entrepreneurial New Yorkers, and there is not a significant amount left to be collected."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1431710,
+              "end_ms": 1435630,
+              "text": "Other cities, though, can pull in a much more serious haul."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1436470,
+              "end_ms": 1439590,
+              "text": "Take, for example, Rome's famous Trevi Fountain."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1439590,
+              "end_ms": 1447750,
+              "text": "For hundreds of years, visitors have thrown coins over their shoulder into the fountain to ensure that they will return."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1448670,
+              "end_ms": 1461190,
+              "text": "So many tourists toss in coins that Roman officials have the fountain cleaned every night, reportedly getting as much as $4,000 in loose change from around the world each day."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1462230,
+              "end_ms": 1467370,
+              "text": "Most of the money collected each night goes towards running a supermarket for the needy,"
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1467370,
+              "end_ms": 1470710,
+              "text": "and collecting that cash is serious business."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1471590,
+              "end_ms": 1476250,
+              "text": "Roman officials have been known to be tough on anyone caught skimming coins from the fountain."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1476810,
+              "end_ms": 1487830,
+              "text": "In one case in 2005, police arrested four fountain cleaners after they were spotted slipping coins into their own pockets after collecting them."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1489250,
+              "end_ms": 1502370,
+              "text": "Authorities finally caught one notorious thief named Roberto Cercelletta and banned him from the fountain after he fished out thousands of dollars in change over 34 years, using a magnetic stick."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1503430,
+              "end_ms": 1510350,
+              "text": "For the most part, money collected from privately-owned fountains in the United States also goes to charity."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1511690,
+              "end_ms": 1522890,
+              "text": "The fountain in New York City's Bryant Park is owned and operated by a not-for-profit corporation, which puts the cash collected by cleaners towards the fountain's own maintenance."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1524090,
+              "end_ms": 1536790,
+              "text": "Tens of thousands of dollars in coins removed from wishing wells, fountains, and ponds in Florida's Walt Disney World are donated each year to support foster children living in the state."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1537590,
+              "end_ms": 1547110,
+              "text": "Whether or not your wish comes true after tossing a coin into a fountain, you can rest assured knowing that the change is likely going to someone who needs it."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1547970,
+              "end_ms": 1553070,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1553910,
+              "end_ms": 1555170,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1555630,
+              "end_ms": 1560530,
+              "text": "What problem might be caused by the growing piles of coins in fountains?"
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1573910,
+              "end_ms": 1575050,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1575710,
+              "end_ms": 1581310,
+              "text": "What does the speaker say about the coins collected from New York City's park fountains?"
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1594570,
+              "end_ms": 1601010,
+              "text": "Question 24. What do we learn about the money collected from Rome's Trevi Fountain?"
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1614370,
+              "end_ms": 1615690,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1616410,
+              "end_ms": 1618890,
+              "text": "What does the speaker say about Thomas Morgan?"
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1632470,
+              "end_ms": 1634810,
+              "text": "That's the end of Listening Comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2022-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2022-12_01/meta.json",
+    "pdf_sha256": "ea4d214f4ca3479694d647a47d7a049ecd8f22d6516b239a2c1d9f68f7aa9f48",
+    "meta_sha256": "5614af05394853dca8bc815f12859e24ea25a03aae09d74207124e6d22870c1b",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "33ff933c484da32704fb740c580c919c57dae0532019227fce7a540de8b052c7",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2022-12_01/audio.mp3",
+    "generated_at": "2026-10-09T17:04:27.765183+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1635709,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:25:05.300504+00:00"
+  }
+}

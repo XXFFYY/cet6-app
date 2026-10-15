@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:45627/files/cet6-app.html",
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "checks": [
+    "chromium: cold native IndexedDB migrates today's 40/160 duplicate and historical zombie, renders one completed action and the exact completed vocabulary Hero without resume text",
+    "chromium: budget changes and repeated refresh cannot append zombies; Again creates a new runnable group, its real resume is retained while today's completed action remains unique",
+    "webkit: cold native IndexedDB migrates today's 40/160 duplicate and historical zombie, renders one completed action and the exact completed vocabulary Hero without resume text",
+    "webkit: budget changes and repeated refresh cannot append zombies; Again creates a new runnable group, its real resume is retained while today's completed action remains unique"
+  ],
+  "errors": []
+}

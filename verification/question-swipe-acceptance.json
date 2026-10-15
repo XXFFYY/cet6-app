@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "checks": [
+    "Reading: left/right moves next/previous, first boundary stays safe",
+    "Reading: vertical, short, diagonal, long, cancelled and multi-touch gestures do not navigate",
+    "Reading: swiping an option never answers it; dictionary selection owns its gesture",
+    "Reading: native selection/lookup blocks swipes; cross-passage navigation and final boundary are safe",
+    "Reading: buttons ≥44px; ≥14px safe bottom gap; scroll content ≥80px end padding, never behind footer",
+    "Reading: native Chromium touch swipes navigate; native vertical gesture scrolls without switching",
+    "Listening: left/right and first boundary; vertical/short/diagonal/long/cancel/multi-touch excluded, no accidental option answer",
+    "Listening: forward first/backward last across units and sections; final boundary safe",
+    "Listening: expanded transcript, unit picker, lookup and custom selection block question swipes",
+    "Listening: native Chromium left/right swipes work; native vertical gesture keeps question focus"
+  ],
+  "footer": {
+    "viewportBottom": 844,
+    "barBottom": 844,
+    "barHeight": 67,
+    "paddingBottom": 14,
+    "contentPaddingBottom": 80,
+    "contentBottom": 777,
+    "buttons": [
+      {
+        "height": 44,
+        "gapToScreenBottom": 14
+      },
+      {
+        "height": 44,
+        "gapToScreenBottom": 14
+      }
+    ],
+    "contentEnd": 535.609375
+  },
+  "errors": []
+}

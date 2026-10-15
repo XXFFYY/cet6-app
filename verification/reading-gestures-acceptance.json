@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:43437/files/cet6-app.html",
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "checks": [
+    "chromium: quick clicks/releases focus sentences only; a 1s hold opens lookup alone, >8px movement cancels it; dock arrows and horizontal swipes navigate, diagonal/vertical gestures do not",
+    "chromium: half/full/peek padding tracks sheet height +20px with matching easing; final sentence clears the full sheet and collapsing removes extra scroll space",
+    "chromium: checked answers resist pool/direct mutations yet still support long-press lookup; blank and analysis links scroll both ways with a pulse; wrong choices strike through; hiding analysis stays locked; only confirmed redo clears answers",
+    "chromium: long/close reading parents both wire previous/next and swipe back to the original sentence without horizontal overflow",
+    "webkit: quick clicks/releases focus sentences only; a 1s hold opens lookup alone, >8px movement cancels it; dock arrows and horizontal swipes navigate, diagonal/vertical gestures do not",
+    "webkit: half/full/peek padding tracks sheet height +20px with matching easing; final sentence clears the full sheet and collapsing removes extra scroll space",
+    "webkit: checked answers resist pool/direct mutations yet still support long-press lookup; blank and analysis links scroll both ways with a pulse; wrong choices strike through; hiding analysis stays locked; only confirmed redo clears answers",
+    "webkit: long/close reading parents both wire previous/next and swipe back to the original sentence without horizontal overflow"
+  ],
+  "metrics": [
+    {
+      "engine": "chromium",
+      "half": {
+        "padding": 323.84,
+        "height": 303.828125,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 0,
+        "max": 888
+      },
+      "full": {
+        "padding": 568.6,
+        "height": 548.59375,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 0,
+        "max": 1132
+      },
+      "peek": {
+        "padding": 74,
+        "height": 54,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 638,
+        "max": 638
+      }
+    },
+    {
+      "engine": "webkit",
+      "half": {
+        "padding": 323.839996,
+        "height": 303.828125,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 0,
+        "max": 1200
+      },
+      "full": {
+        "padding": 568.817566,
+        "height": 548.8125,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 0,
+        "max": 1445
+      },
+      "peek": {
+        "padding": 74.0009,
+        "height": 54,
+        "transition": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "scrollTop": 950,
+        "max": 950
+      }
+    }
+  ],
+  "errors": []
+}

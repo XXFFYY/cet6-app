@@ -1,0 +1,1746 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2026-06_02",
+  "meta": {
+    "title": "2026年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2026-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1568810
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2026-06/02/b403c159d3f2a7d5a018111d8ef5a4b0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 36000,
+      "audio_end_ms": 444000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 36000,
+          "audio_end_ms": 219000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Celebrate his 10th wedding anniversary.",
+                "B": "Celebrate his promotion in Barcelona.",
+                "C": "Give his wife a pleasant surprise.",
+                "D": "Ask for leave to visit Barcelona."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 150000,
+              "audio_end_ms": 167000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He is unable to find some inexpensive accommodation.",
+                "B": "There are few warm places to go at this time of the year.",
+                "C": "There is so much for him to do before going on vacation.",
+                "D": "He is afraid Barcelona may not be so fabulous as expected."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 167000,
+              "audio_end_ms": 185000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Rent a car to drive into the city and scenic spots so as to save the expenses on transportation.",
+                "B": "Spend a couple of nights in a glamorous hotel and the rest of the week in inexpensive places.",
+                "C": "Find all-inclusive accommodation to eliminate the need to pay for food and drinks.",
+                "D": "Stay in a hotel away from the coast where the accommodation is less expensive."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 185000,
+              "audio_end_ms": 202000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "She is sure to like the cathedral.",
+                "B": "She is a romantic at heart.",
+                "C": "She is no good at logistics.",
+                "D": "She is scared of heights."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 202000,
+              "audio_end_ms": 219000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 36640,
+              "end_ms": 37680,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 38800,
+              "end_ms": 39180,
+              "text": "Hi, Frank."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 39620,
+              "end_ms": 41420,
+              "text": "Are you working through your lunch hour again?"
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 41980,
+              "end_ms": 42920,
+              "text": "No, not at all."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 43300,
+              "end_ms": 53500,
+              "text": "It's my 10th wedding anniversary next week, and I promised Jane that I would book a city break for us as I have annual leave to take, and it would be nice to celebrate somewhere warm."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 53980,
+              "end_ms": 56200,
+              "text": "So I'm trying to book something in Barcelona."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 56720,
+              "end_ms": 58020,
+              "text": "That sounds so romantic."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 58560,
+              "end_ms": 59560,
+              "text": "I adore Barcelona."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 59560,
+              "end_ms": 62500,
+              "text": "It's such a fabulous cosmopolitan city."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 62920,
+              "end_ms": 72240,
+              "text": "There's so much to do there, excellent food, and that cathedral that they are still building after about 150 years, very cool."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 72740,
+              "end_ms": 78240,
+              "text": "I know, but the anniversary is looming, and I'm still scrambling to find accommodation."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 78980,
+              "end_ms": 82660,
+              "text": "Everything is either wildly expensive or already fully booked."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 83080,
+              "end_ms": 84900,
+              "text": "I'm starting to feel a bit frantic."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 84900,
+              "end_ms": 99500,
+              "text": "Well, if you are going for a whole week, why don't you do a couple of nights in somewhere really glamorous, and then do the rest of the week a bit further up the coast, where the accommodation is cheaper, and that will offset the cost of the expensive place?"
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 99920,
+              "end_ms": 101640,
+              "text": "That might be a good plan."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 102200,
+              "end_ms": 106700,
+              "text": "It's not too expensive to rent a car, so we could still drive into the city."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 107340,
+              "end_ms": 115440,
+              "text": "Yes, there are lots of places outside the city that have pools and are all-inclusive, so we wouldn't even need to pay for food or drinks."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 116120,
+              "end_ms": 118820,
+              "text": "I'll send the query now about the dates we're interested in."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 119380,
+              "end_ms": 120620,
+              "text": "That sounds perfect."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 120960,
+              "end_ms": 123960,
+              "text": "I'm sure that Jane will be absolutely thrilled to bits."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 124620,
+              "end_ms": 126860,
+              "text": "I really do recommend visiting that cathedral."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 127460,
+              "end_ms": 133760,
+              "text": "You can go all the way up to the top of it, but you need to go up a really steep spiral staircase to get there."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 134360,
+              "end_ms": 140400,
+              "text": "Considering Jane is terrified of heights, I think if I tried to make her do that, I would come back divorced."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 141220,
+              "end_ms": 145000,
+              "text": "Thanks for the help though, it was turning into a logistical nightmare."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 145920,
+              "end_ms": 149920,
+              "text": "Questions 1-4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 150740,
+              "end_ms": 151480,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 152060,
+              "end_ms": 153700,
+              "text": "What is the man planning to do?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 167020,
+              "end_ms": 167980,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 168480,
+              "end_ms": 171740,
+              "text": "Why is the man starting to feel a bit frantic?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 185100,
+              "end_ms": 186080,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 186620,
+              "end_ms": 188900,
+              "text": "What does the woman suggest the man do?"
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 202260,
+              "end_ms": 203220,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 203820,
+              "end_ms": 206220,
+              "text": "What does the man say about his wife, Jane?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 219000,
+          "audio_end_ms": 444000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They often share each other’s experiences.",
+                "B": "They enjoy interacting with patients.",
+                "C": "They always do things tricky.",
+                "D": "They are both pharmacists."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 346000,
+              "audio_end_ms": 362000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "The doctor ended up admitting his mistake.",
+                "B": "The patient consulted another doctor.",
+                "C": "The patient actually took her advice.",
+                "D": "The doctor double-checked with her."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 362000,
+              "audio_end_ms": 380000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "A proposal for applying flu shots more effectively.",
+                "B": "A new medication therapy management program.",
+                "C": "A novel strategy to persuade stubborn patients.",
+                "D": "A therapy for patients with similar conditions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 380000,
+              "audio_end_ms": 397400
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Inability to send text messages.",
+                "B": "Distrust in pharmaceutical experts.",
+                "C": "Medication non-adherence.",
+                "D": "Need for constant reminding."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 397400,
+              "audio_end_ms": 444000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 34,
+              "start_ms": 219860,
+              "end_ms": 221060,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 221920,
+              "end_ms": 223560,
+              "text": "Hey there Paul, how's it going?"
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 224040,
+              "end_ms": 227440,
+              "text": "Hi Suzanne, just keeping busy with the usual stuff."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 227880,
+              "end_ms": 232500,
+              "text": "Filling prescriptions, talking to patients about their medications, that kind of thing."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 233120,
+              "end_ms": 233720,
+              "text": "How about you?"
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 234240,
+              "end_ms": 238440,
+              "text": "Same here, although I did have an interesting case come in this morning."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 239040,
+              "end_ms": 246460,
+              "text": "A patient came in, inquiring about a medication that had a potential interaction with another medication she was already taking."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 247000,
+              "end_ms": 248360,
+              "text": "Oh, that's always tricky."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 248920,
+              "end_ms": 249540,
+              "text": "What did you do?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 250080,
+              "end_ms": 255560,
+              "text": "I explained the issue to her as best I could, and recommended she double-check with her doctor."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 256300,
+              "end_ms": 256880,
+              "text": "And you know what?"
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 257300,
+              "end_ms": 262020,
+              "text": "She actually followed my advice, and the doctor ended up switching the patient's medication."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 262560,
+              "end_ms": 263460,
+              "text": "Ah, that's great."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 264020,
+              "end_ms": 265440,
+              "text": "You must feel quite accomplished."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 265820,
+              "end_ms": 266240,
+              "text": "Totally."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 266760,
+              "end_ms": 274560,
+              "text": "These moments are the highlights of my routine work, employing my pharmaceutical expertise to the benefit of people's health and well-being."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 274560,
+              "end_ms": 275900,
+              "text": "I fully agree."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 276580,
+              "end_ms": 282180,
+              "text": "Unfortunately, the opposite is true when the patient is too stubborn and they refuse to listen to us."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 282460,
+              "end_ms": 283160,
+              "text": "So true."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 284040,
+              "end_ms": 289420,
+              "text": "In other developments, we've had a lot of people coming in to get their flu shots, which is always good to see."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 289800,
+              "end_ms": 290480,
+              "text": "Good, good."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 291040,
+              "end_ms": 296380,
+              "text": "I've been working on a new medication therapy management program for our patients with chronic conditions."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 297060,
+              "end_ms": 300300,
+              "text": "It helps patients manage their medications more effectively."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 300740,
+              "end_ms": 301820,
+              "text": "That sounds interesting."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 302340,
+              "end_ms": 307220,
+              "text": "We review all of their medications and make sure that they're taking them as prescribed."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 307940,
+              "end_ms": 311460,
+              "text": "We also look for any potential drug interactions or side effects."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 312380,
+              "end_ms": 315240,
+              "text": "Patient response has so far been very positive."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 315900,
+              "end_ms": 320380,
+              "text": "Some have reported seeing improvements in their health, which is really rewarding to see."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 320720,
+              "end_ms": 321620,
+              "text": "That's great to hear."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 322200,
+              "end_ms": 324220,
+              "text": "Do you use text message reminders?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 325020,
+              "end_ms": 326360,
+              "text": "Yes, absolutely."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 327160,
+              "end_ms": 328100,
+              "text": "It's a great idea."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 328840,
+              "end_ms": 333200,
+              "text": "Medication non-adherence is a big problem, especially for older patients."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 333740,
+              "end_ms": 340100,
+              "text": "We're still in the early stages of the program, but I'm hopeful that it will make a real difference for our patients."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 341000,
+              "end_ms": 344940,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 345840,
+              "end_ms": 346740,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 347420,
+              "end_ms": 348920,
+              "text": "What do we learn about the speakers?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 362280,
+              "end_ms": 363300,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 363800,
+              "end_ms": 367300,
+              "text": "What does the woman say about an interesting case she had?"
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 380480,
+              "end_ms": 381440,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 382080,
+              "end_ms": 384360,
+              "text": "What does the man say he has been working on?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 397560,
+              "end_ms": 398420,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 399020,
+              "end_ms": 403200,
+              "text": "What is a big problem, especially for older patients, according to the woman?"
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 416560,
+              "end_ms": 417480,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 418320,
+              "end_ms": 418920,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 419440,
+              "end_ms": 421820,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 422500,
+              "end_ms": 425900,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 426640,
+              "end_ms": 429920,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 430800,
+              "end_ms": 437760,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 438320,
+              "end_ms": 443700,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 444000,
+      "audio_end_ms": 852000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 444000,
+          "audio_end_ms": 632000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Accomplish their goals.",
+                "B": "View things positively.",
+                "C": "Overstate their importance.",
+                "D": "Dominate job interviews."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 570000,
+              "audio_end_ms": 589000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It reflects a strong sense of obligation to others.",
+                "B": "It signifies a universal model of motivation.",
+                "C": "It may differ in various cultures.",
+                "D": "It may have been underestimated."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 589000,
+              "audio_end_ms": 610200
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It was under-investigated.",
+                "B": "It was more predictable.",
+                "C": "It was taken for granted.",
+                "D": "It was more subtle."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 610200,
+              "audio_end_ms": 632000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 84,
+              "start_ms": 444000,
+              "end_ms": 445580,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 446200,
+              "end_ms": 453400,
+              "text": "In America at least, passion is a word that often comes up on job descriptions and in interviews."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 454230,
+              "end_ms": 461000,
+              "text": "On the whole, passionate people are thought of in a positive light and considered likely to achieve their goals."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 461780,
+              "end_ms": 466720,
+              "text": "But when it comes to predicting achievement, has the importance of passion been overstated?"
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 467560,
+              "end_ms": 473640,
+              "text": "According to a new study from Stanford University, passion may be less important in certain cultures."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 474560,
+              "end_ms": 482100,
+              "text": "And the fact that passion is often seen as a key to achievement may reflect a distinctly Western model of motivation."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 483080,
+              "end_ms": 488440,
+              "text": "The chief factor explored in the study was how individualistic a society was."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 488900,
+              "end_ms": 497500,
+              "text": "In individualistic cultures, the researchers assert, people are more motivated by pursuing paths related to their passions."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 498100,
+              "end_ms": 503560,
+              "text": "But those in collectivistic cultures are more likely to see themselves as part of a network."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 504340,
+              "end_ms": 509880,
+              "text": "They often place fulfilling obligations to others above focusing on their own interests."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 511140,
+              "end_ms": 514640,
+              "text": "The researchers looked at data from nearly 60 countries."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 515040,
+              "end_ms": 520900,
+              "text": "They found that in science subjects passion was positively correlated with academic achievements."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 521820,
+              "end_ms": 526640,
+              "text": "Higher levels of enjoyment and interest also bolstered test scores."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 527480,
+              "end_ms": 531400,
+              "text": "But the strength of this correlation wasn't the same across cultures."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 532400,
+              "end_ms": 541840,
+              "text": "Those in individualistic societies, such as the U.S., Australia, and the U.K., showed a stronger link between passion and achievement."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 542780,
+              "end_ms": 551220,
+              "text": "The effect of passion on performance was more subtle for those in more collectivistic societies, such as Colombia or Thailand."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 552340,
+              "end_ms": 556740,
+              "text": "These findings were mirrored in achievement in both mathematics and reading."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 557700,
+              "end_ms": 564100,
+              "text": "It's clear from the findings that passion isn't the only thing that motivates people to achieve their goals."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 565300,
+              "end_ms": 569340,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 569340,
+              "end_ms": 570940,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 572000,
+              "end_ms": 575500,
+              "text": "What are passionate people considered likely to do in America?"
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 589020,
+              "end_ms": 589900,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 590740,
+              "end_ms": 596340,
+              "text": "What does a new study from Stanford show about the importance of passion in predicting achievement?"
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 609720,
+              "end_ms": 610580,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 611400,
+              "end_ms": 618860,
+              "text": "What did the researchers find about the effect of passion on academic achievement for those in more collectivistic societies?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 632000,
+          "audio_end_ms": 852000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It is any incidental happening in plants and animals or ice crystals.",
+                "B": "It is any basic physical or chemical work in designing substances.",
+                "C": "It is any symmetrical and colorful stripes or spots on organisms.",
+                "D": "It is any regularly repeated arrangement of shapes or colors."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 751000,
+              "audio_end_ms": 769200
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Materials undergoing certain processes.",
+                "B": "Materials exposed to various natural forces.",
+                "C": "Materials impacted by any change of molecules.",
+                "D": "Materials going through extremely radical transformations."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 769200,
+              "audio_end_ms": 787000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "The beauty of molecular clustering.",
+                "B": "The way for appreciating patterns.",
+                "C": "The creation of patterns.",
+                "D": "The factors affecting clusters."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 787000,
+              "audio_end_ms": 806000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "A pattern by accident.",
+                "B": "Patterns for specific purposes.",
+                "C": "Patterns with random imperfections.",
+                "D": "A pattern with artificial intervention."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 806000,
+              "audio_end_ms": 852000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 109,
+              "start_ms": 634400,
+              "end_ms": 636220,
+              "text": "Why does nature create patterns?"
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 636840,
+              "end_ms": 640200,
+              "text": "The reason patterns often appear in nature is simple."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 640860,
+              "end_ms": 648280,
+              "text": "The same basic physical or chemical processes occur in many patterned substances and organisms as they form."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 649060,
+              "end_ms": 660320,
+              "text": "Whether in plants and animals or rocks, foams and ice crystals, the intricate patterns that happen in nature come down to what's happening at the level of atoms and molecules."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 660320,
+              "end_ms": 666580,
+              "text": "A pattern in nature is any regularly repeated arrangement of shapes or colours."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 667120,
+              "end_ms": 678360,
+              "text": "Some of the most striking examples include the six-sided arrays of rocks at Giant's Causeway in the United Kingdom, and the colourful stripes and spots on tropical fish."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 679360,
+              "end_ms": 689420,
+              "text": "Patterns like these begin to form at a small scale when materials undergo processes like drying, freezing, wrinkling, diffusing and reacting."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 690200,
+              "end_ms": 695740,
+              "text": "Those changes then give rise to complex patterns at a larger scale that people can see."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 696900,
+              "end_ms": 700820,
+              "text": "Imagine delicate frozen crystals on a window during winter."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 701500,
+              "end_ms": 702860,
+              "text": "What creates that pattern?"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 703420,
+              "end_ms": 707220,
+              "text": "When water freezes, its molecules begin clustering together."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 707840,
+              "end_ms": 714160,
+              "text": "Water molecules have a particular bent shape that causes them to stack into clusters as they freeze."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 715080,
+              "end_ms": 723040,
+              "text": "As the cluster grows, many outside factors, including humidity and temperature, begin to affect its overall shape."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 723720,
+              "end_ms": 733020,
+              "text": "If the water is freezing on a window, for example, random imperfections on the glass surface affect the stacking and create the larger pattern."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 734240,
+              "end_ms": 739180,
+              "text": "But scientists do not always know the purpose of a pattern, or even if there is one."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 739880,
+              "end_ms": 745120,
+              "text": "The molecular processes involved are simple enough that they might generate a pattern by coincidence."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 746360,
+              "end_ms": 750520,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 751420,
+              "end_ms": 755520,
+              "text": "Question 12. What does the passage say is a pattern in nature?"
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 768900,
+              "end_ms": 769920,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 770560,
+              "end_ms": 773940,
+              "text": "What gives rise to complex patterns at a larger scale?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 787260,
+              "end_ms": 788380,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 789280,
+              "end_ms": 792840,
+              "text": "What does the example of frozen crystals on a window show?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 806300,
+              "end_ms": 807380,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 808160,
+              "end_ms": 811880,
+              "text": "What might molecular processes produce according to the passage?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 825380,
+              "end_ms": 827540,
+              "text": "Section C. Directions."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 828080,
+              "end_ms": 834580,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 835340,
+              "end_ms": 837260,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 838060,
+              "end_ms": 845000,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 845600,
+              "end_ms": 851260,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 852000,
+      "audio_end_ms": 1568810,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 852000,
+          "audio_end_ms": 1076000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Eliminating all the old habits at once.",
+                "B": "Making a permanent lifestyle change.",
+                "C": "Realizing all the life goals one has set.",
+                "D": "Improving multiple areas of one’s life."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1019200,
+              "audio_end_ms": 1037000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They were more likely to implement a particular behavior.",
+                "B": "They were more likely to make plans for their future.",
+                "C": "They tended to be committed to a single goal.",
+                "D": "They tended to focus on one thing at a time."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1037000,
+              "audio_end_ms": 1056000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The ability to make the process automatic.",
+                "B": "A practical timetable for implementation.",
+                "C": "A lot of conscious effort to remember to do it.",
+                "D": "Concentration on the benefits it will provide."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1056000,
+              "audio_end_ms": 1076000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 138,
+              "start_ms": 852700,
+              "end_ms": 853680,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 854740,
+              "end_ms": 860260,
+              "text": "Many people, myself included, have multiple areas of life they would like to improve."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 860860,
+              "end_ms": 869960,
+              "text": "For example, I would like to reach more people with my writing, to lift heavier weights at the gym, and to start practising mindfulness more consistently."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 870720,
+              "end_ms": 876180,
+              "text": "Those are just a few of the goals I find desirable, and you probably have a long list yourself."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 877040,
+              "end_ms": 886040,
+              "text": "The problem is, even if we are committed to working hard on our goals, our natural tendency is to return to our old habits at some point."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 886760,
+              "end_ms": 889920,
+              "text": "Making a permanent lifestyle change is really difficult."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 890780,
+              "end_ms": 896680,
+              "text": "Recently, I've come across a few studies that will make these difficult lifestyle changes a bit easier."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 897420,
+              "end_ms": 903500,
+              "text": "As you'll see, however, the approach to mastering many areas of life is somewhat counter-intuitive."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 904380,
+              "end_ms": 915300,
+              "text": "Research has shown that you are two to three times more likely to stick with your habits if you make a specific plan for when, where and how you will perform the behaviour."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 916060,
+              "end_ms": 933000,
+              "text": "For example, in one study, scientists ask people to fill out a sentence to specify during the next week they would do at least 20 minutes of vigorous exercise on which day, at what time of day, and at or in what place."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 933680,
+              "end_ms": 944920,
+              "text": "Researchers found that people who filled out this sentence were two to three times more likely to actually exercise compared to a control group who did not make plans for their future behaviour."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 945800,
+              "end_ms": 955100,
+              "text": "Psychologists call these specific plans implementation intentions because they state when, where, and how you intend to implement a particular behaviour."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 956020,
+              "end_ms": 964120,
+              "text": "However, follow-up research has discovered implementation intentions only work when you focus on one thing at a time."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 964780,
+              "end_ms": 974440,
+              "text": "In fact, researchers found that people who tried to accomplish multiple goals were less committed and less likely to succeed than those who focused on a single goal."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 975300,
+              "end_ms": 985480,
+              "text": "Another science-based reason to focus on one thing at a time is that when you begin practicing a new habit, it requires a lot of conscious efforts to remember to do it."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 986000,
+              "end_ms": 989540,
+              "text": "After a while, however, the pattern of behaviour becomes easier."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 990340,
+              "end_ms": 996360,
+              "text": "Eventually, your new habit becomes a normal routine, and the process is more or less mindless and automatic."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 997100,
+              "end_ms": 1004580,
+              "text": "The most important thing to note is that there is some tipping point at which new habits become more or less automatic."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1005080,
+              "end_ms": 1013120,
+              "text": "The time it takes to build a habit depends on many factors, including how difficult the habit is, your genetics, and more."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1014180,
+              "end_ms": 1018760,
+              "text": "Questions 16-18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1018760,
+              "end_ms": 1020320,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1020940,
+              "end_ms": 1023380,
+              "text": "What does the speaker say is really difficult?"
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1036940,
+              "end_ms": 1038040,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1038820,
+              "end_ms": 1042840,
+              "text": "What did researchers find about people with implementation intentions?"
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1056540,
+              "end_ms": 1057560,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1058300,
+              "end_ms": 1063260,
+              "text": "According to the speaker, what is required of you when you begin practicing a new habit?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1076000,
+          "audio_end_ms": 1322000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It resembles that of Earth in many inconceivable ways.",
+                "B": "It has a haze much thicker than previously believed.",
+                "C": "It is 333.4 °F cooler than earlier estimates.",
+                "D": "It is far beyond any quick measurements."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1266000,
+              "audio_end_ms": 1285000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "The accumulation of solid particles in the air.",
+                "B": "The distribution of gases in its atmosphere.",
+                "C": "The clouds of particles reflecting sun rays.",
+                "D": "The aggravated effects of climate change."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1285000,
+              "audio_end_ms": 1304000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "If spectrums of light can be better detected by telescope.",
+                "B": "If Pluto’s hazy atmosphere can be more easily observed.",
+                "C": "If Pluto’s hazy atmosphere scatters strong sunlight.",
+                "D": "If the light from the telescope confirms their idea."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1304000,
+              "audio_end_ms": 1322000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 164,
+              "start_ms": 1076000,
+              "end_ms": 1077520,
+              "text": "Recording 2."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1078400,
+              "end_ms": 1092160,
+              "text": "It was a lazy, hazy, crazy day on the dwarf planet Pluto when New Horizons, a spacecraft from Earth, flew by at a speed of 31,000 miles per hour two years ago."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1092980,
+              "end_ms": 1106720,
+              "text": "The spacecraft took a bunch of photos, made some quick measurements of Pluto's atmosphere, and sent them all back here, giving planetary scientists their first up-close look of the distant dwarf planet."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1107300,
+              "end_ms": 1115460,
+              "text": "One of the more bizarre things they found was that the haze in Pluto's atmosphere was much thicker than previously thought."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1116360,
+              "end_ms": 1126260,
+              "text": "The planet also had an atmosphere much cooler than earlier estimates, topping out at –333.4°F."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1126720,
+              "end_ms": 1132640,
+              "text": "Now, a study published in Nature links those two atmospheric observations."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1133260,
+              "end_ms": 1147740,
+              "text": "A computer model, developed by planetary scientist Xi Zhang and colleagues, shows the haze of tiny droplets in the upper atmosphere is likely scattering light from the sun, preventing heat from reaching the planet below."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1148780,
+              "end_ms": 1162680,
+              "text": "We see hazy skies on Earth, too, from time to time, whenever solid particles get suspended in the air, from water-based fogs to ash from fires to the toxic droplets that make up a thick smog."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1163220,
+              "end_ms": 1169640,
+              "text": "But on Earth, the overall temperature of the planet is dominated by the distribution of gases in our atmosphere."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1170520,
+              "end_ms": 1174940,
+              "text": "On Pluto, the authors suggest, haze might be more influential."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1176140,
+              "end_ms": 1179260,
+              "text": "Particles can reflect light from the sun here on Earth."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1179760,
+              "end_ms": 1186440,
+              "text": "It happens after volcanoes erupt, emitting clouds of particles that reflect the sun's rays into the atmosphere."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1187220,
+              "end_ms": 1193520,
+              "text": "Some people even propose imitating this phenomenon to alleviate the effects of climate change."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1194040,
+              "end_ms": 1200600,
+              "text": "But our planet isn't dominated by that process, or at least it hasn't been for a few billion years."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1201500,
+              "end_ms": 1211960,
+              "text": "If Pluto's atmosphere is very different from ours, and from that of other nearby planets, it could help scientists expand their understanding of planetary atmospheres."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1212790,
+              "end_ms": 1223820,
+              "text": "But right now, this is just a good guess based on data from New Horizons and a sophisticated computer model, not direct observations of the haze's composition."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1225010,
+              "end_ms": 1233620,
+              "text": "There are other theories floating around to explain Pluto's cool temperatures, including blaming the cold air on gases in the atmosphere."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1233620,
+              "end_ms": 1241560,
+              "text": "Luckily, the authors will get a chance to test their notions when the James Webb Space Telescope launches later."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1242360,
+              "end_ms": 1252080,
+              "text": "That observatory can detect different spectrums of light, which the hazy Plutonian atmosphere would be positively glowing with as it scattered sunlight."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1253240,
+              "end_ms": 1259420,
+              "text": "The researchers just have to wait and see if the light from the telescope validates their bright idea."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1261040,
+              "end_ms": 1265840,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1266640,
+              "end_ms": 1267480,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1268460,
+              "end_ms": 1272560,
+              "text": "What was one of the more bizarre findings about Pluto's atmosphere?"
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1285740,
+              "end_ms": 1286700,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1287360,
+              "end_ms": 1290600,
+              "text": "What is said to determine the overall temperature on Earth?"
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1303740,
+              "end_ms": 1304820,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1305520,
+              "end_ms": 1308780,
+              "text": "What does the speaker say the researchers have to wait and see?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1322000,
+          "audio_end_ms": 1568810,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Parents can play a decisive role in cultivating their children’s musical talent.",
+                "B": "Children are embarrassed by parents’failure to appreciate their music.",
+                "C": "Parents can mould their 8- to 10-year-old children’s music taste.",
+                "D": "Children aged 8 to 10 are old enough to produce poetic lyrics."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1486000,
+              "audio_end_ms": 1505000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They start to show their own musical preference.",
+                "B": "They tend to be more influenced by their peers.",
+                "C": "They tend to gravitate away from their homes.",
+                "D": "They are more open to new genres of music."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1505000,
+              "audio_end_ms": 1523000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Enabling children to be receptive to music experts’suggestions.",
+                "B": "Helping children develop the ability to manage their emotions.",
+                "C": "Familiarising children with different schools of music.",
+                "D": "Introducing children to a variety of musical styles."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1523000,
+              "audio_end_ms": 1544000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "By enhancing children’s appreciation of their music.",
+                "B": "By pushing their music hard enough upon children.",
+                "C": "By attending their concerts and live music events with children.",
+                "D": "By introducing their music to children as early as possible."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1544000,
+              "audio_end_ms": 1568810
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 191,
+              "start_ms": 1322000,
+              "end_ms": 1322980,
+              "text": "Recording 3."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1323940,
+              "end_ms": 1331000,
+              "text": "Parents have a small window where they can influence their 8- to 10-year-old children's music taste, researchers have concluded."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1331700,
+              "end_ms": 1343340,
+              "text": "The 24-month time frame comes at an age when youngsters are old enough to appreciate poetic lyrics and snappy tunes, but have not yet started to be embarrassed by their mother and father's preferences."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1344140,
+              "end_ms": 1355100,
+              "text": "Dr. Hauke Egermann, a lecturer in music at the University of York, carried out a literature review into more than a dozen studies looking at parental musical influence."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1356000,
+              "end_ms": 1364960,
+              "text": "Children have an openness to new music, and this means parents have an important role to play in developing the musical preferences of their kids, he said."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1365740,
+              "end_ms": 1374080,
+              "text": "However, time is of the essence, as parental influence is most likely to be effective during the critical time period before age 10."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1374640,
+              "end_ms": 1381780,
+              "text": "During adolescence, children tend to gravitate away from their parents' choices and are more influenced by their peers."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1382480,
+              "end_ms": 1396560,
+              "text": "A separate survey of 2,000 British parents by music streaming service Deezer also found that nearly four-fifths of parents agreed that their children were far more receptive to their musical suggestions before the age of 10."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1397380,
+              "end_ms": 1404840,
+              "text": "In contrast, just 10% of parents reported positive reactions from their teenage children when they shared their favourite music."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1405680,
+              "end_ms": 1413540,
+              "text": "Some 79% of fathers said they had tried to influence their children's music, but just 69% of mothers."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1414360,
+              "end_ms": 1427240,
+              "text": "However, mothers were more effective, with 38% reporting that their kids loved the tunes they shared, compared to 30% of dads who in some cases said their children cried or even fell asleep."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1427240,
+              "end_ms": 1436340,
+              "text": "Dr. Hauke Egermann claims introducing children to a variety of musical styles is the key to fostering good taste in later life."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1436960,
+              "end_ms": 1447680,
+              "text": "By playing children a variety of genres before this critical period, research on familiarisation suggests they will enjoy lots of different types of music as adults, he added."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1448300,
+              "end_ms": 1461120,
+              "text": "The benefits of having a wider taste in music include the ability to manage their emotions more effectively, socialise and bond with others more easily, and to have a better understanding of other cultures as well."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1462140,
+              "end_ms": 1471940,
+              "text": "Dr. Hauke Egermann advises parents not to push their favourite music too hard on their children, but instead play it as background music while a child is playing."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1472580,
+              "end_ms": 1479500,
+              "text": "They can also help create positive memories about artists and bands by going to concerts and live music events together."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1480540,
+              "end_ms": 1484900,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1485700,
+              "end_ms": 1486640,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1487400,
+              "end_ms": 1491680,
+              "text": "What do we learn from researchers' conclusion at the beginning of the talk?"
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1505080,
+              "end_ms": 1506280,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1506940,
+              "end_ms": 1510320,
+              "text": "What does Dr. Hauke Egermann say about adolescence?"
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1523640,
+              "end_ms": 1524880,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1525640,
+              "end_ms": 1530980,
+              "text": "What is the key to fostering good taste in later life according to Dr. Hauke Egermann?"
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1544340,
+              "end_ms": 1545560,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1546260,
+              "end_ms": 1551580,
+              "text": "How can parents help children create positive memories about artists and bands?"
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1565220,
+              "end_ms": 1567460,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2026-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2026-06_02/meta.json",
+    "pdf_sha256": "7616f631dd8758925e8a17f68cf826d38a7d5104177420b3334df87a4387555e",
+    "meta_sha256": "ae63f07eec256b1c3ffd8cbe396a416884faf5c9e6c9c2007de35fa05f984171",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "371a41a95fabd02e2f48dbbae524733e73300ec52a709413864d6a9918b557a6",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2026-06_02/audio.mp3",
+    "generated_at": "2026-10-09T11:23:42.017463+00:00",
+    "review_status": "machine_transcribed",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1568810
+  }
+}

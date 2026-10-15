@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "0dbcd24f8aeb9894178e2664e181156db85fa24e8cc9add46b598295e40844d6"
+    },
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "0dbcd24f8aeb9894178e2664e181156db85fa24e8cc9add46b598295e40844d6"
+    },
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "sha256": "0dbcd24f8aeb9894178e2664e181156db85fa24e8cc9add46b598295e40844d6"
+    }
+  ],
+  "definitions": 2,
+  "highlighted": "n. 权利，权益",
+  "quickSave": "passed",
+  "editedSave": "passed",
+  "detailReusesResult": true,
+  "requestModel": "gemini-3.8-flash-high",
+  "responses": [
+    {
+      "status": 200,
+      "model": "gemini-3.8-flash-n"
+    }
+  ],
+  "pageErrors": []
+}

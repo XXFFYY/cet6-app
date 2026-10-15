@@ -1,0 +1,25 @@
+{
+  "passed": 8,
+  "checks": [
+    "15 cards show POS and Chinese meanings; dictionary hits render while one missing-word batch is pending",
+    "hide/show during and after loading does not duplicate queries",
+    "clicking a translated word card still fills [26] and preserves selected/used states",
+    "fresh page reload reads IndexedDB; successful missing-word results are persisted without repeat requests",
+    "a fully local 15-word bank makes no network request",
+    "switching banks while a response is pending cannot overwrite the active bank or its loading state",
+    "partial/invalid results retain successful meanings; endpoint failure is retryable and only remaining words are queried",
+    "concurrent overlapping requests and duplicate word forms share each pending word query"
+  ],
+  "initialMissingWords": [
+    "buffer",
+    "crave",
+    "demographics",
+    "legitimately",
+    "mandated",
+    "substantially",
+    "underlie"
+  ],
+  "cacheEntries": 7,
+  "translationModel": "gemini-3.8-flash-high",
+  "pageErrors": []
+}

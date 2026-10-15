@@ -1,0 +1,1075 @@
+{
+  "schema_version": "1.0.0",
+  "content_version": "2023.12.1-v1",
+  "paper_id": "cet6_2023_12_set1",
+  "meta": {
+    "title": "2023年12月大学英语六级考试第一套试卷",
+    "exam_session": "2023-12",
+    "variant": "set1",
+    "authenticity": "verified",
+    "coverage": [
+      "careful_reading"
+    ],
+    "source_ids": [
+      "src_nytimes_2020",
+      "src_bps_nature_2022",
+      "src_official_cet6_answer"
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "src_nytimes_2020",
+      "kind": "editorial",
+      "locator": "https://www.nytimes.com/2020/11/28/opinion/wages-economic-growth.html",
+      "verification": "checked"
+    },
+    {
+      "source_id": "src_bps_nature_2022",
+      "kind": "paper",
+      "locator": "https://www.nature.com/articles/s41593-022-01012-w",
+      "verification": "checked"
+    },
+    {
+      "source_id": "src_official_cet6_answer",
+      "kind": "answer_key",
+      "locator": "CET-6 December 2023 Set 1 Official Key",
+      "verification": "checked"
+    }
+  ],
+  "audio_assets": [],
+  "units": [
+    {
+      "unit_id": "unit_careful_reading_p1",
+      "type": "careful_reading",
+      "title": "Section C Careful Reading - Passage One",
+      "source_ids": [
+        "src_nytimes_2020"
+      ],
+      "paragraphs": [
+        {
+          "paragraph_id": "p1_para1",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s1",
+              "text": "One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts.",
+              "translation_zh": "近几十年来，共和党最大的成功之一就是不遗余力地宣传一个促进经济增长的简单公式：减税。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para2",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s2",
+              "text": "The formula doesn’t work, but that has not affected its popularity.",
+              "translation_zh": "这个公式并不奏效，但这并未影响它的流行。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s4",
+              "text": "And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para3",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s5",
+              "text": "Democratic politicians have tended to campaign on helping people left behind by economic growth.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s6",
+              "text": "When Democrats do talk about encouraging economic growth, they often sound like Republicans.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para4",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s7",
+              "text": "This is not just a political problem for Democrats; it is an economic problem for the United States.",
+              "translation_zh": "这不仅是民主党面临的政治问题，也是美国面临的经济问题。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s8",
+              "text": "The nation needs a better story about the drivers of economic growth.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s9",
+              "text": "The painful lessons of recent decades point to a promising candidate: higher wages.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para5",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s10",
+              "text": "Raising the wages of American workers ought to be the priority of economic policymakers.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s11",
+              "text": "We’d all be better off paying less attention to quarterly updates on the growth of the nation’s gross domestic product (GDP) and focusing instead on the growth of workers’ paychecks.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para6",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s12",
+              "text": "Set aside, for the moment, the familiar argument for higher wages: fairness.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s13",
+              "text": "The argument here is that higher wages can fuel the engine of economic growth.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para7",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s14",
+              "text": "Perhaps the most famous illustration of the benefits is the story of Henry Ford’s decision in 1914 to pay $5 a day to workers on his Model T assembly lines.",
+              "translation_zh": "关于这些益处，最著名的例子或许是亨利·福特在1914年决定向其T型车装配线上的工人支付每天5美元工资的故事。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s15",
+              "text": "He did it to increase production — he was paying a premium to maintain a reliable workforce.",
+              "translation_zh": "他这样做是为了增加产量——他通过支付较高工资来保持一支可靠的劳动力队伍。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s16",
+              "text": "The unexpected benefit was that Ford’s factory workers became Ford customers, too.",
+              "translation_zh": "一个意外的好处是，福特工厂的工人也成为了福特汽车的顾客。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para8",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s17",
+              "text": "The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more.",
+              "translation_zh": "同样的逻辑如今依然成立：消费推动美国经济，而工资更高的劳动者能够花更多的钱。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para9",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s19",
+              "text": "Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para10",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s21",
+              "text": "The conventional wisdom held that productivity growth was the only route to higher wages.",
+              "translation_zh": "传统观念认为，生产率增长是提高工资的唯一途径。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s22",
+              "text": "Through that lens, efforts to negotiate higher wages were counterproductive.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s23",
+              "text": "Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none.",
+              "translation_zh": "最低工资法会增加失业，因为可用于工资的资金总量有限；如果一些人拿得更多，其他人就会一无所获。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para11",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s25",
+              "text": "It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity.",
+              "translation_zh": "正是在这种世界观之下，减税能够带来繁荣的论点开始流行。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s26",
+              "text": "Rich people would invest, productivity would increase, wages would rise.",
+              "translation_zh": "富人会投资，生产率会提高，工资也会增长。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para12",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p1_s27",
+              "text": "In the real world, things are more complicated.",
+              "translation_zh": "在现实世界中，情况更为复杂。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s28",
+              "text": "Wages are influenced by a tug of war between employers and workers, and employers have been winning.",
+              "translation_zh": "工资受到雇主与劳动者之间拉锯较量的影响，而雇主一直占据上风。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s29",
+              "text": "One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p1_s30",
+              "text": "Productivity has more than doubled; wages have lagged far behind.",
+              "translation_zh": "生产率已增长到原来的两倍以上，而工资增长却远远落后。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p1_para13",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "speaker": null,
+              "core_tokens": [],
+              "sentence_id": "p1_s31",
+              "text": "A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
+              "translation_zh": ""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "q46",
+          "number": 46,
+          "kind": "single_choice",
+          "stem": "Why does the formula of tax cuts remain popular though ineffective?",
+          "options": [
+            {
+              "option_id": "q46_opt_a",
+              "label": "A",
+              "text": "Its critics’ voice has not been heard throughout the country."
+            },
+            {
+              "option_id": "q46_opt_b",
+              "label": "B",
+              "text": "There seem to be no other options available to replace it."
+            },
+            {
+              "option_id": "q46_opt_c",
+              "label": "C",
+              "text": "The cult of tax cuts has been relentlessly propagated by all policymakers."
+            },
+            {
+              "option_id": "q46_opt_d",
+              "label": "D",
+              "text": "There appears to be a misunderstanding of the formula among the public."
+            }
+          ],
+          "answer_option_id": "q46_opt_b",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p1_s2",
+            "p1_s4"
+          ],
+          "explanation_zh": "题干询问减税公式虽无效却仍流行的原因。p1_s2说明这一反差，p1_s4进一步指出它虽有许多批评者，却“缺乏显而易见的竞争者”。这里的rivals指可替代减税的增长方案，与B项“似乎没有其他可替代的方案”对应。p1_s3提到人们喜欢减税，但四个选项中只有B概括了原文明确给出的替代方案不足这一原因。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p1_s4",
+              "source_span": {
+                "start": 62,
+                "end": 86,
+                "quote": "lacks for obvious rivals"
+              },
+              "option_id": "q46_opt_b",
+              "target_span": {
+                "start": 17,
+                "end": 57,
+                "quote": "no other options available to replace it"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "rivals指与减税竞争的政策方案；缺乏竞争者改写为没有其他可替代方案。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q47",
+          "number": 47,
+          "kind": "single_choice",
+          "stem": "What does the author think is a more effective measure for driving economic growth in the U.S.?",
+          "options": [
+            {
+              "option_id": "q47_opt_a",
+              "label": "A",
+              "text": "Aiding people left behind by economic growth."
+            },
+            {
+              "option_id": "q47_opt_b",
+              "label": "B",
+              "text": "Prioritizing the growth of the nation’s GDP."
+            },
+            {
+              "option_id": "q47_opt_c",
+              "label": "C",
+              "text": "Increasing the compensation for labor."
+            },
+            {
+              "option_id": "q47_opt_d",
+              "label": "D",
+              "text": "Introducing even more extensive tax cuts."
+            }
+          ],
+          "answer_option_id": "q47_opt_c",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p1_s9",
+            "p1_s10",
+            "p1_s13"
+          ],
+          "explanation_zh": "作者在p1_s9提出higher wages作为促进增长的有希望的方案，p1_s10明确将提高劳动者工资列为政策优先事项，p1_s13解释它能推动经济增长。C项中的compensation for labor是劳动报酬，与workers' wages同义，因此选C。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p1_s10",
+              "source_span": {
+                "start": 0,
+                "end": 37,
+                "quote": "Raising the wages of American workers"
+              },
+              "option_id": "q47_opt_c",
+              "target_span": {
+                "start": 0,
+                "end": 37,
+                "quote": "Increasing the compensation for labor"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "Raising对应Increasing，劳动者工资对应劳动报酬。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q48",
+          "number": 48,
+          "kind": "single_choice",
+          "stem": "What is the logic underlying the author’s viewpoint?",
+          "options": [
+            {
+              "option_id": "q48_opt_a",
+              "label": "A",
+              "text": "The growth of workers’ paychecks ultimately boosts the nation’s economy."
+            },
+            {
+              "option_id": "q48_opt_b",
+              "label": "B",
+              "text": "Paying a premium to maintain a reliable workforce attracts more customers."
+            },
+            {
+              "option_id": "q48_opt_c",
+              "label": "C",
+              "text": "Consumption stimulates the desire for higher wages."
+            },
+            {
+              "option_id": "q48_opt_d",
+              "label": "D",
+              "text": "Familiar arguments for higher wages are outdated."
+            }
+          ],
+          "answer_option_id": "q48_opt_a",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p1_s13",
+            "p1_s16",
+            "p1_s17"
+          ],
+          "explanation_zh": "作者的逻辑链是工资提高→劳动者可支出更多→消费增加→经济增长。p1_s17直接说明消费驱动美国经济，而工资更高的人可以花更多钱；福特工人成为顾客的例子也支持这一链条。A项把这层机制概括为工资增长最终提振国家经济，因此选A。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p1_s13",
+              "source_span": {
+                "start": 26,
+                "end": 77,
+                "quote": "higher wages can fuel the engine of economic growth"
+              },
+              "option_id": "q48_opt_a",
+              "target_span": {
+                "start": 0,
+                "end": 71,
+                "quote": "The growth of workers’ paychecks ultimately boosts the nation’s economy"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "higher wages对应工资收入增长，stoke the engine of economic growth对应提振国家经济；消费机制见p1_s17。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q49",
+          "number": 49,
+          "kind": "single_choice",
+          "stem": "What is the basis for higher wages according to the conventional wisdom?",
+          "options": [
+            {
+              "option_id": "q49_opt_a",
+              "label": "A",
+              "text": "Fairness in distribution."
+            },
+            {
+              "option_id": "q49_opt_b",
+              "label": "B",
+              "text": "Increase in productivity."
+            },
+            {
+              "option_id": "q49_opt_c",
+              "label": "C",
+              "text": "The priority of economic policymakers."
+            },
+            {
+              "option_id": "q49_opt_d",
+              "label": "D",
+              "text": "The unerring judgment of market forces."
+            }
+          ],
+          "answer_option_id": "q49_opt_b",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p1_s21"
+          ],
+          "explanation_zh": "题干中的according to the conventional wisdom定位到p1_s21。该句明确指出传统观念认为productivity growth是提高工资的唯一途径，B项Increase in productivity直接同义改写，因此选B。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p1_s21",
+              "source_span": {
+                "start": 34,
+                "end": 53,
+                "quote": "productivity growth"
+              },
+              "option_id": "q49_opt_b",
+              "target_span": {
+                "start": 0,
+                "end": 24,
+                "quote": "Increase in productivity"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "growth与increase同义，生产率增长对应生产率提高。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q50",
+          "number": 50,
+          "kind": "single_choice",
+          "stem": "What do we learn about things in the real world in America for the past 50 years or so?",
+          "options": [
+            {
+              "option_id": "q50_opt_a",
+              "label": "A",
+              "text": "People have failed to see a corresponding increase in wages and in productivity."
+            },
+            {
+              "option_id": "q50_opt_b",
+              "label": "B",
+              "text": "People have been disheartened by the widening gap between the haves and have-nots."
+            },
+            {
+              "option_id": "q50_opt_c",
+              "label": "C",
+              "text": "People have witnessed a tug of war between Republicans and Democrats over tax cuts."
+            },
+            {
+              "option_id": "q50_opt_d",
+              "label": "D",
+              "text": "People have seen the link disappearing between productivity and workers’ well-being."
+            }
+          ],
+          "answer_option_id": "q50_opt_a",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p1_s29",
+            "p1_s30"
+          ],
+          "explanation_zh": "题干的“过去约50年”对应p1_s29的since roughly 1970。该句指出生产率和工资增长出现巨大差距，p1_s30具体说明生产率已超过翻倍，而工资远远落后。A项的failed to see a corresponding increase表示两者没有同步增长，与原文一致，因此选A。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p1_s29",
+              "source_span": {
+                "start": 31,
+                "end": 91,
+                "quote": "the widening gap between productivity growth and wage growth"
+              },
+              "option_id": "q50_opt_a",
+              "target_span": {
+                "start": 12,
+                "end": 79,
+                "quote": "failed to see a corresponding increase in wages and in productivity"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "两种增长之间存在巨大差距，改写为工资与生产率没有出现相应、同步的增长。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        }
+      ]
+    },
+    {
+      "unit_id": "unit_careful_reading_p2",
+      "type": "careful_reading",
+      "title": "Section C Careful Reading - Passage Two",
+      "source_ids": [
+        "src_bps_nature_2022"
+      ],
+      "paragraphs": [
+        {
+          "paragraph_id": "p2_para1",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s1",
+              "text": "Journal editors decide what gets published and what doesn’t, affecting the careers of other academics and influencing the direction that a field takes.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s2",
+              "text": "You’d hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities.",
+              "translation_zh": "因此，你会希望期刊尽其所能建立一个多元化的编委会，体现不同的声音、经历和身份。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para2",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s3",
+              "text": "Unfortunately a new study in Nature Neuroscience makes for disheartening reading.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s4",
+              "text": "The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the field and influencing the kind of research that gets published.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para3",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s9",
+              "text": "Men were found to account for 60% of the editors of psychology journals.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s10",
+              "text": "There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the journals.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s11",
+              "text": "Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para4",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s14",
+              "text": "The differences were even starker in the neuroscience journals: 70% of editors were male, and men held the majority of editorial positions in 88% of journals.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s15",
+              "text": "In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience — a finding that reveals enduring gender disparities in the field more broadly.",
+              "translation_zh": "在这个领域，女性编辑的比例并未显著低于女性在神经科学研究人员中的比例；这一发现揭示了该领域更广泛且长期存在的性别差异。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para5",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s17",
+              "text": "Based on their results, the team concludes that “the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and neuroscience.”",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para6",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s18",
+              "text": "Gender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it’s argued that as time goes on and more women rise to senior roles, the field will become more equal.",
+              "translation_zh": "科学界的性别不平等往往被归因于资深学者更可能是男性，因为历史上科学由男性主导；有人认为，随着时间推移、更多女性进入资深职位，这一领域会变得更加平等。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s19",
+              "text": "Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para7",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "sentence_id": "p2_s20",
+              "text": "This implies that a lack of female academics is not the problem.",
+              "translation_zh": "这表明，问题并不在于女性学者不足。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s21",
+              "text": "Instead, there are structural reasons that women are disadvantaged in science.",
+              "translation_zh": "",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s22",
+              "text": "Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants — the kinds of things that journals look for when deciding who to appoint.",
+              "translation_zh": "例如，女性薪资较低，还承担更多育儿责任，这可能导致她们发表的论文和获得的科研资助更少，而这些正是期刊决定任命谁时看重的因素。",
+              "speaker": null,
+              "core_tokens": []
+            },
+            {
+              "sentence_id": "p2_s23",
+              "text": "Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers.",
+              "translation_zh": "我们不应仅仅将编委会的不平等归咎于传统，而应积极消除这些现存障碍。",
+              "speaker": null,
+              "core_tokens": []
+            }
+          ]
+        },
+        {
+          "paragraph_id": "p2_para8",
+          "translation_zh": "",
+          "sentences": [
+            {
+              "speaker": null,
+              "core_tokens": [],
+              "sentence_id": "p2_s24",
+              "text": "A lack of diversity among journal editors also likely contributes to psychology’s WEIRD problem.",
+              "translation_zh": ""
+            },
+            {
+              "speaker": null,
+              "core_tokens": [],
+              "sentence_id": "p2_s25",
+              "text": "If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not.",
+              "translation_zh": ""
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "q51",
+          "number": 51,
+          "kind": "single_choice",
+          "stem": "What would we expect an editorial board of an academic journal to exhibit in view of its important responsibilities?",
+          "options": [
+            {
+              "option_id": "q51_opt_a",
+              "label": "A",
+              "text": "Insight."
+            },
+            {
+              "option_id": "q51_opt_b",
+              "label": "B",
+              "text": "Expertise."
+            },
+            {
+              "option_id": "q51_opt_c",
+              "label": "C",
+              "text": "Integrity."
+            },
+            {
+              "option_id": "q51_opt_d",
+              "label": "D",
+              "text": "Diversity."
+            }
+          ],
+          "answer_option_id": "q51_opt_d",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p2_s1",
+            "p2_s2"
+          ],
+          "explanation_zh": "p2_s1介绍编辑作为科学守门人的重要职责，p2_s2据此提出期刊应建立diverse editorial board，反映不同声音、经历和身份。D项Diversity与diverse构成词性转换，直接回答题干，因此选D。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p2_s2",
+              "source_span": {
+                "start": 76,
+                "end": 83,
+                "quote": "diverse"
+              },
+              "option_id": "q51_opt_d",
+              "target_span": {
+                "start": 0,
+                "end": 9,
+                "quote": "Diversity"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "形容词diverse改写为名词Diversity，均表示多元性。"
+            }
+          ],
+          "distractors": [
+            {
+              "option_id": "q51_opt_c",
+              "error_type": "unsupported",
+              "reason_zh": "Integrity指正直或诚信，原文没有在这里提出这一属性；它不等同于diverse。",
+              "evidence_sentence_ids": [
+                "p2_s2"
+              ]
+            }
+          ],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q52",
+          "number": 52,
+          "kind": "single_choice",
+          "stem": "What do we learn from the findings of a new study in Nature Neuroscience?",
+          "options": [
+            {
+              "option_id": "q52_opt_a",
+              "label": "A",
+              "text": "The majority of top psychology and neuroscience journals reflect a variety of voices, experiences and identities."
+            },
+            {
+              "option_id": "q52_opt_b",
+              "label": "B",
+              "text": "The editorial boards of most psychology and neuroscience journals do influence the direction their field takes."
+            },
+            {
+              "option_id": "q52_opt_c",
+              "label": "C",
+              "text": "The editorial boards of the most important journals in psychology and neuroscience are maledominated."
+            },
+            {
+              "option_id": "q52_opt_d",
+              "label": "D",
+              "text": "The majority of editors in top psychology and neuroscience journals have relevant backgrounds."
+            }
+          ],
+          "answer_option_id": "q52_opt_c",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p2_s4",
+            "p2_s9",
+            "p2_s14"
+          ],
+          "explanation_zh": "新研究的总体发现见p2_s4：顶尖心理学和神经科学期刊的多数编辑为男性。p2_s9和p2_s14分别提供心理学60%、神经科学70%的数据支持。C项male-dominated概括了多数编辑为男性，因此选C。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p2_s4",
+              "source_span": {
+                "start": 20,
+                "end": 96,
+                "quote": "the majority of editors in top psychology and neuroscience journals are male"
+              },
+              "option_id": "q52_opt_c",
+              "target_span": {
+                "start": 0,
+                "end": 100,
+                "quote": "The editorial boards of the most important journals in psychology and neuroscience are maledominated"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "majority ... are male改写为male-dominated；top journals对应most important journals。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q53",
+          "number": 53,
+          "kind": "single_choice",
+          "stem": "What fact does the author highlight concerning the gender differences in editors of psychology journals?",
+          "options": [
+            {
+              "option_id": "q53_opt_a",
+              "label": "A",
+              "text": "There were quite a few female editors who also distinguished themselves as influential psychology researchers."
+            },
+            {
+              "option_id": "q53_opt_b",
+              "label": "B",
+              "text": "The number of female editors was simply disproportionate to that of women engaged in psychology research."
+            },
+            {
+              "option_id": "q53_opt_c",
+              "label": "C",
+              "text": "The proportion of female editors was increasingly lower at senior levels."
+            },
+            {
+              "option_id": "q53_opt_d",
+              "label": "D",
+              "text": "There were few female editors who could move up to senior positions."
+            }
+          ],
+          "answer_option_id": "q53_opt_b",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p2_s9",
+            "p2_s10",
+            "p2_s11"
+          ],
+          "explanation_zh": "题干中的highlight对应p2_s11的Crucially。该句强调女性编辑所占比例显著低于女性在心理学研究人员中的总体比例，说明编辑代表性与研究群体构成不相称。B项disproportionate to概括这一失衡，因此选B。这里比较的是相应群体中的比例，不是直接比较两个群体的绝对人数。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p2_s11",
+              "source_span": {
+                "start": 11,
+                "end": 127,
+                "quote": "the proportion of female editors was significantly lower than the overall proportion of women psychology researchers"
+              },
+              "option_id": "q53_opt_b",
+              "target_span": {
+                "start": 40,
+                "end": 104,
+                "quote": "disproportionate to that of women engaged in psychology research"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "女性编辑占比低于女性心理学研究者占比，改写为女性编辑的代表性与研究人员构成不相称。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q54",
+          "number": 54,
+          "kind": "single_choice",
+          "stem": "What can we infer from the conclusion drawn by the team of the new study on the basis of their findings?",
+          "options": [
+            {
+              "option_id": "q54_opt_a",
+              "label": "A",
+              "text": "Women’s views are underrepresented in the editorial boards of top psychology and neuroscience journals."
+            },
+            {
+              "option_id": "q54_opt_b",
+              "label": "B",
+              "text": "Male editors of top psychology and neuroscience journals tend to be biased against their female colleagues."
+            },
+            {
+              "option_id": "q54_opt_c",
+              "label": "C",
+              "text": "Male researchers have enough representation in the editorial boards to ensure their publications."
+            },
+            {
+              "option_id": "q54_opt_d",
+              "label": "D",
+              "text": "Female editors have to struggle to get women’s research articles published in academic journals."
+            }
+          ],
+          "answer_option_id": "q54_opt_a",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p2_s17"
+          ],
+          "explanation_zh": "p2_s17指出，男性尤其美国男性的观念、价值和决策偏向在顶尖期刊编辑职位中获得过度代表。由性别代表性的失衡，可以推知女性观点在编委会中代表不足，正是A项。该推论针对编委会的声音分布，不能直接扩大成特定地区研究受到忽视或决策过程不透明。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p2_s17",
+              "source_span": {
+                "start": 49,
+                "end": 120,
+                "quote": "the ideas, values and decision-making biases of men are overrepresented"
+              },
+              "option_id": "q54_opt_a",
+              "target_span": {
+                "start": 0,
+                "end": 34,
+                "quote": "Women’s views are underrepresented"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "男性观点被过度代表，在性别代表性语境中可反向推知女性观点代表不足；这是题干要求的推论。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        },
+        {
+          "question_id": "q55",
+          "number": 55,
+          "kind": "single_choice",
+          "stem": "What does the author suggest we do instead of simply blaming the inequality of editorial boards on tradition?",
+          "options": [
+            {
+              "option_id": "q55_opt_a",
+              "label": "A",
+              "text": "Strike a balance between male and female editors."
+            },
+            {
+              "option_id": "q55_opt_b",
+              "label": "B",
+              "text": "Increase women’s employment in senior positions."
+            },
+            {
+              "option_id": "q55_opt_c",
+              "label": "C",
+              "text": "Enlarge the body of female academics."
+            },
+            {
+              "option_id": "q55_opt_d",
+              "label": "D",
+              "text": "Implement overall structural reforms."
+            }
+          ],
+          "answer_option_id": "q55_opt_d",
+          "answer_source_id": "src_official_cet6_answer",
+          "clue_sentence_ids": [
+            "p2_s20",
+            "p2_s21",
+            "p2_s22",
+            "p2_s23"
+          ],
+          "explanation_zh": "最后一段先排除女性学者不足这一解释，再指出女性面临薪资、育儿责任等结构性障碍。p2_s23主张积极消除现存障碍，而不是只归咎于传统。D项整体结构性改革概括了消除这些结构性原因的要求；A、B、C只涉及某个方面，无法概括作者的整体建议。",
+          "paraphrase_matrix": [
+            {
+              "sentence_id": "p2_s23",
+              "source_span": {
+                "start": 89,
+                "end": 135,
+                "quote": "actively breaking down these existing barriers"
+              },
+              "option_id": "q55_opt_d",
+              "target_span": {
+                "start": 0,
+                "end": 36,
+                "quote": "Implement overall structural reforms"
+              },
+              "relation": "paraphrase",
+              "explanation_zh": "these existing barriers承接p2_s21的structural reasons；积极消除这些障碍可概括为实施整体结构性改革。"
+            }
+          ],
+          "distractors": [],
+          "review_status": "reviewed"
+        }
+      ]
+    }
+  ],
+  "ground_truth_alignment": {
+    "paper_id": "cet6_2023-12_01",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "options_from_authority": true
+  }
+}

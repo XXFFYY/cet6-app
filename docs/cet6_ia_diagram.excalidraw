@@ -1,0 +1,1258 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "hermes-agent",
+  "elements": [
+    {
+      "type": "rectangle",
+      "id": "zone_l0",
+      "x": 60,
+      "y": 40,
+      "width": 1100,
+      "height": 160,
+      "strokeColor": "#ced4da",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_zone_l0",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_zone_l0",
+      "x": 70,
+      "y": 108.8,
+      "width": 1080,
+      "height": 22.4,
+      "text": "L0 唤醒与断点直达层 (0决策入口)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "zone_l0",
+      "originalText": "L0 唤醒与断点直达层 (0决策入口)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "card_resume",
+      "x": 100,
+      "y": 90,
+      "width": 480,
+      "height": 85,
+      "strokeColor": "#5f3dc4",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_card_resume",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_card_resume",
+      "x": 110,
+      "y": 121.3,
+      "width": 460,
+      "height": 22.4,
+      "text": "【断点直达卡】\n继续：2023-12 卷一听力 第12题\n点击直接恢复上下文与播放秒数",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card_resume",
+      "originalText": "【断点直达卡】\n继续：2023-12 卷一听力 第12题\n点击直接恢复上下文与播放秒数",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "card_goal",
+      "x": 620,
+      "y": 90,
+      "width": 480,
+      "height": 85,
+      "strokeColor": "#1971c2",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_card_goal",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_card_goal",
+      "x": 630,
+      "y": 121.3,
+      "width": 460,
+      "height": 22.4,
+      "text": "【今日备考工作台】\n目标进度条 + 59套全量真题就绪\n快捷模式入口 (选词A / 匹配B / 仔细C)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "card_goal",
+      "originalText": "【今日备考工作台】\n目标进度条 + 59套全量真题就绪\n快捷模式入口 (选词A / 匹配B / 仔细C)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "zone_l1",
+      "x": 60,
+      "y": 240,
+      "width": 1100,
+      "height": 200,
+      "strokeColor": "#ced4da",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_zone_l1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_zone_l1",
+      "x": 70,
+      "y": 328.8,
+      "width": 1080,
+      "height": 22.4,
+      "text": "L1 浏览大厅层 (保留底部 4-Tab 导航，自由横向切换)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "zone_l1",
+      "originalText": "L1 浏览大厅层 (保留底部 4-Tab 导航，自由横向切换)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "tab_home",
+      "x": 100,
+      "y": 290,
+      "width": 240,
+      "height": 120,
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_tab_home",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_tab_home",
+      "x": 110,
+      "y": 338.8,
+      "width": 220,
+      "height": 22.4,
+      "text": "【Tab 1: 首页】\n今日任务看板\n题型专项突破入口",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tab_home",
+      "originalText": "【Tab 1: 首页】\n今日任务看板\n题型专项突破入口",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "tab_library",
+      "x": 380,
+      "y": 290,
+      "width": 240,
+      "height": 120,
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_tab_library",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_tab_library",
+      "x": 390,
+      "y": 338.8,
+      "width": 220,
+      "height": 22.4,
+      "text": "【Tab 2: 真题库】\n2016-2026 年份筛选\n59 套试卷列表与完成度",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tab_library",
+      "originalText": "【Tab 2: 真题库】\n2016-2026 年份筛选\n59 套试卷列表与完成度",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "tab_vocab",
+      "x": 660,
+      "y": 290,
+      "width": 240,
+      "height": 120,
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_tab_vocab",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_tab_vocab",
+      "x": 670,
+      "y": 338.8,
+      "width": 220,
+      "height": 22.4,
+      "text": "【Tab 3: 生词本】\n艾宾浩斯复习流\n真题长难词 / 听力生词",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tab_vocab",
+      "originalText": "【Tab 3: 生词本】\n艾宾浩斯复习流\n真题长难词 / 听力生词",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "tab_stats",
+      "x": 940,
+      "y": 290,
+      "width": 180,
+      "height": 120,
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_tab_stats",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_tab_stats",
+      "x": 950,
+      "y": 338.8,
+      "width": 160,
+      "height": 22.4,
+      "text": "【Tab 4: 学情错题】\n错题重练本\n薄弱题型与得分分析",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tab_stats",
+      "originalText": "【Tab 4: 学情错题】\n错题重练本\n薄弱题型与得分分析",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "zone_l2",
+      "x": 60,
+      "y": 480,
+      "width": 1100,
+      "height": 240,
+      "strokeColor": "#f59f00",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_zone_l2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_zone_l2",
+      "x": 70,
+      "y": 588.8,
+      "width": 1080,
+      "height": 22.4,
+      "text": "L2 沉浸做题工作台 (彻底收起底部 Tab 栏，进入全屏专注心流)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "zone_l2",
+      "originalText": "L2 沉浸做题工作台 (彻底收起底部 Tab 栏，进入全屏专注心流)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "ws_listening",
+      "x": 100,
+      "y": 540,
+      "width": 480,
+      "height": 150,
+      "strokeColor": "#2b8a3e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_ws_listening",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_ws_listening",
+      "x": 110,
+      "y": 603.8,
+      "width": 460,
+      "height": 22.4,
+      "text": "【听力沉浸工作台】\n- 顶部：返回上一层(保留历史栈) + 题号导航\n- 主区：句子级时间戳同步 + 实时中英译文\n- 底部：全功能播放控制条 (倍速/句子循环)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ws_listening",
+      "originalText": "【听力沉浸工作台】\n- 顶部：返回上一层(保留历史栈) + 题号导航\n- 主区：句子级时间戳同步 + 实时中英译文\n- 底部：全功能播放控制条 (倍速/句子循环)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "ws_reading",
+      "x": 620,
+      "y": 540,
+      "width": 480,
+      "height": 150,
+      "strokeColor": "#2b8a3e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_ws_reading",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_ws_reading",
+      "x": 630,
+      "y": 603.8,
+      "width": 460,
+      "height": 22.4,
+      "text": "【精读沉浸工作台】\n- Section A: 选词填空与词性筛选\n- Section B: 长篇匹配段落联动\n- Section C: 仔细阅读 60:40 分屏与锚点定位",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "ws_reading",
+      "originalText": "【精读沉浸工作台】\n- Section A: 选词填空与词性筛选\n- Section B: 长篇匹配段落联动\n- Section C: 仔细阅读 60:40 分屏与锚点定位",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "zone_l3",
+      "x": 60,
+      "y": 760,
+      "width": 1100,
+      "height": 170,
+      "strokeColor": "#ced4da",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_zone_l3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_zone_l3",
+      "x": 70,
+      "y": 833.8,
+      "width": 1080,
+      "height": 22.4,
+      "text": "L3 即时上下文浮层 (Bottom Sheet / Popover，不跳新页，原地解决)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "zone_l3",
+      "originalText": "L3 即时上下文浮层 (Bottom Sheet / Popover，不跳新页，原地解决)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sheet_dict",
+      "x": 100,
+      "y": 810,
+      "width": 320,
+      "height": 95,
+      "strokeColor": "#0ca678",
+      "backgroundColor": "#c3fae8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_sheet_dict",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_sheet_dict",
+      "x": 110,
+      "y": 847.0,
+      "width": 300,
+      "height": 21.0,
+      "text": "【即时查词抽屉】\n点击文中生词就地展开释义\n音频不暂停 / 原文不跳出",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sheet_dict",
+      "originalText": "【即时查词抽屉】\n点击文中生词就地展开释义\n音频不暂停 / 原文不跳出",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sheet_answer",
+      "x": 460,
+      "y": 810,
+      "width": 320,
+      "height": 95,
+      "strokeColor": "#0ca678",
+      "backgroundColor": "#c3fae8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_sheet_answer",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_sheet_answer",
+      "x": 470,
+      "y": 847.0,
+      "width": 300,
+      "height": 21.0,
+      "text": "【答题卡抽屉】\n折叠式答题卡\n做题/改答案一滑即出",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sheet_answer",
+      "originalText": "【答题卡抽屉】\n折叠式答题卡\n做题/改答案一滑即出",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "sheet_ai_anchor",
+      "x": 820,
+      "y": 810,
+      "width": 300,
+      "height": 95,
+      "strokeColor": "#0ca678",
+      "backgroundColor": "#c3fae8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_sheet_ai_anchor",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_sheet_ai_anchor",
+      "x": 830,
+      "y": 847.0,
+      "width": 280,
+      "height": 21.0,
+      "text": "【AI 题眼解析浮窗】\n选项与文章定位溯源\n长难句语法结构拆解",
+      "fontSize": 15,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "sheet_ai_anchor",
+      "originalText": "【AI 题眼解析浮窗】\n选项与文章定位溯源\n长难句语法结构拆解",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "zone_l4",
+      "x": 60,
+      "y": 970,
+      "width": 1100,
+      "height": 170,
+      "strokeColor": "#ff8787",
+      "backgroundColor": "#fff5f5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_zone_l4",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_zone_l4",
+      "x": 70,
+      "y": 1043.8,
+      "width": 1080,
+      "height": 22.4,
+      "text": "L4 结算与成长闭环 (交卷即出诊断，绝不死胡同)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "zone_l4",
+      "originalText": "L4 结算与成长闭环 (交卷即出诊断，绝不死胡同)",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "report_view",
+      "x": 100,
+      "y": 1020,
+      "width": 360,
+      "height": 95,
+      "strokeColor": "#c92a2a",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_report_view",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_report_view",
+      "x": 110,
+      "y": 1056.3,
+      "width": 340,
+      "height": 22.4,
+      "text": "【答题诊断报告】\n得分雷达图 / 用时统计 / 错误题型分布",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "report_view",
+      "originalText": "【答题诊断报告】\n得分雷达图 / 用时统计 / 错误题型分布",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "action_error_review",
+      "x": 500,
+      "y": 1020,
+      "width": 310,
+      "height": 95,
+      "strokeColor": "#d9480f",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_action_error_review",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_action_error_review",
+      "x": 510,
+      "y": 1056.3,
+      "width": 290,
+      "height": 22.4,
+      "text": "【动作出口 A】\n一键进入错题专练\n直接看解析与原文题眼",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "action_error_review",
+      "originalText": "【动作出口 A】\n一键进入错题专练\n直接看解析与原文题眼",
+      "autoResize": true
+    },
+    {
+      "type": "rectangle",
+      "id": "action_sync_vocab",
+      "x": 850,
+      "y": 1020,
+      "width": 270,
+      "height": 95,
+      "strokeColor": "#d9480f",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "boundElements": [
+        {
+          "id": "t_action_sync_vocab",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_action_sync_vocab",
+      "x": 860,
+      "y": 1056.3,
+      "width": 250,
+      "height": 22.4,
+      "text": "【动作出口 B】\n将答卷生词一键归档\n进入生词本艾宾浩斯复习",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "strokeColor": "#1e1e1e",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "action_sync_vocab",
+      "originalText": "【动作出口 B】\n将答卷生词一键归档\n进入生词本艾宾浩斯复习",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_resume_listen",
+      "x": 340,
+      "y": 175,
+      "width": 0,
+      "height": 365,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          365
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "solid",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "card_resume",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "ws_listening",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_resume_listen",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_resume_listen",
+      "x": 310.0,
+      "y": 345.5,
+      "width": 60,
+      "height": 20,
+      "text": "直达上次进度",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_resume_listen",
+      "originalText": "直达上次进度",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_home_listen",
+      "x": 220,
+      "y": 410,
+      "width": 20,
+      "height": 130,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          130
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "solid",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "tab_home",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "ws_listening",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_home_listen",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_home_listen",
+      "x": 200.0,
+      "y": 463.0,
+      "width": 60,
+      "height": 20,
+      "text": "选听力",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_home_listen",
+      "originalText": "选听力",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_lib_read",
+      "x": 500,
+      "y": 410,
+      "width": 200,
+      "height": 130,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          200,
+          130
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "solid",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "tab_library",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "ws_reading",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_lib_read",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_lib_read",
+      "x": 570.0,
+      "y": 463.0,
+      "width": 60,
+      "height": 20,
+      "text": "选卷做题",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_lib_read",
+      "originalText": "选卷做题",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_ws_dict",
+      "x": 260,
+      "y": 690,
+      "width": 0,
+      "height": 120,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          120
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "dashed",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "ws_listening",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "sheet_dict",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_ws_dict",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_ws_dict",
+      "x": 230.0,
+      "y": 738.0,
+      "width": 60,
+      "height": 20,
+      "text": "点击查词",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_ws_dict",
+      "originalText": "点击查词",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_ws_card",
+      "x": 780,
+      "y": 690,
+      "width": 160,
+      "height": 120,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -160,
+          120
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "dashed",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "ws_reading",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "sheet_answer",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_ws_card",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_ws_card",
+      "x": 670.0,
+      "y": 738.0,
+      "width": 60,
+      "height": 20,
+      "text": "展开题卡",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_ws_card",
+      "originalText": "展开题卡",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_finish_listen",
+      "x": 340,
+      "y": 690,
+      "width": 60,
+      "height": 330,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -60,
+          330
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "solid",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "ws_listening",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "report_view",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_finish_listen",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_finish_listen",
+      "x": 280.0,
+      "y": 843.0,
+      "width": 60,
+      "height": 20,
+      "text": "交卷结算",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_finish_listen",
+      "originalText": "交卷结算",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_finish_read",
+      "x": 860,
+      "y": 690,
+      "width": 540,
+      "height": 330,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -540,
+          330
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "solid",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "ws_reading",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "report_view",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_finish_read",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_finish_read",
+      "x": 560.0,
+      "y": 843.0,
+      "width": 60,
+      "height": 20,
+      "text": "完成作答",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_finish_read",
+      "originalText": "完成作答",
+      "autoResize": true
+    },
+    {
+      "type": "arrow",
+      "id": "arr_sync_vocab_tab",
+      "x": 985,
+      "y": 1020,
+      "width": 205,
+      "height": 610,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -205,
+          -610
+        ]
+      ],
+      "strokeColor": "#1e1e1e",
+      "strokeWidth": 2,
+      "roughness": 1,
+      "opacity": 100,
+      "strokeStyle": "dashed",
+      "endArrowhead": "arrow",
+      "startBinding": {
+        "elementId": "action_sync_vocab",
+        "fixedPoint": [
+          0.5,
+          1
+        ]
+      },
+      "endBinding": {
+        "elementId": "tab_vocab",
+        "fixedPoint": [
+          0.5,
+          0
+        ]
+      },
+      "boundElements": [
+        {
+          "id": "t_arr_sync_vocab_tab",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "t_arr_sync_vocab_tab",
+      "x": 852.5,
+      "y": 703.0,
+      "width": 60,
+      "height": 20,
+      "text": "更新生词资产",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "strokeColor": "#495057",
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "arr_sync_vocab_tab",
+      "originalText": "更新生词资产",
+      "autoResize": true
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff"
+  }
+}

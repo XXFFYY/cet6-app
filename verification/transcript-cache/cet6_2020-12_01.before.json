@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2020-12_01",
+  "meta": {
+    "title": "2020年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2020-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1540507
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2020-12/01/98de3f5de156628fa7ef5c5076df6985.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 38100,
+      "audio_end_ms": 455440,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 38100,
+          "audio_end_ms": 226200,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She has not received any letter from the man.",
+                "B": "Her claim has been completely disregarded;·",
+                "C": "She has failed 'to reach the manager again.",
+                "D": "Her house has not been repaired in time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 152240,
+              "audio_end_ms": 168700
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Their caravan was washed away by the flood.",
+                "B": "The ground floor of their cottage was flooded.",
+                "C": "Their entire house was destroyed by the flood.",
+                "D": "The roof of their cottage collapsed in the flood."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 168700,
+              "audio_end_ms": 187210
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "The woman's failure to pay her house insurance in time.",
+                "B": "The woman's inaccurate description of the whole incident.",
+                "C": "The woman's ignorance of the insurance company's policy.",
+                "D": "The woman's misreading of the insurance company's letter."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 187210,
+              "audio_end_ms": 207690
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Revise the terms and conditions of the contract.",
+                "B": "Consult her lawyer about the insurance policy.",
+                "C": "Talk to the manager of Safe House Insurance.",
+                "D": "File a lawsuit against the insurance company."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 207690,
+              "audio_end_ms": 226200
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 226200,
+          "audio_end_ms": 455440,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They are both worried about the negative impact of technology.",
+                "B": "They differ greatly in their knowledge of modem technology.",
+                "C": "They disagree about the future of AI technology.",
+                "D": "They work in different fields of AI technology."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 354659,
+              "audio_end_ms": 372810
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Stimulating and motivating.",
+                "B": "Simply writing Al software.",
+                "C": "More demanding and requiring special training.",
+                "D": "Less time-consuming and focusing on creation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 372810,
+              "audio_end_ms": 391340
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Old people would be taken care of solely by unfeeling robots.",
+                "B": "Humans would be tired of communicating with one another.",
+                "C": "Digital life could replace human civilization.",
+                "D": "There could be jobs nobody wants to do."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 391340,
+              "audio_end_ms": 408870
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It will be smarter than human beings.",
+                "B": "Chips will be inserted in human brains.",
+                "C": "It will take away humans'jobs altogether.",
+                "D": "Life will become like a science fiction film."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 408870,
+              "audio_end_ms": 455440
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 455440,
+      "audio_end_ms": 823250,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 455440,
+          "audio_end_ms": 624320,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Try to earn as much money as possible.",
+                "B": "Invest shrewdly in lucrative businesses.",
+                "C": "Save one-fifth of their net monthly income.",
+                "D": "Restrain themselves from high-risk investments."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 564850,
+              "audio_end_ms": 584450
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Cut 20% of their daily spending.",
+                "B": "Ask a close friend for advice.",
+                "C": "Try to stick to their initial plan.",
+                "D": "Start by doing something small."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 584450,
+              "audio_end_ms": 605000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "A proper mindset.",
+                "B": "An ambitious plan.",
+                "C": "An optimistic attitude.",
+                "D": "A keen interest."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 605000,
+              "audio_end_ms": 624320
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 624320,
+          "audio_end_ms": 823250,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "She found her outfit inappropriate.",
+                "B": "She was uninterested in advertising.",
+                "C": "She often checked herself in a mirror.",
+                "D": "She was unhappy with fashion trends."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 722610,
+              "audio_end_ms": 741290
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To save the expenses on clothing.",
+                "B": "To keep up with the current trends.",
+                "C": "To meet the expectations of fashion-consci01:JS clients.",
+                "D": "To save the trouble of choosing a unique outfit every day."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 741290,
+              "audio_end_ms": 759460
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It boosts one's confidence when looking for employment.",
+                "B": "It matters a lot in jobs involving interaction with others.",
+                "C": "It helps people succeed in whatever they are doing.",
+                "D": "It enhances people's ability to work independently."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 759460,
+              "audio_end_ms": 777210
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Design their own uniform to appear unique.",
+                "B": "Fight the ever-changing trends in fashion.",
+                "C": "Do whatever is possible to look.smart. •",
+                "D": "Wear classic pieces to impress their clients."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 777210,
+              "audio_end_ms": 823250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 823250,
+      "audio_end_ms": 1540507,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 823250,
+          "audio_end_ms": 1062780,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Their failure to accumulate wealth.",
+                "B": "Their obsession with consumption.",
+                "C": "The deterioration of the environment.",
+                "D": "The ever-increasing costs of housing."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1007780,
+              "audio_end_ms": 1026790
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Things that we cherish most.",
+                "B": "Things that boost efficiency.",
+                "C": "Things that cost less money.",
+                "D": "Things that are rare to find."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1026790,
+              "audio_end_ms": 1044800
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They are mostly durable.",
+                "B": "They are easily disposable.",
+                "C": "They serve multiple purposes.",
+                "D": "They benefit the environment."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1044800,
+              "audio_end_ms": 1062780
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1062780,
+          "audio_end_ms": 1286000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "All respondents were afraid of making a high expense claim.",
+                "B": "A number of respondents gave an average answer of 400 miles.",
+                "C": "Most of the respondents got compensated for driving 384 miles.",
+                "D": "Over 10% of the respondents lied about the distance they drove."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1231020,
+              "audio_end_ms": 1248860
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They endeavored to actually be honest.",
+                "B": "They wanted to protect their reputation.",
+                "C": "They cared about other people's claims.",
+                "D": "They responded to colleagues'suspicion."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1248860,
+              "audio_end_ms": 1268590
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They seem positive.",
+                "B": "They are illustrative.",
+                "C": "They seem intuitive.",
+                "D": "They are conclusive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1268590,
+              "audio_end_ms": 1286000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1286000,
+          "audio_end_ms": 1540507,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Older people's aversion to new music.",
+                "B": "Older people's changing musical tastes.",
+                "C": "Insights into the features of good music.",
+                "D": "Deterioration in the quality of new music."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1456320,
+              "audio_end_ms": 1474740
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They seldom listen to songs released in their teens.",
+                "B": "They can make subtle distinctions about music.",
+                "C": "They find all music sounds the same.",
+                "D": "They no longer listen to new music."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1474740,
+              "audio_end_ms": 1494980
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "The more you experience something, the better you'll appreciate it.",
+                "B": "The more you experience something, the longer you'll remember it.",
+                "C": "The more you are exposed to something, the deeper you'll understand it.",
+                "D": "The more you'are exposed to something, the more familiar it'll be to you."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1494980,
+              "audio_end_ms": 1515420
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Teenagers are much more sensitive.",
+                "B": "Teenagers are much more sentimental.",
+                "C": "Teenagers'memories are more lasting.",
+                "D": "Teenagers'emotions are more intense."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1515420,
+              "audio_end_ms": 1540507
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2020-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2020-12_01/meta.json",
+    "pdf_sha256": "7f46faeff9963dd7743db51ff9c32ad8c6a35720787a78252e2fb1687e6d64df",
+    "meta_sha256": "dad89a1e48d60bcb4d6f273063a4e3d1498059f7b69fc008725dd98881e01786",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "automatedChecksPassed": true,
+  "unitFiles": 12,
+  "unitChecks": 102,
+  "reviewChecks": 14,
+  "reviewUIRegressionChecks": 13,
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "selectionLocal": true,
+  "selectionPublic": true,
+  "vocabularyIA": true,
+  "aiAnswers": true,
+  "listeningStability": true,
+  "listeningTypographyAndLookup": true,
+  "engines": [
+    {
+      "engine": "chromium",
+      "scenarios": 20,
+      "nativeTextSelection": true,
+      "controlSelectionBlocked": true,
+      "customSelectionPreserved": true
+    },
+    {
+      "engine": "webkit",
+      "scenarios": 20,
+      "nativeTextSelection": true,
+      "controlSelectionBlocked": true,
+      "customSelectionPreserved": true
+    }
+  ],
+  "iOSCalloutRulesInBuild": true,
+  "iOSSystemMenusHardwareTested": false,
+  "publicPreview": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "80b678e4fdf6115bd0917fedd33405390044981d12ae3c79d6c10d620bda74b3",
+  "documentation": "docs/task_text_selection_whitelist_20261012.md"
+}

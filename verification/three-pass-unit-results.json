@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "suites": 22,
+  "checks": 179,
+  "results": [
+    {
+      "test": "tests/unit/test_ai_followup.cjs",
+      "exit": 0,
+      "checks": 5,
+      "output": "{\n  \"passed\": 5,\n  \"checks\": [\n    \"Markdown paragraphs, soft line breaks, bold, inline code, ordered/unordered lists and quotes\",\n    \"Untrusted HTML and attributes stay escaped, code stays literal, Markdown links cannot execute\",\n    \"Real follow-up service sends low reasoning without disabled thinking, preserves conversation, uses 30s timeout\",\n    \"Structured explanation stays none + disabled thinking + JSON; default timeout 25s, timers cleaned\",\n    \"Configured timeout aborts each endpoint independently and reports the effective limit\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_audio_session.cjs",
+      "exit": 0,
+      "checks": 11,
+      "output": "{\n  \"passed\": 11,\n  \"checks\": [\n    \"Root setup is gesture-lazy; touch/click/resume reuse one exactly silent Web Audio graph without a looping media element\",\n    \"An unrelated gesture preserves listening playback mode, metadata and media controls\",\n    \"Switching to short audio clears only this page’s Now Playing state, metadata and registered listening actions\",\n    \"Dictionary recordings and direct speech use playback/none before playback; ending a word retains the foreground silent context\",\n    \"Study recordings, examples and TTS share playback routing; canceled callbacks cannot steal a newer listening session\",\n    \"Background/BFCache events suspend only the silent graph; foreground resumes the same context without changing long-audio ownership\",\n    \"Reference-counted teardown removes listeners, stops/disconnects the graph and closes the audio device once\",\n    \"WebKit-prefixed contexts, unavailable APIs, rejected session types and device-construction failures preserve pronunciation\",\n    \"Autoplay rejection is handled quietly and later user gestures retry the same context\",\n    \"A late resume cannot leave the silent keepalive running after the page becomes hidden\",\n    \"Server/no-DOM environments remain safe without audio-session APIs\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_checkin_and_resume.cjs",
+      "exit": 0,
+      "checks": 5,
+      "output": "{\n  \"passed\": 5,\n  \"checks\": [\n    \"20-minute or vocabulary qualification, valid unique dates, total and yesterday/today streaks; future dates cannot invent attendance\",\n    \"Re-entering loads the saved daily base; close/hide flush additive seconds and remove timers; background time is excluded\",\n    \"Concurrent tab flushes add deltas rather than saving competing absolute totals\",\n    \"Midnight splits credited time between days; today resets; delayed device-sleep callbacks cannot award an hour\",\n    \"All three modules independently retain executable breakpoints/recommendations; latest listening is default; yesterday core sessions cannot resume\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_checkin_storage.cjs",
+      "exit": 0,
+      "checks": 3,
+      "output": "{\n  \"passed\": 3,\n  \"checks\": [\n    \"Native IndexedDB additive durations, exact 1200-second threshold; learning evidence never writes attendance; explicit confirmation is idempotent and resets eligibility next day\",\n    \"Whole daily word pool survives smaller previews; partial learning cannot qualify; failed final advance atomically rolls back qualification; all words qualify but do not check in\",\n    \"Only closing the entire due notebook pool qualifies; stale previous-day successes cannot open today’s gate\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_confusing_words.cjs",
+      "exit": 0,
+      "checks": 14,
+      "output": "{\n  \"passed\": 14,\n  \"checks\": [\n    \"Embedded whitelist exactly matches all four built-in books; uncommon/custom words cannot expand it\",\n    \"Hard filtering rejects out-of-list/self/duplicate/wrong-target pairs and third-word leaks in explanations\",\n    \"JSON dictionaries, standard records and fences tolerate variants; missing/malformed targets are omitted, text is bounded\",\n    \"AI Chinese definitions are retained and capped at 15 characters; legacy cache rows and unsafe/missing fields use offline local dictionary definitions\",\n    \"Current-book first senses override dictionary fallback; invalid local definitions fall through to the static offline dictionary\",\n    \"CPA payload retains the exact fixed model, JSON object response and disabled reasoning\",\n    \"Whole-day prefetch removes local hits, uses 8-word batches with two global workers and never regenerates cached empty/nonempty answers\",\n    \"Foreground queued words jump ahead of bulk batches without creating a third request or duplicate generation\",\n    \"Partial model responses retry only the missing targets once and persist valid answers immediately\",\n    \"Failed batches retry once, stay unavailable rather than poisoning permanent cache, and suppress immediate request storms\",\n    \"Offline local cached results remain readable; misses and custom-only targets make no requests\",\n    \"Native IndexedDB normalizes keys, sanitizes writes and preserves generated data/empty answers across reloads without TTL\",\n    \"Old or manually edited cache rows are hard-filtered again before they can enter UI\",\n    \"A batch write failure atomically rolls back all cache rows\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_dashboard_loading.cjs",
+      "exit": 0,
+      "checks": 5,
+      "output": "{\n  \"passed\": 5,\n  \"checks\": [\n    \"Local data immediately yields an executable reading task without loading the core book\",\n    \"Dashboard quick recall remains a fixed 10-word snapshot independent of core-book new-word bases\",\n    \"Pending-book mode can display saved 1/10 recall progress; launch capability still requires the asset\",\n    \"Foreign or malformed cache records are rejected; downloaded assets validate every saved word ID\",\n    \"Only persisted completions of the original IDs finish recall; displaying or clicking a task cannot count as completion\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay.cjs",
+      "exit": 0,
+      "checks": 9,
+      "output": "{\n  \"passed\": 9,\n  \"checks\": [\n    \"Status selector reads persisted progress only; absent progress never masquerades as account history\",\n    \"All 464 official records map exactly to mastered 144 / learning 320, without creating unlearned records or mutating the asset\",\n    \"Due local reviews take priority over new words; frequency comes from real exam records\",\n    \"Single-word again extends future groups until three consecutive good recalls; the source queue remains immutable\",\n    \"Ten completed words pause before the next card; continuing clears the checkpoint and increments its group index\",\n    \"Vocab markers preserve exact sentence and inflections as text tokens; untrusted HTML never becomes markup\",\n    \"Native player deduplicates official links, tries US before UK, clears loading timers and ended state\",\n    \"Youdao dictionary recordings are supported for imported books; lookalike hosts are rejected\",\n    \"Old-card failures cannot speak over new audio; word-only speech fallback works, sentences/unsafe URLs never synthesize\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay_interleaved.cjs",
+      "exit": 0,
+      "checks": 8,
+      "output": "{\n  \"passed\": 8,\n  \"checks\": [\n    \"53 reviews / 20 new words: four unresolved reviews keep the queue and progress at review 49/53, even after repeated again responses\",\n    \"Only 53/53 good closures unlock hidden new cards; final completion includes all retry words and daily counts once\",\n    \"The single summary action migrates forgotten legacy words into next-round reservations without losing words or breaking the review barrier\",\n    \"A two-word failure-only round defers both words exactly one group each time, never drops them or pretends they completed\",\n    \"Single-word previews extend into booked rounds and require all three goods after a real failure\",\n    \"Hydration migrates legacy new-before-retry tails, restores lost unresolved words and resets the displaced card once\",\n    \"Natural-day expiration uses explicit dates and legacy creation timestamps\",\n    \"Fresh automatic daily batches exclude not-yet-due completed reviews instead of padding the review barrier\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay_rollover.cjs",
+      "exit": 0,
+      "checks": 4,
+      "output": "{\n  \"passed\": 4,\n  \"checks\": [\n    \"Old-session ratings, advances and saves are rejected at the transaction boundary after midnight\",\n    \"Archive-write failure atomically rolls back session removal and daily rollover\",\n    \"Daily refresh archives both active and suspended legacy sessions, settles pending good into yesterday only, and preserves scores and other books\",\n    \"Cold reads are idempotent: no double settlement, no score reset, no restoration of yesterday’s queue\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay_strategy.cjs",
+      "exit": 0,
+      "checks": 19,
+      "output": "{\n  \"passed\": 19,\n  \"checks\": [\n    \"Local natural date resets both daily goals; defaults are 120 review / 40 new and batches of 20\",\n    \"Four different local-day good recalls reach learning 1/2/3 then mastered 4; same-day drills never promote, mastery maintenance uses 15 days\",\n    \"Hint-assisted hard holds the stage with a minimum of 1; again resets every forgotten word to 0; both return tomorrow\",\n    \"Every old level resets to zero/learning/tomorrow; immutable baseline still restores good/hard without a recovery marker\",\n    \"Recovered mastery requires all five actual due successes at 1/2/4/7/15 days, survives serialization, rejects early/same-day skips, and resets again on a new lapse\",\n    \"An early recall with no promotion history cannot fabricate a same-day promotion lock and block the real due recall\",\n    \"Hard retains the recovery round and cannot shorten its outstanding interval to skip the five-round cycle\",\n    \"Earliest due reviews precede new words; each bucket is capped independently and slices a 20-new-word group with 60 reviews and 80 total words\",\n    \"Remaining 1+1 quotas schedule exactly two words; fulfilled goals allow extra practice without counters exceeding 120/40\",\n    \"No available scheduled words still permits early consolidation; legacy single-good mastery is reclassified without deleting history or due dates\",\n    \"Imported 320 due reviews fill a frequency-sorted 120-review + 40-new plan; 20-new-word groups contain 60 reviews and 80 total words, seeded mastery stays at 4, and learning promotes from 1 to 2\",\n    \"A 30-new-word group expands from 120 total words to 160 for base 40 with unique reviews and new words appended; completed/rated/repeated records, current reveal/view and proficiency remain unchanged\",\n    \"Shrinking only removes unseen words and preserves the active word, completed timestamps, repeated words and every first-round rating\",\n    \"A smaller goal never discards 75 completions: keep the active word, then close the group normally; completed sessions are not reopened\",\n    \"Exhausted daily quotas still allow extra learning consolidation; unlearned additions carry new-word kinds, snapshots restore all 160 IDs, invalid sizes are rejected\",\n    \"All 15 size/ratio combinations use new-word bases and multiplicative totals, unique words and review-first queues; defaults give base 40=120 reviews+40 new and base 20=60 reviews+20 new\",\n    \"Five due reviews transfer the deficit to 155 new words, no-new pools transfer to reviews, and near/exhausted daily quotas still fill the requested total without duplicates\",\n    \"Changing ratio at the same new-word base rebalances only unseen words, retains active/completed/rated/retest records, and keeps retries inside their stage without changing proficiency\",\n    \"Legacy total-count sessions upgrade once to the new-base model without replacing the active word; repeated hydration is idempotent\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay_strict_storage.cjs",
+      "exit": 0,
+      "checks": 8,
+      "output": "{\n  \"passed\": 8,\n  \"checks\": [\n    \"Level 3: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact\",\n    \"Level 3: a failed undo rolls back the progress/session pair and preserves a retryable context\",\n    \"Level 3: cold undo -> good 4 -> hard 3 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected\",\n    \"Level 4: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact\",\n    \"Level 4: a failed undo rolls back the progress/session pair and preserves a retryable context\",\n    \"Level 4: cold undo -> good 4 -> hard 4 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected\",\n    \"A repeated word also resets on again, while its undo restores good 4/hard 3 from the first immutable snapshot without double-counting\",\n    \"Three booked successes close the queue without prematurely restoring forgotten mastery or trapping the learner\"\n  ],\n  \"metrics\": [\n    {\n      \"level\": 3,\n      \"initial\": {\n        \"vocabularyId\": \"strict-3\",\n        \"proficiency\": 0,\n        \"status\": \"learning\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"again\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1791955973020,\n        \"lastPromotedDate\": \"2026-10-12\",\n        \"relearningStep\": 0,\n        \"scheduleVersion\": 2\n      },\n      \"good\": {\n        \"vocabularyId\": \"strict-3\",\n        \"proficiency\": 4,\n        \"status\": \"mastered\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"good\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1792474373020,\n        \"lastPromotedDate\": \"2026-10-13\",\n        \"scheduleVersion\": 2\n      },\n      \"hard\": {\n        \"vocabularyId\": \"strict-3\",\n        \"proficiency\": 3,\n        \"status\": \"learning\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"hard\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1791955973020,\n        \"lastPromotedDate\": \"2026-10-12\",\n        \"scheduleVersion\": 2\n      }\n    },\n    {\n      \"level\": 4,\n      \"initial\": {\n        \"vocabularyId\": \"strict-4\",\n        \"proficiency\": 0,\n        \"status\": \"learning\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"again\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1791955973020,\n        \"lastPromotedDate\": \"2026-10-12\",\n        \"relearningStep\": 0,\n        \"scheduleVersion\": 2\n      },\n      \"good\": {\n        \"vocabularyId\": \"strict-4\",\n        \"proficiency\": 4,\n        \"status\": \"mastered\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"good\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1793165573020,\n        \"lastPromotedDate\": \"2026-10-13\",\n        \"scheduleVersion\": 2\n      },\n      \"hard\": {\n        \"vocabularyId\": \"strict-4\",\n        \"proficiency\": 4,\n        \"status\": \"learning\",\n        \"reviewCount\": 9,\n        \"lastRating\": \"hard\",\n        \"lastStudiedAt\": 1791869573020,\n        \"nextReviewAt\": 1791955973020,\n        \"lastPromotedDate\": \"2026-10-12\",\n        \"scheduleVersion\": 2\n      }\n    }\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_shanbay_three_pass.cjs",
+      "exit": 0,
+      "checks": 9,
+      "output": "{\n  \"passed\": 9,\n  \"checks\": [\n    \"Initial again is absent from the rest of this round and due first in exactly the next group; card returns hidden\",\n    \"Three distinct good passes at booked +2/+3 rounds are required; partial passes never write daily completion; optimistic and atomic projections match\",\n    \"Single-word/final-group failures dynamically extend and skip empty intervening rounds; a fresh again zeroes the streak and three more goods close the session\",\n    \"Corrections/undo restore the before-card tracker; undo of an accidental first again removes enrollment, repeat undo never adds another pass\",\n    \"Uncertain/hint-assisted recall cannot fabricate a correct streak\",\n    \"Deferred review recalls keep the strict stage barrier closed through all three successes before any new word is rated\",\n    \"Reload and resize retain reservations and counts; migration enrolls unfinished forgotten words without reopening already-completed history\",\n    \"Overlapping reservations expand a busy round beyond ten cards so every booked recall occurs in its promised round\",\n    \"Stable seeded scheduling produces both permitted random gaps and does not reroll on persistence/reload\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_study_audio.cjs",
+      "exit": 0,
+      "checks": 5,
+      "output": "{\n  \"passed\": 5,\n  \"checks\": [\n    \"Global recording ownership and actual alternate accent\",\n    \"Speech phase/source follow real start/end and clear timers\",\n    \"Late callbacks and listening ownership cannot revive speech; sentences never synthesize\",\n    \"Repeated correction derives from the immutable baseline and counts only once\",\n    \"Preload prioritizes all upcoming word recordings before standard/exam clips with stable deduplication\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_study_p4.cjs",
+      "exit": 0,
+      "checks": 9,
+      "output": "{\n  \"passed\": 9,\n  \"checks\": [\n    \"Same-POS senses retain every definition and per-sense exam evidence; unsupported frequency is never highlighted\",\n    \"Stable original example IDs survive standard-first sorting; collapsed preview includes standard plus exam and playback skips silent clips\",\n    \"Undo restores the persisted latest non-again rating, with good as the direct-unknown/legacy default\",\n    \"Advancing resets the active-word undo metadata so the next word cannot inherit the previous rating\",\n    \"Classified progress excludes prior-day completions from today and includes pending words; wall-clock formatting is finite\",\n    \"A natural word end starts exactly one example and releases the previous recording\",\n    \"Replaying starts at zero and stale end callbacks cannot revive a canceled chain or override listening\",\n    \"Natural TTS completion can continue a chain; a synthesis timeout cannot pretend audio completed\",\n    \"Autoplay policy rejection stays recoverable through the speaker and never cascades into TTS/another clip\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_study_transition.cjs",
+      "exit": 0,
+      "checks": 7,
+      "output": "{\n  \"passed\": 7,\n  \"checks\": [\n    \"One immutable projection updates queue, completion timestamp and daily counts; uncertain recalls do not complete a word\",\n    \"Advance projects synchronously before persistence, commits the previous revision and rejects duplicate advance/rating actions\",\n    \"Failed advancement rolls back the exact queue and daily snapshot and unlocks retry\",\n    \"checkpointContinue: immediate next screen, synchronous reentrancy lock, revision-checked save, complete rollback and successful retry\",\n    \"checkpointReviewWeak: immediate next screen, synchronous reentrancy lock, revision-checked save, complete rollback and successful retry\",\n    \"Aborting an in-flight optimistic advance restores the original state without a completion\",\n    \"A stale revision cannot leave a projected word or daily completion in memory\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_three_pass_storage.cjs",
+      "exit": 0,
+      "checks": 3,
+      "output": "{\n  \"passed\": 3,\n  \"checks\": [\n    \"Native grade/correction/undo counts are immediate, reversible and never reroll the reservation; unrunnable future rounds reject ratings\",\n    \"Cold reveal/queue restoration preserves pass 1 and pending advance; failed advance rolls back atomically without adding another pass\",\n    \"Only pass 3 closes review/daily completion and opens new words; whole-day qualification still requires final new-word completion and explicit check-in\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_vocabulary_books.cjs",
+      "exit": 0,
+      "checks": 11,
+      "output": "{\n  \"passed\": 11,\n  \"checks\": [\n    \"Four registered books have matching IDs, counts, full schemas, unique entry IDs and published filenames\",\n    \"Plain words use local definitions, preserve English accents in audio URLs and have no fabricated progress\",\n    \"Space and tab definitions, comments, BOM and CRLF normalize correctly\",\n    \"CSV handles headers, quoted commas, embedded newlines and doubled quotes\",\n    \"JSON arrays and standard book schemas preserve senses, phonetics and actual examples but discard incoming history\",\n    \"Duplicate words merge senses case-insensitively; contractions and HTML are handled as plain data\",\n    \"Malformed, empty, oversized and invalid imports fail explicitly without accepting a partial book\",\n    \"The selected book persists while malformed preferences fall back to Shanbay\",\n    \"Unified built-in loads cache per book and imported known words receive existing phonetics\",\n    \"A failed book fetch can be retried without poisoning other cached books\",\n    \"Dashboard tasks with overlapping custom vocabulary IDs cannot count another book’s progress\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_vocabulary_ia.cjs",
+      "exit": 0,
+      "checks": 6,
+      "output": "{\n  \"passed\": 6,\n  \"checks\": [\n    \"Independent track query/filter/stage/page/batch/anchor round-trip and defensive preference normalization\",\n    \"Orphan, empty-word and invalid scroll anchors reset to the overview\",\n    \"Cold loads retain preferences but clear scroll anchors; contextual snapshots retain valid word positions\",\n    \"Imported mastered classification is locally unlearned; valid local records win and corrupt/foreign progress is rejected\",\n    \"Queue shares local selectors and includes imported mastered words without local study\",\n    \"Exact membership normalizes case/space/equivalent apostrophes without merging different word forms\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_weakness_analysis.cjs",
+      "exit": 0,
+      "checks": 8,
+      "output": "{\n  \"passed\": 8,\n  \"checks\": [\n    \"empty data produces beginner guidance, finite zero counts and two real practice actions\",\n    \"all saved answer observations count per attempt; blank answers excluded; A/B/listening placeholder false flags reconciled with real answer keys\",\n    \"distinct unresolved repeated questions include multiple historical mistakes and latest failed retests; reviewed/stale retest versions are excluded\",\n    \"threshold labels, lowest/strongest modules and three evidence-linked actions are deterministic and pure\",\n    \"under-five observations never claim a primary weakness\",\n    \"no category with three observations yields sample-building guidance instead of an invented weakness\",\n    \"conquest state changes pending/repeated counts without inflating historical answer accuracy\",\n    \"paper/question aliases within one saved attempt are deduplicated\"\n  ]\n}\n"
+    },
+    {
+      "test": "tests/unit/test_webaudio.cjs",
+      "exit": 0,
+      "checks": 16,
+      "output": "{\n  \"passed\": 16,\n  \"checks\": [\n    \"Proxy normalization, safe schemes, concurrent deduplication and decoded cache hits\",\n    \"Audible sources bypass zero gain, natural endings chain once, cancellation disconnects and never chains\",\n    \"LRU evicts old recordings and bounds decoded memory\",\n    \"Decode failures return null and remain retryable\",\n    \"Study state transitions follow Web Audio start/end and stop invalidates stale chaining\",\n    \"Late fetch completion cannot sound or erase newer listening metadata\",\n    \"Dictionary pronunciation uses and cancels the shared buffer graph\",\n    \"Failed Web Audio recordings fall back to media elements and then word-only TTS\",\n    \"Root teardown releases sources, pending requests and decoded buffers\",\n    \"A recording decoded after page hide cannot restart the background audio device\",\n    \"Stalled requests use three 5-second attempts, abort each, back off 300/600ms and release pending slots\",\n    \"iOS without a selectable playback AudioSession uses media-element fallback rather than hardware-muted Web Audio\",\n    \"Browsers without AbortController synchronously fall back and never reject the decode helper\",\n    \"HTTP failure retries twice with exponential backoff; third-attempt success is cached\",\n    \"Overlapping batch preloads globally cap concurrency at three, deduplicate and cache without playing, resuming or touching listening metadata\",\n    \"Aborted obsolete windows leave no queued preload request behind\"\n  ]\n}\n"
+    },
+    {
+      "test": "scripts/test_ebbinghaus.cjs",
+      "exit": 0,
+      "checks": 5,
+      "output": "{\n  \"passed\": 5,\n  \"checks\": [\n    \"good advances from stage 0 through 6, schedules every required interval, caps at 6, and does not mutate the input\",\n    \"again resets every stage to day 1 and increments lapses; hard retains stage with half an interval, including 12 hours for a new word\",\n    \"legacy and missing/invalid scheduling fields default safely to a new, immediately due word\",\n    \"due filtering honors the exact timestamp and excludes mastered words; statistics include all seven stages\",\n    \"context matching preserves exam text, supports repeated words/phrases/lemma/apostrophes, escapes regex characters, and avoids substring matches\"\n  ]\n}\n"
+    },
+    {
+      "test": "scripts/test_speech.cjs",
+      "exit": 0,
+      "checks": 9,
+      "output": "{\n  \"passed\": 9,\n  \"checks\": [\n    \"only single English words, internal hyphens and apostrophes are accepted; phrases, sentences and markup never reach audio or synthesis\",\n    \"online audio uses the trimmed original word and US endpoint; new requests stop and unload prior audio\",\n    \"audio load error falls back exactly once to an English US system voice\",\n    \"autoplay Promise rejections and synchronous media errors are caught and safely use synthesis\",\n    \"offline playback skips the network audio entirely\",\n    \"late rejected or errored audio from an old word cannot speak it or interrupt the current word\",\n    \"a stalled audio load times out to system speech\",\n    \"explicit stop clears audio, pending fallbacks and synthesis; cancelled playback cannot restart\",\n    \"missing speech APIs or a non-browser environment do not throw\"\n  ]\n}\n"
+    }
+  ]
+}

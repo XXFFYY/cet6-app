@@ -1,0 +1,1814 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-12_01",
+  "meta": {
+    "title": "2023年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2023-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1565656
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-12/01/3cd8a0dc9ba42bb9f50761fe5c777626.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 38900,
+      "audio_end_ms": 455990,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 38900,
+          "audio_end_ms": 227240,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is clear that he is expected to enjoy a healthy life.",
+                "B": "There is nothing wrong with his digestive system.",
+                "C": "There is some indication of an issue with his blood circulation.",
+                "D": "He doesn’t know he has long been suffering from poor health."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 153810,
+              "audio_end_ms": 171850
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Mistaking symptoms of illness for stress.",
+                "B": "Complaining they are being overworked.",
+                "C": "Being unaware of the stress they are under.",
+                "D": "Suffering from illness without recognising it."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 171850,
+              "audio_end_ms": 191260
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Prescribe some medication for him.",
+                "B": "Give him another physical check-up.",
+                "C": "Explain to him the common consequence of stress.",
+                "D": "Buy some sleeping pills for him from the drugstore."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 191260,
+              "audio_end_ms": 208730
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It calls for responsible management.",
+                "B": "It proves to be quite profitable.",
+                "C": "It is remarkably promising.",
+                "D": "It is full of competition."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 208730,
+              "audio_end_ms": 227240
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 38900,
+              "end_ms": 41540,
+              "text": "Conversation 1. Hello, Doctor."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42140,
+              "end_ms": 43260,
+              "text": "Hello, please take a seat."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 43640,
+              "end_ms": 46280,
+              "text": "I have your test results here, and it's good news."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 46700,
+              "end_ms": 48240,
+              "text": "The blood test came back clear."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 48860,
+              "end_ms": 51700,
+              "text": "There is no indication of any digestive issues."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 52040,
+              "end_ms": 55020,
+              "text": "So then, why do I feel so poorly all the time?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 55440,
+              "end_ms": 57920,
+              "text": "It's probably due to overwork and stress."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 58460,
+              "end_ms": 59640,
+              "text": "No, it can't be."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 60020,
+              "end_ms": 62780,
+              "text": "I've always been working hard, but I've never felt stressed."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 63420,
+              "end_ms": 66200,
+              "text": "Other people suffer and complain about that, but I don't."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 66540,
+              "end_ms": 67760,
+              "text": "It must be something else."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 67760,
+              "end_ms": 71000,
+              "text": "What you have just described is a common sentiment."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 71660,
+              "end_ms": 74920,
+              "text": "Many people who suffer from stress fail to recognise it."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 75400,
+              "end_ms": 78180,
+              "text": "You told me you often work long into the night, right?"
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 78760,
+              "end_ms": 80260,
+              "text": "Yes, most days, in fact."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 81020,
+              "end_ms": 83760,
+              "text": "But I've been doing that for about 20 years now."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 84220,
+              "end_ms": 85140,
+              "text": "That doesn't matter."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 85580,
+              "end_ms": 91200,
+              "text": "You could have been suffering from stress for 20 years without knowing it, and now it's catching up to you."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 91520,
+              "end_ms": 96200,
+              "text": "But what about my feeling tired all the time and not being able to sleep well at night?"
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 96200,
+              "end_ms": 103220,
+              "text": "Those are common consequences of stress, and if you don't sleep well, then of course you will feel fatigued."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 103540,
+              "end_ms": 106440,
+              "text": "I'm going to prescribe some special sleeping pills for you."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 106940,
+              "end_ms": 115340,
+              "text": "They have a soft, gentle effect, and are made from natural ingredients, so your stomach should tolerate them fine, and there shouldn't be any negative side effects."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 116160,
+              "end_ms": 118940,
+              "text": "Take one with your dinner and come see me after a month."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 119460,
+              "end_ms": 122280,
+              "text": "If there is no improvement, I'll give you something stronger."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 122840,
+              "end_ms": 123540,
+              "text": "Thank you, Doctor."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 123540,
+              "end_ms": 124800,
+              "text": "That's not all."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 125200,
+              "end_ms": 126600,
+              "text": "You should try and work less."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 127140,
+              "end_ms": 129320,
+              "text": "Is there any way you can decrease your workload?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 130300,
+              "end_ms": 132120,
+              "text": "I'd have to think about it."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 132580,
+              "end_ms": 135540,
+              "text": "I'm a restaurant manager, and this industry is very competitive."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 136020,
+              "end_ms": 138580,
+              "text": "There are many things to keep track of and stay on top of."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 139100,
+              "end_ms": 143140,
+              "text": "I recommend you think about delegating some responsibilities to someone else."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 143500,
+              "end_ms": 146500,
+              "text": "I'm not asking you to retire, just to slow down a bit."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 146900,
+              "end_ms": 148140,
+              "text": "It's for your own health."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 149120,
+              "end_ms": 153120,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 153800,
+              "end_ms": 154620,
+              "text": "Question 1. What do we learn about the man from his test results?"
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 155140,
+              "end_ms": 157920,
+              "text": "What do we learn about the man from his test results?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 171700,
+              "end_ms": 172740,
+              "text": "Question 2. What does the woman think is a common phenomenon among many people?"
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 174100,
+              "end_ms": 177560,
+              "text": "What does the woman think is a common phenomenon among many people?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 191120,
+              "end_ms": 192120,
+              "text": "Question 3. What does the woman say she will do for the man?"
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 192660,
+              "end_ms": 195180,
+              "text": "What does the woman say she will do for the man?"
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 208580,
+              "end_ms": 209540,
+              "text": "Question 4. What does the man say about the industry he is engaged in?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 210020,
+              "end_ms": 213360,
+              "text": "What does the man say about the industry he is engaged in?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 227240,
+          "audio_end_ms": 455990,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "To avoid being in the limelight.",
+                "B": "To seek medical help for his injury.",
+                "C": "To pursue a less competitive career.",
+                "D": "To stay away from his hostile teammates."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 352650,
+              "audio_end_ms": 371540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It has ups and downs.",
+                "B": "It proves rewarding.",
+                "C": "It does not last long.",
+                "D": "It is not so profitable."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 371540,
+              "audio_end_ms": 390460
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "He was a financial advisor.",
+                "B": "He suffered from poor health.",
+                "C": "He became a basketball coach.",
+                "D": "He was back in the news."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 390460,
+              "audio_end_ms": 409140
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Study issues of public health.",
+                "B": "Alleviate the obesity problem",
+                "C": "Raise sufficient public funding.",
+                "D": "Train young basketball players."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 409140,
+              "audio_end_ms": 455990
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 44,
+              "start_ms": 227240,
+              "end_ms": 233700,
+              "text": "Conversation Two. Today on People in the News, our guest is John Williams."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 234140,
+              "end_ms": 240280,
+              "text": "The name may not sound familiar to you, but John was once an acclaimed basketball player."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 240900,
+              "end_ms": 245540,
+              "text": "John, you stunned fans by leaving the sport at just 25."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 246260,
+              "end_ms": 248040,
+              "text": "Why did you retire so early?"
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 248800,
+              "end_ms": 252620,
+              "text": "Meg, I loved being an athlete, but I didn't love being a celebrity."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 253280,
+              "end_ms": 260820,
+              "text": "I was in the limelight when I was still a high school student and went professional right after high school graduation, which was a mistake."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 261520,
+              "end_ms": 264980,
+              "text": "I was a shy kid and I wasn't ready for all the media attention."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 265580,
+              "end_ms": 273820,
+              "text": "But walking away from millions of dollars at the height of your career, most people wouldn't be able to resist the lure of such a high salary."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 274500,
+              "end_ms": 280640,
+              "text": "When you left the sport, there was speculation that you were having issues with your teammates or even an injury."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 281140,
+              "end_ms": 282000,
+              "text": "Not at all."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 282380,
+              "end_ms": 283440,
+              "text": "It was hard to quit."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 283880,
+              "end_ms": 288160,
+              "text": "I was tempted to stay in the game because I loved basketball and I loved my team."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 288980,
+              "end_ms": 296720,
+              "text": "As for money, I turned professional at 18, so I'd actually earned a lot and saved most of it because I had great financial advisors."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 297400,
+              "end_ms": 304740,
+              "text": "I knew basketball wasn't a career with a lot of longevity for most players, so I wanted to change careers while I was still young."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 305540,
+              "end_ms": 309420,
+              "text": "Okay, that was 20 years ago and you're back in the news."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 309920,
+              "end_ms": 314100,
+              "text": "You've created a foundation that works to get more kids playing team sports."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 314620,
+              "end_ms": 315060,
+              "text": "Why?"
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 316020,
+              "end_ms": 325620,
+              "text": "I went to university and I studied public health and learned about the seriousness of the obesity epidemic, particularly among kids and adolescents in poor communities."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 326060,
+              "end_ms": 329680,
+              "text": "I've spent the last two decades trying to alleviate the problem."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 330340,
+              "end_ms": 332380,
+              "text": "The foundation is just the latest attempt."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 332680,
+              "end_ms": 340040,
+              "text": "The foundation uses private donations to support basketball teams for girls and boys in primary school, right?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 340860,
+              "end_ms": 346640,
+              "text": "Actually, we support teams for secondary school students too, and also have some public funding."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 347840,
+              "end_ms": 351680,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 352580,
+              "end_ms": 353400,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 354180,
+              "end_ms": 357740,
+              "text": "Why did John Williams leave the sport of basketball at just 25?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 371420,
+              "end_ms": 372300,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 373080,
+              "end_ms": 376820,
+              "text": "What does the man say about basketball as a career for most players?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 390320,
+              "end_ms": 391180,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 392020,
+              "end_ms": 395560,
+              "text": "What do we learn from the woman about John Williams 20 years later?"
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 409000,
+              "end_ms": 409840,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 410620,
+              "end_ms": 413800,
+              "text": "What has the man spent the last two decades trying to do?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 426920,
+              "end_ms": 427800,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 428580,
+              "end_ms": 429220,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 429920,
+              "end_ms": 432400,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 433220,
+              "end_ms": 436880,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 437760,
+              "end_ms": 440960,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 441940,
+              "end_ms": 448720,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 449440,
+              "end_ms": 454600,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 455990,
+      "audio_end_ms": 853710,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 455990,
+          "audio_end_ms": 631460,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "When she started teaching at Edinburgh University in Scotland.",
+                "B": "While she was doing her doctoral studies on American Literature.",
+                "C": "After publishing her first novel Behind the Scenes at the Museum.",
+                "D": "After winning the 1986 Woman’s Own Short Story Competition."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 575970,
+              "audio_end_ms": 594580
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "The themes of love and loss.",
+                "B": "The code of human behaviour.",
+                "C": "The sins and flaws of eccentrics.",
+                "D": "The manners of fashionable circles."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 594580,
+              "audio_end_ms": 611570
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They are usually ignorant of complex human relations.",
+                "B": "They successfully imitate the manners of celebrities.",
+                "C": "They often get rewarded instead of being punished.",
+                "D": "They are generally looked down upon in society."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 611570,
+              "audio_end_ms": 631460
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 82,
+              "start_ms": 455990,
+              "end_ms": 461870,
+              "text": "Passage 1. Kate Atkinson was born in York, England, in 1951."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 462590,
+              "end_ms": 465130,
+              "text": "She worked hard to gain her credentials as an author."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 465870,
+              "end_ms": 468890,
+              "text": "She studied English literature at university in Scotland."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 469730,
+              "end_ms": 475110,
+              "text": "After graduating in 1974, she researched a doctorate on American literature."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 475970,
+              "end_ms": 482390,
+              "text": "Later, she taught at the university she graduated from, and began writing short stories in 1981."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 482390,
+              "end_ms": 490630,
+              "text": "She began writing for women's magazines after winning the 1986 Woman's Own Short Story Competition."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 491190,
+              "end_ms": 498590,
+              "text": "Her first novel, Behind the Scenes at the Museum, won the 1995 UK Book of the Year Award."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 499290,
+              "end_ms": 504530,
+              "text": "The book is set in Yorkshire and has been adapted for radio, theatre and TV."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 505170,
+              "end_ms": 508210,
+              "text": "She has written two plays for a theatre in Edinburgh."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 508210,
+              "end_ms": 517110,
+              "text": "The first was called Nice, and the second, Abandonment, performed as part of the Edinburgh Festival in August 2000."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 517830,
+              "end_ms": 524750,
+              "text": "Whatever genre Atkinson writes in, her books touch on the themes of love and loss, and how we carry on."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 525230,
+              "end_ms": 528990,
+              "text": "They are always presented with ingenuity and a wicked sense of humour."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 529570,
+              "end_ms": 539250,
+              "text": "Her books tend to be populated by odd, sometimes sinful, and generally flawed eccentrics, who become credible by virtue of being so fully realised."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 540030,
+              "end_ms": 556370,
+              "text": "Her books have frequently been described as comedies of manners, that is to say, comedies that represent the complex and sophisticated code of behaviour current in fashionable circles of society, where appearances count more than true moral character."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 557150,
+              "end_ms": 563790,
+              "text": "A comedy of manners tends to reward its clever and deceitful characters rather than punish their bad deeds."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 565090,
+              "end_ms": 569630,
+              "text": "The humour of a comedy of manners relies on verbal wit and playful teasing."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 571230,
+              "end_ms": 575110,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 575110,
+              "end_ms": 576650,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 577410,
+              "end_ms": 581010,
+              "text": "When did Kate Atkinson begin to write for women's magazines?"
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 594430,
+              "end_ms": 595250,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 595950,
+              "end_ms": 598130,
+              "text": "What do Kate Atkinson's books touch on?"
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 611430,
+              "end_ms": 612450,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 613050,
+              "end_ms": 617870,
+              "text": "What do we learn about the clever and deceitful characters in a comedy of manners?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 631460,
+          "audio_end_ms": 853710,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It is what members use to alleviate tension in a team.",
+                "B": "It is what employers are increasing seeking after.",
+                "C": "It is conducive to getting over a recession.",
+                "D": "It is necessary for learning a new task."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 747490,
+              "audio_end_ms": 768270
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Make better choices.",
+                "B": "Follow innovative ideas.",
+                "C": "Achieve recognition duly.",
+                "D": "Accumulate work experience."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 768270,
+              "audio_end_ms": 789130
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Workers show more emotional intelligence.",
+                "B": "Workers use brains more than muscles.",
+                "C": "People usually work flexible hours.",
+                "D": "People often work in teams."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 789130,
+              "audio_end_ms": 807910
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Leave the group as soon as possible.",
+                "B": "Anticipate setbacks well in advance.",
+                "C": "Decide on new priorities speedily.",
+                "D": "Stick to original goals confidently."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 807910,
+              "audio_end_ms": 853710
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 105,
+              "start_ms": 631460,
+              "end_ms": 632120,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 632700,
+              "end_ms": 637020,
+              "text": "Why is adaptability an important skill to exercise in the workplace?"
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 637980,
+              "end_ms": 642940,
+              "text": "Simply put, adaptability is a skill employers are increasingly looking for."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 643580,
+              "end_ms": 648760,
+              "text": "When you spend time learning a new task rather than resisting it, your productivity goes up."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 649460,
+              "end_ms": 656680,
+              "text": "You can also serve as an example to your co-workers who may be having trouble adapting, and can help lead your team forward."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 657780,
+              "end_ms": 661380,
+              "text": "Strategy consultant Dorie Clark explains it to us this way:"
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 661960,
+              "end_ms": 668060,
+              "text": "I'd say that adaptability is an important skill in the workplace because, frankly, circumstances change."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 668800,
+              "end_ms": 675820,
+              "text": "Competitors introduce new products, the economy might enter a recession, customer preferences differ over time, and more."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 676420,
+              "end_ms": 681740,
+              "text": "If you shake your fist at the sky and say, 'Why can't it stay the same?' that's not going to do very much good."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 682540,
+              "end_ms": 691140,
+              "text": "Instead, you need to recognize when circumstances have changed so you can take appropriate action based on what is, rather than how you wish the world would be."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 691980,
+              "end_ms": 695920,
+              "text": "That enables you to make more accurate, informed, and effective choices."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 697120,
+              "end_ms": 699740,
+              "text": "Also, the workplace itself has been evolving."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 700560,
+              "end_ms": 706080,
+              "text": "Today's work culture and management style is often based on teamwork rather than a rigid hierarchy."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 706980,
+              "end_ms": 714020,
+              "text": "Brainstorming, which requires creativity, flexibility, and emotional intelligence, is a typical problem-solving technique."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 714020,
+              "end_ms": 720860,
+              "text": "Employees who are unable or unwilling to participate will not easily move forward in the company."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 721980,
+              "end_ms": 725020,
+              "text": "Employees who are flexible demonstrate other skills too."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 725700,
+              "end_ms": 732720,
+              "text": "They can reprioritize quickly when changes occur and suggest additional modifications when something is not working."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 733600,
+              "end_ms": 740980,
+              "text": "They can also regroup quickly when a setback occurs, adapting to the new situation confidently and without overreacting."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 741900,
+              "end_ms": 746660,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 747400,
+              "end_ms": 748440,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 748940,
+              "end_ms": 754460,
+              "text": "Why does the speaker say adaptability is an important skill to exercise in the workplace?"
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 768120,
+              "end_ms": 769240,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 770140,
+              "end_ms": 772420,
+              "text": "What does adaptability enable us to do?"
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 772820,
+              "end_ms": 775380,
+              "text": "according to strategy consultant Dorie Clark?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 788980,
+              "end_ms": 790100,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 790840,
+              "end_ms": 794120,
+              "text": "What do we learn about today's work culture from the passage?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 807760,
+              "end_ms": 808900,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 809580,
+              "end_ms": 813700,
+              "text": "What are employees with adaptability able to do when changes occur?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 827060,
+              "end_ms": 827980,
+              "text": "Section C"
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 828520,
+              "end_ms": 829180,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 829600,
+              "end_ms": 836100,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 836780,
+              "end_ms": 838800,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 839400,
+              "end_ms": 846260,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 846260,
+              "end_ms": 852380,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 853710,
+      "audio_end_ms": 1565656,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 853710,
+          "audio_end_ms": 1092260,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "What differentiates people from animals.",
+                "B": "Why philosophers disagree with scientists.",
+                "C": "Where humans’great cognitive capacity originates.",
+                "D": "When being creative becomes a biological mandate."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1038190,
+              "audio_end_ms": 1056230
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It is what tells apart two adjacent generations.",
+                "B": "It is what sharpens our appetite for novelty.",
+                "C": "It is something only geniuses can achieve.",
+                "D": "It is something every human being can do."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1056230,
+              "audio_end_ms": 1074190
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It seeks inspiration for novel inventions.",
+                "B": "It constantly absorbs new information.",
+                "C": "It uses existing ideas to create new ones.",
+                "D": "It repeats precedent on a regular basis."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1074190,
+              "audio_end_ms": 1092260
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 139,
+              "start_ms": 853710,
+              "end_ms": 854570,
+              "text": "recording one."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 855790,
+              "end_ms": 858290,
+              "text": "What makes humans different from other species?"
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 859130,
+              "end_ms": 866390,
+              "text": "Some philosophers argue it's morals or ethics, while some scientists assert it's our greater cognitive development."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 867230,
+              "end_ms": 871370,
+              "text": "But I argue that the main difference is our desire to combat routine."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 872370,
+              "end_ms": 881930,
+              "text": "This makes being creative a biological mandate, as what we seek in art and technology is surprise, not simply a fulfillment of expectations."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 882870,
+              "end_ms": 888170,
+              "text": "As a result, a wild imagination has characterized the history of our species."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 889130,
+              "end_ms": 906830,
+              "text": "We build intricate habitats, devised complex recipes for our food, wear clothes that reflect constant changes in fashion, communicate with elaborate signs, symbols, and sounds, and travel between habitats on wings and wheels of our own design."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 906830,
+              "end_ms": 906990,
+              "text": "line."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 907790,
+              "end_ms": 911530,
+              "text": "To satisfy our appetite for novelty, innovation is key."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 912270,
+              "end_ms": 913570,
+              "text": "But who innovates?"
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 914390,
+              "end_ms": 920070,
+              "text": "Now, many people, both laymen and experts, believe that only geniuses innovate."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 920890,
+              "end_ms": 925010,
+              "text": "But I believe that innovation is not something that only a few people do."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 925690,
+              "end_ms": 936210,
+              "text": "The innovative drive lives in every human brain, and the resulting war against the repetitive is what powers the The massive changes that distinguish one generation from the next."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 936810,
+              "end_ms": 940630,
+              "text": "The drive to create the new is a trait of being human."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 941310,
+              "end_ms": 945210,
+              "text": "We build cultures by the hundreds and tell new stories by the millions."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 946010,
+              "end_ms": 952290,
+              "text": "We create and surround ourselves with things that have never existed before, while animals do not."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 953290,
+              "end_ms": 955630,
+              "text": "But where do our new ideas come from?"
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 956270,
+              "end_ms": 961390,
+              "text": "According to many, new ideas come from seemingly nowhere to great minds."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 961390,
+              "end_ms": 965710,
+              "text": "From this perspective, new ideas are almost like magic."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 966270,
+              "end_ms": 969630,
+              "text": "They come in a flash of inspiration to a select few."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 970350,
+              "end_ms": 978330,
+              "text": "However, the reality is that, across the spectrum of human activities, prior work propels the creative process."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 979090,
+              "end_ms": 988330,
+              "text": "We may think of innovation as being the result of inspiration or genius, but it's really the result of developing the ideas of others further."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 988330,
+              "end_ms": 1002950,
+              "text": "This happens in technology where one invention enables or inspires further inventions, and it happens in the arts, as writers, composers, and painters use the work of previous artists in their own work."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1003690,
+              "end_ms": 1006090,
+              "text": "The human brain works from precedent."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1006710,
+              "end_ms": 1010650,
+              "text": "We take the ideas we've inherited and put them together into some new shape."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1011470,
+              "end_ms": 1012990,
+              "text": "What is a true creator?"
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1013610,
+              "end_ms": 1016510,
+              "text": "Is a creator a genius who makes something out of nothing?"
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1016510,
+              "end_ms": 1026170,
+              "text": "No, creators are simply humans who use what they inherit, who absorb the past and manipulate it to create possible futures."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1027090,
+              "end_ms": 1031750,
+              "text": "Thus, humans are creators as a rule rather than as an exception."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1033330,
+              "end_ms": 1037390,
+              "text": "Questions 16-18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1039850,
+              "end_ms": 1042690,
+              "text": "What's question does the Speaker address in this talk?"
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1056090,
+              "end_ms": 1057170,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1058130,
+              "end_ms": 1060710,
+              "text": "What does the speaker believe about innovation?"
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1074050,
+              "end_ms": 1078790,
+              "text": "Question 18, how does the human brain work according to the speaker?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1092260,
+          "audio_end_ms": 1315310,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Dogs know when their owners are not feeling well.",
+                "B": "Dogs have the cognition for telling right from wrong.",
+                "C": "Dogs have an aptitude for developing skills to interact with humans.",
+                "D": "Dogs know when their human companions can no longer stand them."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1256370,
+              "audio_end_ms": 1277120
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They can readily detect different ill smells of viruses.",
+                "B": "They can easily tell what bacteria cause odor change.",
+                "C": "They are particularly sensitive to strange smells.",
+                "D": "They have an extremely powerful sense of smell."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1277120,
+              "audio_end_ms": 1296280
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It can ensure owners suffer fewer chronic diseases.",
+                "B": "It can benefit owners both physically and mentally.",
+                "C": "It can reduce owners’risk of getting cancer or diabetes.",
+                "D": "It can alert owners to the seriousness of their conditions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1296280,
+              "audio_end_ms": 1315310
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 173,
+              "start_ms": 1092260,
+              "end_ms": 1093120,
+              "text": "Recording 2."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1094200,
+              "end_ms": 1104880,
+              "text": "Many dog owners will tell you that their dog somehow knows when they're ill or upset, and according to researchers who study dog cognition, those pet owners are right."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1105820,
+              "end_ms": 1109520,
+              "text": "Dogs do know when their human companions are having a rough time."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1110100,
+              "end_ms": 1121340,
+              "text": "Not only can your dog sense when you have a cold, but domestic dogs have shown an aptitude for detecting both much smaller mood fluctuations and far more serious physical conditions."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1121900,
+              "end_ms": 1128620,
+              "text": "This is because dogs are extremely sensitive to changes in the people they're familiar with, and illness causes change."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1129440,
+              "end_ms": 1143620,
+              "text": "If a person is infected with a virus or bacteria, for example, their odor will be abnormal, and dogs are able to smell that change even if the human can't, because dogs have a much more powerful sense of smell than humans."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1143620,
+              "end_ms": 1152140,
+              "text": "Researchers have also found that a person's mood, which can be an indicator of a larger illness, triggers a dog's sense of smell."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1152760,
+              "end_ms": 1160600,
+              "text": "Human emotions manifest physically in chemical signals that are emitted by the body, and dogs are able to smell those as well."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1161600,
+              "end_ms": 1166800,
+              "text": "Beyond smell, dogs gather information from a person's voice in order to sense changes."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1166800,
+              "end_ms": 1183240,
+              "text": "In 2014, researchers discovered that dogs have an area of the brain similar to one in humans that allows them to understand emotional cues in the tone of a speaker's voice, beyond what they'd be able to pick up from familiar words alone."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1183980,
+              "end_ms": 1187360,
+              "text": "A person's voice can also carry indicators of illness."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1188620,
+              "end_ms": 1193440,
+              "text": "What's not understood quite so well is what dogs understand about these changes."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1193440,
+              "end_ms": 1200480,
+              "text": "Humans send out lots of cues, but whether dogs know some of these cues mean illness isn't clear."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1201100,
+              "end_ms": 1213900,
+              "text": "What we perceive as concern on a dog's part might be more like increased curiosity or suspicion that something is wrong with us, and sticking close by is a great way to gather more information about the situation."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1214660,
+              "end_ms": 1228560,
+              "text": "Some researchers assert dogs will one day help doctors diagnose diseases, as some dogs have already demonstrated the ability to detect an assortment of ailments, including diabetes and certain types of cancer."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1229320,
+              "end_ms": 1232660,
+              "text": "But those researchers concede that's probably in the distant future."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1233420,
+              "end_ms": 1239200,
+              "text": "For now, research suggests dog ownership can have an array of benefits in and of itself."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1239880,
+              "end_ms": 1243720,
+              "text": "Keeping a pet dog has been shown to bolster health and boost mood."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1244540,
+              "end_ms": 1249620,
+              "text": "Dogs also help people relax and they can be a particular comfort to those with chronic diseases."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1250680,
+              "end_ms": 1255160,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1256380,
+              "end_ms": 1257260,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1258100,
+              "end_ms": 1263340,
+              "text": "What view of many dog owners wins support from researchers studying dog cognition?"
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1276980,
+              "end_ms": 1278020,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1278580,
+              "end_ms": 1282680,
+              "text": "Why can dogs detect their owner's abnormal odor according to the speaker?"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1296140,
+              "end_ms": 1297300,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1298000,
+              "end_ms": 1301620,
+              "text": "What does research suggest for now about dog ownership?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1315310,
+          "audio_end_ms": 1565656,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Crack down on courses like science, technology, engineering and math.",
+                "B": "Restrict the ability of creative arts courses to recruit new students.",
+                "C": "Look at how to reform technical and vocational education.",
+                "D": "Ensure creative arts students get better value for money."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1487550,
+              "audio_end_ms": 1505690
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Seemingly reasonable.",
+                "B": "Clearly well-grounded.",
+                "C": "Extremely irrational.",
+                "D": "Apparently simplistic."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1505690,
+              "audio_end_ms": 1523420
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "A high proportion of them haven’t tried to save money.",
+                "B": "Most of them never hope to buy a house or to retire.",
+                "C": "Forty percent of them earn less than £25,000 a year.",
+                "D": "The majority of them have fairly well-paying jobs."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1523420,
+              "audio_end_ms": 1542990
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The context of a bank balance.",
+                "B": "Britain’s economy as a whole.",
+                "C": "The specific degree a student earns.",
+                "D": "Britain’s defective educational system."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1542990,
+              "audio_end_ms": 1565656
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 199,
+              "start_ms": 1315310,
+              "end_ms": 1316190,
+              "text": "Recording 3."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1316910,
+              "end_ms": 1328310,
+              "text": "Earlier this month, the think tank called Onward published a report, A Question of Degree, which argues that degrees in the creative arts are not good value for money."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1329390,
+              "end_ms": 1348150,
+              "text": "Ministers, according to Onward, should crack down on courses that offer extremely limited value for money to students ten years after graduation, restricting the ability of such courses to recruit new students if the average graduate earns below the student loans repayment threshold."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1348870,
+              "end_ms": 1356950,
+              "text": "Courses like science, technology, engineering, and math and economics, where the average graduate earns a lot, should be favored."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1357710,
+              "end_ms": 1367590,
+              "text": "The report provides insight into a government review which looks at how to reform technical education, and how to ensure students get good value for money."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1367590,
+              "end_ms": 1372410,
+              "text": "At first glance, it might even seem like Onward have a point."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1373070,
+              "end_ms": 1381490,
+              "text": "According to their data, the majority of creative arts students earn less than £25,000 a year, ten years after graduation."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1382310,
+              "end_ms": 1390310,
+              "text": "The average male creative arts student, indeed, apparently earns much less than they would have had they simply never gone to university."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1391070,
+              "end_ms": 1402050,
+              "text": "This isn't really good for anyone, and it's certainly no good for graduates, who are forced to endure a lifestyle where they can never save up, never buy a house, never hope to retire."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1402930,
+              "end_ms": 1405210,
+              "text": "Onward have identified a real problem."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1405910,
+              "end_ms": 1423970,
+              "text": "Creative arts graduates from top universities like Oxford, with a high proportion of privately educated students, have fairly good work prospects, while 40% of all graduates, regardless of their degree, are on less than £25,000 a year, five years after graduation."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1425010,
+              "end_ms": 1434010,
+              "text": "This suggests that the problem isn't really to do with specific students studying specific degrees, but really with the economy as a whole."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1434670,
+              "end_ms": 1442090,
+              "text": "Regardless of what they've studied, young people find it hard to get ahead unless they're lucky enough to be born with successful parents."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1443010,
+              "end_ms": 1451450,
+              "text": "If ministers want to make education pay for young people, they need to look beyond the higher education sector towards the wider world."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1452190,
+              "end_ms": 1455450,
+              "text": "The rewards that education gives us are not measurable."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1456050,
+              "end_ms": 1460390,
+              "text": "They are not always instantly obvious, and certainly not always direct."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1461390,
+              "end_ms": 1466270,
+              "text": "An education makes you a different person from the one you would have been if you hadn't received it."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1466810,
+              "end_ms": 1472130,
+              "text": "We need to look at the value of education not in the context of a bank balance, but of a life."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1472850,
+              "end_ms": 1480250,
+              "text": "If we continue to allow ourselves to be distracted with talk of value for money, we will all be made poorer as a result."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1481650,
+              "end_ms": 1486530,
+              "text": "Questions 22 to 25 are based on the recording that you have just heard."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1487590,
+              "end_ms": 1488410,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1489250,
+              "end_ms": 1492330,
+              "text": "What does Onward's report propose ministers should do?"
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1505550,
+              "end_ms": 1506630,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1507410,
+              "end_ms": 1509910,
+              "text": "What does the speaker think of Onward's arguments?"
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1523270,
+              "end_ms": 1524290,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1525150,
+              "end_ms": 1529410,
+              "text": "What do we learn about British college graduates five years after graduation?"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1542850,
+              "end_ms": 1543930,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1544710,
+              "end_ms": 1549110,
+              "text": "What does the speaker say actually accounts for the problem identified by Onward?"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1562570,
+              "end_ms": 1564690,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2023-12_01/meta.json",
+    "pdf_sha256": "9b17a246c154b45216f679fc5bc8f1e83ce6d68782bda2fefa3cb4e5654dc203",
+    "meta_sha256": "3deb87a9a68983d1bc9d7c4e7b370ede98fec8cf9883b6593556bffc313865bc",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "f6a0459c07315f2deb3481976db74a2efb49393d825ebf807ad5e3e117691f20",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2023-12_01/audio.mp3",
+    "generated_at": "2026-10-09T17:15:02.910845+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1565727,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:26:49.153438+00:00"
+  }
+}

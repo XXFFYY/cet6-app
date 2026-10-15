@@ -1,0 +1,41 @@
+{
+  "published": true,
+  "sha256": "f7a1ccc1d359d826bad9d63f0291b75c835e2396bf81d7794745da9be6ee6f9c",
+  "files": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "sha256": "f7a1ccc1d359d826bad9d63f0291b75c835e2396bf81d7794745da9be6ee6f9c",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-workspace.html",
+      "sha256": "f7a1ccc1d359d826bad9d63f0291b75c835e2396bf81d7794745da9be6ee6f9c",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-demo.html",
+      "sha256": "f7a1ccc1d359d826bad9d63f0291b75c835e2396bf81d7794745da9be6ee6f9c",
+      "verified": true
+    }
+  ],
+  "reviewTests": 14,
+  "strategyTests": 14,
+  "shanbayTests": 7,
+  "studyTests": 4,
+  "iaUnitTests": 4,
+  "e2e": [
+    "batchRatioAndResize",
+    "vocabularyIA",
+    "studyHIG"
+  ],
+  "consoleErrors": 0,
+  "defaultRatio": "1:3",
+  "default40Split": {
+    "review": 30,
+    "newWords": 10
+  },
+  "screenshots": [
+    "verification/shanbay-batch-popover-390.png",
+    "verification/shanbay-batch-popover-1280.png"
+  ]
+}

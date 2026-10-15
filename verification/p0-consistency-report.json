@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "totalPapers": 63,
+  "audioPapers": 41,
+  "readingOnlyPapers": 22,
+  "deploymentSHA256": "624bd03f5c0443281fb15d0fde1dd0b5e14aa2aee3debd5e7ac1cd77735ccd09",
+  "checks": [
+    "390px: fresh user has an explicit first-practice card and real zero vocabulary",
+    "390px: opening/preloading a paper and saved session alone do not fabricate progress",
+    "390px: top bar, dashboard and library use 63; resource labels and combined filtering use 41/22",
+    "390px: stale LocalStorage is ignored; add/delete/clear, focus, visibility and notebook navigation match IndexedDB",
+    "390px: C progress survives reload and an unanswered section cannot replace the real resume target",
+    "390px: A and B use the correct 10-space/10-question denominators and resume after reload",
+    "390px: non-default paper history restores without a session; changing paper clears stale answers",
+    "390px: an empty persisted attempt is not practice history",
+    "1280px: fresh user has an explicit first-practice card and real zero vocabulary",
+    "1280px: opening/preloading a paper and saved session alone do not fabricate progress",
+    "1280px: top bar, dashboard and library use 63; resource labels and combined filtering use 41/22",
+    "1280px: stale LocalStorage is ignored; add/delete/clear, focus, visibility and notebook navigation match IndexedDB",
+    "1280px: C progress survives reload and an unanswered section cannot replace the real resume target",
+    "1280px: A and B use the correct 10-space/10-question denominators and resume after reload",
+    "1280px: non-default paper history restores without a session; changing paper clears stale answers",
+    "1280px: an empty persisted attempt is not practice history",
+    "Both viewports have zero JavaScript errors and console warnings/errors"
+  ],
+  "issues": []
+}

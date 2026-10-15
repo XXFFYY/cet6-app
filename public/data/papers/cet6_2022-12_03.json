@@ -1,0 +1,186 @@
+{
+  "paper_id": "cet6_2022-12_03",
+  "title": "2022年12月英语六级真题(第3套)",
+  "exam_session": "2022-12",
+  "set_num": 3,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "How can one person enjoy good health, while another person looks old before her time? Humans have been asking this question for thousands of years, and recently, it’s becoming clearer and clearer to scientists that the differences between people’s rates of aging lie in the complex interactions among genes, social relationships, environments and lifestyles. Even though you were born with a particular set of genes, the way you live can influence how they express themselves. Some lifestyle factors may even turn genes on or shut them off.\n\nDeep within the genetic heart of all our cells are telomeres, or repeating segments of noncoding DNA that live at the ends of the chromosomes (染色体). They form caps at the ends of the chromosomes and keep the genetic material together. Shortening with each cell division, they help determine how fast a cell ages. When they become too short, the cell stops dividing altogether. This isn’t the only reason a cell can age — there are other stresses on cells we don’t yet understand very well — but short telomeres are one of the major reasons human cells grow old. We’ve devoted most of our careers to studying telomeres, and one extraordinary discovery from our labs is that telomeres can actually lengthen.\n\nScientists have learned that several thought patterns appear to be unhealthy for telomeres, and one of them is cynical hostility. Cynical hostility is defined by high anger and frequent thoughts that other people cannot be trusted. Someone with hostility doesn’t just think, “I hate to stand in long lines”; they think, “Others deliberately sped up and beat me to my rightful position in the line!” — and then get violently agitated. People who score high on measures of cynical hostility tend to get more heart disease, metabolic disease and often die at younger ages. They also have shorter telomeres. In a study of British civil servants, men who scored high on measures of cynical hostility had shorter telomeres than men whose hostility scores were low. The most hostile men were 30% more likely to have short telomeres.\n\nWhat this means: aging is a dynamic process that could possibly be accelerated or slowed — and, in some aspects, even reversed. To an extent, it has surprised us and the rest of the scientific community that telomeres do not simply carry out the commands issued by your genetic code. Your telomeres are listening to you. The foods you eat, your response to challenges, the amount of exercise you get, and many other factors appear to influence your telomeres and can prevent premature aging at the cellular level. One of the keys to enjoying good health is simply doing your part to foster healthy cell renewal.",
+      "paragraphs": [
+        "How can one person enjoy good health, while another person looks old before her time? Humans have been asking this question for thousands of years, and recently, it’s becoming clearer and clearer to scientists that the differences between people’s rates of aging lie in the complex interactions among genes, social relationships, environments and lifestyles. Even though you were born with a particular set of genes, the way you live can influence how they express themselves. Some lifestyle factors may even turn genes on or shut them off.",
+        "Deep within the genetic heart of all our cells are telomeres, or repeating segments of noncoding DNA that live at the ends of the chromosomes (染色体). They form caps at the ends of the chromosomes and keep the genetic material together. Shortening with each cell division, they help determine how fast a cell ages. When they become too short, the cell stops dividing altogether. This isn’t the only reason a cell can age — there are other stresses on cells we don’t yet understand very well — but short telomeres are one of the major reasons human cells grow old. We’ve devoted most of our careers to studying telomeres, and one extraordinary discovery from our labs is that telomeres can actually lengthen.",
+        "Scientists have learned that several thought patterns appear to be unhealthy for telomeres, and one of them is cynical hostility. Cynical hostility is defined by high anger and frequent thoughts that other people cannot be trusted. Someone with hostility doesn’t just think, “I hate to stand in long lines”; they think, “Others deliberately sped up and beat me to my rightful position in the line!” — and then get violently agitated. People who score high on measures of cynical hostility tend to get more heart disease, metabolic disease and often die at younger ages. They also have shorter telomeres. In a study of British civil servants, men who scored high on measures of cynical hostility had shorter telomeres than men whose hostility scores were low. The most hostile men were 30% more likely to have short telomeres.",
+        "What this means: aging is a dynamic process that could possibly be accelerated or slowed — and, in some aspects, even reversed. To an extent, it has surprised us and the rest of the scientific community that telomeres do not simply carry out the commands issued by your genetic code. Your telomeres are listening to you. The foods you eat, your response to challenges, the amount of exercise you get, and many other factors appear to influence your telomeres and can prevent premature aging at the cellular level. One of the keys to enjoying good health is simply doing your part to foster healthy cell renewal."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "What have scientists come to know better today?",
+          "options": {
+            "A": "Why people age at different rates.",
+            "B": "How genes influence the aging process.",
+            "C": "How various genes express themselves in aging.",
+            "D": "Why people have long been concerned about aging."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 47,
+          "stem": "Why are some lifestyle factors considered extremely important?",
+          "options": {
+            "A": "They may shorten the process of cell division.",
+            "B": "They may determine how genes function.",
+            "C": "They may affect the lifespan of telomeres.",
+            "D": "They may account for the stresses on cells."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 48,
+          "stem": "What have the author and his colleagues discovered about telomeres?",
+          "options": {
+            "A": "Their number affects the growth of cells.",
+            "B": "Their length determines the quality of life.",
+            "C": "Their shortening process can be reversed.",
+            "D": "Their health impacts the division of cells."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 49,
+          "stem": "What have scientists learned about cynical hostility?",
+          "options": {
+            "A": "It may lead to confrontational thought patterns.",
+            "B": "It may produce an adverse effect on telomeres.",
+            "C": "It may cause people to lose their temper frequently.",
+            "D": "It may stir up agitation among those in long lines."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 50,
+          "stem": "What do we learn from the last paragraph about the process of aging?",
+          "options": {
+            "A": "It may vary from individual to individual.",
+            "B": "It challenges scientists to explore further.",
+            "C": "It depends on one’s genetic code.",
+            "D": "It may be controlled to a degree."
+          },
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "Scientists have created by accident an enzyme (酶) that breaks down plastic drinks bottles. The breakthrough could help solve the global plastic pollution crisis by enabling for the first time the full recycling of bottles.\n\nThe new research was spurred by the discovery in 2016 of the first bacterium that had naturally evolved to eat plastic at a waste dump in Japan. Scientists have now revealed the detailed structure of the crucial enzyme produced by the bug.\n\nAn international team then adjusted the enzyme to see how it had evolved, but tests showed they had accidentally made the molecule even better at breaking down the plastic used for drinks bottles. “What actually turned out was we improved the enzyme, which was a bit of a shock,” said head researcher Prof. McGeehan, at the University of Portsmouth, UK.\n\nCurrently, the enzyme takes a few days to start breaking down the plastic, far faster than the centuries it takes in the oceans, but the researchers are optimistic this can be speeded up even further and become a viable large- scale process.\n\n“What we are hoping to do is use this enzyme to turn this plastic back into its original components, so we can literally recycle it back to plastic,” said McGeehan. “It means we won’t need to dig up any more oil and, fundamentally, it should reduce the amount of plastic in the environment.”\n\nAbout 1 million plastic bottles are sold each minute around the globe and, with just 14% recycled, many end up in the oceans where they have polluted even the remotest parts, harming marine life and potentially people who eat seafood. “Plastic is incredibly resistant to degradation.” said McGeehan. “It is one of these wonder materials that has been made a little bit too well.”\n\nCurrently those bottles that are recycled can only be turned into opaque fibres for clothing or carpets, while the new enzyme indicates a way to recycle old clear plastic bottles back into new clear plastic bottles.\n\n“You are always up against the fact that oil is cheap, so plastic is cheap,” said McGeehan. “It is so easy for manufacturers to generate more of that stuff, rather than even try to recycle, but I believe there is a public interest here: perception is changing so much that companies are starting to look at how they can properly recycle these bottles.”\n\nProf. Adisa Azapagic, at the University of Manchester in the UK, agreed the enzyme could be useful but added: “A full life-cycle assessment would be needed to ensure that the technology does not solve one environmental problem — waste — at the expense of others, including additional greenhouse gas emissions.”",
+      "paragraphs": [
+        "Scientists have created by accident an enzyme (酶) that breaks down plastic drinks bottles. The breakthrough could help solve the global plastic pollution crisis by enabling for the first time the full recycling of bottles.",
+        "The new research was spurred by the discovery in 2016 of the first bacterium that had naturally evolved to eat plastic at a waste dump in Japan. Scientists have now revealed the detailed structure of the crucial enzyme produced by the bug.",
+        "An international team then adjusted the enzyme to see how it had evolved, but tests showed they had accidentally made the molecule even better at breaking down the plastic used for drinks bottles. “What actually turned out was we improved the enzyme, which was a bit of a shock,” said head researcher Prof. McGeehan, at the University of Portsmouth, UK.",
+        "Currently, the enzyme takes a few days to start breaking down the plastic, far faster than the centuries it takes in the oceans, but the researchers are optimistic this can be speeded up even further and become a viable large- scale process.",
+        "“What we are hoping to do is use this enzyme to turn this plastic back into its original components, so we can literally recycle it back to plastic,” said McGeehan. “It means we won’t need to dig up any more oil and, fundamentally, it should reduce the amount of plastic in the environment.”",
+        "About 1 million plastic bottles are sold each minute around the globe and, with just 14% recycled, many end up in the oceans where they have polluted even the remotest parts, harming marine life and potentially people who eat seafood. “Plastic is incredibly resistant to degradation.” said McGeehan. “It is one of these wonder materials that has been made a little bit too well.”",
+        "Currently those bottles that are recycled can only be turned into opaque fibres for clothing or carpets, while the new enzyme indicates a way to recycle old clear plastic bottles back into new clear plastic bottles.",
+        "“You are always up against the fact that oil is cheap, so plastic is cheap,” said McGeehan. “It is so easy for manufacturers to generate more of that stuff, rather than even try to recycle, but I believe there is a public interest here: perception is changing so much that companies are starting to look at how they can properly recycle these bottles.”",
+        "Prof. Adisa Azapagic, at the University of Manchester in the UK, agreed the enzyme could be useful but added: “A full life-cycle assessment would be needed to ensure that the technology does not solve one environmental problem — waste — at the expense of others, including additional greenhouse gas emissions.”"
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What do we learn from the passage about an enzyme scientists have created?",
+          "options": {
+            "A": "It was identified during a lab experiment accident.",
+            "B": "It may make full recycling of plastic bottles a reality.",
+            "C": "It was a breakthrough made with persistent efforts.",
+            "D": "It may initiate a radical reform in plastic industry."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 52,
+          "stem": "What does the passage say about the bug that produces the important enzyme?",
+          "options": {
+            "A": "It has a natural ability to consume plastics.",
+            "B": "It is a bacterium that reproduces at a high rate.",
+            "C": "It is essential to the recycling of plastic bottles.",
+            "D": "It has a chemical structure unknown to scientists."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 53,
+          "stem": "By adjusting the enzyme produced by the bug, the scientists ____.",
+          "options": {
+            "A": "made it more effective by chance",
+            "B": "discovered an extraordinary chemical",
+            "C": "altered its basic molecular composition",
+            "D": "found its evolutionary process sped up"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 54,
+          "stem": "What does Prof. McGeehan say about the recycling of plastic bottles?",
+          "options": {
+            "A": "Manufacturers are implementing it on an increasingly larger scale.",
+            "B": "It generates huge business opportunities for plastic manufacturers.",
+            "C": "It has aroused persistent interest among the general public.",
+            "D": "Manufacturers are beginning to explore ways of doing it."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 55,
+          "stem": "What is Prof. Adisa Azapagic’s advice concerning the application of the enzyme?",
+          "options": {
+            "A": "Developing technologies to address greenhouse gas emissions.",
+            "B": "Considering the extra cost involved in producing the enzyme.",
+            "C": "Assessing its possible negative impact on the environment.",
+            "D": "Studying the full life cycle of the enzyme as the first step."
+          },
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "type": "local_text_verified_github",
+      "local_paper_id": "cet6_2022-12_03",
+      "verification": {
+        "source": {
+          "path": "六级真题/2022.12/真题PDF/2022.12六级真题第3套.pdf",
+          "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+          "blob_sha": "bd23ba8720f4b8aad4c05b9727e14ae0826f70c7",
+          "sha256": "514798304be81d3d8177e9a330e181f561ebc58c072804442edb378937402a7f",
+          "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2022.12/%E7%9C%9F%E9%A2%98PDF/2022.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC3%E5%A5%97.pdf"
+        },
+        "matches": {
+          "A": {
+            "paper_id": "cet6_2022-12_03",
+            "score": 1.0
+          },
+          "B": {
+            "paper_id": "cet6_2022-12_03",
+            "score": 0.9821
+          },
+          "C": {
+            "paper_id": "cet6_2022-12_03",
+            "score": 0.9241
+          }
+        },
+        "ocr_used": true
+      },
+      "github_assets": [
+        "六级真题/2022.12/真题PDF/2022.12六级真题第3套.pdf"
+      ]
+    },
+    "paragraph_source": null,
+    "answer_evidence": {}
+  }
+}

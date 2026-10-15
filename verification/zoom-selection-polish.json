@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "engine": "chromium",
+      "viewportAndGestures": true,
+      "closesWithoutHandles": true,
+      "readingScrollPreserved": true,
+      "scrollInput": "single touch via CDP"
+    },
+    {
+      "engine": "webkit",
+      "viewportAndGestures": true,
+      "closesWithoutHandles": true,
+      "readingScrollPreserved": true,
+      "scrollInput": "wheel in narrow WebKit viewport"
+    }
+  ],
+  "errors": []
+}

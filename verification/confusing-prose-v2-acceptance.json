@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "cb7149cf76c1146d760fa83991e756c704b07468c559ad098580568c614b7e37",
+  "checks": [
+    "chromium: stale two-item v1 trait cache triggers generation and the live card keeps all three valid comparisons including trail with t/l, inflections and Chinese meaning; rare/self/injected items stay absent",
+    "chromium: stale empty trail cache is not reused; ai/ia comparisons with trial/trait and affixes survive both render and native v2 persistence",
+    "chromium: complete v2 spelling data survives cold reload and offline reopening without another model request",
+    "webkit: stale two-item v1 trait cache triggers generation and the live card keeps all three valid comparisons including trail with t/l, inflections and Chinese meaning; rare/self/injected items stay absent",
+    "webkit: stale empty trail cache is not reused; ai/ia comparisons with trial/trait and affixes survive both render and native v2 persistence",
+    "webkit: complete v2 spelling data survives cold reload and offline reopening without another model request"
+  ],
+  "metrics": [
+    {
+      "engine": "chromium",
+      "width": 390,
+      "requests": [
+        [
+          "trait"
+        ],
+        [
+          "trail",
+          "trial"
+        ]
+      ],
+      "traitItems": 3,
+      "trailItems": 2
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "requests": [
+        [
+          "trait"
+        ],
+        [
+          "trail",
+          "trial"
+        ]
+      ],
+      "traitItems": 3,
+      "trailItems": 2
+    }
+  ],
+  "errors": []
+}

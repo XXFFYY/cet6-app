@@ -1,0 +1,176 @@
+{
+  "paper_id": "cet6_2018-06_02",
+  "title": "2018年6月英语六级真题(第2套)",
+  "exam_session": "2018-06",
+  "set_num": 2,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "Human memory is notoriously unreliable. Even people with the sharpest facial-recognition skills can only remember so much.\n\nIt's tough to quantify how good a person is at remembering. No one really knows how many different faces someone can recall, for example, but various estimates tend to hover in the thousands-based on the number of acquaintances a person might have.\n\nMachines aren't limited this way, Give the right computer a massive database of faces, and it can process what it sees-then recognize a face it's told to find-with remarkable speed and precision. This skill is what supports the enormous promise of facial-recognition software in the 2lst century. It's also what makes contemporary surveillance systems so scary.\n\nThe thing is, machines still have limitations when it comes to facial recognition. And scientists are only just beginning to understand what those constraints are. To begin to figure out how computers are struggling, researchers at the University of Washington created a massive database of faces- they call it MegaFace- and tested a variety of facial-recognition algorithms (算法) as they scaled up in complexity. The idea was to test the machines on a database that included up to 1 million different images of nearly 700,000 different people-and not just a large database featuring a relatively small number of different faces, more consistent with what's been used in other research.\n\nAs the databases grew, machine accuracy dipped across the board. Algorithms that were right 95% of the time when they were dealing with a 13, 000-image database, for example, were accurate about 70% of the time when confronted with 1 million images. That's still pretty good, says one of the researchers, Ira Kemelmacher-Shlizerman.\"Much better than we expected, \"she said.\n\nMachines also had difficulty adjusting for people who look a lot alike-either doppelgangers(长 相极相似的人),whom the machine would have trouble identifying as two separate people, or the same person who appeared in different photos at different ages or in different lighting, whom the machine would incorrectly view as separate people.\n\n\"Once we scale up, algorithms must be sensitive to tiny changes in identities and at the same time invariant to lighting, pose, age, \"Kemelmacher-Shlizerman said.\n\nThe trouble is, for many of the researchers who'd like to design systems to address these challenges, massive datasets for experimentation just don't exist--at least, not in formats that are accessible to academic researchers.Training sets like the ones Google and Facebook have are private. There are no public databases that contain millions of faces. MegaFace's creators say it's the largest publicly available facial-recognition dataset out there.\n\n“An ultimate face recognition algorithm should perform with billions of people in a dataset, ”the researchers wrote.",
+      "paragraphs": [
+        "Human memory is notoriously unreliable. Even people with the sharpest facial-recognition skills can only remember so much.",
+        "It's tough to quantify how good a person is at remembering. No one really knows how many different faces someone can recall, for example, but various estimates tend to hover in the thousands-based on the number of acquaintances a person might have.",
+        "Machines aren't limited this way, Give the right computer a massive database of faces, and it can process what it sees-then recognize a face it's told to find-with remarkable speed and precision. This skill is what supports the enormous promise of facial-recognition software in the 2lst century. It's also what makes contemporary surveillance systems so scary.",
+        "The thing is, machines still have limitations when it comes to facial recognition. And scientists are only just beginning to understand what those constraints are. To begin to figure out how computers are struggling, researchers at the University of Washington created a massive database of faces- they call it MegaFace- and tested a variety of facial-recognition algorithms (算法) as they scaled up in complexity. The idea was to test the machines on a database that included up to 1 million different images of nearly 700,000 different people-and not just a large database featuring a relatively small number of different faces, more consistent with what's been used in other research.",
+        "As the databases grew, machine accuracy dipped across the board. Algorithms that were right 95% of the time when they were dealing with a 13, 000-image database, for example, were accurate about 70% of the time when confronted with 1 million images. That's still pretty good, says one of the researchers, Ira Kemelmacher-Shlizerman.\"Much better than we expected, \"she said.",
+        "Machines also had difficulty adjusting for people who look a lot alike-either doppelgangers(长 相极相似的人),whom the machine would have trouble identifying as two separate people, or the same person who appeared in different photos at different ages or in different lighting, whom the machine would incorrectly view as separate people.",
+        "\"Once we scale up, algorithms must be sensitive to tiny changes in identities and at the same time invariant to lighting, pose, age, \"Kemelmacher-Shlizerman said.",
+        "The trouble is, for many of the researchers who'd like to design systems to address these challenges, massive datasets for experimentation just don't exist--at least, not in formats that are accessible to academic researchers.Training sets like the ones Google and Facebook have are private. There are no public databases that contain millions of faces. MegaFace's creators say it's the largest publicly available facial-recognition dataset out there.",
+        "“An ultimate face recognition algorithm should perform with billions of people in a dataset, ”the researchers wrote."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "Compared with human memory, machines can.",
+          "options": {
+            "A": "identify human faces more efficiently",
+            "B": "tell a friend from a mere acquaintance",
+            "C": "store an unlimited number of human faces",
+            "D": "perceive images invisible to the human eye"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 47,
+          "stem": "Why did researchers create MegaFace?",
+          "options": {
+            "A": "To enlarge the volume of the facial-recognition database",
+            "B": "To increase the variety of facial-recognition software",
+            "C": "To understand computers' problems with facial recognition",
+            "D": "To reduce the complexity of facial-recognition algorithms"
+          },
+          "answer": "C"
+        },
+        {
+          "number": 48,
+          "stem": "What does the passage say about machine accuracy?",
+          "options": {
+            "A": "It falls short of researchers' expectations.",
+            "B": "It improves with added computing power.",
+            "C": "It varies greatly with different algorithms.",
+            "D": "It decreases as the database size increases."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 49,
+          "stem": "What is said to be a shortcoming of facial-recognition machines?",
+          "options": {
+            "A": "They cannot easily tell apart people with near-identical appearances.",
+            "B": "They have difficulty identifying changes in facial expressions",
+            "C": "They are not sensitive to minute changes in people's mood",
+            "D": "They have problems distinguishing people of the same age"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 50,
+          "stem": "What is the difficulty confronting researchers of facial-recognition machines?",
+          "options": {
+            "A": "No computer is yet able to handle huge datasets of human faces",
+            "B": "There do not exist public databases with sufficient face sampler",
+            "C": "There are no appropriate algorithms to process the face samples",
+            "D": "They have trouble converting face datasets into the right format."
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "There’re currently 21.5 million students in America, and many will be funding their college on borrowed money. Given that there's now over $1.3 trillion in student loans on the books, it's pretty clear that many students are far from sensible. The average student's debt upon graduation now approaches $40, 000, and as college becomes ever more expensive, calls to make it \"free\" are multiplying. Even Hillary Clinton says that when it comes to college, \"Costs won't be a barrier. \"\n\nBut the only way college could be free is if the faculty and staff donated their time, the buildings required no maintenance, and campuses required no utilities. As long as it's impossible to produce something from nothing costs are absolutely a barrier.\n\nThe actual question we debate is who should pay for people to go to college. If taxpayers are to bear the cost of forgiving student loans, shouldn't they have a say in how their money is used?\n\nAt least taxpayers should be able to decide what students will study on the public dime. If we're going to force taxpayers to foot the bill for college degrees, students should only study those subjects that’re of greatest benefit to taxpayers. After all, students making their own choices in this respect is what caused the problem in the first place. We simply don't need more poetry, gender studies, or sociology majors. How do we know which subjects benefit society? Easy.\n\nAverage starting salaries give a clear indication of what type of training society needs its new workers to have. Certainly, there're benefits to a college major beyond the job a student can perform. But if we're talking about the benefits to society, the only thing that matters is what the major enables the student to produce for society. And the value of what the student can produce is reflected in the wage employers are willing to pay the student to produce it.\n\nA low wage for elementary school teachers, however, doesn't mean elementary education isn’t important. It simply means there're too many elementary school teachers already.\n\nMeanwhile, there're few who're willing and able to perform jobs requiring a petroleum engineering major, so the value of one more of those people is very high\n\nSo we can have taxpayers pick up students' tuition in exchange for dictating what those students will study. Or we can allow students both to choose their majors and pay for their education themselves. But in the end,one of two things is true:\n\nEither a college major is worth its cost or it isn't. If yes, taxpayer financing isn't needed If not taxpayer financing isn't desirable. Either way, taxpayers have no business paying for students' college education.",
+      "paragraphs": [
+        "There’re currently 21.5 million students in America, and many will be funding their college on borrowed money. Given that there's now over $1.3 trillion in student loans on the books, it's pretty clear that many students are far from sensible. The average student's debt upon graduation now approaches $40, 000, and as college becomes ever more expensive, calls to make it \"free\" are multiplying. Even Hillary Clinton says that when it comes to college, \"Costs won't be a barrier. \"",
+        "But the only way college could be free is if the faculty and staff donated their time, the buildings required no maintenance, and campuses required no utilities. As long as it's impossible to produce something from nothing costs are absolutely a barrier.",
+        "The actual question we debate is who should pay for people to go to college. If taxpayers are to bear the cost of forgiving student loans, shouldn't they have a say in how their money is used?",
+        "At least taxpayers should be able to decide what students will study on the public dime. If we're going to force taxpayers to foot the bill for college degrees, students should only study those subjects that’re of greatest benefit to taxpayers. After all, students making their own choices in this respect is what caused the problem in the first place. We simply don't need more poetry, gender studies, or sociology majors. How do we know which subjects benefit society? Easy.",
+        "Average starting salaries give a clear indication of what type of training society needs its new workers to have. Certainly, there're benefits to a college major beyond the job a student can perform. But if we're talking about the benefits to society, the only thing that matters is what the major enables the student to produce for society. And the value of what the student can produce is reflected in the wage employers are willing to pay the student to produce it.",
+        "A low wage for elementary school teachers, however, doesn't mean elementary education isn’t important. It simply means there're too many elementary school teachers already.",
+        "Meanwhile, there're few who're willing and able to perform jobs requiring a petroleum engineering major, so the value of one more of those people is very high",
+        "So we can have taxpayers pick up students' tuition in exchange for dictating what those students will study. Or we can allow students both to choose their majors and pay for their education themselves. But in the end,one of two things is true:",
+        "Either a college major is worth its cost or it isn't. If yes, taxpayer financing isn't needed If not taxpayer financing isn't desirable. Either way, taxpayers have no business paying for students' college education."
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What does the author think of college students funding their education through loans?",
+          "options": {
+            "A": "They only expect to get huge returns.",
+            "B": "They are acting in an irrational way.",
+            "C": "They benefit at taxpayers expense.",
+            "D": "They will regret doing so someday."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 52,
+          "stem": "In the author's opinion, free college education is.",
+          "options": {
+            "A": "impractical",
+            "B": "unsustainable",
+            "C": "a goal to strive for",
+            "D": "a way to social equality"
+          },
+          "answer": "A"
+        },
+        {
+          "number": 53,
+          "stem": "What should students do if taxpayers are to bear their college costs?",
+          "options": {
+            "A": "Work even harder to repay society.",
+            "B": "Choose their subjects more carefully.",
+            "C": "Choose majors that will serve society's practical need.",
+            "D": "Allow taxpayers to participate in college administration."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 54,
+          "stem": "What does the author say about the value of a student's college education?",
+          "options": {
+            "A": "It is underestimated by profit-seeking employers.",
+            "B": "It is to be proved by what they can do on the job.",
+            "C": "It is well reflected in their average starting salary.",
+            "D": "It is embodied in how they remove social barriers."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 55,
+          "stem": "What message does the author want to convey in the passage?",
+          "options": {
+            "A": "Students should think care fully whether to go to college",
+            "B": "Taxpayers should only finance the most gifted students.",
+            "C": "The worth of a college education is open to debate.",
+            "D": "College students should fund their own education.."
+          },
+          "answer": "D"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "path": "六级真题/2018.06/真题PDF/2018.06六级真题第2套.pdf",
+      "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+      "blob_sha": "2577cde304ba8f4796d1c6d02061335a33153621",
+      "sha256": "218f615b5151a7b4892cd8d7f0084546533dccfcf20f24a45c53d0912c0346a0",
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.06/%E7%9C%9F%E9%A2%98PDF/2018.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    "paragraph_source": {
+      "type": "local_pdf_coordinates_verified_github",
+      "local_paper_id": "cet6_2018-06_02",
+      "full_article_similarity": [
+        1.0,
+        1.0
+      ],
+      "verification_source": "六级真题/2018.06/真题PDF/2018.06六级真题第2套.pdf",
+      "github_text_preserved": true
+    },
+    "answer_evidence": {}
+  }
+}

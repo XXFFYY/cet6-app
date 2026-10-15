@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "url": "http://127.0.0.1:45729/files/cet6-app.html",
+  "checks": [
+    "chromium: today timer starts at stored 90s, accumulates and resumes; correction/undo never stop word or example, and the natural word-ended chain survives changed revisions",
+    "chromium: three real UI tabs keep independent cold breakpoints, default to latest listening, and resume exact reading question, listening timeline without autoplay, and original vocabulary queue",
+    "chromium: visible practice reaches 1200s and opens native confirmation; time pauses in dialog; dismissal leaves today's dot blank and exposes shortcut; explicit confirmation alone checks today, counts total/streak and survives reload",
+    "chromium: an open timer rolls over to a fresh natural day; prior attendance and practice qualification cannot mark the new day",
+    "chromium: completing one of two daily words cannot qualify; the final summary stays quiet until Finish closes study and opens vocabulary-only check-in on Dashboard; native Tab/Escape ownership and explicit confirmation work",
+    "chromium: notebook recall saves a cold 1/2 breakpoint, the vocabulary tab resumes its original remaining card, and only completing the full due pool offers check-in",
+    "webkit: today timer starts at stored 90s, accumulates and resumes; correction/undo never stop word or example, and the natural word-ended chain survives changed revisions",
+    "webkit: three real UI tabs keep independent cold breakpoints, default to latest listening, and resume exact reading question, listening timeline without autoplay, and original vocabulary queue",
+    "webkit: visible practice reaches 1200s and opens native confirmation; time pauses in dialog; dismissal leaves today's dot blank and exposes shortcut; explicit confirmation alone checks today, counts total/streak and survives reload",
+    "webkit: an open timer rolls over to a fresh natural day; prior attendance and practice qualification cannot mark the new day",
+    "webkit: completing one of two daily words cannot qualify; the final summary stays quiet until Finish closes study and opens vocabulary-only check-in on Dashboard; native Tab/Escape ownership and explicit confirmation work",
+    "webkit: notebook recall saves a cold 1/2 breakpoint, the vocabulary tab resumes its original remaining card, and only completing the full due pool offers check-in"
+  ],
+  "metrics": [
+    {
+      "engine": "chromium",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "savedTime": 92,
+      "yesterdayDuration": 92,
+      "tinyWordIds": [
+        "ubpaa",
+        "snxxa"
+      ]
+    },
+    {
+      "engine": "webkit",
+      "viewport": {
+        "width": 320,
+        "height": 720
+      },
+      "savedTime": 92,
+      "yesterdayDuration": 92,
+      "tinyWordIds": [
+        "ubpaa",
+        "snxxa"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "check": "Listening-only history restores without fabricating reading progress and resumes listening",
+  "issues": []
+}

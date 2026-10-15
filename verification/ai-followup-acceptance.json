@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "checks": [
+    "390: send/Enter, low reasoning request, none JSON base, rich safe Markdown, plain user messages, multi-turn and per-question history",
+    "1280: send/Enter, low reasoning request, none JSON base, rich safe Markdown, plain user messages, multi-turn and per-question history"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "font": "13px",
+      "lineHeight": "20.8px",
+      "whiteSpace": "pre-wrap",
+      "wordBreak": "break-word",
+      "bubbleWidth": 223.984375,
+      "bubbleHeight": 232.375,
+      "paragraphs": 2,
+      "paragraphTops": [
+        701.625,
+        732.421875
+      ],
+      "quoteBackground": "rgb(250, 249, 245)",
+      "quoteBorder": "3px",
+      "listStyle": "disc",
+      "horizontalOverflow": false,
+      "followUpRequests": 2
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "font": "13px",
+      "lineHeight": "20.8px",
+      "whiteSpace": "pre-wrap",
+      "wordBreak": "break-word",
+      "bubbleWidth": 223.984375,
+      "bubbleHeight": 232.375,
+      "paragraphs": 2,
+      "paragraphTops": [
+        850.828125,
+        881.625
+      ],
+      "quoteBackground": "rgb(250, 249, 245)",
+      "quoteBorder": "3px",
+      "listStyle": "disc",
+      "horizontalOverflow": false,
+      "followUpRequests": 2
+    }
+  ],
+  "errors": [],
+  "network": "CPA responses use deterministic fixtures; outgoing production request parameters are inspected"
+}

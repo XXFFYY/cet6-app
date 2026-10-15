@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-06_02",
+  "meta": {
+    "title": "2023年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2023-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1668795
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-06/02/570fb081e7d31987715d01a80e6e5a2d.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35190,
+      "audio_end_ms": 463500,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35190,
+          "audio_end_ms": 236930,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She is attracted to the beauty of modern buildings.",
+                "B": "She is preoccupied with her dream to be an architect.",
+                "C": "She is influenced by her father who teaches architecture.",
+                "D": "She is drawn to its integration of design and engineering."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 156200,
+              "audio_end_ms": 175370
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Through hard work.",
+                "B": "With the professor’s help.",
+                "C": "By studying the subject online.",
+                "D": "By taking prerequisite courses."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 175370,
+              "audio_end_ms": 196190
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It is groundbreaking.",
+                "B": "It is long-lasting.",
+                "C": "It is immaterial.",
+                "D": "It is immortal."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 196190,
+              "audio_end_ms": 216650
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Economics.",
+                "B": "Philosophy.",
+                "C": "Computer science.",
+                "D": "Western art."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 216650,
+              "audio_end_ms": 236930
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 236930,
+          "audio_end_ms": 463500,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He has occasionally been harassed by his fans.",
+                "B": "He has been guarded by a discreet assistant.",
+                "C": "He is well known to the public.",
+                "D": "He is a famous football coach."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 362210,
+              "audio_end_ms": 381170
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Serve as a personal assistant.",
+                "B": "Play a key role in Real Madrid.",
+                "C": "Run common daily chores for the woman.",
+                "D": "Help promote Mr. Sanchez’s public profile."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 381170,
+              "audio_end_ms": 399100
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "He is honest and always tells the truth.",
+                "B": "He once worked part-time in university.",
+                "C": "He cares little about his working hours.",
+                "D": "He has little previous work experience."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 399100,
+              "audio_end_ms": 417230
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "He has a strong ability to connect with people.",
+                "B": "He has a high proficiency in several languages.",
+                "C": "He has a sound knowledge of sports consultancy.",
+                "D": "He has a natural capacity to cooperate with others."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 417230,
+              "audio_end_ms": 463500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 463500,
+      "audio_end_ms": 885180,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 463500,
+          "audio_end_ms": 643160,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They bring more benefits to young people",
+                "B": "They require less supervision and training.",
+                "C": "They are more suitable to young people.",
+                "D": "They have fewer rules and pressures."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 583480,
+              "audio_end_ms": 602170
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They prevent kids from enjoying adventure sports.",
+                "B": "They help kids guard against any possible injuries.",
+                "C": "They rob kids of the chance to cultivate their courage",
+                "D": "They deprive kids of the opportunity to develop team spirit."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 602170,
+              "audio_end_ms": 621160
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Help them take up these sports when they are more mature.",
+                "B": "Let them participate in some less risky outdoor activities.",
+                "C": "Ask them to try some forms of indoor sports.",
+                "D": "Introduce them to these sports step by step."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 621160,
+              "audio_end_ms": 643160
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 643160,
+          "audio_end_ms": 885180,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Consumers often have a craving for the latest model.",
+                "B": "Such products tend to comprise parts that are irreplaceable.",
+                "C": "Tech firms intentionally design products to have short lifespans.",
+                "D": "Manufacturers use effective strategies to promote fancier products."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 778720,
+              "audio_end_ms": 797240
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Indicate the competitiveness of their products.",
+                "B": "List a repairability score of their products.",
+                "C": "Specify the major parts of their products.",
+                "D": "Detail the life cycle of their products."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 797240,
+              "audio_end_ms": 818920
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Take the initiative to reduce electronic waste.",
+                "B": "Take due caution in upgrading their products.",
+                "C": "Invest in constructing more recycling facilities.",
+                "D": "Substitute all toxic substances with non-toxic ones."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 818920,
+              "audio_end_ms": 840210
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It can be solved.",
+                "B": "It is certain to worsen.",
+                "C": "It will be fixed by tech companies.",
+                "D": "It is unavoidable in the long run."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 840210,
+              "audio_end_ms": 885180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 885180,
+      "audio_end_ms": 1668795,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 885180,
+          "audio_end_ms": 1152680,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "How internet monitoring can be implemented.",
+                "B": "How to encourage productive internet surfing.",
+                "C": "How cyberloafing affects overall productivity.",
+                "D": "How to prevent employees from cyberloafing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1093830,
+              "audio_end_ms": 1113150
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Cyberloafing is a sign of workers’laziness.",
+                "B": "Cyberloafing may relieve employees of stress.",
+                "C": "Employee engagement is closely related to job satisfaction.",
+                "D": "Overuse of social media may lead to decline in productivity."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1113150,
+              "audio_end_ms": 1131930
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Taking mini-breaks means better job performance.",
+                "B": "Cyberloafing generally does more harm than good.",
+                "C": "Worker turnover is linked to the time allowed for cyberloafing.",
+                "D": "Employees who indulge in internet surfing are most likely to quit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1131930,
+              "audio_end_ms": 1152680
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1152680,
+          "audio_end_ms": 1399610,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "There were no wooden buildings.",
+                "B": "There were environmental problems.",
+                "C": "There were no trees.",
+                "D": "There were few settlers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1338700,
+              "audio_end_ms": 1359920
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "He served as chairman of the Nebraska State Board of Agriculture.",
+                "B": "He urged the state to start the Nebraska State Gardening Society.",
+                "C": "He engaged himself in a large number of aesthetic projects.",
+                "D": "He founded a newspaper and used it to promote his ideas."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1359920,
+              "audio_end_ms": 1379410
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "A special prize was awarded to Julius Morton.",
+                "B": "One million trees were planted throughout Nebraska.",
+                "C": "The state government declared it the official Arbor Day.",
+                "D": "Nebraska earned the nickname “the Tree Planters State”."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1379410,
+              "audio_end_ms": 1399610
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1399610,
+          "audio_end_ms": 1668795,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They spread across Europe and Asia in a few decades.",
+                "B": "They lived mostly in Africa for about 200,000 years.",
+                "C": "They preferred to live in Europe rather than in Asia.",
+                "D": "They moved out of Africa about 60,000 years ago."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1585270,
+              "audio_end_ms": 1606880
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The discovery of two modern human teeth in China.",
+                "B": "The traces of human migration out of Africa to Asia.",
+                "C": "The human fossils discovered most recently in Africa.",
+                "D": "The Luna cave in Guangxi Zhuang Autonomous Region."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1606880,
+              "audio_end_ms": 1625590
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "There must have been some reason for human migration.",
+                "B": "There have been changes in animals’living conditions.",
+                "C": "Humans adapted themselves to the environment there.",
+                "D": "Humans had access to abundant food sources there."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1625590,
+              "audio_end_ms": 1645780
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "How humans settled down on the Arabian Peninsula.",
+                "B": "When modern humans started to disperse out of Africa.",
+                "C": "What path modern humans took to migrate out of Africa.",
+                "D": "Why fresh water is so important for human survival."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1645780,
+              "audio_end_ms": 1668795
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2023-06_02/meta.json",
+    "pdf_sha256": "7f2690572f05d9db6c0b30da8eb52a0261b73b9e594db291075659cac54abcdf",
+    "meta_sha256": "9866c54609fe40ef6056e428d6141bf77dadcf242b30acad41b20fdc7db8c23a",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

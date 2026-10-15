@@ -1,0 +1,158 @@
+{
+  "passed": 3,
+  "cases": [
+    {
+      "word": "bank",
+      "context": "We sat on the bank of the river.",
+      "status": 200,
+      "elapsedMs": 4782,
+      "requestModel": "gemini-3.8-flash-high",
+      "responseModel": "gemini-3.8-flash-n",
+      "current": "n. 岸，河岸，堤",
+      "definitions": [
+        {
+          "pos": "n.",
+          "meaning": "岸，河岸，堤",
+          "isCurrent": true
+        },
+        {
+          "pos": "n.",
+          "meaning": "银行；库，储备中心",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "堆，埂，坡",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "把钱存入银行",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "在……开户，与……有业务往来",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "堆积成堆",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "（飞机或汽车转弯时）倾斜",
+          "isCurrent": false
+        }
+      ]
+    },
+    {
+      "word": "bank",
+      "context": "He deposited his savings in the bank.",
+      "status": 200,
+      "elapsedMs": 4109,
+      "requestModel": "gemini-3.8-flash-high",
+      "responseModel": "gemini-3.8-flash-n",
+      "current": "n. 银行；库，储备中心",
+      "definitions": [
+        {
+          "pos": "n.",
+          "meaning": "银行；库，储备中心",
+          "isCurrent": true
+        },
+        {
+          "pos": "n.",
+          "meaning": "岸，堤，坡",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "堆，团，积云",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "一排，一行（排列物）",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "把钱存入银行",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "堆积成堆",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "（飞机或车辆）倾斜转弯",
+          "isCurrent": false
+        }
+      ]
+    },
+    {
+      "word": "issue",
+      "context": "The latest issue of the magazine arrived yesterday.",
+      "status": 200,
+      "elapsedMs": 4110,
+      "requestModel": "gemini-3.8-flash-high",
+      "responseModel": "gemini-3.8-flash-n",
+      "current": "n. （报刊的）期，号",
+      "definitions": [
+        {
+          "pos": "n.",
+          "meaning": "问题，争端，重要议题",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "（报刊的）期，号",
+          "isCurrent": true
+        },
+        {
+          "pos": "n.",
+          "meaning": "发行",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "分发",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "子嗣，后代",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "发行",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "分发， 发出",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "发表，公布",
+          "isCurrent": false
+        },
+        {
+          "pos": "v.",
+          "meaning": "流出，产生于",
+          "isCurrent": false
+        },
+        {
+          "pos": "n.",
+          "meaning": "问题",
+          "isCurrent": false
+        }
+      ]
+    }
+  ]
+}

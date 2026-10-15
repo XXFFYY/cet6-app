@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-12_02",
+  "meta": {
+    "title": "2021年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2021-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1614627
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-12/02/45fa70024be42e09e4d2783dbaf4ff5f.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 32800,
+      "audio_end_ms": 478900,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 32800,
+          "audio_end_ms": 244540,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It has given rise to much controversy.",
+                "B": "It has been very favorably received.",
+                "C": "It was primarily written for vegetarians.",
+                "D": "It offends many environmentalists."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 172500,
+              "audio_end_ms": 189710
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "She neglects people's efforts in animal protection.",
+                "B": "She tries to force people to accept her radical ideas.",
+                "C": "She ignores the various benefits of public transport.",
+                "D": "She insists vegetarians are harming the environment."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 189710,
+              "audio_end_ms": 208050
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "They are significant.",
+                "B": "They are revolutionary.",
+                "C": "They are rational.",
+                "D": "They are modest."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 208050,
+              "audio_end_ms": 226800
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It would help to protect the environment.",
+                "B": "It would generate money for public health.",
+                "C": "It would need support from the general public.",
+                "D": "It would force poor people to change their diet."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 226800,
+              "audio_end_ms": 244540
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 244540,
+          "audio_end_ms": 478900,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Where successful people's strengths come from.",
+                "B": "Why many people fight so hard for success.",
+                "C": "How she achieved her life's goal.",
+                "D": "What makes people successful."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 379920,
+              "audio_end_ms": 396540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Having someone who has confidence in them.",
+                "B": "Having someone who is ready to help them.",
+                "C": "Having a firm belief in their own ability.",
+                "D": "Having a realistic attitude towards life."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 396540,
+              "audio_end_ms": 414860
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They adjust their goals accordingly.",
+                "B": "They try hard to appear optimistic.",
+                "C": "They stay positive.",
+                "D": "They remain calm."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 414860,
+              "audio_end_ms": 434000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "An understanding leadership.",
+                "B": "A nurturing environment.",
+                "C": "Mutual respect among colleagues.",
+                "D": "Highly cooperative teammates."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 434000,
+              "audio_end_ms": 478900
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 478900,
+      "audio_end_ms": 876780,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 478900,
+          "audio_end_ms": 656200,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They use their sense of hearing to capture their prey.",
+                "B": "Their food mainly consists of small animals and fish.",
+                "C": "They have big eyes and distinctive visual centers.",
+                "D": "Their ancestor is different from that of micro bats."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 599900,
+              "audio_end_ms": 615999
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "With the help of moonlight.",
+                "B": "By means of echolocation.",
+                "C": "With the aid of daylight vision.",
+                "D": "By means of vision and smell."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 615999,
+              "audio_end_ms": 635750
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "To make up for their natural absence of vision.",
+                "B": "To adapt themselves to a particular lifestyle.",
+                "C": "To facilitate their travel over long distances.",
+                "D": "To survive in the ever-changing weather."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 635750,
+              "audio_end_ms": 656200
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 656200,
+          "audio_end_ms": 876780,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They acquire knowledge not found in books.",
+                "B": "They learn how to interact with their peers.",
+                "C": "They become more emotionally aggressive.",
+                "D": "They get much better prepared for school."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 774000,
+              "audio_end_ms": 794050
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They are far from emotionally prepared.",
+                "B": "They tend to be more attracted by images.",
+                "C": "They can't follow the conflicts in the show.",
+                "D": "They lack the cognitive and memory skills."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 794050,
+              "audio_end_ms": 814629
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Choose appropriate programs for their children.",
+                "B": "Help their children understand the program's plot.",
+                "C": "Outline the program's plot for their children first.",
+                "D": "Monitor their children's watching of TV programs."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 814629,
+              "audio_end_ms": 832199
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Explain its message to their children.",
+                "B": "Check if their children have enjoyed it.",
+                "C": "Encourage their children to retell the story.",
+                "D": "Ask their children to describe its characters."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 832199,
+              "audio_end_ms": 876780
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 876780,
+      "audio_end_ms": 1614627,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 876780,
+          "audio_end_ms": 1096999,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They are afraid of injuring their feet.",
+                "B": "They have never developed the habit.",
+                "C": "They believe a little dirt harms no one.",
+                "D": "They find it rather troublesome to do so."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1037050,
+              "audio_end_ms": 1056120
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Different types of bacteria existed on public-toilet floors.",
+                "B": "There were more bacteria on sidewalks than in the home.",
+                "C": "Office carpets collected more bacteria than elsewhere.",
+                "D": "A large number of bacteria collected on a single shoe."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1056120,
+              "audio_end_ms": 1076250
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The chemicals on shoes can deteriorate air quality.",
+                "B": "Shoes can upset family members with their noise.",
+                "C": "The marks left by shoes are hard to erase.",
+                "D": "Shoes can leave scratches on the floor."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1076250,
+              "audio_end_ms": 1096999
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1096999,
+          "audio_end_ms": 1327220,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is sinful and immoral.",
+                "B": "It is deemed uncivilized.",
+                "C": "It is an uncontrollable behavior.",
+                "D": "It is a violation of faith and trust."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1271790,
+              "audio_end_ms": 1290070
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Assess their consequences.",
+                "B": "Guard against their harm.",
+                "C": "Accept them as normal.",
+                "D": "Find out their causes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1290070,
+              "audio_end_ms": 1307840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Try to understand what messages they convey.",
+                "B": "Pay attention to their possible consequences.",
+                "C": "Consider them from different perspectives.",
+                "D": "Make sure they are brought under control."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1307840,
+              "audio_end_ms": 1327220
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1327220,
+          "audio_end_ms": 1614627,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Cultivation of new varieties of crops.",
+                "B": "Measures to cope with climate change.",
+                "C": "Development of more effective pesticides.",
+                "D": "Application of more nitrogen-rich fertilizers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1531324,
+              "audio_end_ms": 1550760
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The expansion of farmland in developing countries.",
+                "B": "The research on crop rotation in developing countries.",
+                "C": "The cooperation of the world's agricultural scientists.",
+                "D": "The improvement of agricultural infrastructure."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1550760,
+              "audio_end_ms": 1570799
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "For encouraging farmers to embrace new farming techniques.",
+                "B": "For aligning their research with advances in farming technology.",
+                "C": "For turning their focus to the needs of farmers in poorer countries.",
+                "D": "For cooperating closely with policymakers in developing countries."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1570799,
+              "audio_end_ms": 1591230
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Rapid transition to become a food exporter.",
+                "B": "Substantial funding in agricultural research.",
+                "C": "Quick rise to become a leading grain producer.",
+                "D": "Assumption of humanitarian responsibilities."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1591230,
+              "audio_end_ms": 1614627
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2021-12_02/meta.json",
+    "pdf_sha256": "fa424d7c8fc83ce3f8bbf537a34f0f5704be89582370443febf6be97a0523989",
+    "meta_sha256": "14446f7e86a52ce706bb1add14d9fbed050bdf55e18265b8b9e3c41530a150dd",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

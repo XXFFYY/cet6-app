@@ -1,0 +1,147 @@
+/* CET-6 Master Design System: Notion Warm Minimalism + Editorial Precision */
+/* Keep both faces mounted so their contents move with the card throughout a flip. */
+.recall-card { perspective: 1000px; }
+.review-card { display: grid; transform-style: preserve-3d; transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.review-card.is-flipped { transform: rotateY(180deg); }
+.review-card-face { grid-area: 1 / 1; min-width: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.review-card-back { transform: rotateY(180deg); }
+.review-card-face[inert] { pointer-events: none; }
+.review-card-face:not([inert]) .flip-pill:not(button),
+.review-card-face:not([inert]) .flip-back-button svg { animation: review-flip-float 3s ease-in-out infinite; }
+@keyframes review-flip-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) {
+  .review-card { transition: none; }
+  .review-card-face:not([inert]) .flip-pill,
+  .review-card-face:not([inert]) .flip-back-button svg { animation: none; }
+}
+
+:root {
+  --canvas-bg: #f5f4ed;
+  --surface-card: #ffffff;
+  --surface-subtle: #faf9f5;
+  --surface-muted: #f1f0ea;
+  
+  --ink-primary: #1c1917;
+  --ink-secondary: #44403c;
+  --ink-muted: #78716c;
+  --ink-faint: #a8a29e;
+  
+  --border-whisper: rgba(0, 0, 0, 0.08);
+  --border-focus: #0075de;
+  
+  --accent-terracotta: #c25e40;
+  --accent-olive: #5a7359;
+  --accent-blue: #0075de;
+  --accent-amber: #d97706;
+  
+  --font-serif: Charter, Georgia, 'Times New Roman', Cambria, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  
+  --shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-card: 0 4px 18px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --shadow-floating: 0 10px 30px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #app {
+  touch-action: manipulation;
+}
+
+html {
+  background-color: var(--canvas-bg);
+  overscroll-behavior-y: none;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--canvas-bg);
+  color: var(--ink-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  height: 100vh;
+  height: 100dvh;
+  width: 100vw;
+  overscroll-behavior-y: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Default to UI behavior, including teleported sheets. Text selection is an explicit opt-in. */
+:where(body *) {
+  user-select: inherit;
+  -webkit-user-select: inherit;
+  -webkit-touch-callout: inherit;
+}
+.selectable-text,
+.allow-user-select {
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-touch-callout: default;
+}
+
+/* A control always wins over a text whitelist, including its labels, SVGs and nested markup.
+   Important here prevents component-scoped rules and whitelisted parent content from leaking. */
+:where(button, [role="button"], [role="tab"], [role="radio"], [role="option"], [role="slider"], summary, a, select,
+  .btn, .clickable, .unit-pill, .word-chip, .option-label, .option-item, .option-row, .retest-option, .blank-pill,
+  .clue-location-card, .sheet-drag-bar, .bank-drag-bar, .dock-drag-bar, .dock-scrubber-row, .selection-handle,
+  .study-actions, .batch-review-actions, .study-nav, .global-nav, .bottom-tab-bar, .action-dock, .context-ribbon,
+  .interactive-text-wrapper, svg,
+  input:is([type="button"], [type="submit"], [type="reset"], [type="image"], [type="range"], [type="checkbox"], [type="radio"], [type="file"], [type="color"])),
+:where(button, [role="button"], [role="tab"], [role="radio"], [role="option"], [role="slider"], summary, a, select,
+  .btn, .clickable, .unit-pill, .word-chip, .option-label, .option-item, .option-row, .retest-option, .blank-pill,
+  .clue-location-card, .sheet-drag-bar, .bank-drag-bar, .dock-drag-bar, .dock-scrubber-row, .selection-handle,
+  .study-actions, .batch-review-actions, .study-nav, .global-nav, .bottom-tab-bar, .action-dock, .context-ribbon,
+  .interactive-text-wrapper, svg) * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -webkit-touch-callout: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+/* Text-entry controls retain selection, copy and paste, even within a UI container.
+   Range/radio/file inputs are controls rather than text editors. */
+:where(input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="image"]):not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="color"]),
+  textarea, [contenteditable="true" i], [contenteditable="plaintext-only" i], [contenteditable=""]) {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -webkit-touch-callout: default !important;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+.word-audio-button { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 32px; height: 32px; padding: 0; border-radius: 50%; color: var(--accent-terracotta); background: rgba(194, 94, 64, .06); transition: background .15s, transform .15s; }
+.word-audio-button:hover { background: rgba(194, 94, 64, .13); }
+.word-audio-button:active { transform: scale(.92); }
+.word-audio-button:focus-visible { outline: 2px solid var(--accent-terracotta); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .word-audio-button { transition: none; } }
+
+
+/* Channel and workspace transitions share the same warm paper viewport. */
+.workspace-page {display:flex;flex-direction:column;flex:1;min-width:0;min-height:0;width:100%;overflow:hidden;}
+.workspace-body {background:var(--canvas-bg);}
+.page-fade-enter-active,.page-fade-leave-active {transition:opacity 200ms cubic-bezier(.22,1,.36,1),transform 200ms cubic-bezier(.22,1,.36,1);}
+.page-fade-enter-active,.page-fade-leave-active,.workspace-layout[data-transition-locked="true"] {pointer-events:none;}
+.page-fade-enter-from,.page-fade-leave-to {opacity:0;transform:translateY(4px);}
+.page-fade-enter-to,.page-fade-leave-from {opacity:1;transform:translateY(0);}
+@media(prefers-reduced-motion:reduce) {
+  .page-fade-enter-active,.page-fade-leave-active {transition:none;}
+  .page-fade-enter-from,.page-fade-leave-to,.page-fade-enter-to,.page-fade-leave-from {opacity:1;transform:none;}
+}

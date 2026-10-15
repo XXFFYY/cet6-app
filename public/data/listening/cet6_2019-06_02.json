@@ -1,0 +1,1831 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-06_02",
+  "meta": {
+    "title": "2019年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2019-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1671876
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-06/02/6b8f4392ea66c2cafb8ed106c55ae1c0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39700,
+      "audio_end_ms": 471060,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39700,
+          "audio_end_ms": 246600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Why Roman Holiday was more famous than Breakfast at Tiffany’s.",
+                "B": "Why Audrey Hepburn had more female fans than male ones.",
+                "C": "Why the woman wanted to be like Audrey Hepburn.",
+                "D": "Why so many girls adored Audrey Hepburn."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 171860,
+              "audio_end_ms": 189600
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Her unique personality.",
+                "B": "Her physical condition.",
+                "C": "Her shift of interest to performing arts.",
+                "D": "Her family’s suspension of financial aid."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 189600,
+              "audio_end_ms": 208160
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "She was not an outgoing person.",
+                "B": "She was easy-going on the whole.",
+                "C": "She was modest and hardworking",
+                "D": "She was usually not very optimistic."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 208160,
+              "audio_end_ms": 226200
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "She was influenced by the roles she played in the films.",
+                "B": "Her parents taught her to symbolize with the needy.",
+                "C": "She learned to volunteer when she was a child.",
+                "D": "Her family benifited from other people’s help."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 226200,
+              "audio_end_ms": 246600
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 39700,
+              "end_ms": 40660,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 41320,
+              "end_ms": 44900,
+              "text": "Wow, I would give anything to be more like Audrey Hepburn."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 45640,
+              "end_ms": 50200,
+              "text": "I never really understood why so many girls were such big fans of her."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 51020,
+              "end_ms": 57000,
+              "text": "I mean, I've seen the famous films, Roman Holiday, Breakfast at Tiffany's, and a few others."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 57800,
+              "end_ms": 60280,
+              "text": "But I still don't fully get it."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 60840,
+              "end_ms": 62560,
+              "text": "Was she that great of an actress?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 63200,
+              "end_ms": 67180,
+              "text": "Well, for me, my adoration goes beyond her movies."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 67180,
+              "end_ms": 70740,
+              "text": "And besides, she had such a classic elegance about her."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 71440,
+              "end_ms": 79200,
+              "text": "She was always so poised, in part because she spent years training as a ballet dancer before becoming an actress."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 80120,
+              "end_ms": 82640,
+              "text": "Why didn't she stick to dancing as a career?"
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 83200,
+              "end_ms": 93800,
+              "text": "It seems it was fate. She suffered from inadequate nutrition during the war, and therefore a career as a professional dancer would have been too demanding on her body."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 94440,
+              "end_ms": 101280,
+              "text": "So she focused on acting instead. Roman Holiday was her first big break, which made her a star."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 101840,
+              "end_ms": 106400,
+              "text": "Was that the film that opened with her shopping for jewelry in New York City?"
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 107380,
+              "end_ms": 111400,
+              "text": "You know, the scene she was wearing a black dress and dark sunglasses?"
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 112020,
+              "end_ms": 114160,
+              "text": "With a pearl necklace and long black gloves?"
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 115000,
+              "end_ms": 117420,
+              "text": "I see the photo of her in that costume everywhere."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 117900,
+              "end_ms": 120760,
+              "text": "No, that one is Breakfast at Tiffany's."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 120760,
+              "end_ms": 126840,
+              "text": "That costume is often referred to as the most famous little black dress of all time."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 127700,
+              "end_ms": 137000,
+              "text": "Her character in that film is very outgoing and charming, even though in real life Audrey always described herself as shy and quiet."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 137720,
+              "end_ms": 140740,
+              "text": "So what did she do after her acting career?"
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 141280,
+              "end_ms": 144840,
+              "text": "She dedicated much of her life to helping children in need."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 144840,
+              "end_ms": 150020,
+              "text": "Her family received international aid during the war when she was growing up."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 150620,
+              "end_ms": 152960,
+              "text": "I think that left a big impression on her."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 153620,
+              "end_ms": 157900,
+              "text": "That's where I got the idea to volunteer for children's charity next weekend."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 158820,
+              "end_ms": 159740,
+              "text": "I'll join you."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 160260,
+              "end_ms": 165840,
+              "text": "I may not be as charming as Audrey Hepburn, but I'm all for supporting a good cause."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 166940,
+              "end_ms": 170760,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 170760,
+              "end_ms": 172600,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 173420,
+              "end_ms": 176400,
+              "text": "What does the man say he never really understood?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 189400,
+              "end_ms": 190500,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 190880,
+              "end_ms": 194840,
+              "text": "What prevented Audrey Hepburn from becoming a professional dancer?"
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 207960,
+              "end_ms": 208960,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 209800,
+              "end_ms": 212900,
+              "text": "What do we learn about Audrey Hepburn in real life?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 226000,
+              "end_ms": 227020,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 228020,
+              "end_ms": 233360,
+              "text": "Why did Audrey Hepburn devote much of her life to charity after her acting career?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 246600,
+          "audio_end_ms": 471060,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Give a presentation.",
+                "B": "Rise some questions.",
+                "C": "Start a new company.",
+                "D": "Attend a board meeting."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 370620,
+              "audio_end_ms": 386840
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It will cut production costs.",
+                "B": "It will raise productivity.",
+                "C": "No staff will be dismissed.",
+                "D": "No new staff will be hired."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 386840,
+              "audio_end_ms": 404560
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "The timeline of restructuring.",
+                "B": "The reasons for restructuring.",
+                "C": "The communication channels.",
+                "D": "The company’s new missions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 404560,
+              "audio_end_ms": 421740
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "By consulting their own department managers.",
+                "B": "By emailing questions to the man or the woman.",
+                "C": "By exploring various channels of communication.",
+                "D": "By visiting the company’s own computer network."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 421740,
+              "audio_end_ms": 471060
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 36,
+              "start_ms": 246600,
+              "end_ms": 253680,
+              "text": "Conversation Two. So, how's our presentation about the restructuring of the company coming along?"
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 254140,
+              "end_ms": 260060,
+              "text": "Fine, I'm putting the finishing touches to it now, but we'll have to be prepared for questions."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 260500,
+              "end_ms": 264340,
+              "text": "Yes, there's already a feeling that this is a top-down change."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 265120,
+              "end_ms": 267200,
+              "text": "We really need to get everyone on board."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 268280,
+              "end_ms": 271660,
+              "text": "Well, there's been an extensive consultation period."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 271660,
+              "end_ms": 276700,
+              "text": "I know, but there's always the feeling that if it isn't broke, don't fix it."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 276780,
+              "end_ms": 278920,
+              "text": "People are worried about their jobs, too."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 279920,
+              "end_ms": 285720,
+              "text": "I think we need to stress that, while there'll be some job changes, there won't be anyone getting dismissed."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 286500,
+              "end_ms": 289160,
+              "text": "In fact, we're looking to take on more staff."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 289680,
+              "end_ms": 290240,
+              "text": "Agreed."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 290660,
+              "end_ms": 293020,
+              "text": "You can hardly blame people for worrying, though."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 293520,
+              "end_ms": 297560,
+              "text": "We need to make it clear that it's not just change for change's sake."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 297560,
+              "end_ms": 302500,
+              "text": "In other words, we really must make the case for why we are doing it."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 303020,
+              "end_ms": 305660,
+              "text": "So what's the outline of the presentation?"
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 306560,
+              "end_ms": 314280,
+              "text": "I'll start with a brief review of the reasons for the change, that we really need to make a clean break to restart growth."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 315020,
+              "end_ms": 319820,
+              "text": "After that, I'll outline the new company structures and who's going where."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 320640,
+              "end_ms": 327420,
+              "text": "Then I'll hand it over to you to discuss the timeline and summarize, and we'll take questions together at the end."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 328340,
+              "end_ms": 328900,
+              "text": "Anything else?"
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 329480,
+              "end_ms": 338840,
+              "text": "Oh yeah, we should let the staff know the channels of communication, you know, who they can contact or direct questions to about these changes."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 339500,
+              "end_ms": 345400,
+              "text": "Yes, and we can collect some frequently asked questions and present some general answers."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 345940,
+              "end_ms": 353400,
+              "text": "And we'll make the presentation and the questions available via the company's own computer network, right?"
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 353780,
+              "end_ms": 358460,
+              "text": "Yes, we'll make a page on the network where staff can download all the details."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 359020,
+              "end_ms": 363560,
+              "text": "All right, perhaps we should do a practice run of the presentation first."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 364000,
+              "end_ms": 364340,
+              "text": "You bet."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 365760,
+              "end_ms": 369460,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 370320,
+              "end_ms": 371400,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 371920,
+              "end_ms": 373540,
+              "text": "What is the man going to do?"
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 386640,
+              "end_ms": 387760,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 388160,
+              "end_ms": 391320,
+              "text": "What does the man say about the restructuring?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 404360,
+              "end_ms": 405440,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 405980,
+              "end_ms": 408300,
+              "text": "What will the man explain first?"
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 421420,
+              "end_ms": 422520,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 423460,
+              "end_ms": 427000,
+              "text": "How can the staff learn more about the company's restructuring?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 440120,
+              "end_ms": 441020,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 441640,
+              "end_ms": 442200,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 442860,
+              "end_ms": 445580,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 446540,
+              "end_ms": 450320,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 451340,
+              "end_ms": 454620,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 456020,
+              "end_ms": 463200,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 463860,
+              "end_ms": 469600,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 471060,
+      "audio_end_ms": 874980,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 471060,
+          "audio_end_ms": 648080,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It helps passengers to take care of their pet animals.",
+                "B": "It has animals to help passengers carry their language.",
+                "C": "It uses therapy animals to soothe nervous passengers.",
+                "D": "It allows passengers to have animal travel with them."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 593020,
+              "audio_end_ms": 612340
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Avoiding possible dangers.",
+                "B": "Finding their way around.",
+                "C": "Identifying drug smugglers.",
+                "D": "Looking after sick passengers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 612340,
+              "audio_end_ms": 631320
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Schedule their flights around the animal visits.",
+                "B": "Photograph the therapy animals at the airport.",
+                "C": "Keep some animals for therapeutic purposes.",
+                "D": "Bring their animals on board their plane."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 631320,
+              "audio_end_ms": 648080
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 76,
+              "start_ms": 471060,
+              "end_ms": 471780,
+              "text": "Passage 1."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 472580,
+              "end_ms": 484060,
+              "text": "Airline passengers have to deal with a lot these days, getting bumped from flights and losing luggage, on top of the general anxiety that nervous passengers always feel."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 484880,
+              "end_ms": 493280,
+              "text": "At the Cincinnati/Northern Kentucky International Airport, miniature horses deliver a calming force two times a month."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 494460,
+              "end_ms": 501460,
+              "text": "Denver and Ruby are two of the 34 therapy horses brought in from a local farm."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 502260,
+              "end_ms": 507580,
+              "text": "They can usually be found in the ticket counter area, interacting with travelers."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 508520,
+              "end_ms": 512980,
+              "text": "More than 30 airports across the country now have therapy dogs."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 513940,
+              "end_ms": 516500,
+              "text": "San Francisco has a therapy pig."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 517640,
+              "end_ms": 525100,
+              "text": "San Jose, California, began a dog program after the terrorist attacks of September the 11th."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 525920,
+              "end_ms": 532560,
+              "text": "Since its beginning, the program has now grown and has 21 therapy dogs and a therapy cat."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 533620,
+              "end_ms": 535440,
+              "text": "The animals don't get startled."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 536100,
+              "end_ms": 543480,
+              "text": "They have had hundreds of hours of airport training, so they are used to having luggage and people crowding around them."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 544280,
+              "end_ms": 551660,
+              "text": "These professional animals are probably better at finding their way in the airports than the most frequent of travelers."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 552520,
+              "end_ms": 560120,
+              "text": "The passengers often say that seeing animals makes them feel much better, and helps them to calm down before a flight."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 561140,
+              "end_ms": 564860,
+              "text": "This little bit of support can sometimes make a big difference."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 566080,
+              "end_ms": 573300,
+              "text": "Some passengers enjoy the animals so much that they call the airport to schedule flights around their visits."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 574200,
+              "end_ms": 579900,
+              "text": "Visits to nursing homes and schools are also a regular part of the horses' schedule."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 581040,
+              "end_ms": 586220,
+              "text": "Their owner is already working on a new idea for a therapy animal: donkeys."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 587640,
+              "end_ms": 591960,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 591960,
+              "end_ms": 593800,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 594660,
+              "end_ms": 598960,
+              "text": "What is special about the Cincinnati/Northern Kentucky International Airport?"
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 612140,
+              "end_ms": 613060,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 614000,
+              "end_ms": 618040,
+              "text": "What are the trained animals probably capable of doing in an airport?"
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 631120,
+              "end_ms": 632140,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 632960,
+              "end_ms": 634920,
+              "text": "What do some passengers try to do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 648080,
+          "audio_end_ms": 874980,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Beside a beautifully painted wall in Arles.",
+                "B": "Beside the gate of an ancient Roman city.",
+                "C": "At the site of an ancient Roman mansion.",
+                "D": "At the entrance to a reception hall in Rome."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 770260,
+              "audio_end_ms": 786880
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "A number of different images.",
+                "B": "A number of mythological heroes.",
+                "C": "Various musical instruments.",
+                "D": "Paintings by famous French artists."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 786880,
+              "audio_end_ms": 806340
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "The originality and expertise shown.",
+                "B": "The worldly sophistication displayed.",
+                "C": "The stunning images vividly depicted.",
+                "D": "The impressive skills and costly dyes."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 806340,
+              "audio_end_ms": 826460
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "His artistic taste is superb.",
+                "B": "His identity remains unclear.",
+                "C": "He was a collector of antiques.",
+                "D": "He was a rich Italian merchant."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 826460,
+              "audio_end_ms": 874980
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 100,
+              "start_ms": 648080,
+              "end_ms": 656140,
+              "text": "Passage Two. Hello, viewers, today I'm standing at a 2,000-year-old Roman-era site."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 657400,
+              "end_ms": 662520,
+              "text": "Here the brightly colored scenes that once decorated a mansion are being dug up."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 663180,
+              "end_ms": 671700,
+              "text": "These scenes are turning up in the southern French city of Arles, surprising the historians who have been working here since 2014."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 671700,
+              "end_ms": 671940,
+              "text": "Patches"
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 673180,
+              "end_ms": 677480,
+              "text": "of paint still cling to the stone walls of a bedroom and reception hall."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 678340,
+              "end_ms": 682960,
+              "text": "Some of these painted walls are preserved in places to a height of one meter."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 684060,
+              "end_ms": 688580,
+              "text": "In addition, thousands of fragments that fell off the walls have been recovered."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 689800,
+              "end_ms": 695740,
+              "text": "These pieces have been put back together with great care and display a variety of"
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 695740,
+              "end_ms": 695980,
+              "text": "images."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 696500,
+              "end_ms": 706860,
+              "text": "Some of these images include figures never seen before in France, such as a woman playing a stringed instrument, possibly a character from mythology."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 708450,
+              "end_ms": 717000,
+              "text": "The paintings were done with such skill and with such expensive dyes that experts believe the artists originally came from Italy."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 718240,
+              "end_ms": 720920,
+              "text": "They were likely hired by one of the city's"
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 720920,
+              "end_ms": 721100,
+              "text": "elite."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 721960,
+              "end_ms": 727660,
+              "text": "Perhaps a Roman official wanted a Pompeii-like interior to remind him of home."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 728720,
+              "end_ms": 737840,
+              "text": "He was probably stationed in this provincial trading port, founded in 46 BC as a colony for veterans of the Roman army."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 738740,
+              "end_ms": 743520,
+              "text": "Or maybe a wealthy local wanted to show off his worldly sophistication."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 744410,
+              "end_ms": 752120,
+              "text": "The paintings may yield even more stunning surprises as additional sections are put together like pieces of a puzzle."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 753380,
+              "end_ms": 763660,
+              "text": "Whoever it was that created such magnificent pieces of art, they surely had no idea that their work would still be around thousands of years later."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 764960,
+              "end_ms": 769380,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 770260,
+              "end_ms": 773700,
+              "text": "Question 12. Where is the speaker standing?"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 786760,
+              "end_ms": 787980,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 788680,
+              "end_ms": 793220,
+              "text": "What do the thousands of fragments display when they are put back together?"
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 806140,
+              "end_ms": 807240,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 807860,
+              "end_ms": 813000,
+              "text": "What makes experts think the paintings were done by artists from Italy?"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 826180,
+              "end_ms": 827320,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 827800,
+              "end_ms": 831780,
+              "text": "What do we learn from the passage about the owner of the mansion?"
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 845080,
+              "end_ms": 855020,
+              "text": "Section C. Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 855780,
+              "end_ms": 858420,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 859340,
+              "end_ms": 866940,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 866940,
+              "end_ms": 873800,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 874980,
+      "audio_end_ms": 1671876,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 874980,
+          "audio_end_ms": 1160580,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They encourage international cooperation.",
+                "B": "They lay stress on basic scientific research.",
+                "C": "They place great emphasis on empirical studies.",
+                "D": "They favour scientists from its member countries."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1103960,
+              "audio_end_ms": 1123580
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Many of them wish to win international recognition.",
+                "B": "They believe that more hands will make light work.",
+                "C": "They want to follow closely the international trend.",
+                "D": "Many of their projects have become complicated."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1123580,
+              "audio_end_ms": 1142720
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It requires mathematicians to work independently.",
+                "B": "It is faced with many unprecedented challenges.",
+                "C": "It lags behind other disciplines in collaboration.",
+                "D": "It calls for more research funding to catch up."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1142720,
+              "audio_end_ms": 1160580
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 130,
+              "start_ms": 874980,
+              "end_ms": 875900,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 877160,
+              "end_ms": 878320,
+              "text": "Good afternoon, class."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 879000,
+              "end_ms": 883680,
+              "text": "Today I want to discuss with you a new approach to empirical research."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 884600,
+              "end_ms": 887680,
+              "text": "In the past, scientists often worked alone."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 888440,
+              "end_ms": 892660,
+              "text": "They were confined to the university or research centre where they worked."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 893440,
+              "end_ms": 900460,
+              "text": "Today, though, we are seeing mergers of some of the greatest scientific minds, regardless of their location."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 901540,
+              "end_ms": 906480,
+              "text": "There has never been a better time for collaborations with foreign scientists."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 907420,
+              "end_ms": 910900,
+              "text": "In fact, the European Union is taking the lead."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 911560,
+              "end_ms": 919940,
+              "text": "Spurred on by funding policies, half of European research articles had international co-authors in 2007."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 920960,
+              "end_ms": 924260,
+              "text": "This is more than twice the level of two decades ago."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 925360,
+              "end_ms": 933920,
+              "text": "The European Union's level of international co-authorship is about twice that of the United States, Japan and India."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 934700,
+              "end_ms": 939020,
+              "text": "Even so, the levels in these countries are also rising."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 940020,
+              "end_ms": 946160,
+              "text": "This is a sign of the continued allure of creating scientific coalitions across borders."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 947920,
+              "end_ms": 957920,
+              "text": "Andrew Schubert, a researcher at the Institute for Science Policy Research, says that the rise in collaboration is partly out of necessity."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 959140,
+              "end_ms": 962180,
+              "text": "This necessity comes with the rise of big science."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 963060,
+              "end_ms": 966140,
+              "text": "Many scientific endeavors have become more complicated."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 967060,
+              "end_ms": 971620,
+              "text": "These new complications require the money and labour of many nations."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 972500,
+              "end_ms": 978260,
+              "text": "But he says, collaborations have also emerged because of increased possibilities."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 979720,
+              "end_ms": 984180,
+              "text": "The Internet allows like-minded scientists to find each other."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 985240,
+              "end_ms": 993680,
+              "text": "Simultaneously, dramatic drops in communication costs ease long-distance interactions, and there's a reward."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 994640,
+              "end_ms": 1001140,
+              "text": "Studies of citation counts show that internationally co-authored papers have better visibility."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1001140,
+              "end_ms": 1009300,
+              "text": "Schubert says international collaboration is a way to spread ideas in wider and wider circles."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1010500,
+              "end_ms": 1020600,
+              "text": "Caroline Wagner, a research scientist at George Washington University, notes that international collaborations offer additional flexibility."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1021800,
+              "end_ms": 1035120,
+              "text": "Whereas local collaborations sometimes persist past the point of usefulness because of social or academic obligations, international ones can be cultivated and dropped more freely."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1036360,
+              "end_ms": 1040760,
+              "text": "The collaborative trend is true across scientific disciplines."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1041460,
+              "end_ms": 1045180,
+              "text": "Some fields, though, have a greater tendency for it."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1046000,
+              "end_ms": 1049780,
+              "text": "Particle physicists and astronomers collaborate often."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1050720,
+              "end_ms": 1053960,
+              "text": "This is because they must share expensive facilities."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1055020,
+              "end_ms": 1059800,
+              "text": "Mathematicians, by contrast, tend historically towards solitude."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1060340,
+              "end_ms": 1064040,
+              "text": "As a consequence, they lag behind other disciplines."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1064920,
+              "end_ms": 1069140,
+              "text": "However, Wagner says partnerships are rising there, too."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1069740,
+              "end_ms": 1074320,
+              "text": "The level of collaboration also varies from country to country."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1075120,
+              "end_ms": 1081560,
+              "text": "There are historical and political reasons as to why collaborations emerge, says Wagner."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1082400,
+              "end_ms": 1090220,
+              "text": "This rise is also apparently boosted by policies embedded in European framework funding schemes."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1091120,
+              "end_ms": 1096280,
+              "text": "These policies underlie funding requirements that often require teamwork."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1098020,
+              "end_ms": 1102860,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1105940,
+              "end_ms": 1110220,
+              "text": "Question 16. What do we learn about the research funding policies in the European Union?"
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1123380,
+              "end_ms": 1129420,
+              "text": "Question 17. Why do researchers today favor international collaboration?"
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1142520,
+              "end_ms": 1143560,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1144180,
+              "end_ms": 1146980,
+              "text": "What do we learn about the field of mathematics?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1160580,
+          "audio_end_ms": 1415480,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Scientists tried to send a balloon to Venus.",
+                "B": "Scientists discovered water on Venus.",
+                "C": "Scientists found Venus had atmosphere.",
+                "D": "Scientists observed Venus from a space vehicle."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1357320,
+              "audio_end_ms": 1375620
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It resembles Earth in many aspects.",
+                "B": "It is the same as fiction has portrayed.",
+                "C": "It is a paradise of romance for alien life.",
+                "D": "It undergoes geological changes like Earth."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1375620,
+              "audio_end_ms": 1394240
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It might have been hotter than it is today.",
+                "B": "It might have been a cozy habitat for life.",
+                "C": "It used to have more water than Earth.",
+                "D": "It used to be covered with rainforests."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1394240,
+              "audio_end_ms": 1415480
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 170,
+              "start_ms": 1160580,
+              "end_ms": 1162940,
+              "text": "Recording 2. Good evening."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1163880,
+              "end_ms": 1174260,
+              "text": "In 1959, on the day that I was born, a headline in Life magazine proclaimed, Target Venus, there may be life there."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1175180,
+              "end_ms": 1190700,
+              "text": "It told of how scientists rode a balloon to an altitude of 80,000 feet to make telescope observations of Venus' atmosphere, and how their discovery of water raised hopes that there could be living things there."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1191560,
+              "end_ms": 1200240,
+              "text": "As a kid, I thrilled to tales of adventure in Isaac Asimov's juvenile science fiction novel, Lucky Starr and the Oceans of Venus."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1201380,
+              "end_ms": 1205920,
+              "text": "For many of my peers, though, Venus quickly lost its romance."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1207000,
+              "end_ms": 1217400,
+              "text": "The very first thing that scientists discovered with a mission to another planet was that Venus was not at all the earthly paradise that fiction had portrayed."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1218500,
+              "end_ms": 1237280,
+              "text": "It is nearly identical to our own planet in bulk properties, such as mass, density, and size, but its surface has been cooked and dried by an ocean of carbon dioxide trapped in the burning death grip of a runaway greenhouse effect."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1237280,
+              "end_ms": 1245640,
+              "text": "Venus has long been held up as a cautionary tale for everything that could go wrong on a planet like Earth."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1246760,
+              "end_ms": 1253120,
+              "text": "As a possible home for alien life, it has been voted the planet least likely to succeed."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1254440,
+              "end_ms": 1261460,
+              "text": "But I have refused to give up on Venus, and over the years, my stubborn loyalty has been justified."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1261460,
+              "end_ms": 1261660,
+              "text": "Slide."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1262780,
+              "end_ms": 1270860,
+              "text": "The rocky views glimpsed by Venera 9 and other Russian landers suggested a tortured volcanic history."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1271960,
+              "end_ms": 1285580,
+              "text": "That was confirmed in the early 1990s by the American Magellan orbiter, which used radar to peer through the planet's thick clouds and map out a rich, varied, and dynamic surface."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1286240,
+              "end_ms": 1295980,
+              "text": "The surface formed mostly in the last billion years, which makes it fresher and more recently active than any rocky planet other than Earth."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1297340,
+              "end_ms": 1308080,
+              "text": "Russian and American spacecraft also found hints that its ancient climate might have been wetter, cooler, and possibly even friendly to life."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1309700,
+              "end_ms": 1318200,
+              "text": "Measurements of density and composition imply that Venus originally formed out of basically the same stuff as Earth."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1318860,
+              "end_ms": 1325380,
+              "text": "That presumably included much more water than the tiny trace we find blowing in the thick air today."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1326800,
+              "end_ms": 1340760,
+              "text": "Thus, our picture of Venus at around the time life was getting started on Earth is one of warm oceans, probably rich with organic molecules, splashing around rocky shores and volcanic vents."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1342180,
+              "end_ms": 1350120,
+              "text": "The sun was considerably less bright back then, so Venus was arguably a cozier habitat for life than Earth."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1351360,
+              "end_ms": 1355980,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1356960,
+              "end_ms": 1358220,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1359160,
+              "end_ms": 1362340,
+              "text": "What do we learn from the Life magazine article?"
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1375440,
+              "end_ms": 1376600,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1377120,
+              "end_ms": 1380620,
+              "text": "What are scientists' findings about Venus?"
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1394040,
+              "end_ms": 1395380,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1396280,
+              "end_ms": 1402020,
+              "text": "What information did Russian and American space probes provide about Venus?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1415480,
+          "audio_end_ms": 1671876,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Causes of sleeplessness.",
+                "B": "Cross-cultural communication.",
+                "C": "Cultural psychology.",
+                "D": "Motivation and positive feelings."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1595720,
+              "audio_end_ms": 1613120
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They attach great importance to sleep.",
+                "B": "They often have trouble falling asleep.",
+                "C": "They pay more attention to sleep efficiency.",
+                "D": "They generally sleep longer than East Asians."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1613120,
+              "audio_end_ms": 1631100
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "By asking people to report their sleep habits.",
+                "B": "By observing people’s sleep patterns in labs.",
+                "C": "By having people wear motion-detecting watches.",
+                "D": "By videotaping people’s daily sleeping processes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1631100,
+              "audio_end_ms": 1649000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "It has made remarkable progress in the past few decades.",
+                "B": "It has not yet explored the cross-cultural aspect of sleep.",
+                "C": "It has not yet produced anything conclusive.",
+                "D": "It has attached attention all over the world."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1649000,
+              "audio_end_ms": 1671876
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 196,
+              "start_ms": 1415480,
+              "end_ms": 1416440,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1417500,
+              "end_ms": 1421500,
+              "text": "I'm a psychology professor at the University of British Columbia."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1422280,
+              "end_ms": 1430960,
+              "text": "I specialize in cultural psychology, examining similarities and differences between East Asians and North Americans."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1432240,
+              "end_ms": 1438280,
+              "text": "Our research team has been looking at cultural differences in self-enhancing motivations."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1438280,
+              "end_ms": 1438560,
+              "text": "actions."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1439360,
+              "end_ms": 1446180,
+              "text": "how people have positive feelings towards not only themselves, but things connected to themselves."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1447160,
+              "end_ms": 1453740,
+              "text": "For example, when you own something, you view it as more valuable than when you don't own it."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1454260,
+              "end_ms": 1456620,
+              "text": "It's called the endowment effect."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1457480,
+              "end_ms": 1463240,
+              "text": "The strength of that effect is stronger in Western cultures than in East Asian cultures."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1464080,
+              "end_ms": 1473480,
+              "text": "So we've been looking at other ways of seeing whether this motivation to view oneself positively is shaped by cultural experiences."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1474500,
+              "end_ms": 1478360,
+              "text": "We've also started to look at how culture shapes sleep."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1479080,
+              "end_ms": 1500500,
+              "text": "We are still in the exploratory stages of this project, although what's noteworthy is that East Asians on average sleep about an hour and a half less each night than North Americans do, and it's not a more efficient sleep, not like they're compressing relatively more value out of their hours."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1501620,
+              "end_ms": 1513880,
+              "text": "Other studies have found that even infants in East Asia sleep about an hour less than European infants, so we're trying to figure out how culture shapes the way you sleep."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1515100,
+              "end_ms": 1518960,
+              "text": "Our experiment does not take place in a sleep lab."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1519680,
+              "end_ms": 1526300,
+              "text": "Instead, we lend people motion-detecting watches, and they wear them for a week at a time."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1527120,
+              "end_ms": 1531120,
+              "text": "Whenever they are not having a shower or swimming, they keep it on."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1532320,
+              "end_ms": 1543940,
+              "text": "These kinds of watches are used in sleep studies as a way of measuring how long people are sleeping, how efficient their sleep is, and whether they're waking up in the night."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1545180,
+              "end_ms": 1549400,
+              "text": "Ideally I'd like to take this into a controlled lab environment."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1550520,
+              "end_ms": 1552960,
+              "text": "We'll see where the research points us."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1553580,
+              "end_ms": 1566540,
+              "text": "We usually start off with the more affordable methods, and if everything looks promising, then it'll justify trying to build a sleep lab and study sleep across cultures that way."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1566540,
+              "end_ms": 1568760,
+              "text": "Why do we study sleep?"
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1569620,
+              "end_ms": 1574540,
+              "text": "Sleep is something that has really been an unexplored topic cross-culturally."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1575500,
+              "end_ms": 1581580,
+              "text": "I'm attracted to it because culture isn't something that only shapes the way our minds operate."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1582460,
+              "end_ms": 1588220,
+              "text": "It shapes the way our bodies operate too, and sleep is at the intersection of those."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1589580,
+              "end_ms": 1594600,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1594600,
+              "end_ms": 1596740,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1597280,
+              "end_ms": 1599760,
+              "text": "What does the speaker mainly study?"
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1612940,
+              "end_ms": 1614140,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1615000,
+              "end_ms": 1617600,
+              "text": "What does the speaker say about North Americans?"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1630900,
+              "end_ms": 1632100,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1632760,
+              "end_ms": 1635700,
+              "text": "How did the speaker conduct the sleep study?"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1648800,
+              "end_ms": 1650020,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1650480,
+              "end_ms": 1653760,
+              "text": "What does the speaker say about research on sleep?"
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1667060,
+              "end_ms": 1669980,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-06_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "ef35e9b4e46d6d646c434a8caf94988a501c5e0890125922de2d263f33218337",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2019-06_02/meta.json",
+    "pdf_sha256": "f13bf3f31a3adf66d9568b653c2be829e0d4663ceceaadd19ae74fd1a1a6e805",
+    "meta_sha256": "66a42db44001646280baeb6877fa466d29b3ae5a7f777aa749e95e8f961bb429",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "ef35e9b4e46d6d646c434a8caf94988a501c5e0890125922de2d263f33218337",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2019-06_02/audio.mp3",
+    "generated_at": "2026-10-09T16:30:50.052886+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1671876,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:19:18.947102+00:00"
+  }
+}

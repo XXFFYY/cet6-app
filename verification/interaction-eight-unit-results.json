@@ -1,0 +1,102 @@
+[
+  {
+    "test": "tests/unit/test_ai_followup.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_audio_session.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_checkin_and_resume.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_checkin_storage.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_confusing_words.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_confusing_words_prose.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_dashboard_loading.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_dashboard_recent_practice.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_dashboard_self_heal.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_long_press.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay_interleaved.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay_rollover.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay_strategy.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay_strict_storage.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_shanbay_three_pass.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_study_audio.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_study_p4.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_study_transition.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_tail_checkin.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_three_pass_storage.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_vocabulary_books.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_vocabulary_ia.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_weakness_analysis.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_webaudio.cjs",
+    "passed": true
+  }
+]

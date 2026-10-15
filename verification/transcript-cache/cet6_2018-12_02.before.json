@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2018-12_02",
+  "meta": {
+    "title": "2018年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2018-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1580434
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2018-12/02/d59ec98aae54149ad46a086771a2689e.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 34720,
+      "audio_end_ms": 445760,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 34720,
+          "audio_end_ms": 216040,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Stop worrying about him.",
+                "B": "Keep away from the statue.",
+                "C": "Take a picture of him.",
+                "D": "Put on a smile for the photo."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 147020,
+              "audio_end_ms": 164320
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Gaining great fame on the Internet.",
+                "B": "Publishing a collection of his photos.",
+                "C": "Collecting the best photos in the world.",
+                "D": "Becoming a professional photographer."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 164320,
+              "audio_end_ms": 180880
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Surfing various websites and collecting photos.",
+                "B": "Editing his pictures and posting them online.",
+                "C": "Following similar accounts to compare notes.",
+                "D": "Studying the pictures in popular social media."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 180880,
+              "audio_end_ms": 198560
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "They are far from satisfactory.",
+                "B": "They are mostly taken by her mom.",
+                "C": "They make an impressive album.",
+                "D": "They record her fond memories."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 198560,
+              "audio_end_ms": 216040
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 216040,
+          "audio_end_ms": 445760,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "A journal reporting the latest progress in physics.",
+                "B": "An introductory course of modern physics.",
+                "C": "An occasion for physicists to exchange ideas.",
+                "D": "A series of interviews with outstanding physicists."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 343200,
+              "audio_end_ms": 361140
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "The future of the physical world.",
+                "B": "The origin of the universe.",
+                "C": "Sources of radiation.",
+                "D": "Particle theory."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 361140,
+              "audio_end_ms": 379500
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "How matter collides with anti-matter.",
+                "B": "Whether the universe will turn barren.",
+                "C": "Why there exists anti-matter.",
+                "D": "Why there is a universe at all."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 379500,
+              "audio_end_ms": 396360
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Matter and anti-matter are opposites of each other.",
+                "B": "Anti-matter allowed humans to come into existence.",
+                "C": "The universe formed due to a sufficient amount of matter.",
+                "D": "Anti-matter exists in very high-temperature environments."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 396360,
+              "audio_end_ms": 445760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 445760,
+      "audio_end_ms": 834180,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 445760,
+          "audio_end_ms": 616160,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "She found herself speaking a foreign language.",
+                "B": "She woke up speaking with a different accent.",
+                "C": "She found some symptoms of her illness gone.",
+                "D": "She woke up finding herself in another country."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 559340,
+              "audio_end_ms": 577400
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It is usually caused by a stroke or brain injury.",
+                "B": "It has not yet found any effective treatment.",
+                "C": "It leaves the patient with a distorted memory.",
+                "D": "It often happens to people with speech defects."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 577400,
+              "audio_end_ms": 596160
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "British.",
+                "B": "Irish.",
+                "C": "Russian.",
+                "D": "Australian."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 596160,
+              "audio_end_ms": 616160
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 616160,
+          "audio_end_ms": 834180,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Water sports.",
+                "B": "Racing in rivers.",
+                "C": "Stories about women swimmers.",
+                "D": "Books about swimming."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 735140,
+              "audio_end_ms": 752500
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "She succeeded in swimming across the English Channel.",
+                "B": "She published a guide to London’s best swimming spots.",
+                "C": "She told her story of adventures to some young swimmers.",
+                "D": "She wrote a book about the history of swimwear in the UK."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 752500,
+              "audio_end_ms": 770340
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They loved vacationing on the seashore.",
+                "B": "They had a unique notion of modesty.",
+                "C": "They were prohibited from swimming.",
+                "D": "They were fully dressed when swimming."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 770340,
+              "audio_end_ms": 788560
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "She designed lots of appropriate swimwear for women.",
+                "B": "She once successfully competed against men in swimming.",
+                "C": "She was the first woman to swim across the English Channel.",
+                "D": "She was an advocate of women’s right to swim in public pools."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 788560,
+              "audio_end_ms": 834180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 834180,
+      "audio_end_ms": 1580434,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 834180,
+          "audio_end_ms": 1077440,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Build a machine that can detect lies.",
+                "B": "Develop a magnetic brain scanner.",
+                "C": "Test the credibility of court evidence.",
+                "D": "Win people’s complete trust in them."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1012580,
+              "audio_end_ms": 1032660
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They are optimistic about its potential.",
+                "B": "They are sceptical of its reliability.",
+                "C": "They think it is but business promotion.",
+                "D": "They celebrate it with great enthusiasm."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1032660,
+              "audio_end_ms": 1055660
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It is not to be trusted at all.",
+                "B": "It does not sound economical.",
+                "C": "It may intrude into people’s privacy.",
+                "D": "It may lead to overuse in court trials."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1055660,
+              "audio_end_ms": 1077440
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1077440,
+          "audio_end_ms": 1333520,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Most of its residents speak several languages.",
+                "B": "Some of its indigenous languages are dying out.",
+                "C": "Each village there speaks a totally different language.",
+                "D": "Its languages have interested researchers the world over."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1274720,
+              "audio_end_ms": 1293420
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They are spread randomly across the world.",
+                "B": "Some are more difficult to learn than others.",
+                "C": "More are found in tropical regions than in the mild zones.",
+                "D": "They enrich and impact each other in more ways than one."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1293420,
+              "audio_end_ms": 1311840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They used different methods to collect and analyze data.",
+                "B": "They identified distinct patterns of language distribution.",
+                "C": "Their conclusions do not correspond to their original hypotheses.",
+                "D": "There is no conclusive account for the cause of language diversity."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1311840,
+              "audio_end_ms": 1333520
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1333520,
+          "audio_end_ms": 1580434,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Its middle-class is disappearing.",
+                "B": "Its wealth is rationally distributed.",
+                "C": "Its population is rapidly growing.",
+                "D": "Its cherished dream is coming true."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1500780,
+              "audio_end_ms": 1519220
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Success was but a dream without conscientious effort.",
+                "B": "They could realize their dreams through hard work.",
+                "C": "A few dollars could go a long way.",
+                "D": "Wealth was shared by all citizens."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1519220,
+              "audio_end_ms": 1537860
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Better working conditions.",
+                "B": "Better-paying jobs.",
+                "C": "High social status.",
+                "D": "Full employment."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1537860,
+              "audio_end_ms": 1555940
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Reduce the administrative costs.",
+                "B": "Adopt effective business models.",
+                "C": "Hire part-time employees only.",
+                "D": "Make use of the latest technology."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1555940,
+              "audio_end_ms": 1580434
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2018-12_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "b61cf02f54639ade9545e549ada039544a16ead2acb9a77f8bd7d508953e29da",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2018-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2018-12_02/meta.json",
+    "pdf_sha256": "42097d927722bbde222230d3b6046039bb7df4d2dfd06a9090b34dd462b6a798",
+    "meta_sha256": "36da3aa54b470e99fda015a123917fd67a50cddc870d29fe8c6874cda679adf7",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

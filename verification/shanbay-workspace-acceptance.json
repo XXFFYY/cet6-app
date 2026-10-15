@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "sha256": "fface7e181297151dd96f8351dc6352372c26509de259d9f416261eadd30fd71",
+  "checks": [
+    "390: fullscreen/no grabber, centered 44px dual actions, whitespace-only example hint, keyboard 1 unknown/2 known or assisted, no accidental pronunciation grading, responsive/large text/landscape, Escape and focus restore",
+    "1280: fullscreen/no grabber, centered 44px dual actions, whitespace-only example hint, keyboard 1 unknown/2 known or assisted, no accidental pronunciation grading, responsive/large text/landscape, Escape and focus restore"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "initialButtons": [
+        {
+          "label": "不认识",
+          "shortcut": "1",
+          "x": 27,
+          "y": 788,
+          "width": 160,
+          "height": 44
+        },
+        {
+          "label": "认识",
+          "shortcut": "2",
+          "x": 203,
+          "y": 788,
+          "width": 160,
+          "height": 44
+        }
+      ],
+      "blank": {
+        "x": 20,
+        "y": 405.96875,
+        "width": 350,
+        "height": 346.03125
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "geometry": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+      },
+      "initialButtons": [
+        {
+          "label": "不认识",
+          "shortcut": "1",
+          "x": 468,
+          "y": 744,
+          "width": 160,
+          "height": 44
+        },
+        {
+          "label": "认识",
+          "shortcut": "2",
+          "x": 652,
+          "y": 744,
+          "width": 160,
+          "height": 44
+        }
+      ],
+      "blank": {
+        "x": 300,
+        "y": 401.5625,
+        "width": 680,
+        "height": 306.4375
+      }
+    }
+  ],
+  "errors": []
+}

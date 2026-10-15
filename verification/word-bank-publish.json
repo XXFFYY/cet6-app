@@ -1,0 +1,24 @@
+{
+  "backup": "/tmp/cet6-before-word-bank-publish-20261007-191036.tar.gz",
+  "dist_sha256": "5f8e410b1418f19fd058be3c57e65fe261b2048ad1a57afe3a2fb8a3a65c459c",
+  "files": [
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "5f8e410b1418f19fd058be3c57e65fe261b2048ad1a57afe3a2fb8a3a65c459c"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "5f8e410b1418f19fd058be3c57e65fe261b2048ad1a57afe3a2fb8a3a65c459c"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "sha256": "5f8e410b1418f19fd058be3c57e65fe261b2048ad1a57afe3a2fb8a3a65c459c"
+    }
+  ]
+}

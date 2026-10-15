@@ -1,0 +1,1784 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-06_02",
+  "meta": {
+    "title": "2023年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2023-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1668795
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-06/02/570fb081e7d31987715d01a80e6e5a2d.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35190,
+      "audio_end_ms": 463500,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35190,
+          "audio_end_ms": 236930,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She is attracted to the beauty of modern buildings.",
+                "B": "She is preoccupied with her dream to be an architect.",
+                "C": "She is influenced by her father who teaches architecture.",
+                "D": "She is drawn to its integration of design and engineering."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 156200,
+              "audio_end_ms": 175370
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Through hard work.",
+                "B": "With the professor’s help.",
+                "C": "By studying the subject online.",
+                "D": "By taking prerequisite courses."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 175370,
+              "audio_end_ms": 196190
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It is groundbreaking.",
+                "B": "It is long-lasting.",
+                "C": "It is immaterial.",
+                "D": "It is immortal."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 196190,
+              "audio_end_ms": 216650
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Economics.",
+                "B": "Philosophy.",
+                "C": "Computer science.",
+                "D": "Western art."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 216650,
+              "audio_end_ms": 236930
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 35190,
+              "end_ms": 36370,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 37250,
+              "end_ms": 39390,
+              "text": "Have you decided what you wish to study?"
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 39930,
+              "end_ms": 42290,
+              "text": "Yes, Professor, I wish to study architecture."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 43230,
+              "end_ms": 45170,
+              "text": "Ah, that's a wonderful profession."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 45850,
+              "end_ms": 46930,
+              "text": "Why did you choose it?"
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 47270,
+              "end_ms": 54370,
+              "text": "I gave a lot of thought to things you said during our last discussion, and I decided architecture made the most sense for me."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 55010,
+              "end_ms": 58710,
+              "text": "In particular, I'm attracted to the marriage of design and engineering."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 59310,
+              "end_ms": 64910,
+              "text": "That's great, but I seem to remember you were preoccupied with all the lofty mathematics."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 65750,
+              "end_ms": 68490,
+              "text": "You no longer think this aspect will be too hard for you?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 68950,
+              "end_ms": 73790,
+              "text": "No, I was doing some online research, and I think I should be able to manage."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 74470,
+              "end_ms": 80670,
+              "text": "Math might be the toughest subject I encounter in the curriculum, but I'll simply put in the work required."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 81290,
+              "end_ms": 83830,
+              "text": "I'm certain the fruits of my labor will pay off."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 84150,
+              "end_ms": 85310,
+              "text": "I'm sure that's true."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 85310,
+              "end_ms": 93670,
+              "text": "Due to its material nature, architecture is one field where you'll be able to clearly witness the contribution you make to a city."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 94230,
+              "end_ms": 98530,
+              "text": "And the legacies you build will last much longer than any of us mortals."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 98810,
+              "end_ms": 100550,
+              "text": "Yeah, I guess that's true, too."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 101190,
+              "end_ms": 105270,
+              "text": "So what subjects do you think I should start brushing up on in preparation?"
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 106050,
+              "end_ms": 107030,
+              "text": "I have the whole summer."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 107830,
+              "end_ms": 112130,
+              "text": "These days, architecture is a very diverse and dynamic degree."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 112130,
+              "end_ms": 119890,
+              "text": "Most universities will encourage you to learn different things from fields as wide-ranging as philosophy and economics."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 120750,
+              "end_ms": 130370,
+              "text": "Nevertheless, I would suggest you start with computer science because there will be many intricate visuals you will have to produce as part of your projects."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 130870,
+              "end_ms": 133610,
+              "text": "Any software in particular you think I should start with?"
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 134210,
+              "end_ms": 135770,
+              "text": "Photoshop is a good place."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 136530,
+              "end_ms": 140510,
+              "text": "If you aren't yet, try to become as proficient as you can with it."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 141310,
+              "end_ms": 145730,
+              "text": "And another thing that I would recommend you learn as much as you can is fine arts."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 146470,
+              "end_ms": 150110,
+              "text": "In particular, the history of Western art."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 151450,
+              "end_ms": 155270,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 156310,
+              "end_ms": 157050,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 157050,
+              "end_ms": 160470,
+              "text": "Why does the woman wish to study architecture?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 175290,
+              "end_ms": 176370,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 177090,
+              "end_ms": 181370,
+              "text": "How does the woman say she will overcome the difficulty in learning mathematics?"
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 196050,
+              "end_ms": 197130,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 197970,
+              "end_ms": 202210,
+              "text": "What does the man say about architects' contribution to a city?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 216550,
+              "end_ms": 217650,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 218170,
+              "end_ms": 221710,
+              "text": "What subject does the man suggest the woman start with?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 236930,
+          "audio_end_ms": 463500,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He has occasionally been harassed by his fans.",
+                "B": "He has been guarded by a discreet assistant.",
+                "C": "He is well known to the public.",
+                "D": "He is a famous football coach."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 362210,
+              "audio_end_ms": 381170
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Serve as a personal assistant.",
+                "B": "Play a key role in Real Madrid.",
+                "C": "Run common daily chores for the woman.",
+                "D": "Help promote Mr. Sanchez’s public profile."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 381170,
+              "audio_end_ms": 399100
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "He is honest and always tells the truth.",
+                "B": "He once worked part-time in university.",
+                "C": "He cares little about his working hours.",
+                "D": "He has little previous work experience."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 399100,
+              "audio_end_ms": 417230
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "He has a strong ability to connect with people.",
+                "B": "He has a high proficiency in several languages.",
+                "C": "He has a sound knowledge of sports consultancy.",
+                "D": "He has a natural capacity to cooperate with others."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 417230,
+              "audio_end_ms": 463500
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 36,
+              "start_ms": 239290,
+              "end_ms": 244230,
+              "text": "So, as I mentioned over the phone, we are looking for someone who is very discreet."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 244750,
+              "end_ms": 245990,
+              "text": "I can't stress this enough."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 246370,
+              "end_ms": 247250,
+              "text": "I fully understand."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 248170,
+              "end_ms": 255390,
+              "text": "As we all know, being such a famous football player at Real Madrid, Mr. Sanchez has a very high public profile."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 255950,
+              "end_ms": 260190,
+              "text": "This means he cannot leave the house without being recognized and harassed."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 260450,
+              "end_ms": 267410,
+              "text": "Yes, I completely understand how imperative it would be to respect Mr. Sanchez's private life."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 267950,
+              "end_ms": 268130,
+              "text": "Good."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 268710,
+              "end_ms": 279610,
+              "text": "As his personal assistant, you would be required to run common everyday chores for Mr. Sanchez, things he cannot do himself due to his fame, like going to the supermarket or post office."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 280190,
+              "end_ms": 287770,
+              "text": "So, while at first sight it may appear that working for a celebrity is very glamorous, nothing could be further from the truth."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 288410,
+              "end_ms": 293570,
+              "text": "I'm telling you this so that you don't get any false expectations of what the job has to offer you."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 293930,
+              "end_ms": 295890,
+              "text": "Thanks, I understand this too."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 296510,
+              "end_ms": 302870,
+              "text": "This is my first job after graduating from university, so frankly, I don't have much prior working experience."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 303750,
+              "end_ms": 310150,
+              "text": "I'm, however, very excited about the prospect of joining this company and very keen to start from the bottom,"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 310730,
+              "end_ms": 313090,
+              "text": "in whatever capacity I may be of use."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 313590,
+              "end_ms": 314450,
+              "text": "That's good to hear."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 314910,
+              "end_ms": 315970,
+              "text": "You sound very energetic."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 316630,
+              "end_ms": 319990,
+              "text": "Tell me, why do you think you're well-suited for this job?"
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 319990,
+              "end_ms": 322410,
+              "text": "Well, firstly, I love football."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 322870,
+              "end_ms": 327850,
+              "text": "I'm a lifelong Real Madrid supporter and go to their games every weekend I can."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 328450,
+              "end_ms": 336590,
+              "text": "I would simply love to have a job where I'm involved in some capacity with Real Madrid, regardless of the position and salary."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 337210,
+              "end_ms": 347850,
+              "text": "And secondly, I think what this company does in sports consultancy is very cool, and I think my language skills could prove very useful down the road."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 347850,
+              "end_ms": 350310,
+              "text": "Please tell me more about your language skills."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 350830,
+              "end_ms": 355930,
+              "text": "I am fully fluent in English and Spanish, and have a working proficiency in French."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 357250,
+              "end_ms": 361210,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 361990,
+              "end_ms": 363190,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 363470,
+              "end_ms": 366750,
+              "text": "What do we learn from the conversation about Mr. Sanchez?"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 380890,
+              "end_ms": 382230,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 382550,
+              "end_ms": 384990,
+              "text": "What will the man do if he gets the job?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 399010,
+              "end_ms": 400110,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 400630,
+              "end_ms": 402850,
+              "text": "What does the man say about himself?"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 417150,
+              "end_ms": 418210,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 418730,
+              "end_ms": 421850,
+              "text": "Why does the man think he is a very competitive candidate?"
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 436210,
+              "end_ms": 438010,
+              "text": "Section B, Directions."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 438750,
+              "end_ms": 440790,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 441510,
+              "end_ms": 445250,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 445930,
+              "end_ms": 449430,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 450090,
+              "end_ms": 456990,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 457430,
+              "end_ms": 462230,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 463500,
+      "audio_end_ms": 885180,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 463500,
+          "audio_end_ms": 643160,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They bring more benefits to young people",
+                "B": "They require less supervision and training.",
+                "C": "They are more suitable to young people.",
+                "D": "They have fewer rules and pressures."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 583480,
+              "audio_end_ms": 602170
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They prevent kids from enjoying adventure sports.",
+                "B": "They help kids guard against any possible injuries.",
+                "C": "They rob kids of the chance to cultivate their courage",
+                "D": "They deprive kids of the opportunity to develop team spirit."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 602170,
+              "audio_end_ms": 621160
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Help them take up these sports when they are more mature.",
+                "B": "Let them participate in some less risky outdoor activities.",
+                "C": "Ask them to try some forms of indoor sports.",
+                "D": "Introduce them to these sports step by step."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 621160,
+              "audio_end_ms": 643160
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 74,
+              "start_ms": 463500,
+              "end_ms": 464380,
+              "text": "Passage 1."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 465120,
+              "end_ms": 471040,
+              "text": "Adventure sports are undeniably attractive to many energetic and thrill-seeking kids."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 471660,
+              "end_ms": 478700,
+              "text": "Sports like rock climbing, surfing, skiing, and mountain biking thus have lots of appeal."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 479320,
+              "end_ms": 488080,
+              "text": "They don't have many of the rules and pressures of traditional team sports, but they still have all the benefits of outdoor physical activity."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 488080,
+              "end_ms": 494300,
+              "text": "When properly supervised, extreme sports can be a part of a healthy, balanced life."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 495020,
+              "end_ms": 504760,
+              "text": "Some adventure sports may be associated with high risks of injury, so it's important for kids to figure out when to take risks and when not to."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 505620,
+              "end_ms": 512180,
+              "text": "Risk-free activities deprive kids of the opportunity to test themselves and overcome their fears."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 512180,
+              "end_ms": 518040,
+              "text": "But to some, these very risks are what makes these sports a bad choice."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 518980,
+              "end_ms": 529100,
+              "text": "They say that extreme sports can often lead to devastating injuries, especially as young thrill-seekers may attempt feats that are too advanced for them."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 529960,
+              "end_ms": 531040,
+              "text": "But let's be real."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 531760,
+              "end_ms": 536220,
+              "text": "Most kids do all kinds of dangerous stuff whether you want them to or not."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 537200,
+              "end_ms": 540460,
+              "text": "Adventure sports have many of the same risks and dangers,"
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 540460,
+              "end_ms": 548360,
+              "text": "but they have an additional sense of adventure, courage, and autonomy that is important to foster in young children."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 549020,
+              "end_ms": 558440,
+              "text": "As always, it's up to parents to decide what's best for their kids, but if you do decide that adventure sports are a bit too much,"
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 558960,
+              "end_ms": 577420,
+              "text": "do try to introduce other forms of outdoor adventures into their lives: camping under the stars, fishing, stargazing, or even just playing in the woods can help a lot in building the same sense of self-confidence and risk-taking as in adventure sports."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 578660,
+              "end_ms": 582480,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 582480,
+              "end_ms": 584180,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 584880,
+              "end_ms": 587540,
+              "text": "Why do extreme sports appeal to many kids?"
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 602020,
+              "end_ms": 603060,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 603800,
+              "end_ms": 607320,
+              "text": "What does the speaker say about risk-free activities?"
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 621060,
+              "end_ms": 622000,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 622660,
+              "end_ms": 628080,
+              "text": "What should parents do if they decide adventure sports are a bit too much for their kids?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 643160,
+          "audio_end_ms": 885180,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Consumers often have a craving for the latest model.",
+                "B": "Such products tend to comprise parts that are irreplaceable.",
+                "C": "Tech firms intentionally design products to have short lifespans.",
+                "D": "Manufacturers use effective strategies to promote fancier products."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 778720,
+              "audio_end_ms": 797240
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Indicate the competitiveness of their products.",
+                "B": "List a repairability score of their products.",
+                "C": "Specify the major parts of their products.",
+                "D": "Detail the life cycle of their products."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 797240,
+              "audio_end_ms": 818920
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Take the initiative to reduce electronic waste.",
+                "B": "Take due caution in upgrading their products.",
+                "C": "Invest in constructing more recycling facilities.",
+                "D": "Substitute all toxic substances with non-toxic ones."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 818920,
+              "audio_end_ms": 840210
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It can be solved.",
+                "B": "It is certain to worsen.",
+                "C": "It will be fixed by tech companies.",
+                "D": "It is unavoidable in the long run."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 840210,
+              "audio_end_ms": 885180
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 96,
+              "start_ms": 645200,
+              "end_ms": 648500,
+              "text": "The shiny gadgets of today will be waste tomorrow."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 649540,
+              "end_ms": 658100,
+              "text": "Manufacturers don't talk much about this when they announce the big new thing that will replace your mostly just-as-good old thing."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 659000,
+              "end_ms": 671680,
+              "text": "In fact, technology firms often purposely design devices that will not last long and cannot be repaired, so that consumers will have to spend their money on a new one."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 671680,
+              "end_ms": 679400,
+              "text": "This year, the French government began requiring tech manufacturers to list a repairability score."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 680220,
+              "end_ms": 690740,
+              "text": "If the device can be repaired, then its life can be extended, saving consumers money and the planet the burden of so many trashed gadgets."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 691720,
+              "end_ms": 697540,
+              "text": "Equipped with this knowledge, consumers can make better choices about which products to buy."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 697540,
+              "end_ms": 710040,
+              "text": "Some 59 million tons of old TVs, computers, screens, smartphones, washers, and other electronics are discarded every year."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 710960,
+              "end_ms": 716180,
+              "text": "This waste is dangerous; batteries explode in recycling facilities."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 717060,
+              "end_ms": 724280,
+              "text": "Toxic substances like mercury leak into soil and groundwater and disperse in the air."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 724280,
+              "end_ms": 729640,
+              "text": "Manufacturing flat screens adds greenhouse gases to the atmosphere."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 730260,
+              "end_ms": 734680,
+              "text": "We need tech companies to take the lead to solve this problem."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 735260,
+              "end_ms": 738440,
+              "text": "If they won't, governments must make them do so."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 739360,
+              "end_ms": 750640,
+              "text": "Although tech companies will often speak of environmental sustainability, many lobby against repair legislation, fearful it will eat into their profits."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 751660,
+              "end_ms": 757560,
+              "text": "Sustainability matters, but marketable design appears to matter more to these companies."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 759020,
+              "end_ms": 761980,
+              "text": "Consumers should support right-to-repair legislation."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 762760,
+              "end_ms": 768080,
+              "text": "In this world, damage is a certainty, but we cannot leave things broken."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 768680,
+              "end_ms": 772660,
+              "text": "A problem of our creation is a problem that can be fixed."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 773720,
+              "end_ms": 777940,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 777940,
+              "end_ms": 779680,
+              "text": "Question 12: Why do new tech products soon become waste?"
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 780260,
+              "end_ms": 783160,
+              "text": "Question 13: What did the French government require tech companies to do to help consumers make better choices?"
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 797160,
+              "end_ms": 798280,
+              "text": "Question 14: What should tech companies do to help ensure environmental sustainability?"
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 799040,
+              "end_ms": 804860,
+              "text": "Question 15: What does the speaker think of the problem of waste?"
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 820900,
+              "end_ms": 825580,
+              "text": "Section C"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 840120,
+              "end_ms": 841220,
+              "text": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 841820,
+              "end_ms": 844720,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 859100,
+              "end_ms": 861060,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 861840,
+              "end_ms": 868620,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 869440,
+              "end_ms": 871780,
+              "text": "Recording One"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 872480,
+              "end_ms": 879220,
+              "text": "Hello, everyone."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 879700,
+              "end_ms": 884280,
+              "text": "Today I will discuss climate change and the energy transition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 885180,
+      "audio_end_ms": 1668795,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 885180,
+          "audio_end_ms": 1152680,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "How internet monitoring can be implemented.",
+                "B": "How to encourage productive internet surfing.",
+                "C": "How cyberloafing affects overall productivity.",
+                "D": "How to prevent employees from cyberloafing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1093830,
+              "audio_end_ms": 1113150
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Cyberloafing is a sign of workers’laziness.",
+                "B": "Cyberloafing may relieve employees of stress.",
+                "C": "Employee engagement is closely related to job satisfaction.",
+                "D": "Overuse of social media may lead to decline in productivity."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1113150,
+              "audio_end_ms": 1131930
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Taking mini-breaks means better job performance.",
+                "B": "Cyberloafing generally does more harm than good.",
+                "C": "Worker turnover is linked to the time allowed for cyberloafing.",
+                "D": "Employees who indulge in internet surfing are most likely to quit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1131930,
+              "audio_end_ms": 1152680
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 126,
+              "start_ms": 885180,
+              "end_ms": 886600,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 887260,
+              "end_ms": 896660,
+              "text": "On average, US workers spend about 10% of their workday surfing the internet, emailing friends or shopping online."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 897460,
+              "end_ms": 906780,
+              "text": "This behaviour, called cyberloafing, is believed to cost employers up to $85 billion a year in lost productivity."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 907620,
+              "end_ms": 920300,
+              "text": "The majority of cyberloafing research focuses on ways to prevent employees from engaging in this behaviour through interventions such as internet monitoring and computer use policies."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 921100,
+              "end_ms": 928640,
+              "text": "But it turns out such behaviour may not be a sign that a worker is lazy or just wasting time."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 929360,
+              "end_ms": 936500,
+              "text": "Social media use at work has been linked to higher levels of employee engagement and job satisfaction."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 936500,
+              "end_ms": 945260,
+              "text": "New research suggests cyberloafing could help workers cope with an exceptionally stressful work environment."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 946020,
+              "end_ms": 951640,
+              "text": "But is cyberloafing actually effective at reducing employee stress levels?"
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 952560,
+              "end_ms": 956840,
+              "text": "That's the question my research team wanted to answer in our new study."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 957600,
+              "end_ms": 963300,
+              "text": "Our hypothesis was that cyberloafing may serve as a mini-break,"
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 963840,
+              "end_ms": 968000,
+              "text": "giving employees an opportunity to recover from stressful work situations."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 968800,
+              "end_ms": 979360,
+              "text": "To test this, we asked workers to complete an online survey and rank how much time they spent cyberloafing, checking non-work emails and shopping."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 980040,
+              "end_ms": 983060,
+              "text": "We also asked them to rank job satisfaction,"
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 983800,
+              "end_ms": 992960,
+              "text": "their desire to quit and how often they've experienced mistreatment at work, such as being bullied, threatened or yelled at."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 993500,
+              "end_ms": 995200,
+              "text": "As you might expect,"
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 995540,
+              "end_ms": 1005380,
+              "text": "we found that, overall, more mistreatment at work was correlated with lower levels of job satisfaction and a greater desire to quit."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 1006660,
+              "end_ms": 1029680,
+              "text": "More interestingly, we found that cyberloafing effectively buffered this connection, that is, mistreated workers who spent more time surfing the web and checking emails reported higher job satisfaction and were less likely to want to quit than similar participants who didn't cyberloaf as much."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 1030560,
+              "end_ms": 1039740,
+              "text": "This suggests that cyberloafing acts as a sort of relief valve for workers, helping them recover from stressful experiences."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 1040880,
+              "end_ms": 1054800,
+              "text": "While we did not directly assess how cyberloafing affects worker performance, we believe by relieving stress, it may not only reduce worker turnover, but also ultimately bolster productivity."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 1055820,
+              "end_ms": 1063440,
+              "text": "This fits with other recent research that suggests taking short breaks is associated with higher levels of daily job performance."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 1064540,
+              "end_ms": 1067660,
+              "text": "That isn't to say cyberloafing is always good."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1068740,
+              "end_ms": 1074300,
+              "text": "Too much time spent on non-work activities likely causes performance to suffer."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1074300,
+              "end_ms": 1079240,
+              "text": "All in all, managers should be more lenient with employees."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1080120,
+              "end_ms": 1087620,
+              "text": "We believe a bit of online shopping or surfing the internet at work could make workers more productive in the long run."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1089020,
+              "end_ms": 1092980,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1092980,
+              "end_ms": 1094840,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1095660,
+              "end_ms": 1098780,
+              "text": "What does most cyberloafing research focus on?"
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1112880,
+              "end_ms": 1114140,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1114820,
+              "end_ms": 1117900,
+              "text": "What was the hypothesis of the speaker's research team?"
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1131840,
+              "end_ms": 1132880,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1133460,
+              "end_ms": 1138540,
+              "text": "On what point do the results of the speaker's study agree with other recent research?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1152680,
+          "audio_end_ms": 1399610,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "There were no wooden buildings.",
+                "B": "There were environmental problems.",
+                "C": "There were no trees.",
+                "D": "There were few settlers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1338700,
+              "audio_end_ms": 1359920
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "He served as chairman of the Nebraska State Board of Agriculture.",
+                "B": "He urged the state to start the Nebraska State Gardening Society.",
+                "C": "He engaged himself in a large number of aesthetic projects.",
+                "D": "He founded a newspaper and used it to promote his ideas."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1359920,
+              "audio_end_ms": 1379410
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "A special prize was awarded to Julius Morton.",
+                "B": "One million trees were planted throughout Nebraska.",
+                "C": "The state government declared it the official Arbor Day.",
+                "D": "Nebraska earned the nickname “the Tree Planters State”."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1379410,
+              "audio_end_ms": 1399610
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 157,
+              "start_ms": 1152680,
+              "end_ms": 1153640,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1154380,
+              "end_ms": 1162760,
+              "text": "When Julius Morton moved to Nebraska City in 1854, he faced a problem shared by many settlers in the territory."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1163520,
+              "end_ms": 1165000,
+              "text": "It was a treeless plain."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1165900,
+              "end_ms": 1170080,
+              "text": "That meant no trees for building materials or for fuel."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1170960,
+              "end_ms": 1181140,
+              "text": "But Morton was one of the world's first conservationists, stating, For posterity, we ought to plant as many forests as we have exhausted and consumed."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1181140,
+              "end_ms": 1185240,
+              "text": "So he started planting trees, beginning with his own land."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1185660,
+              "end_ms": 1190800,
+              "text": "By 1860, Morton possessed a forest of more than 300 trees."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1191500,
+              "end_ms": 1194060,
+              "text": "A few years later, he had more than 1,000."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1195000,
+              "end_ms": 1198900,
+              "text": "As the forests grew, so did Morton's influence in Nebraska."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1199720,
+              "end_ms": 1211980,
+              "text": "This was largely because Morton founded the Nebraska City News, the state's first newspaper, in which he frequently wrote editorials about the practical and aesthetic benefits of tree planting."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1212540,
+              "end_ms": 1219660,
+              "text": "He also organized the Nebraska State Gardening Society and served on the Nebraska State Board of Agriculture."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1220640,
+              "end_ms": 1227080,
+              "text": "While serving on the board, Morton came up with an idea to spread his belief in tree planting statewide."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1227580,
+              "end_ms": 1242100,
+              "text": "On January 4th, 1872, Morton drafted a resolution that April 10th be designated a day for the planting of trees in the state of Nebraska, and urged people to go out and plant trees themselves."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1242860,
+              "end_ms": 1247980,
+              "text": "Morton called the special event Arbor Day, as arbor is Latin for tree."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1248920,
+              "end_ms": 1257380,
+              "text": "The state government agreed, and on April 10, 1872, the first unofficial Arbor Day was celebrated throughout Nebraska."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1258260,
+              "end_ms": 1264060,
+              "text": "Prizes were awarded to counties, cities, and individuals who planted the largest number of trees."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1265040,
+              "end_ms": 1275380,
+              "text": "That day, an astounding one million trees were planted in Nebraska, an average of more than six for every man, woman, and child in the state."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1276080,
+              "end_ms": 1286620,
+              "text": "Since 1885, Nebraska has planted more than 700,000 acres of trees, earning it the nickname the Tree Planters State."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1287640,
+              "end_ms": 1292620,
+              "text": "Arbor Day became a legal civic holiday in the state in 1885."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1293560,
+              "end_ms": 1297560,
+              "text": "It was held on April 22, Julius Morton's birthday."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1298180,
+              "end_ms": 1305820,
+              "text": "In addition to a parade in Nebraska City, Morton introduced what has since become a long-standing Arbor Day tradition."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1306600,
+              "end_ms": 1309880,
+              "text": "School children went outside and planted trees together."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1309880,
+              "end_ms": 1322840,
+              "text": "In 1970, nearly a century after Arbor Day was first celebrated, President Richard Nixon declared the last Friday of every April to be observed as National Arbor Day."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1323460,
+              "end_ms": 1332560,
+              "text": "All 50 states recognize the April observance, although many hold an additional State Arbor Day in the month more suited to local tree planting."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1333720,
+              "end_ms": 1338060,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1338060,
+              "end_ms": 1340000,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1340800,
+              "end_ms": 1346520,
+              "text": "What does the speaker say about Nebraska City in 1854 when Julius Morton moved there?"
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1359800,
+              "end_ms": 1360820,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1361560,
+              "end_ms": 1366020,
+              "text": "What did Julius Morton do that increased his influence in Nebraska?"
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1379340,
+              "end_ms": 1380440,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1381260,
+              "end_ms": 1385660,
+              "text": "What does the speaker say happened on April 10, 1872?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1399610,
+          "audio_end_ms": 1668795,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They spread across Europe and Asia in a few decades.",
+                "B": "They lived mostly in Africa for about 200,000 years.",
+                "C": "They preferred to live in Europe rather than in Asia.",
+                "D": "They moved out of Africa about 60,000 years ago."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1585270,
+              "audio_end_ms": 1606880
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The discovery of two modern human teeth in China.",
+                "B": "The traces of human migration out of Africa to Asia.",
+                "C": "The human fossils discovered most recently in Africa.",
+                "D": "The Luna cave in Guangxi Zhuang Autonomous Region."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1606880,
+              "audio_end_ms": 1625590
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "There must have been some reason for human migration.",
+                "B": "There have been changes in animals’living conditions.",
+                "C": "Humans adapted themselves to the environment there.",
+                "D": "Humans had access to abundant food sources there."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1625590,
+              "audio_end_ms": 1645780
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "How humans settled down on the Arabian Peninsula.",
+                "B": "When modern humans started to disperse out of Africa.",
+                "C": "What path modern humans took to migrate out of Africa.",
+                "D": "Why fresh water is so important for human survival."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1645780,
+              "audio_end_ms": 1668795
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 188,
+              "start_ms": 1399610,
+              "end_ms": 1405950,
+              "text": "According to theory, modern humans arose in Africa about 200,000 years ago."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1406570,
+              "end_ms": 1411830,
+              "text": "They then spread across Europe and Asia sometime after 60,000 years ago."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1412530,
+              "end_ms": 1416430,
+              "text": "This is the Out of Africa model, as it's commonly known."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1416910,
+              "end_ms": 1421430,
+              "text": "In the 1990s, the hypothesis found widespread acceptance."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1421910,
+              "end_ms": 1430270,
+              "text": "But this popular idea is in need of revision, particularly given the number of important findings across Asia over the past few decades."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1431510,
+              "end_ms": 1440370,
+              "text": "For instance, many new human fossils found, particularly in China, are now dated as older than 60,000 years."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1441270,
+              "end_ms": 1448510,
+              "text": "This calls into question the idea that modern humans migrated out of Africa only 60,000 years ago."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1449230,
+              "end_ms": 1457490,
+              "text": "Take the recent discovery of two modern human teeth found in the Luna Cave in China's Guangxi Zhuang Autonomous Region."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1457950,
+              "end_ms": 1464870,
+              "text": "When my research team and I dated these teeth, we found they were more than 70,000 years old,"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1465710,
+              "end_ms": 1472370,
+              "text": "a situation clearly impossible if modern humans moved out of Africa only 60,000 years ago."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1473110,
+              "end_ms": 1476050,
+              "text": "So with such findings, what happened exactly?"
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1476810,
+              "end_ms": 1479490,
+              "text": "Where does the most current data suggest we came from?"
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1480290,
+              "end_ms": 1482290,
+              "text": "The first question we should ask is:"
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1483250,
+              "end_ms": 1486370,
+              "text": "Why did modern humans leave Africa to begin with?"
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1487150,
+              "end_ms": 1498470,
+              "text": "If a population is perfectly adapted to a particular environment and has access to an abundance of resources, then there really is no reason to move or change."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1499210,
+              "end_ms": 1510770,
+              "text": "For instance, some monkeys in Africa have a set of teeth that has hardly changed over the course of millions of years, indicating that they found a place that has worked for them."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1511710,
+              "end_ms": 1512910,
+              "text": "So what happened with humans?"
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1513890,
+              "end_ms": 1522170,
+              "text": "Some researchers have suggested that population density increased to the point where small human groups were forced to explore new lands."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1522990,
+              "end_ms": 1532190,
+              "text": "Other researchers have suggested that due to major environmental events in East Africa, humans were prompted to find greener pastures."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1533090,
+              "end_ms": 1548810,
+              "text": "Yet another explanation could simply be that early modern human hunters were following the large animals that they relied on, and so they moved out of Africa without realizing that they were actually moving from one continent to another."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1549730,
+              "end_ms": 1556530,
+              "text": "Humans need daily access to reliable fresh water, which appears to be absent from many coastal areas."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1557170,
+              "end_ms": 1559190,
+              "text": "This brings us to another question:"
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1559930,
+              "end_ms": 1563250,
+              "text": "By which route did modern humans move out of Africa?"
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1564230,
+              "end_ms": 1568770,
+              "text": "No clear routes across the Mediterranean from North Africa appear to be present."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1569930,
+              "end_ms": 1578270,
+              "text": "So the earlier dispersals out of Africa and into Europe and Asia might have been across the Arabian Peninsula."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1579350,
+              "end_ms": 1584210,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1585250,
+              "end_ms": 1586370,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1586370,
+              "end_ms": 1593470,
+              "text": "What do we learn about modern humans according to the hypothesis commonly accepted in the 1990s?"
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1606790,
+              "end_ms": 1607990,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1608410,
+              "end_ms": 1612010,
+              "text": "What has called into question the Out of Africa model?"
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1625310,
+              "end_ms": 1626670,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1627250,
+              "end_ms": 1632110,
+              "text": "What does the speaker want to show with the example of some monkeys in Africa?"
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1645670,
+              "end_ms": 1646910,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1647370,
+              "end_ms": 1651350,
+              "text": "What question does the speaker raise close to the end of the talk?"
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1665010,
+              "end_ms": 1667410,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2023-06_02/meta.json",
+    "pdf_sha256": "7f2690572f05d9db6c0b30da8eb52a0261b73b9e594db291075659cac54abcdf",
+    "meta_sha256": "9866c54609fe40ef6056e428d6141bf77dadcf242b30acad41b20fdc7db8c23a",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "1c261c49125c4cbe5c80ac30cd4e10170f2502206b770a5490e79fd11a2712e0",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2023-06_02/audio.mp3",
+    "generated_at": "2026-10-09T17:12:31.948615+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1668989,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:25:56.593384+00:00"
+  }
+}

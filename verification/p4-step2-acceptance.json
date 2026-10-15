@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "sha256": "ac6c8d0416a2bb35fc8d8ed13a2cb357fa065454402ce6e75cc23916630f3f97",
+  "checks": [
+    "390: meaning-first/POS merge/exam evidence, no revealed proficiency/progress, 15px serif/13px translation, native autoplay/hint/word-then-example, speaker replay/canceled callbacks, true daily category counts, mm:ss timer disposal, 320px/AX5/reduced motion",
+    "1280: meaning-first/POS merge/exam evidence, no revealed proficiency/progress, 15px serif/13px translation, native autoplay/hint/word-then-example, speaker replay/canceled callbacks, true daily category counts, mm:ss timer disposal, 320px/AX5/reduced motion"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "meanings": {
+        "top": "study-breakdown-title",
+        "rows": [
+          {
+            "pos": "n.",
+            "text": "[n.]满意，满足；妥善处理；令人满意的事"
+          }
+        ],
+        "highlight": [
+          {
+            "text": "满意，满足",
+            "frequency": 33,
+            "size": "18px",
+            "weight": "600",
+            "border": "dashed",
+            "color": "rgb(28, 25, 23)"
+          }
+        ],
+        "obsoleteRows": 0
+      },
+      "typography": {
+        "size": "15px",
+        "line": "23.25px",
+        "font": "Charter, Georgia, \"Times New Roman\", Cambria, serif"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "meanings": {
+        "top": "study-breakdown-title",
+        "rows": [
+          {
+            "pos": "n.",
+            "text": "[n.]满意，满足；妥善处理；令人满意的事"
+          }
+        ],
+        "highlight": [
+          {
+            "text": "满意，满足",
+            "frequency": 33,
+            "size": "18px",
+            "weight": "600",
+            "border": "dashed",
+            "color": "rgb(28, 25, 23)"
+          }
+        ],
+        "obsoleteRows": 0
+      },
+      "typography": {
+        "size": "15px",
+        "line": "23.25px",
+        "font": "Charter, Georgia, \"Times New Roman\", Cambria, serif"
+      }
+    }
+  ],
+  "errors": []
+}

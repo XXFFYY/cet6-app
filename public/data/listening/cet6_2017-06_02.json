@@ -1,0 +1,1825 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2017-06_02",
+  "meta": {
+    "title": "2017年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2017-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1677672
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2017-06/02/97e5fd0ded9e842d31d4c5cb148425c3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40540,
+      "audio_end_ms": 497060,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40540,
+          "audio_end_ms": 253900,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He would feel insulted.",
+                "B": "He would feel very sad.",
+                "C": "He would be embarrassed.",
+                "D": "He would be disappointed."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 180340,
+              "audio_end_ms": 199820
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They are worthy of a prize.",
+                "B": "They are of little value.",
+                "C": "They make good reading.",
+                "D": "They need improvement."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 199820,
+              "audio_end_ms": 217080
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He seldom writes a book straight through.",
+                "B": "He writes several books simultaneously.",
+                "C": "He draws on his real-life experiences.",
+                "D": "He often turns to his wife for help."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 217080,
+              "audio_end_ms": 235160
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Writing a book is just like watching a football match.",
+                "B": "Writers actually work every bit as hard as footballers.",
+                "C": "He likes watching a football match after finishing a book.",
+                "D": "Unlike a football match, there is no end to writing a book."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 235160,
+              "audio_end_ms": 253900
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 40540,
+              "end_ms": 41500,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42780,
+              "end_ms": 47780,
+              "text": "Mr. Ishiguro, have you ever found one of your books at a secondhand bookstore?"
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 48600,
+              "end_ms": 51320,
+              "text": "Yes, that kind of thing is difficult."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 51900,
+              "end_ms": 56200,
+              "text": "If they've got my book there, I think, well, this is an insult."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 56900,
+              "end_ms": 59020,
+              "text": "Somebody didn't want to keep my book."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 59640,
+              "end_ms": 63980,
+              "text": "But if it's not there, I feel it's an insult too. I think,"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 64680,
+              "end_ms": 66820,
+              "text": "Why aren't people exchanging my book?"
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 67200,
+              "end_ms": 68720,
+              "text": "Why isn't it in this store?"
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 69380,
+              "end_ms": 72600,
+              "text": "Does being a writer require a thick skin?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 73100,
+              "end_ms": 73400,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 74020,
+              "end_ms": 76860,
+              "text": "For example, my wife can be very harsh."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 77420,
+              "end_ms": 81020,
+              "text": "I began working on my latest book, The Buried Giant,"
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 81920,
+              "end_ms": 87280,
+              "text": "in 2004, but I stopped after I showed my wife a little section."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 88020,
+              "end_ms": 89200,
+              "text": "She thought it was rubbish."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 89780,
+              "end_ms": 92320,
+              "text": "Even after you won a Booker Prize?"
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 92840,
+              "end_ms": 98660,
+              "text": "She's not intimidated at all, and she criticises me in exactly the same way she did"
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 98660,
+              "end_ms": 101800,
+              "text": "when I was first unpublished and I was starting."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 102280,
+              "end_ms": 105400,
+              "text": "But you would never compromise on your vision."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 105840,
+              "end_ms": 111400,
+              "text": "No, I wouldn't ever compromise on the essential, the ideas or the themes."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 112000,
+              "end_ms": 115540,
+              "text": "This isn't really what my wife is trying to criticize me about."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 116140,
+              "end_ms": 117620,
+              "text": "It's always about execution."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 118720,
+              "end_ms": 123480,
+              "text": "So why did you put your book, The Buried Giant, aside for so long?"
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 124320,
+              "end_ms": 127620,
+              "text": "Apparently you started working on it over ten years ago."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 127620,
+              "end_ms": 136480,
+              "text": "I've often stopped writing a book and left it for a few years, and by the time I come back to it, it may have changed."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 137220,
+              "end_ms": 144660,
+              "text": "Usually my imagination has moved on, and I can think of different contexts, or a different way to do it."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 145400,
+              "end_ms": 148900,
+              "text": "What does it feel like when you finally finish a book?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 149460,
+              "end_ms": 155460,
+              "text": "It's funny you ask that because I never have this moment when I feel I've finished."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 155460,
+              "end_ms": 161840,
+              "text": "I watch footballers at the end of the match, you know, the whistle goes and they've won or lost."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 162860,
+              "end_ms": 168540,
+              "text": "Until then, they've been giving everything they have and at that moment they know it's over."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 169420,
+              "end_ms": 173340,
+              "text": "It's funny for an author, there's never a finishing whistle."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 174280,
+              "end_ms": 179100,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 179960,
+              "end_ms": 181160,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 181960,
+              "end_ms": 186460,
+              "text": "How would the man feel if he found his book in a secondhand bookstore?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 199620,
+              "end_ms": 200680,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 201080,
+              "end_ms": 203800,
+              "text": "What does the man's wife think of his books?"
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 216880,
+              "end_ms": 217920,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 218660,
+              "end_ms": 221780,
+              "text": "What does the man do when he engages in writing?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 234980,
+              "end_ms": 236020,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 237080,
+              "end_ms": 240540,
+              "text": "What does the man want to say by mentioning the football match?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 253900,
+          "audio_end_ms": 497060,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Achievements of black male athletes in college.",
+                "B": "Financial assistance to black athletes in college.",
+                "C": "High college dropout rates among black athletes.",
+                "D": "Undergraduate enrollments of black athletes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 387940,
+              "audio_end_ms": 405140
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They display great talent in every kind of game.",
+                "B": "They are better at sports than at academic work.",
+                "C": "They have difficulty finding money to complete their studies.",
+                "D": "They make money for the college but often fail to earn a degree."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 405140,
+              "audio_end_ms": 424600
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "About 15%.",
+                "B": "Around 40%.",
+                "C": "Slightly over 50%.",
+                "D": "Approximately 70%."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 424600,
+              "audio_end_ms": 443240
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Coaches lack the incentive to graduate them.",
+                "B": "College degrees do not count much to them.",
+                "C": "They have little interest in academic work.",
+                "D": "Schools do not deem it a serious problem."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 443240,
+              "audio_end_ms": 497060
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 40,
+              "start_ms": 253900,
+              "end_ms": 254940,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 256720,
+              "end_ms": 265520,
+              "text": "According to a study of race and equity in education, black athletes are dropping out of college across the country at alarming rates."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 266280,
+              "end_ms": 272500,
+              "text": "With us to talk about the findings in the study is Washington Post columnist Kevin Blackistone."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 273240,
+              "end_ms": 273640,
+              "text": "Good morning."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 274240,
+              "end_ms": 274940,
+              "text": "Good morning."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 275300,
+              "end_ms": 275860,
+              "text": "How are you?"
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 276380,
+              "end_ms": 276800,
+              "text": "Fine."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 277000,
+              "end_ms": 277440,
+              "text": "Thank you."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 277980,
+              "end_ms": 280440,
+              "text": "What is new that you found in this study?"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 280440,
+              "end_ms": 304860,
+              "text": "Well, this is Shaun Harper's study, and he points out that on major college campuses across the country, black males make up less than 3% of undergraduate enrollments, yet when you look at their numbers or percentages on the revenue-generating sports teams of football and basketball, they make up well into 50 to 60% of those teams."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 304860,
+              "end_ms": 321260,
+              "text": "So, the idea is that they are really there to be part of the revenue-generating working class of athletes on campus and not necessarily there to be part of the educated class, as most students in other groups are."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 321760,
+              "end_ms": 333320,
+              "text": "Compared with other groups, I think the numbers in this group at those 65 schools are something like just barely more than half of the black male athletes graduate at all."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 333320,
+              "end_ms": 356220,
+              "text": "Well, exactly, and what's really bad about this is these athletes are supposedly promised at least one thing, as reward for all their blood and sweat, and that is a college degree, which can be a transformative tool in our society when you talk about upward mobility, and that's really the troubling part about this."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 356840,
+              "end_ms": 361880,
+              "text": "Well, this has been talked about so much, really, in recent years."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 361880,
+              "end_ms": 363600,
+              "text": "Why hasn't it changed?"
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 364480,
+              "end_ms": 370520,
+              "text": "Well, I think one of the reasons it hasn't changed is because there's really no economic pressure to change this."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 371260,
+              "end_ms": 376580,
+              "text": "All of the incentive is really on winning and not losing on the field or on the court."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 377260,
+              "end_ms": 381240,
+              "text": "Coaches do not necessarily have the incentive to graduate players."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 382420,
+              "end_ms": 386840,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 387940,
+              "end_ms": 391740,
+              "text": "Question 5. What are the speakers talking about?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 404960,
+              "end_ms": 405980,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 406520,
+              "end_ms": 411240,
+              "text": "What is the new finding about black male athletes in this study?"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 424420,
+              "end_ms": 425480,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 425880,
+              "end_ms": 429500,
+              "text": "What is the graduation rate of black male athletes?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 443060,
+              "end_ms": 443980,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 444440,
+              "end_ms": 450920,
+              "text": "What accounts for black athletes' failure to obtain a college degree according to the man?"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 464200,
+              "end_ms": 465220,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 466020,
+              "end_ms": 466680,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 467200,
+              "end_ms": 469780,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 470500,
+              "end_ms": 474700,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 475460,
+              "end_ms": 479020,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 479780,
+              "end_ms": 488280,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 488280,
+              "end_ms": 494900,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 497060,
+      "audio_end_ms": 923680,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 497060,
+          "audio_end_ms": 708040,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Marketing strategies.",
+                "B": "Holiday shopping.",
+                "C": "Shopping malls.",
+                "D": "Online stores."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 633720,
+              "audio_end_ms": 651660
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "About 50% of holiday shoppers.",
+                "B": "About 20-30% of holiday shoppers.",
+                "C": "About 136 million.",
+                "D": "About 183.8 million."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 651660,
+              "audio_end_ms": 670320
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They have fewer customers.",
+                "B": "They find it hard to survive.",
+                "C": "They are thriving once more.",
+                "D": "They appeal to elderly customers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 670320,
+              "audio_end_ms": 689500
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "Better quality of consumer goods.",
+                "B": "Higher employment and wages.",
+                "C": "Greater varieties of commodities.",
+                "D": "People having more leisure time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 689500,
+              "audio_end_ms": 708040
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 73,
+              "start_ms": 497060,
+              "end_ms": 504320,
+              "text": "Passage One. America's holiday shopping season starts on Black Friday, the day after Thanksgiving."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 504920,
+              "end_ms": 507460,
+              "text": "It is the busiest shopping day of the year."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 508300,
+              "end_ms": 514120,
+              "text": "Retailers make the most money this time of year, about 20% to 30% of annual revenue."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 514880,
+              "end_ms": 520040,
+              "text": "About 136 million people will shop during the Thanksgiving holiday weekend."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 521000,
+              "end_ms": 523000,
+              "text": "More and more will shop online."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 523720,
+              "end_ms": 529440,
+              "text": "In an era of instant information, shoppers can use their mobile phones to find deals."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 530060,
+              "end_ms": 537880,
+              "text": "About 183.8 million people will shop on Cyber Monday, the first Monday after Thanksgiving."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 538760,
+              "end_ms": 542600,
+              "text": "More than half of all holiday purchases will be made online."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 543360,
+              "end_ms": 547100,
+              "text": "One in five Americans will use a tablet or smartphone."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 547100,
+              "end_ms": 555300,
+              "text": "Online spending on Black Friday will rise 15% to hit $2.7 billion this year."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 555960,
+              "end_ms": 559980,
+              "text": "Cyber Monday spending will increase 12% to $3 billion."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 561180,
+              "end_ms": 567800,
+              "text": "For many, shopping online was a more comfortable alternative than crowded malls."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 568300,
+              "end_ms": 573360,
+              "text": "The shift to online shopping has had a big impact on traditional shopping malls."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 573860,
+              "end_ms": 580820,
+              "text": "Since 2010, more than 24 shopping malls have closed and an additional 60 are struggling."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 581660,
+              "end_ms": 585680,
+              "text": "However, Fortune says the weakest of the malls have closed."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 586220,
+              "end_ms": 588020,
+              "text": "The sector is thriving again."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 588820,
+              "end_ms": 598540,
+              "text": "The International Council of Shopping Centers said 94.2% of malls were full or occupied with shops by the end of 2014."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 598540,
+              "end_ms": 601780,
+              "text": "That is the highest level in 27 years."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 602640,
+              "end_ms": 609920,
+              "text": "Economist Gus Faucher said lower unemployment and rising wages could give Americans more money to spend."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 610820,
+              "end_ms": 615880,
+              "text": "The average American consumer will spend about $805 on gifts."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 616660,
+              "end_ms": 626200,
+              "text": "That's about $630.5 billion between November and December, an increase of 3.7% from last year."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 627800,
+              "end_ms": 632800,
+              "text": "Questions 9 to 12 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 632800,
+              "end_ms": 634560,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 635500,
+              "end_ms": 638000,
+              "text": "What is the speaker mainly talking about?"
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 651460,
+              "end_ms": 652560,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 653540,
+              "end_ms": 656260,
+              "text": "How many people will shop on Cyber Monday?"
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 670120,
+              "end_ms": 671240,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 671920,
+              "end_ms": 675860,
+              "text": "What does Fortune say about traditional shopping malls?"
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 689300,
+              "end_ms": 690340,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 690960,
+              "end_ms": 694640,
+              "text": "What is said to account for the increased number of shoppers?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 708040,
+          "audio_end_ms": 923680,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "They are new species of big insects.",
+                "B": "They are overprescribed antibiotics.",
+                "C": "They are life-threatening diseases.",
+                "D": "They are antibiotic-resistant bacteria."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 834020,
+              "audio_end_ms": 852060
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Antibiotics are now in short supply.",
+                "B": "Many infections are no longer curable.",
+                "C": "Large amounts of tax money are wasted.",
+                "D": "Routine operations have become complex."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 852060,
+              "audio_end_ms": 871300
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Facilities.",
+                "B": "Expertise.",
+                "C": "Money.",
+                "D": "Publicity."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 871300,
+              "audio_end_ms": 923680
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 103,
+              "start_ms": 708040,
+              "end_ms": 708860,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 710080,
+              "end_ms": 716220,
+              "text": "For years, many of us have relied on antibiotic use to treat various infections."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 717000,
+              "end_ms": 729520,
+              "text": "And the reality is that antibiotics have been responsible for saving millions of lives since penicillin, one of the earliest antibiotics, was first used on a clinical basis 70 years ago."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 730180,
+              "end_ms": 739960,
+              "text": "However, today is a new era in which taking antibiotics can cause some very dangerous and potentially life-threatening situations."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 740480,
+              "end_ms": 752600,
+              "text": "In fact, you may have heard about the new superbugs, which are antibiotic-resistant bacteria that have developed as a result of overprescribed antibiotics."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 753240,
+              "end_ms": 780780,
+              "text": "In the past, health experts warned us that the day would come in which it would become very difficult to provide medical care for even common problems, such as lung infections or severe sore throats, and apparently that day has come, because seemingly routine operations such as knee replacements are now much more hazardous due to the looming threat of these infections."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 781560,
+              "end_ms": 795200,
+              "text": "The problem has grown into such epidemic proportions that this severe strain of resistant bacteria is being blamed for nearly 700,000 deaths each year throughout the world."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 795200,
+              "end_ms": 805500,
+              "text": "And unfortunately, health experts worry that the number will rise to 10 million or more on a yearly basis by 2050."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 806120,
+              "end_ms": 820660,
+              "text": "With such a large life-threatening epidemic, it is sad to say that only 1.2% of budgetary money for the National Institutes of Health is currently being spent on research to tackle this problem."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 820660,
+              "end_ms": 827840,
+              "text": "This is a far cry from the funds necessary for a problem of such magnitude."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 829060,
+              "end_ms": 833300,
+              "text": "Questions 13 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 833300,
+              "end_ms": 834900,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 835980,
+              "end_ms": 838320,
+              "text": "What do we learn about the superbugs?"
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 851860,
+              "end_ms": 852880,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 853420,
+              "end_ms": 856980,
+              "text": "What is the result of the overuse of antibiotics?"
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 871100,
+              "end_ms": 872080,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 872840,
+              "end_ms": 880000,
+              "text": "What is most urgently needed for tackling the large life-threatening epidemic according to the speaker?"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 893080,
+              "end_ms": 894200,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 894900,
+              "end_ms": 895580,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 896140,
+              "end_ms": 903440,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 904240,
+              "end_ms": 906440,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 907220,
+              "end_ms": 915020,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 915020,
+              "end_ms": 921220,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 923680,
+      "audio_end_ms": 1677672,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 923680,
+          "audio_end_ms": 1150900,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It is accessible only to the talented.",
+                "B": "It improves students’ability to think.",
+                "C": "It starts a lifelong learning process.",
+                "D": "It gives birth to many eminent scholars."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1093900,
+              "audio_end_ms": 1112140
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They encourage academic democracy.",
+                "B": "They promote globalization.",
+                "C": "They uphold the presidents’authority.",
+                "D": "They protect students’rights."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1112140,
+              "audio_end_ms": 1130980
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "His thirst for knowledge.",
+                "B": "His eagerness to find a job.",
+                "C": "His contempt for authority.",
+                "D": "His potential for leadership."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1130980,
+              "audio_end_ms": 1150900
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 126,
+              "start_ms": 923680,
+              "end_ms": 924640,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 925760,
+              "end_ms": 928980,
+              "text": "This is the reason you are here in a university."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 929500,
+              "end_ms": 931180,
+              "text": "You are here to be educated."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 932320,
+              "end_ms": 936900,
+              "text": "You are here to understand thinking better and to think better yourself."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 938020,
+              "end_ms": 941320,
+              "text": "It's not a chance you're going to have throughout your lifetime."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 942100,
+              "end_ms": 946480,
+              "text": "For the next few years, you have a chance to focus on thinking."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 948020,
+              "end_ms": 953680,
+              "text": "I think about some of the students who took advantage of their opportunities in a university."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 954620,
+              "end_ms": 964840,
+              "text": "One of the stories I always like to tell is of a freshman seminar that I had a chance to teach at Harvard when I was president of the university."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 965760,
+              "end_ms": 973840,
+              "text": "I taught a seminar on globalization and I assigned a reading that I had written about global capital flows."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 974640,
+              "end_ms": 980200,
+              "text": "And as I did each week, I asked one of the students to introduce the readings."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 981840,
+              "end_ms": 988140,
+              "text": "And this young man, in October of his freshman year, said something like the following:"
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 989900,
+              "end_ms": 999780,
+              "text": "The reading by President Summers on the flow of capital across countries, it was kind of interesting, but the data did not come close to supporting the conclusions."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 1000600,
+              "end_ms": 1004980,
+              "text": "And I thought to myself, what a fantastic thing this was."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 1004980,
+              "end_ms": 1005100,
+              "text": "Where else?"
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 1005460,
+              "end_ms": 1014980,
+              "text": "How could somebody who had been there for five weeks tell the person who had the title President that he didn't really know what he was talking about?"
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 1015940,
+              "end_ms": 1017200,
+              "text": "And it was a special moment."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 1018020,
+              "end_ms": 1020300,
+              "text": "Now, I don't want to be misunderstood."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 1021160,
+              "end_ms": 1026160,
+              "text": "I explained to my student that I actually thought he was rather more confused than I was."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 1026880,
+              "end_ms": 1027980,
+              "text": "And I argued back."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 1028720,
+              "end_ms": 1037760,
+              "text": "But what was really important about that was the universities stand out as places that really are about the authority of ideas."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 1038660,
+              "end_ms": 1047400,
+              "text": "You see it in faculty members who are pleased when their students make a discovery that undermines a cherished theory that they had put forward."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1048580,
+              "end_ms": 1063180,
+              "text": "I think of another student I had who came to me one morning—one evening, actually—walked into my office and said that I had written a pretty good paper, but that it had five important mistakes, and that he wanted a job."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1064060,
+              "end_ms": 1071200,
+              "text": "You could debate whether they actually were mistakes, but you couldn't debate that young man's hunger to learn."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1072060,
+              "end_ms": 1087380,
+              "text": "You could not debate that young man was someone who wanted to make a difference in economics, and he is today a professor of economics, and his works are more cited as an economist than any other economist in the world."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1087380,
+              "end_ms": 1093000,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1093880,
+              "end_ms": 1098360,
+              "text": "Question 16. What does the speaker say about a university?"
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1111940,
+              "end_ms": 1112980,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1113360,
+              "end_ms": 1117400,
+              "text": "What do we learn from the speaker's stories about universities?"
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1130800,
+              "end_ms": 1131780,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1132480,
+              "end_ms": 1136980,
+              "text": "What does the speaker see in the young man who challenged his paper?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1150900,
+          "audio_end_ms": 1410460,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Few people know how to retrieve information properly.",
+                "B": "People can enhance their memory with a few tricks.",
+                "C": "Most people have a rather poor long-term memory.",
+                "D": "People tend to underestimate their mental powers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1332720,
+              "audio_end_ms": 1351300
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They present the states in a surprisingly different order.",
+                "B": "They include more or less the same number of states.",
+                "C": "They are exactly the same as is shown in the atlas.",
+                "D": "They contain names of the most familiar states."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1351300,
+              "audio_end_ms": 1370120
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Focusing on what is likely to be tested.",
+                "B": "Having a good sleep the night before.",
+                "C": "Reviewing your lessons where the exam is to take place.",
+                "D": "Making sensible decisions while choosing your answers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1370120,
+              "audio_end_ms": 1391020
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "Discover when you can learn best.",
+                "B": "Change your time of study daily.",
+                "C": "Give yourself a double bonus afterwards.",
+                "D": "Follow the example of a marathon runner."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1391020,
+              "audio_end_ms": 1410460
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 156,
+              "start_ms": 1150900,
+              "end_ms": 1157860,
+              "text": "Recording Two. Psychological research shows we consistently underestimate our mental powers."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1158740,
+              "end_ms": 1165160,
+              "text": "If you think this does not apply to you, then here is a simple test to show you are wrong."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1166240,
+              "end_ms": 1169980,
+              "text": "Write down the names of all the American states you can remember."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1170760,
+              "end_ms": 1175500,
+              "text": "Put the list away, and then set yourself the same task a week later."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1175500,
+              "end_ms": 1175540,
+              "text": "There."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1176380,
+              "end_ms": 1182420,
+              "text": "Provided you have not cheated by consulting an atlas, you will notice something rather surprising."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1183400,
+              "end_ms": 1189300,
+              "text": "The two lists will contain roughly the same number of states, but they will not be identical."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1190500,
+              "end_ms": 1195080,
+              "text": "Some names will have slipped away, but others will have replaced them."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1196180,
+              "end_ms": 1202500,
+              "text": "This suggests that somewhere in your mind you may well have a record of virtually every state."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1203620,
+              "end_ms": 1211360,
+              "text": "So it is not really your memory letting you down, just your ability to retrieve information from it."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1212300,
+              "end_ms": 1219680,
+              "text": "We would remember a lot more if we had more confidence in our memories and knew how to use them properly."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1220560,
+              "end_ms": 1230720,
+              "text": "One useful tip is that things are more likely to be remembered if you are in exactly the same state and place as you were when you learned them."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1231800,
+              "end_ms": 1241040,
+              "text": "So if you are a student who always reviews over black coffee, perhaps it would be sensible to prime yourself with a cup before the exam."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1241820,
+              "end_ms": 1248440,
+              "text": "If possible, you should also try to learn information in the room where it is going to be tested."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1249300,
+              "end_ms": 1251900,
+              "text": "When you learn is also important."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1252500,
+              "end_ms": 1259520,
+              "text": "Lots of people swear they can absorb new information more efficiently at some times of the day than at others."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1260480,
+              "end_ms": 1263200,
+              "text": "Research shows this is not just imagination."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1264180,
+              "end_ms": 1266520,
+              "text": "There is a biological rhythm for learning."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1267360,
+              "end_ms": 1279760,
+              "text": "Though it affects different people in different ways, for most of us the best plan is to take in new information in the morning, and then try to consolidate it into memory during the afternoon."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1280760,
+              "end_ms": 1286860,
+              "text": "But this does not apply to everyone, so it is essential to establish your own rhythm."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1287460,
+              "end_ms": 1295980,
+              "text": "You can do this by learning a set number of lines of poetry at different times of the day, and seeing when most lines stick."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1296680,
+              "end_ms": 1306540,
+              "text": "When you have done this, try to organize your life so that the time set aside for learning coincides with the time when your memory is at its best."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1307520,
+              "end_ms": 1309120,
+              "text": "Avoid learning marathons."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1309420,
+              "end_ms": 1312020,
+              "text": "They do not make the best use of your mind."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1312820,
+              "end_ms": 1316480,
+              "text": "Take plenty of breaks because they offer a double bonus."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1317280,
+              "end_ms": 1321760,
+              "text": "The time off gives your mind a chance to do some preliminary consolidation."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1322420,
+              "end_ms": 1325540,
+              "text": "And it also gives a memory boost to the learning."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1327540,
+              "end_ms": 1332800,
+              "text": "Questions 19 to 22 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1332800,
+              "end_ms": 1337660,
+              "text": "Question 19. What does psychological research show?"
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1351100,
+              "end_ms": 1356320,
+              "text": "Question 20. What do we learn about the two lists in the test?"
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1369920,
+              "end_ms": 1371120,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1372120,
+              "end_ms": 1377420,
+              "text": "What does the speaker suggest about preparing for and taking an exam?"
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1390840,
+              "end_ms": 1391860,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1392640,
+              "end_ms": 1396200,
+              "text": "What tip does the speaker give on learning?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1410460,
+          "audio_end_ms": 1677672,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "He is a politician.",
+                "B": "He is a businessman.",
+                "C": "He is a sociologist.",
+                "D": "He is an economist."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1612680,
+              "audio_end_ms": 1630020
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "In slums.",
+                "B": "In Africa.",
+                "C": "In pre-industrial societies.",
+                "D": "In developing countries."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1630020,
+              "audio_end_ms": 1649940
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They have no access to health care, let alone entertainment or recreation.",
+                "B": "Their income is less than 50% of the national average family income.",
+                "C": "They work extra hours to have their basic needs met.",
+                "D": "Their children cannot afford to go to private schools."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1649940,
+              "audio_end_ms": 1677672
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 190,
+              "start_ms": 1410460,
+              "end_ms": 1411520,
+              "text": "Recording 3"
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1412730,
+              "end_ms": 1413160,
+              "text": "Hello."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1413700,
+              "end_ms": 1416100,
+              "text": "Today I am going to talk about poverty."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1417250,
+              "end_ms": 1420580,
+              "text": "Poverty has become a critical issue in today's world."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1421360,
+              "end_ms": 1428780,
+              "text": "It concerns not only us sociologists, but also economists, politicians, and business people."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1429900,
+              "end_ms": 1433040,
+              "text": "Poverty has been understood in many different ways."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1433920,
+              "end_ms": 1438980,
+              "text": "One useful way is to distinguish between three degrees of poverty:"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1438980,
+              "end_ms": 1444480,
+              "text": "extreme poverty, moderate poverty, and relative poverty."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1444880,
+              "end_ms": 1448120,
+              "text": "The first type of poverty is extreme poverty."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1448700,
+              "end_ms": 1451320,
+              "text": "It's also called absolute poverty."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1451940,
+              "end_ms": 1456620,
+              "text": "In extreme poverty, households cannot meet basic needs for survival."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1457540,
+              "end_ms": 1459240,
+              "text": "People are chronically hungry."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1460060,
+              "end_ms": 1465200,
+              "text": "They are unable to access safe drinking water, let alone health care."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1466100,
+              "end_ms": 1468540,
+              "text": "They cannot afford education for their children."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1469320,
+              "end_ms": 1478740,
+              "text": "In short, people who live in extreme poverty do not have even the minimum resources to support themselves and their families."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1479500,
+              "end_ms": 1481380,
+              "text": "Where does extreme poverty occur?"
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1482380,
+              "end_ms": 1485620,
+              "text": "Well, you can find it only in developing countries."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1486420,
+              "end_ms": 1488200,
+              "text": "Well, what about moderate poverty?"
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1489020,
+              "end_ms": 1498840,
+              "text": "Unlike extreme poverty, moderate poverty generally refers to conditions of life in which basic needs are met, but barely."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1499480,
+              "end_ms": 1506840,
+              "text": "People living in moderate poverty have the resources to keep themselves alive, but only at a very basic level."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1507400,
+              "end_ms": 1514080,
+              "text": "For example, they may have access to drinking water, but not clean, safe drinking water."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1514780,
+              "end_ms": 1521420,
+              "text": "They may have a home to shelter themselves, but it does not have power supply, a telephone, or plumbing."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1522120,
+              "end_ms": 1524860,
+              "text": "The third kind of poverty is relative poverty."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1525580,
+              "end_ms": 1534740,
+              "text": "Relative poverty is generally considered to be a household income level which is below a given proportion of average family income."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1535500,
+              "end_ms": 1541380,
+              "text": "The relatively poor live in high-income countries, but they do not have a high income themselves."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1542340,
+              "end_ms": 1556800,
+              "text": "The method of calculating the poverty line is different from country to country, but we can say that basically, a family living in relative poverty has less than a percentage of the average family income."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1557360,
+              "end_ms": 1562560,
+              "text": "For example, in the United States, a family can be considered poor."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1563120,
+              "end_ms": 1575880,
+              "text": "if their income is less than 50% of the national average family income, they can meet their basic needs, but they lack access to cultural goods, entertainment, and recreation."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1575880,
+              "end_ms": 1584040,
+              "text": "They also do not have access to quality health care or other prerequisites for upward social mobility."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1584640,
+              "end_ms": 1594420,
+              "text": "Well, I have briefly explained to you how poverty can be distinguished as extreme poverty, moderate poverty, and relative poverty."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1595000,
+              "end_ms": 1604100,
+              "text": "We should keep these distinctions in mind when we research people's living conditions, either in the developing or the developed world."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1605560,
+              "end_ms": 1611620,
+              "text": "Questions 23 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1612700,
+              "end_ms": 1613820,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1614340,
+              "end_ms": 1616220,
+              "text": "What does the speaker do?"
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1629820,
+              "end_ms": 1631080,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1631780,
+              "end_ms": 1635920,
+              "text": "Where does the speaker say we can find extreme poverty?"
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1649740,
+              "end_ms": 1651020,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1651600,
+              "end_ms": 1656320,
+              "text": "What do we learn about American people living in relative poverty?"
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1670100,
+              "end_ms": 1672480,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2017-06_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "1bd59a75b70e7261387ba509e4ce1ff6e68102b0c2865321a9a64bd686fb09dc",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2017-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2017-06_02/meta.json",
+    "pdf_sha256": "95fc8ec30ca988da0c970f1e84c2ea40d5a25848df9c71544b43974c7416994a",
+    "meta_sha256": "728c9064f01e1fd7e9a2fad7d97e5a7daf48543394d5cf16fc376f382b142e1e",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "1bd59a75b70e7261387ba509e4ce1ff6e68102b0c2865321a9a64bd686fb09dc",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2017-06_02/audio.mp3",
+    "generated_at": "2026-10-09T16:08:58.022501+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1677672,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:16:33.950833+00:00"
+  }
+}

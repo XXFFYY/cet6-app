@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "c54fdf567125be2cbb422f3f2bb204bc97f41a5c0b4b13a583a4ad8e35794d86",
+  "checks": [
+    "supported AudioSession shim: real singleton zero graph, repeated word/example/dictionary audio, listening metadata/seek/play/pause/end/unmount, background suspend/foreground resume, rejected/stale play isolation",
+    "no AudioSession API: real singleton zero graph, repeated word/example/dictionary audio, listening metadata/seek/play/pause/end/unmount, background suspend/foreground resume, rejected/stale play isolation"
+  ],
+  "metrics": [
+    {
+      "supportedAudioSession": true,
+      "shortPlaybackCount": 8,
+      "longPlaybackCount": 6,
+      "shortRoutesAmbient": true,
+      "longRoutesPlayback": true,
+      "final": {
+        "type": "ambient",
+        "playbackState": "none",
+        "metadata": null,
+        "contexts": 1,
+        "contextState": "running",
+        "gains": [
+          0
+        ],
+        "silentBuffers": true
+      }
+    },
+    {
+      "supportedAudioSession": false,
+      "shortPlaybackCount": 8,
+      "longPlaybackCount": 6,
+      "shortRoutesAmbient": null,
+      "longRoutesPlayback": null,
+      "final": {
+        "type": null,
+        "playbackState": "none",
+        "metadata": null,
+        "contexts": 1,
+        "contextState": "running",
+        "gains": [
+          0
+        ],
+        "silentBuffers": true
+      }
+    }
+  ],
+  "errors": [],
+  "deviceLimit": "Chromium uses an AudioSession capability shim and real AudioContext/HTMLMediaElement/MediaSession; no iPhone hardware, Dynamic Island, volume-button routing, Silent switch or third-party music coexistence was tested"
+}

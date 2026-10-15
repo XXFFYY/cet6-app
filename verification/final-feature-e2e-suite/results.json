@@ -1,0 +1,26 @@
+[
+  {
+    "suite": "verification/verify_dashboard_self_heal.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "verification/verify_vocab_key_senses_hint.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "verification/verify_three_pass_and_confusing_layout.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "verification/verify_checkin_and_resume.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "verification/verify_reading_gestures.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "verification/verify_dashboard_v2.cjs",
+    "exit": 0
+  }
+]

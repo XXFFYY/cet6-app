@@ -1,0 +1,192 @@
+{
+  "passed": true,
+  "sha256": "72c8fdbe03d3262e9e36e3626a43f09b3ea745d805956ae8ff32fadfe9550caf",
+  "checks": [
+    "390: click while playing/paused and upward grabber release align the current sentence within 250ms, then settle at 36% without waiting for the next sentence",
+    "390: paused gap falls back to the focused sentence",
+    "390: 0/50/100% map to unit start/middle/end; unit-relative codes and five-second skip limits match, paused playback remains paused",
+    "390: cancelled drag preserves time; unit picker updates scrubber scope; missing unit metadata uses transcript range without changing global media duration",
+    "1280: click while playing/paused and upward grabber release align the current sentence within 250ms, then settle at 36% without waiting for the next sentence",
+    "1280: paused gap falls back to the focused sentence",
+    "1280: 0/50/100% map to unit start/middle/end; unit-relative codes and five-second skip limits match, paused playback remains paused",
+    "1280: cancelled drag preserves time; unit picker updates scrubber scope; missing unit metadata uses transcript range without changing global media duration"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "trigger": "click",
+      "playing": true,
+      "immediate": {
+        "elapsedMs": 177.60000038146973,
+        "ratio": 0.43506493506493504,
+        "sentenceId": 3,
+        "listHeight": 308,
+        "top": 554.875,
+        "bottom": 617.25
+      },
+      "settled": {
+        "ratio": 0.3587570621468927,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "trigger": "click",
+      "playing": false,
+      "immediate": {
+        "elapsedMs": 130,
+        "ratio": 0.30158730158730157,
+        "sentenceId": 3,
+        "listHeight": 252,
+        "top": 552.546875,
+        "bottom": 614.921875
+      },
+      "settled": {
+        "ratio": 0.3587570621468927,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "trigger": "drag",
+      "playing": false,
+      "immediate": {
+        "elapsedMs": 105.29999923706055,
+        "ratio": 0.3176895306859206,
+        "sentenceId": 3,
+        "listHeight": 277,
+        "top": 540.125,
+        "bottom": 602.5
+      },
+      "settled": {
+        "ratio": 0.3559322033898305,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "seekPercent": 0,
+      "expected": 38900,
+      "actualMs": 38900
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "seekPercent": 0.5,
+      "expected": 133070,
+      "actualMs": 133070
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "seekPercent": 1,
+      "expected": 227240,
+      "actualMs": 227240
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "trigger": "click",
+      "playing": true,
+      "immediate": {
+        "elapsedMs": 129.5999994277954,
+        "ratio": 0.3007246376811594,
+        "sentenceId": 3,
+        "listHeight": 276,
+        "top": 592.15625,
+        "bottom": 652.15625
+      },
+      "settled": {
+        "ratio": 0.34545454545454546,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "trigger": "click",
+      "playing": false,
+      "immediate": {
+        "elapsedMs": 130.5,
+        "ratio": 0.3007246376811594,
+        "sentenceId": 3,
+        "listHeight": 276,
+        "top": 591.921875,
+        "bottom": 651.921875
+      },
+      "settled": {
+        "ratio": 0.34545454545454546,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "trigger": "drag",
+      "playing": false,
+      "immediate": {
+        "elapsedMs": 112.60000038146973,
+        "ratio": 0.31666666666666665,
+        "sentenceId": 3,
+        "listHeight": 300,
+        "top": 579.578125,
+        "bottom": 639.578125
+      },
+      "settled": {
+        "ratio": 0.34805194805194806,
+        "active": 3
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "seekPercent": 0,
+      "expected": 38900,
+      "actualMs": 38900
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "seekPercent": 0.5,
+      "expected": 133070,
+      "actualMs": 133070
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "seekPercent": 1,
+      "expected": 227240,
+      "actualMs": 227240
+    }
+  ],
+  "errors": [],
+  "audio": "native HTMLMediaElement with seekable 1800s PCM fixture, real pointer drags and sheet transition"
+}

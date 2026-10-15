@@ -1,0 +1,1790 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-06_02",
+  "meta": {
+    "title": "2025年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2025-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1567692
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-06/02/ab727e72cc4b25c4b0ab4edbe4883934.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39000,
+      "audio_end_ms": 463000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39000,
+          "audio_end_ms": 236000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "They have to make a choice by the end of the day.",
+                "B": "Both candidates are very keen on getting the job.",
+                "C": "They hold different views on the procedure.",
+                "D": "Both candidates are quite competitive."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 163000,
+              "audio_end_ms": 181000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Both Rachel and Peter came across as respectful and professional.",
+                "B": "Rachel scored moderately higher grades than Peter at school.",
+                "C": "Both Rachel and Peter excelled in their academic pursuit.",
+                "D": "Peter appeared slightly stronger than Rachel physically."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 181000,
+              "audio_end_ms": 198000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "His use of body language.",
+                "B": "His accumulation of experience.",
+                "C": "His unusual state of mind.",
+                "D": "His knowledge about the company."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 198000,
+              "audio_end_ms": 219000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Compare the candidates side by side again.",
+                "B": "Ask the board to cast the deciding vote.",
+                "C": "Find a way to break the tie next time.",
+                "D": "Let John make the final decision."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 219000,
+              "audio_end_ms": 236000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 39000,
+              "end_ms": 40100,
+              "text": "Conversation one."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 41040,
+              "end_ms": 48880,
+              "text": "We are down to two candidates for one position, and we need to decide by the end of the day in order to finalize this whole procedure."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 49700,
+              "end_ms": 52380,
+              "text": "Yes, but it isn't an easy choice to make."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 52780,
+              "end_ms": 54560,
+              "text": "Both applicants are quite strong."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 55200,
+              "end_ms": 56360,
+              "text": "Let's get to it then."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 56980,
+              "end_ms": 61600,
+              "text": "Both of them went to good universities, and both of them studied business-related subjects."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 62220,
+              "end_ms": 65580,
+              "text": "So academically, I'd say they're pretty much the same."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 65920,
+              "end_ms": 66640,
+              "text": "What do you think?"
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 66640,
+              "end_ms": 68200,
+              "text": "I would agree, yes."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 68640,
+              "end_ms": 75940,
+              "text": "The only difference worth noting, perhaps, is that it looks like Rachel scored moderately stronger grades throughout high school and university."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 76680,
+              "end_ms": 79580,
+              "text": "But as I said, only a tiny bit higher than Peter."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 80020,
+              "end_ms": 82520,
+              "text": "That's true, and worth noting, thank you."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 82980,
+              "end_ms": 88100,
+              "text": "In addition, Rachel interviewed very well. I thought she came across as bright and alert."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 88660,
+              "end_ms": 95260,
+              "text": "Yes, she asked some very good questions about the position and the company, which made me think she is very keen about the job."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 95700,
+              "end_ms": 96460,
+              "text": "I thought so too."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 97120,
+              "end_ms": 99360,
+              "text": "Now let's look at Peter's interview performance."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 100000,
+              "end_ms": 101720,
+              "text": "I thought he also did very well."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 102120,
+              "end_ms": 105680,
+              "text": "He came across as respectful and professional, wouldn't you say?"
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 106420,
+              "end_ms": 109100,
+              "text": "Calm and poised, very mature for his age."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 109560,
+              "end_ms": 109960,
+              "text": "Exactly."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 110880,
+              "end_ms": 114880,
+              "text": "In my notes, I wrote that he seemed composed and in control of his emotions."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 115560,
+              "end_ms": 117860,
+              "text": "I think he definitely looked more mature than Rachel."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 118660,
+              "end_ms": 119220,
+              "text": "Interesting."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 119220,
+              "end_ms": 130300,
+              "text": "So we agree that Rachel appeared inexperienced and less mature than Peter, even though both candidates are the same age and have practically no work experience."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 130840,
+              "end_ms": 135880,
+              "text": "When comparing them side by side, yes, Peter seemed more self-assured somehow."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 136440,
+              "end_ms": 138360,
+              "text": "Maybe it was something about their body language."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 138960,
+              "end_ms": 141500,
+              "text": "Sure, maybe he was simply less nervous."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 142100,
+              "end_ms": 142380,
+              "text": "Maybe."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 142860,
+              "end_ms": 143260,
+              "text": "Who knows?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 143940,
+              "end_ms": 146380,
+              "text": "To be honest, I think I like Rachel better."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 146940,
+              "end_ms": 147280,
+              "text": "Hmm."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 147540,
+              "end_ms": 147820,
+              "text": "Really?"
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 147820,
+              "end_ms": 147940,
+              "text": "Really?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 148340,
+              "end_ms": 149380,
+              "text": "I think I like Peter."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 149900,
+              "end_ms": 150420,
+              "text": "Ah, well."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 151000,
+              "end_ms": 157320,
+              "text": "If there's a tie and we can't come to an agreement, then we'll take it to John and let him cast the deciding vote."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 158120,
+              "end_ms": 162160,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 163040,
+              "end_ms": 163860,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 164460,
+              "end_ms": 167600,
+              "text": "Why does the man think it is difficult to make the decision?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 181040,
+              "end_ms": 181980,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 182480,
+              "end_ms": 184820,
+              "text": "What do the speakers say may be worth noting?"
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 198220,
+              "end_ms": 199180,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 199820,
+              "end_ms": 205440,
+              "text": "According to the man, what might account for Peter appearing somewhat more self-assured than Rachel?"
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 218900,
+              "end_ms": 219820,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 220340,
+              "end_ms": 223360,
+              "text": "What does the man say they will do if they can't reach an agreement?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 236000,
+          "audio_end_ms": 463000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "The private label “L’Orange”.",
+                "B": "The woman’s latest collection.",
+                "C": "This season’s new fashion.",
+                "D": "The head designer’s role."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 364000,
+              "audio_end_ms": 381000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Something reflecting the social norms.",
+                "B": "Something meeting public expectations.",
+                "C": "Something slightly absurd.",
+                "D": "Something a bit ambiguous."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 381000,
+              "audio_end_ms": 400000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Merge styles often at opposite ends of the fashion spectrum.",
+                "B": "Learn from the designs of the Asian rural mountain villagers.",
+                "C": "Make velvet capes look both majestic and masculine.",
+                "D": "Draw intricate patterns onto a traditional power suit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 400000,
+              "audio_end_ms": 417000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Obtaining the woman’s signature.",
+                "B": "Seeing the woman’s new creations.",
+                "C": "Incorporating indigenous aspects into his work.",
+                "D": "Sharing more ideas with the woman next time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 417000,
+              "audio_end_ms": 463000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 46,
+              "start_ms": 237000,
+              "end_ms": 244260,
+              "text": "Conversation Two. We're here with Clementine Ortega, head designer of the private fashion label L'Orange,"
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 244780,
+              "end_ms": 250420,
+              "text": "to discuss her latest collection. Ms. Ortega, how would you describe this season's look?"
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 250820,
+              "end_ms": 258420,
+              "text": "To be honest, my preferred style has always been on the ambiguous side, and I think this collection is even more so."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 259080,
+              "end_ms": 262480,
+              "text": "I try not to adhere to social norms and expect-"
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 262480,
+              "end_ms": 262760,
+              "text": "-ations."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 263200,
+              "end_ms": 268160,
+              "text": "Rather, I always try to incorporate something slightly absurd into my aesthetic."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 268800,
+              "end_ms": 273500,
+              "text": "The assortment of accessories in this collection have had quite the impact on critics."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 274240,
+              "end_ms": 279640,
+              "text": "The dazzling cape deployed at the end of the show, for example, bewildered many in the audience."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 280220,
+              "end_ms": 282140,
+              "text": "What was your inspiration for this piece?"
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 282900,
+              "end_ms": 290700,
+              "text": "Over the summer, I traveled through rural mountain villages throughout Asia in search of handicrafts to decorate my new studio with."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 291300,
+              "end_ms": 297440,
+              "text": "The embroidery done by the women in a particular village was so exquisite, I couldn't stop thinking about it."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 298160,
+              "end_ms": 304720,
+              "text": "Trying to recreate their designs would have been futile, so instead I applied my own eccentric approach."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 305520,
+              "end_ms": 310180,
+              "text": "Using glitter, I drew similar intricate patterns onto the velvet cape."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 310860,
+              "end_ms": 314760,
+              "text": "This ended up in the glamorous, luminous look that concluded the show."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 320200,
+              "end_ms": 322360,
+              "text": "Well, yes, that was intentional."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 322740,
+              "end_ms": 327440,
+              "text": "I like to merge styles that are often at opposite ends of the fashion spectrum."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 328100,
+              "end_ms": 332300,
+              "text": "Hence, the sparkling cape was paired with a traditional power suit,"
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 332740,
+              "end_ms": 334900,
+              "text": "you would typically see in a business setting."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 335380,
+              "end_ms": 338260,
+              "text": "It was sensational, if I do say so myself."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 339020,
+              "end_ms": 351980,
+              "text": "Spectacular, for sure, a stunning show all around. Going against stereotypes, the incorporation of indigenous aspects along with your underlying signature touch made this collection a statement of the season."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 352580,
+              "end_ms": 358860,
+              "text": "You have proven yourself a formidable young designer, and we can't wait to see what creations you come up with next."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 359840,
+              "end_ms": 364080,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 364080,
+              "end_ms": 365640,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 366280,
+              "end_ms": 368480,
+              "text": "What are the speakers mainly talking about?"
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 381700,
+              "end_ms": 382600,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 383320,
+              "end_ms": 387320,
+              "text": "What does the woman say she always tries to incorporate into her aesthetic?"
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 400600,
+              "end_ms": 401540,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 401980,
+              "end_ms": 404340,
+              "text": "What does the woman say she likes to do?"
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 417660,
+              "end_ms": 418580,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 419020,
+              "end_ms": 421020,
+              "text": "What is the man looking forward to?"
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 434280,
+              "end_ms": 435160,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 435860,
+              "end_ms": 436480,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 437040,
+              "end_ms": 439420,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 440200,
+              "end_ms": 443940,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 444740,
+              "end_ms": 448260,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 448940,
+              "end_ms": 456180,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 456180,
+              "end_ms": 462380,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 463000,
+      "audio_end_ms": 872000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 463000,
+          "audio_end_ms": 652000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They could readily recognize their owner simply by looking.",
+                "B": "They could understand the implications of human commands.",
+                "C": "They could be domesticated to act as our companions.",
+                "D": "They could follow pointing gestures without training."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 593000,
+              "audio_end_ms": 613000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Cultivating them to be intelligent creatures.",
+                "B": "Training them to behave like domesticated dogs.",
+                "C": "Understanding how humans impact their behavior.",
+                "D": "Taking measures to reduce their numbers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 613000,
+              "audio_end_ms": 632000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Tame them through repeated training.",
+                "B": "Treat them with sensitivity and respect.",
+                "C": "Make them responsive to our commands.",
+                "D": "Watch their behavior and try to improve it."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 632000,
+              "audio_end_ms": 652000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 83,
+              "start_ms": 463000,
+              "end_ms": 464460,
+              "text": "Passage 1"
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 465040,
+              "end_ms": 476480,
+              "text": "Pet dogs can often readily understand a wide range of their owner's commands and gestures, but are these abilities inborn or are they exclusively learned through training?"
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 477280,
+              "end_ms": 482620,
+              "text": "To find out, a new study examined whether stray dogs could understand human gestures."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 482620,
+              "end_ms": 482880,
+              "text": "Researchers..."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 483340,
+              "end_ms": 494060,
+              "text": "The study revealed that 80% of participating dogs successfully followed pointing gestures to a specific location, despite having never received prior training."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 494780,
+              "end_ms": 500960,
+              "text": "The results suggest that dogs can understand complex gestures by simply watching humans."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 501520,
+              "end_ms": 506860,
+              "text": "This could have implications in reducing conflict between stray dogs and humans."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 508140,
+              "end_ms": 512400,
+              "text": "Dogs were domesticated 10,000 to 15,000 years ago."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 513080,
+              "end_ms": 517560,
+              "text": "This means they are probably the oldest domesticated animals on the planet."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 518580,
+              "end_ms": 525600,
+              "text": "Humans then bred dogs with the most desirable and useful traits so that they could function as companions and workers."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 526720,
+              "end_ms": 532380,
+              "text": "This resulted in domesticated dogs that are highly responsive to human commands and gestures."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 533180,
+              "end_ms": 543120,
+              "text": "However, it was not clear whether dogs understand us through training alone, or whether this was an inherent ability. Why does this matter?"
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 544200,
+              "end_ms": 547340,
+              "text": "Stray dogs are a common feature in cities around the world."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 547840,
+              "end_ms": 550860,
+              "text": "They may observe and occasionally interact with people."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 551660,
+              "end_ms": 556200,
+              "text": "But such dogs have never been trained and are behaviorally wild."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 557560,
+              "end_ms": 560520,
+              "text": "Conflicts between stray dogs and humans are a problem."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 561460,
+              "end_ms": 566960,
+              "text": "Understanding how humans shape stray dogs' behavior may help alleviate this problem."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 566960,
+              "end_ms": 567060,
+              "text": "The..."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 568140,
+              "end_ms": 572860,
+              "text": "According to the researchers of the new study, stray dogs are intelligent creatures."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 573780,
+              "end_ms": 578760,
+              "text": "They closely observe humans and use their understanding of us to make a decision."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 579820,
+              "end_ms": 587540,
+              "text": "Treating stray dogs with sensitivity and respect and giving them space, the researchers assert, can reduce much conflict."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 588420,
+              "end_ms": 592800,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 592800,
+              "end_ms": 594520,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 595520,
+              "end_ms": 600640,
+              "text": "What does the passage say about 80% of participating dogs in the new study?"
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 613780,
+              "end_ms": 614600,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 615420,
+              "end_ms": 618780,
+              "text": "What may help alleviate the problem caused by stray dogs?"
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 632040,
+              "end_ms": 632900,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 633720,
+              "end_ms": 639080,
+              "text": "What do the researchers suggest we do to reduce conflicts between stray dogs and humans?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 652000,
+          "audio_end_ms": 872000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "The temperature inside it varies from place to place.",
+                "B": "Proper placement facilitates access to food products.",
+                "C": "Its different shelves are designed for different purposes.",
+                "D": "The space in an average fridge changes from top to bottom."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 770000,
+              "audio_end_ms": 789000
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To slow the rising of temperature in it.",
+                "B": "To provide a big box of evenly cold air.",
+                "C": "To prevent germs from growing quickly.",
+                "D": "To keep the food cold as long as possible."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 789000,
+              "audio_end_ms": 807000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "On the top shelf.",
+                "B": "In the middle section.",
+                "C": "On the inside of its doors.",
+                "D": "At the back of its bottom shelf."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 807000,
+              "audio_end_ms": 826000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They will be extra-chilly.",
+                "B": "They will be hard to defrost.",
+                "C": "They will be contaminated.",
+                "D": "They will be ruined."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 826000,
+              "audio_end_ms": 872000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 111,
+              "start_ms": 653860,
+              "end_ms": 659580,
+              "text": "Think your refrigerator is just one big box of evenly cold air? Not so."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 660300,
+              "end_ms": 667340,
+              "text": "The temperature inside the average fridge actually varies from front to back, bottom to top, and everywhere in between."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 668200,
+              "end_ms": 675020,
+              "text": "Because of this, food product placement within the appliance is far more important than you probably realise."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 675700,
+              "end_ms": 686380,
+              "text": "The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive in temperatures from 4.4 to 60 degrees Celsius."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 686920,
+              "end_ms": 694900,
+              "text": "As a result, refrigerators are typically set at or below that low end to protect foods against bacteria."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 695820,
+              "end_ms": 707820,
+              "text": "Although it might seem like time spent organising the fridge will spoil your day, doing so will actually make it more user-friendly, easier to clean, and food safety-conscious."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 708820,
+              "end_ms": 719400,
+              "text": "Those little bins on the inside of refrigerator doors are convenient, but they don't maintain a consistent temperature, so definitely refrain from putting perishable foods in there."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 720440,
+              "end_ms": 727460,
+              "text": "The top area is not as cold as the bottom of the fridge, so save it for the foods that don't need extra-chilly temperatures."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 728500,
+              "end_ms": 732540,
+              "text": "Store foods that are ready to eat or already cooked on the top shelf."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 733500,
+              "end_ms": 739080,
+              "text": "The middle shelf is the most temperature-controlled part of the fridge, so place eggs here."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 740200,
+              "end_ms": 745820,
+              "text": "Drinks and prepared foods can also live on the middle shelf if you run out of room up top."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 746720,
+              "end_ms": 755320,
+              "text": "The back of the bottom shelf is the coldest spot in the fridge, so store perishable dairy products here to keep them edible longer."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 755320,
+              "end_ms": 763680,
+              "text": "Never store foods with high water content here because the water within them can and will freeze, effectively ruining them."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 765120,
+              "end_ms": 769240,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 769240,
+              "end_ms": 770960,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 771740,
+              "end_ms": 775480,
+              "text": "Why is food product placement within the fridge very important?"
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 788760,
+              "end_ms": 789800,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 790500,
+              "end_ms": 794240,
+              "text": "What does the passage say is the whole purpose of the modern refrigerator?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 807760,
+              "end_ms": 808840,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 809700,
+              "end_ms": 812900,
+              "text": "Where in the fridge should we store foods already cooked?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 826240,
+              "end_ms": 827280,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 828060,
+              "end_ms": 832920,
+              "text": "Why should we never store foods with high water content at the back of the bottom shelf?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 846160,
+              "end_ms": 855660,
+              "text": "Section C. Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 856300,
+              "end_ms": 858340,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 859000,
+              "end_ms": 865420,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 865800,
+              "end_ms": 871300,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 872000,
+      "audio_end_ms": 1567692,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 872000,
+          "audio_end_ms": 1085000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Chronic depression.",
+                "B": "Growing feebleness.",
+                "C": "Hip fracture.",
+                "D": "Fatal infections."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1030000,
+              "audio_end_ms": 1048000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It feels real and relevant.",
+                "B": "It contributes to psychology.",
+                "C": "It outcompetes lots of academics’research.",
+                "D": "It wins recognition outside of Birmingham."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1048000,
+              "audio_end_ms": 1067000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "By bringing together experts old and young.",
+                "B": "By counting on advanced modern technology.",
+                "C": "By making full use of her expertise.",
+                "D": "By combining multiple perspectives."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1067000,
+              "audio_end_ms": 1085000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 137,
+              "start_ms": 872000,
+              "end_ms": 873520,
+              "text": "Recording 1."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 874800,
+              "end_ms": 880560,
+              "text": "My current research is mainly looking at factors like stress and how it affects our immune system."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 881260,
+              "end_ms": 887860,
+              "text": "So the current projects that I'm quite excited about are looking at older people and factors that are important to them."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 888740,
+              "end_ms": 897120,
+              "text": "In one project, we are looking at hip fracture in older people, which is a common event, and we're trying to understand the impact of depression."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 897820,
+              "end_ms": 907460,
+              "text": "Often, people in hospital with a hip fracture develop depression, and these are the people that then go on to become feeble a lot more quickly than others."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 908280,
+              "end_ms": 909240,
+              "text": "They get infections."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 909920,
+              "end_ms": 912120,
+              "text": "Often these infections lead to death."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 912860,
+              "end_ms": 916100,
+              "text": "So we're trying to slow down that progression to feebleness."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 917140,
+              "end_ms": 923520,
+              "text": "So if we can better understand how these factors interact, then we can actually start doing something about it."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 924280,
+              "end_ms": 939800,
+              "text": "The impact that my research will have in Birmingham, first of all, is obviously for older people because these are the people that are having hip fractures and developing depression, and we're trying to improve their health and their quality of life."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 940520,
+              "end_ms": 944700,
+              "text": "But this isn't just a problem in Birmingham or even in the UK."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 945480,
+              "end_ms": 946920,
+              "text": "This is a problem globally."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 947780,
+              "end_ms": 948620,
+              "text": "People are aging."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 948620,
+              "end_ms": 967900,
+              "text": "There's a lot more people in the older generation who are living for longer, but not necessarily staying healthy for a large part of their lives, so the last part of their life can often be full of ill health, and we're trying to understand factors that can contribute to the quality of life later on."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 968980,
+              "end_ms": 974680,
+              "text": "I think the thing that excites me most about my research is that it feels real and relevant."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 974680,
+              "end_ms": 988000,
+              "text": "Lots of academics are probably very excited about their research, but it might not be that relevant to those around them, whereas I feel that the work I do is relevant to everyone because everyone is aging."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 988980,
+              "end_ms": 999680,
+              "text": "Health is an issue for everyone regardless of their age, and what I'm trying to do is understand the factors that affect health, and how we can improve the quality of life in people."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1000520,
+              "end_ms": 1004080,
+              "text": "So that's one of the things that really excites me about it."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1005020,
+              "end_ms": 1023820,
+              "text": "One of the other things is rather than just taking one perspective, so rather than looking at aging and health just from the perspective of the psychologist, we are now bringing together a lot of different techniques and a lot of different viewpoints to actually look at the sort of different factors affecting health."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1025280,
+              "end_ms": 1029640,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1032280,
+              "end_ms": 1035800,
+              "text": "Question 16. What does the speaker say is quite common among older people?"
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1048860,
+              "end_ms": 1049860,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1050560,
+              "end_ms": 1054040,
+              "text": "What does the speaker think excites her most about her research?"
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1067440,
+              "end_ms": 1071620,
+              "text": "Question 18. How does the speaker approach her research project?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1085000,
+          "audio_end_ms": 1317000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They don’t teach basic organization.",
+                "B": "They don’t focus on teaching techniques.",
+                "C": "They attach little importance to recipes.",
+                "D": "They hire very few distinguished chefs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1258000,
+              "audio_end_ms": 1277000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It’s unique to celebrity chefs.",
+                "B": "It’s a way of transformation.",
+                "C": "It’s too demanding for them.",
+                "D": "It’s a way of life to them."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1277000,
+              "audio_end_ms": 1299000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Respect others so as to be respected.",
+                "B": "Use time and resources in a wise way.",
+                "C": "Cultivate a habit of self-discipline.",
+                "D": "Learn from philosophers earnestly."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1299000,
+              "audio_end_ms": 1317000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 161,
+              "start_ms": 1085000,
+              "end_ms": 1090000,
+              "text": "According to... Americans are obsessed with celebrity chefs."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1090640,
+              "end_ms": 1093200,
+              "text": "We talk about them and try to eat like them."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1093840,
+              "end_ms": 1097680,
+              "text": "But could we learn something more from them than recipes and techniques?"
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1098900,
+              "end_ms": 1107680,
+              "text": "According to Marketdata Enterprises, Americans spend nearly $10 billion a year on self-help and personal organization products."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1108140,
+              "end_ms": 1118680,
+              "text": "The market is huge, partly because most colleges and graduate schools don't teach basic organization, but cooking schools and professional kitchens do."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1119800,
+              "end_ms": 1126660,
+              "text": "Perhaps the principles of cooking organization can be extended to help even those of us who aren't top chefs."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1127800,
+              "end_ms": 1133720,
+              "text": "The system that makes kitchens function is called mise en place, or literally put in place."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1134300,
+              "end_ms": 1139660,
+              "text": "It's a French phrase that means to gather and arrange the ingredients and tools needed for cooking."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1140340,
+              "end_ms": 1144240,
+              "text": "But for many professional cooks, the phrase means something deeper."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1144940,
+              "end_ms": 1146580,
+              "text": "Some cooks call it their religion."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1147300,
+              "end_ms": 1155740,
+              "text": "It helps them coordinate vast amounts of labor and material and transforms the lives of its practitioners through focus and self-discipline."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1156740,
+              "end_ms": 1160660,
+              "text": "Students at the Culinary Institute of America view it as a way of life."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1161260,
+              "end_ms": 1170180,
+              "text": "It's a way of concentrating their mind to only focus on the aspects that they need to be working on at the moment, to kind of rid themselves of distractions."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1170940,
+              "end_ms": 1175100,
+              "text": "And it's a habit that some students carry with them even when they're not in the kitchen."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1175620,
+              "end_ms": 1177800,
+              "text": "They mise en place their life."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1178300,
+              "end_ms": 1179880,
+              "text": "They set up their books for class."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1180380,
+              "end_ms": 1181580,
+              "text": "They set up their chef whites."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1182020,
+              "end_ms": 1182940,
+              "text": "They shine their shoes."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1183500,
+              "end_ms": 1186840,
+              "text": "They know everything that they need every step of the day."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1187660,
+              "end_ms": 1190800,
+              "text": "Then how does one attain this level of organization?"
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1191840,
+              "end_ms": 1195180,
+              "text": "The key to high-level organization is the mindset."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1195180,
+              "end_ms": 1195380,
+              "text": "Mindset."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1195940,
+              "end_ms": 1200700,
+              "text": "Cooks can easily do six hours of preparation for a three-hour dinner shift."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1201360,
+              "end_ms": 1207360,
+              "text": "Mise en place forces cooks to account for every minute of their time and every movement."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1208220,
+              "end_ms": 1220120,
+              "text": "Every component of one single dish is in one single corner, so their hand literally moves inches, explains Dwayne LiPuma, an instructor at the Culinary Institute of America."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1220920,
+              "end_ms": 1232960,
+              "text": "Once students set up their station, I should be able to cover up their eyes, and they should know that their knives are always here, their oil is always right here, their salt and pepper is always right here."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1233760,
+              "end_ms": 1248020,
+              "text": "But practiced at its highest level, mise en place says that time is precious, resources are precious, space is precious, your self-respect and the respect of others are precious, use them wisely."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1248020,
+              "end_ms": 1250680,
+              "text": "Isn't that a philosophy for our time?"
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1252420,
+              "end_ms": 1257080,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1258180,
+              "end_ms": 1259040,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1259880,
+              "end_ms": 1264400,
+              "text": "What does the speaker say about most colleges and graduate schools in America?"
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1277700,
+              "end_ms": 1278720,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1279280,
+              "end_ms": 1285400,
+              "text": "How do students at the Culinary Institute of America view mise en place or put in place?"
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1298900,
+              "end_ms": 1300080,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1300720,
+              "end_ms": 1304020,
+              "text": "What does the speaker advise us to do at the end of the talk?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1317000,
+          "audio_end_ms": 1567692,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "The motive for hard work.",
+                "B": "The reason for stagnation.",
+                "C": "The basis for self-improvement.",
+                "D": "The justification for self-confidence."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1488000,
+              "audio_end_ms": 1507000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Feel confidence, happiness and satisfaction.",
+                "B": "Believe they have achieved their life goals.",
+                "C": "Use a key tool for setting ambitious goals.",
+                "D": "Stop imagining further progress in life."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1507000,
+              "audio_end_ms": 1525000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "We feel we are always falling behind others.",
+                "B": "We have to adapt to the ever-changing goal.",
+                "C": "There are various misconceptions about goal setting.",
+                "D": "There are always problems with the goal originally set."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1525000,
+              "audio_end_ms": 1544000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "A noticeable change in the number of goals to achieve.",
+                "B": "Measuring always against the gap rather than the gain.",
+                "C": "Measuring where we’ve come from instead of measuring against the goal.",
+                "D": "A proper conception of what we fail to notice in trying to achieve our goals."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1544000,
+              "audio_end_ms": 1567692
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 196,
+              "start_ms": 1320080,
+              "end_ms": 1324440,
+              "text": "Why do we stop making goals for ourselves and stop progressing in life?"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1325420,
+              "end_ms": 1331300,
+              "text": "One reason is the belief that we should accept who we are and not constantly strive to improve ourselves."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1332360,
+              "end_ms": 1340260,
+              "text": "The mistake we make with this is that, whilst self-acceptance is imperative, it should actually be used as the basis for growth."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1340980,
+              "end_ms": 1350580,
+              "text": "When we are not growing, learning and seeking improvements in our lives, we tend to stagnate, accepting what is, and stop believing we can be better."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1351680,
+              "end_ms": 1356920,
+              "text": "A key tool for creating goals and progressing is using our imagination."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1357820,
+              "end_ms": 1368760,
+              "text": "Yet, as is so often the case, by the time we've reached midlife, we've stopped dreaming about what we want to achieve, and feel quite negatively about goal-setting."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1369620,
+              "end_ms": 1377760,
+              "text": "Instead of feeling confidence, happiness and satisfaction from achieving our goals, we feel we are always falling short."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1378780,
+              "end_ms": 1381780,
+              "text": "That leads to disappointment, and we stop dreaming."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1382720,
+              "end_ms": 1391640,
+              "text": "We stop imagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by the pain of our reality."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1392980,
+              "end_ms": 1400340,
+              "text": "Up until now, unless we work in the creative industry, we've found the idea of using play a bit childish."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1401080,
+              "end_ms": 1405800,
+              "text": "In the West, we are mostly operating from our heads, the rational mind."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1406600,
+              "end_ms": 1414380,
+              "text": "But it's beginning to be better understood because using our imagination is actually one of the most powerful things we could ever do."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1415720,
+              "end_ms": 1425000,
+              "text": "The problem with finding ourselves irritated for not achieving the goal is because the goal always changes and we're always adapting, whether we realize it or not."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1425000,
+              "end_ms": 1430560,
+              "text": "What happens therefore is that we end up feeling like we are never going to reach our goals."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1431480,
+              "end_ms": 1438500,
+              "text": "And herein lies one of the biggest misconceptions and reasons for failure, dissatisfaction and unhappiness."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1439300,
+              "end_ms": 1442880,
+              "text": "We measure against the goal rather than where we've come from."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1443900,
+              "end_ms": 1446860,
+              "text": "Dan Sullivan calls this the gap and the gain."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1447680,
+              "end_ms": 1461620,
+              "text": "We measure always against the goal, which we never feel we're reaching, rather than the gain, that is where we've come from. And measuring where we've come from, rather than where we're trying to get to, we see results."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1462460,
+              "end_ms": 1465640,
+              "text": "We see things we've taken for granted or not noticed."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1466370,
+              "end_ms": 1474960,
+              "text": "It's a simple yet profound change in perception, and what I love about it is the power it has to instantly shift us up a gear."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1475800,
+              "end_ms": 1481160,
+              "text": "It's so, so simple, yet has an immediate positive impact on our thinking."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1507300,
+              "end_ms": 1508520,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1509000,
+              "end_ms": 1512200,
+              "text": "What do people tend to do when they have reached midlife?"
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1525340,
+              "end_ms": 1526480,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1527340,
+              "end_ms": 1530880,
+              "text": "Why do we find ourselves irritated for not achieving the goal?"
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1544040,
+              "end_ms": 1545120,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1546100,
+              "end_ms": 1550240,
+              "text": "What does the speaker say has an immediate positive impact on our thinking?"
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1563620,
+              "end_ms": 1565880,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2025-06_02/meta.json",
+    "pdf_sha256": "ca040e3dc21b5487080c8827f35e200cc44d5d496e5fd9aba7aaa0ccbfc3e608",
+    "meta_sha256": "85157ff5dade5fbb4eeb24ba92ca58545399ed8d70d8957d0d8c878b1af253cc",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "409f8c42626c0076c4769b15bebad855ffae8e21bce0c215e5883e775db8e3ae",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2025-06_02/audio.mp3",
+    "generated_at": "2026-10-09T17:33:20.630453+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1567728,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:29:32.999694+00:00"
+  }
+}

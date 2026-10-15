@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-06_02",
+  "meta": {
+    "title": "2019年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2019-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1671876
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-06/02/6b8f4392ea66c2cafb8ed106c55ae1c0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39700,
+      "audio_end_ms": 471060,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39700,
+          "audio_end_ms": 246600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Why Roman Holiday was more famous than Breakfast at Tiffany’s.",
+                "B": "Why Audrey Hepburn had more female fans than male ones.",
+                "C": "Why the woman wanted to be like Audrey Hepburn.",
+                "D": "Why so many girls adored Audrey Hepburn."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 171860,
+              "audio_end_ms": 189600
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Her unique personality.",
+                "B": "Her physical condition.",
+                "C": "Her shift of interest to performing arts.",
+                "D": "Her family’s suspension of financial aid."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 189600,
+              "audio_end_ms": 208160
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "She was not an outgoing person.",
+                "B": "She was easy-going on the whole.",
+                "C": "She was modest and hardworking",
+                "D": "She was usually not very optimistic."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 208160,
+              "audio_end_ms": 226200
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "She was influenced by the roles she played in the films.",
+                "B": "Her parents taught her to symbolize with the needy.",
+                "C": "She learned to volunteer when she was a child.",
+                "D": "Her family benifited from other people’s help."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 226200,
+              "audio_end_ms": 246600
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 246600,
+          "audio_end_ms": 471060,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Give a presentation.",
+                "B": "Rise some questions.",
+                "C": "Start a new company.",
+                "D": "Attend a board meeting."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 370620,
+              "audio_end_ms": 386840
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It will cut production costs.",
+                "B": "It will raise productivity.",
+                "C": "No staff will be dismissed.",
+                "D": "No new staff will be hired."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 386840,
+              "audio_end_ms": 404560
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "The timeline of restructuring.",
+                "B": "The reasons for restructuring.",
+                "C": "The communication channels.",
+                "D": "The company’s new missions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 404560,
+              "audio_end_ms": 421740
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "By consulting their own department managers.",
+                "B": "By emailing questions to the man or the woman.",
+                "C": "By exploring various channels of communication.",
+                "D": "By visiting the company’s own computer network."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 421740,
+              "audio_end_ms": 471060
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 471060,
+      "audio_end_ms": 874980,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 471060,
+          "audio_end_ms": 648080,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It helps passengers to take care of their pet animals.",
+                "B": "It has animals to help passengers carry their language.",
+                "C": "It uses therapy animals to soothe nervous passengers.",
+                "D": "It allows passengers to have animal travel with them."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 593020,
+              "audio_end_ms": 612340
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Avoiding possible dangers.",
+                "B": "Finding their way around.",
+                "C": "Identifying drug smugglers.",
+                "D": "Looking after sick passengers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 612340,
+              "audio_end_ms": 631320
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Schedule their flights around the animal visits.",
+                "B": "Photograph the therapy animals at the airport.",
+                "C": "Keep some animals for therapeutic purposes.",
+                "D": "Bring their animals on board their plane."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 631320,
+              "audio_end_ms": 648080
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 648080,
+          "audio_end_ms": 874980,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Beside a beautifully painted wall in Arles.",
+                "B": "Beside the gate of an ancient Roman city.",
+                "C": "At the site of an ancient Roman mansion.",
+                "D": "At the entrance to a reception hall in Rome."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 770260,
+              "audio_end_ms": 786880
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "A number of different images.",
+                "B": "A number of mythological heroes.",
+                "C": "Various musical instruments.",
+                "D": "Paintings by famous French artists."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 786880,
+              "audio_end_ms": 806340
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "The originality and expertise shown.",
+                "B": "The worldly sophistication displayed.",
+                "C": "The stunning images vividly depicted.",
+                "D": "The impressive skills and costly dyes."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 806340,
+              "audio_end_ms": 826460
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "His artistic taste is superb.",
+                "B": "His identity remains unclear.",
+                "C": "He was a collector of antiques.",
+                "D": "He was a rich Italian merchant."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 826460,
+              "audio_end_ms": 874980
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 874980,
+      "audio_end_ms": 1671876,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 874980,
+          "audio_end_ms": 1160580,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They encourage international cooperation.",
+                "B": "They lay stress on basic scientific research.",
+                "C": "They place great emphasis on empirical studies.",
+                "D": "They favour scientists from its member countries."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1103960,
+              "audio_end_ms": 1123580
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Many of them wish to win international recognition.",
+                "B": "They believe that more hands will make light work.",
+                "C": "They want to follow closely the international trend.",
+                "D": "Many of their projects have become complicated."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1123580,
+              "audio_end_ms": 1142720
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It requires mathematicians to work independently.",
+                "B": "It is faced with many unprecedented challenges.",
+                "C": "It lags behind other disciplines in collaboration.",
+                "D": "It calls for more research funding to catch up."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1142720,
+              "audio_end_ms": 1160580
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1160580,
+          "audio_end_ms": 1415480,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Scientists tried to send a balloon to Venus.",
+                "B": "Scientists discovered water on Venus.",
+                "C": "Scientists found Venus had atmosphere.",
+                "D": "Scientists observed Venus from a space vehicle."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1357320,
+              "audio_end_ms": 1375620
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It resembles Earth in many aspects.",
+                "B": "It is the same as fiction has portrayed.",
+                "C": "It is a paradise of romance for alien life.",
+                "D": "It undergoes geological changes like Earth."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1375620,
+              "audio_end_ms": 1394240
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It might have been hotter than it is today.",
+                "B": "It might have been a cozy habitat for life.",
+                "C": "It used to have more water than Earth.",
+                "D": "It used to be covered with rainforests."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1394240,
+              "audio_end_ms": 1415480
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1415480,
+          "audio_end_ms": 1671876,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Causes of sleeplessness.",
+                "B": "Cross-cultural communication.",
+                "C": "Cultural psychology.",
+                "D": "Motivation and positive feelings."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1595720,
+              "audio_end_ms": 1613120
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They attach great importance to sleep.",
+                "B": "They often have trouble falling asleep.",
+                "C": "They pay more attention to sleep efficiency.",
+                "D": "They generally sleep longer than East Asians."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1613120,
+              "audio_end_ms": 1631100
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "By asking people to report their sleep habits.",
+                "B": "By observing people’s sleep patterns in labs.",
+                "C": "By having people wear motion-detecting watches.",
+                "D": "By videotaping people’s daily sleeping processes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1631100,
+              "audio_end_ms": 1649000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "It has made remarkable progress in the past few decades.",
+                "B": "It has not yet explored the cross-cultural aspect of sleep.",
+                "C": "It has not yet produced anything conclusive.",
+                "D": "It has attached attention all over the world."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1649000,
+              "audio_end_ms": 1671876
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-06_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "ef35e9b4e46d6d646c434a8caf94988a501c5e0890125922de2d263f33218337",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2019-06_02/meta.json",
+    "pdf_sha256": "f13bf3f31a3adf66d9568b653c2be829e0d4663ceceaadd19ae74fd1a1a6e805",
+    "meta_sha256": "66a42db44001646280baeb6877fa466d29b3ae5a7f777aa749e95e8f961bb429",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

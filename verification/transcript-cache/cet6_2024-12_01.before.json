@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-12_01",
+  "meta": {
+    "title": "2024年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2024-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1664964
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-12/01/cadfc0eecf09e1fb0a318baada5411f0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35550,
+      "audio_end_ms": 475690,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35550,
+          "audio_end_ms": 248470,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Preparing for a job interview.",
+                "B": "Writing a work report together.",
+                "C": "Going through a couple of issues the company faces.",
+                "D": "Discussing the woman’s annual performance review."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 175500,
+              "audio_end_ms": 193550
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "The overall culture of the company.",
+                "B": "The instruction from her supervisor.",
+                "C": "The honesty of the manager.",
+                "D": "The recognition of her merits."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 193550,
+              "audio_end_ms": 210990
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Her inadequate language proficiency.",
+                "B": "Her inability to interact with colleagues properly.",
+                "C": "Her inappropriate behavior at company meetings.",
+                "D": "Her simplistic approach to dealing with others."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 210990,
+              "audio_end_ms": 229660
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "To avoid offending the recipients.",
+                "B": "To show her unique writing style.",
+                "C": "To save time.",
+                "D": "To be frank."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 229660,
+              "audio_end_ms": 248470
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 248470,
+          "audio_end_ms": 475690,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Provide medical service to the community.",
+                "B": "Make healthcare in her hometown the best.",
+                "C": "Obtain a doctoral degree in internal medicine.",
+                "D": "Have a profound impact on people around her."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 375000,
+              "audio_end_ms": 393800
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They have constantly urged her to study hard.",
+                "B": "They have worked hard to finance her education.",
+                "C": "They have tried to create a positive learning environment.",
+                "D": "They have pursued the family’s dreams together with her."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 393800,
+              "audio_end_ms": 411970
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "It is a key medical branch conducive to realizing her dreams.",
+                "B": "It connects many other specialties with its broad coverage.",
+                "C": "It has a long history in the man’s prestigious institution.",
+                "D": "It is a medical branch both of her parents specialize in."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 411970,
+              "audio_end_ms": 431180
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Problematic.",
+                "B": "Competitive.",
+                "C": "Inconsistent.",
+                "D": "Trustworthy."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 431180,
+              "audio_end_ms": 475690
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 475690,
+      "audio_end_ms": 882000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 475690,
+          "audio_end_ms": 641890,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "To prevent hackers from cracking our secret codes.",
+                "B": "To show that all the guidelines are being followed.",
+                "C": "To provide evidence that passwords are forgotten.",
+                "D": "To convince our computer that we are human."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 581000,
+              "audio_end_ms": 601970
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Put an end to the hacking phenomenon.",
+                "B": "Help people remember their passwords.",
+                "C": "Reduce the intricacy of the password itself.",
+                "D": "Explain the need for different email accounts."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 601970,
+              "audio_end_ms": 622050
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Innovate technologies to ensure the safety of users’accounts.",
+                "B": "Provide incentives for the application of creative passwords.",
+                "C": "Explore the possibility of using simpler secret codes.",
+                "D": "Take steps to encourage users to log in more often."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 622050,
+              "audio_end_ms": 641890
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 641890,
+          "audio_end_ms": 882000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Her work no longer interested her.",
+                "B": "Her training app did not fit her.",
+                "C": "Her fitness fell into a slump.",
+                "D": "Her business deteriorated."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 776500,
+              "audio_end_ms": 795540
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Help users keep track of their fitness levels.",
+                "B": "Design personalised training programmes.",
+                "C": "Strengthen ties among users worldwide.",
+                "D": "Select well-qualified human coaches."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 795540,
+              "audio_end_ms": 815550
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They are never repeated.",
+                "B": "They help enrich her life.",
+                "C": "They are of no extreme intensity.",
+                "D": "They keep her focused on her goal."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 815550,
+              "audio_end_ms": 835240
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They will not be able to take the place of human personal trainers.",
+                "B": "They will not be able to comprehend some of the profiles users put in.",
+                "C": "They cannot lead to optimal results with their mathematical approach.",
+                "D": "They cannot match humans in arranging meticulous workout schedules."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 835240,
+              "audio_end_ms": 882000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 882000,
+      "audio_end_ms": 1664964,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 882000,
+          "audio_end_ms": 1143000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "All societies are built upon the cornerstones of basic values.",
+                "B": "Everyone everywhere demonstrates seven character traits.",
+                "C": "All societies are kept together by seven basic moral rules.",
+                "D": "Everyone everywhere shares a universal moral standard."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1084000,
+              "audio_end_ms": 1103660
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Ascertain whether deferring to authority was confined to right-wing people.",
+                "B": "Find out whether different societies had different versions of morality.",
+                "C": "Make clear whether all societies faced the same moral issues.",
+                "D": "Find out whether left-wing people still had a group loyalty."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1103660,
+              "audio_end_ms": 1122000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Make independent descriptions of cultures around the world.",
+                "B": "Strive to understand the basic differences between peoples.",
+                "C": "Appreciate the foundational value of the existing data.",
+                "D": "Carry out systematic field studies to gather new data."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1122000,
+              "audio_end_ms": 1143000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1143000,
+          "audio_end_ms": 1366450,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They might be the most important part of our eating experience.",
+                "B": "They can activate our brain functions in a most direct fashion.",
+                "C": "They can be viewed as the windows to our soul.",
+                "D": "They could mislead us in more ways than one."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1311000,
+              "audio_end_ms": 1329480
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It attracts food companies’growing attention.",
+                "B": "It adversely impacts one’s eating experience.",
+                "C": "It invariably determines how food sells.",
+                "D": "It changes the way people taste food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1329480,
+              "audio_end_ms": 1348100
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Enhance the taste.",
+                "B": "Make predictions.",
+                "C": "Identify distinct flavors.",
+                "D": "Enrich the eating experience."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1348100,
+              "audio_end_ms": 1366450
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1366450,
+          "audio_end_ms": 1664964,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Social status.",
+                "B": "Financial resources.",
+                "C": "Meaning.",
+                "D": "Happiness."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1580660,
+              "audio_end_ms": 1600420
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Their effect on people’s happiness has long been overstated.",
+                "B": "Their influence on people’s life varies with social contexts.",
+                "C": "They can affect people’s experience of meaning.",
+                "D": "They can ensure people’s overall well-being."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1600420,
+              "audio_end_ms": 1621300
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It used questions totally different from those in their first study.",
+                "B": "It focused on the sense of meaning of French participants.",
+                "C": "It analysed cases from a daily poll of US residents.",
+                "D": "It examined data collected from multiple countries."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1621300,
+              "audio_end_ms": 1641000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They might have more access to external sources of happiness.",
+                "B": "They might focus on an individual sense of satisfaction or meaning.",
+                "C": "They might be less easily affected by a community’s overall feeling.",
+                "D": "They might be less adversely impacted by failure to achieve a purpose."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1641000,
+              "audio_end_ms": 1664964
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2024-12_01/meta.json",
+    "pdf_sha256": "f57dccaa559f5bcff40b16c2d5c271bcc0abfeb9052aa9469751fdb37d7e60e6",
+    "meta_sha256": "01b547a40ff89152816c9ac9d8d066f77d3d26f67cef220b2dbc42fabb8777d9",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

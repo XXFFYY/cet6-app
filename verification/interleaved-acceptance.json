@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:37995/files/cet6-app.html",
+  "sha256": "0451acccba2bbe489b776a80982608bc80bdcd31faea0148a9da77126aa64b58",
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reviewBarrier": "49/53 held until 53/53",
+      "boards": 13,
+      "summaryReadOnly": true,
+      "coldResume": true,
+      "warmCardMs": 13.5,
+      "maxConcurrentProxyRequests": 3,
+      "quietPreload": true,
+      "dayArchive": true,
+      "scorePreserved": true,
+      "freshDayTask": true,
+      "noHorizontalOverflow320": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reviewBarrier": "49/53 held until 53/53",
+      "boards": 13,
+      "summaryReadOnly": true,
+      "coldResume": true,
+      "warmCardMs": 13.199999809265137,
+      "maxConcurrentProxyRequests": 3,
+      "quietPreload": true,
+      "dayArchive": true,
+      "scorePreserved": true,
+      "freshDayTask": true,
+      "noHorizontalOverflow320": true
+    }
+  ],
+  "errors": []
+}

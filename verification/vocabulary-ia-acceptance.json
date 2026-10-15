@@ -1,0 +1,329 @@
+{
+  "passed": true,
+  "sha256": "d456f42c88432dafff5ca74f13b96aaeb1db8f50d8dc2ad3fa662a245e009421",
+  "checks": [
+    "390: core-first default/order, normal-flow tabs, refined cover/three-stage progress, 120/40 checklist/context hint, pill actions/folding tools/early review/44px geometry, mutually exclusive tracks, manual keyboard tabs/no history, independent query/filter/anchor, synced official progress/queue, page-2 preview and suspended main batch, responsive membership/merge/delete/clear, read-only book context, reading/review return, warm CSS/serif/dark/200%, cold browsing",
+    "1280: core-first default/order, normal-flow tabs, refined cover/three-stage progress, 120/40 checklist/context hint, pill actions/folding tools/early review/44px geometry, mutually exclusive tracks, manual keyboard tabs/no history, independent query/filter/anchor, synced official progress/queue, page-2 preview and suspended main batch, responsive membership/merge/delete/clear, read-only book context, reading/review return, warm CSS/serif/dark/200%, cold browsing",
+    "Native IndexedDB: 9th write failure rolls back all rows and marker, retry seeds 464, concurrent sync is idempotent, partial installations retain real progress/daily/queue/notebook/attempts, explicit reset is scoped to this book",
+    "Book load failure stays in B; A local browsing remains available"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "controlsGeometry": [
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        }
+      ],
+      "earlyReviewAction": true,
+      "defaultTrack": "core",
+      "tabOrder": [
+        "core",
+        "notebook"
+      ],
+      "switchPosition": "static",
+      "distribution": [
+        {
+          "stage": "mastered",
+          "ratio": 0.1234273538961039,
+          "color": "rgb(77, 102, 76)"
+        },
+        {
+          "stage": "learning",
+          "ratio": 0.25923295454545453,
+          "color": "rgb(194, 94, 64)"
+        },
+        {
+          "stage": "new",
+          "ratio": 0.6172382305194806,
+          "color": "rgb(231, 229, 220)"
+        }
+      ],
+      "singleSearch": true,
+      "singleList": true,
+      "localInitialLearned": 464,
+      "importedMastered": 144,
+      "importedLearning": 320,
+      "initialDueCount": 320,
+      "sourceReturnOffsetError": 0,
+      "typography": {
+        "font": "Charter, Georgia, \"Times New Roman\", Cambria, serif",
+        "ratio": 1.55
+      },
+      "caseInsensitiveMergePreservedSchedule": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "controlsGeometry": [
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 100,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 100,
+          "minTargetHeight": 40
+        },
+        {
+          "track": "notebook",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 200,
+          "minTargetHeight": 44
+        },
+        {
+          "track": "core",
+          "viewport": {
+            "width": 1280,
+            "height": 800
+          },
+          "textScale": 200,
+          "minTargetHeight": 51
+        }
+      ],
+      "earlyReviewAction": true,
+      "defaultTrack": "core",
+      "tabOrder": [
+        "core",
+        "notebook"
+      ],
+      "switchPosition": "static",
+      "distribution": [
+        {
+          "stage": "mastered",
+          "ratio": 0.1234375,
+          "color": "rgb(77, 102, 76)"
+        },
+        {
+          "stage": "learning",
+          "ratio": 0.2592524509803922,
+          "color": "rgb(194, 94, 64)"
+        },
+        {
+          "stage": "new",
+          "ratio": 0.6172794117647059,
+          "color": "rgb(231, 229, 220)"
+        }
+      ],
+      "singleSearch": true,
+      "singleList": true,
+      "localInitialLearned": 464,
+      "importedMastered": 144,
+      "importedLearning": 320,
+      "initialDueCount": 320,
+      "sourceReturnOffsetError": 0,
+      "typography": {
+        "font": "Charter, Georgia, \"Times New Roman\", Cambria, serif",
+        "ratio": 1.55
+      },
+      "caseInsensitiveMergePreservedSchedule": true
+    },
+    {
+      "persistence": {
+        "atomicRollback": true,
+        "retryImported": 464,
+        "concurrentIdempotency": true,
+        "existingProgressPreserved": true,
+        "dailyAndQueuePreserved": true,
+        "notebookAndAttemptsPreserved": true,
+        "explicitBookReset": true
+      }
+    }
+  ],
+  "errors": [],
+  "deviceLimit": "Chromium desktop/mobile emulation; iPhone hardware/VoiceOver not available"
+}

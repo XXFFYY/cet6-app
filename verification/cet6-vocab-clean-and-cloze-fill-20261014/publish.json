@@ -1,0 +1,67 @@
+{
+  "published_at": "2026-10-14T10:42:37.056801+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261014-104237-web",
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "a32b79c29ef1d8356010002839e368a24c63a41b34d95b0f01bd7e3ff6672745",
+      "bytes": 5039428
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "a32b79c29ef1d8356010002839e368a24c63a41b34d95b0f01bd7e3ff6672745",
+      "bytes": 5039428
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "a32b79c29ef1d8356010002839e368a24c63a41b34d95b0f01bd7e3ff6672745",
+      "bytes": 5039428
+    }
+  ],
+  "assets": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon.svg",
+      "sha256": "7db7e77d98119cf34e8b8e4c9cd8526837beba80f070fdf7248c633e2d7a00d0",
+      "bytes": 10144
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/apple-touch-icon.png",
+      "sha256": "308357cee6c97b8a565d787e54c9f4b1e1adf8bc21218fba06ccde2ef3304083",
+      "bytes": 18814
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-192.png",
+      "sha256": "e41745b3fbc3ef1fe03046373f199846385a1fd7e65a89a06dda6e535afb564f",
+      "bytes": 20618
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-512.png",
+      "sha256": "2beaa7c25a18dcc8643e60720f286d93f7e28bfa68009155e1adc80ab3a46c75",
+      "bytes": 69834
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/data/shanbay_cet6_core_1854.json",
+      "url": "/data/shanbay_cet6_core_1854.json",
+      "sha256": "2744d2ded3df7478270cb284f9ccd9bad573df4fe2ffca099ad6b35ebc6f8940",
+      "bytes": 6161406
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/data/book_cet6_lianlian_6731.json",
+      "url": "/data/book_cet6_lianlian_6731.json",
+      "sha256": "f5d4cd2c5967a7f6d6c2321fbe5aa494d10814a9de35806d32162578b7f68326",
+      "bytes": 3320873
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/data/book_cet6_xdf_luanxu_4264.json",
+      "url": "/data/book_cet6_xdf_luanxu_4264.json",
+      "sha256": "8ebd776b233a7632b60a53785970b2f5365881a4553a9f3520fa3797457ebbac",
+      "bytes": 2133793
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/data/book_cet6_shanguo_5422.json",
+      "url": "/data/book_cet6_shanguo_5422.json",
+      "sha256": "ba7294d4daa5dcff114c7dba0511ad763030deccbe2c4b53de0e1048eab57f4b",
+      "bytes": 2802763
+    }
+  ]
+}

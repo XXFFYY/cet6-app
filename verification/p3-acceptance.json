@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "390: six real wrong answers, legacy-correct/empty records excluded, pure read enrichment, scoped IDs and explainable per-paper recommendation",
+    "390: C question/evidence/analysis jump, persistent mark and undo, list/filter return, original work and vocabulary preserved",
+    "390: homepage returns safely; A/B/listening/cross-paper review selects exact question and opens analysis; paused audio seek; list scroll and original state restored",
+    "390: failed mark is recoverable, writes persist true correctness and original timestamps, new error reopens review, all-reviewed state survives reload, vocabulary unchanged",
+    "1280: six real wrong answers, legacy-correct/empty records excluded, pure read enrichment, scoped IDs and explainable per-paper recommendation",
+    "1280: C question/evidence/analysis jump, persistent mark and undo, list/filter return, original work and vocabulary preserved",
+    "1280: homepage returns safely; A/B/listening/cross-paper review selects exact question and opens analysis; paused audio seek; list scroll and original state restored",
+    "1280: failed mark is recoverable, writes persist true correctness and original timestamps, new error reopens review, all-reviewed state survives reload, vocabulary unchanged"
+  ],
+  "errors": [],
+  "storage": "real Chromium IndexedDB, native write failure and reload persistence",
+  "audio": "seekable PCM fixture with native HTMLMediaElement",
+  "sha256": "5399e7e3dcad89222f067b3f4111e98869bc66c9b227fc71e260e44628bc561e"
+}

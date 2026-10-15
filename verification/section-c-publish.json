@@ -1,0 +1,24 @@
+{
+  "backup": "/tmp/cet6-before-section-c-publish-20261007-182542.tar.gz",
+  "dist_sha256": "8d5ac261d5b437215e28f7fade365a72308580e0e04ec1c42cfbf1e17d6c9a26",
+  "files": [
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "8d5ac261d5b437215e28f7fade365a72308580e0e04ec1c42cfbf1e17d6c9a26"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "8d5ac261d5b437215e28f7fade365a72308580e0e04ec1c42cfbf1e17d6c9a26"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "sha256": "8d5ac261d5b437215e28f7fade365a72308580e0e04ec1c42cfbf1e17d6c9a26"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2017-06_02",
+  "meta": {
+    "title": "2017年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2017-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1677672
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2017-06/02/97e5fd0ded9e842d31d4c5cb148425c3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40540,
+      "audio_end_ms": 497060,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40540,
+          "audio_end_ms": 253900,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He would feel insulted.",
+                "B": "He would feel very sad.",
+                "C": "He would be embarrassed.",
+                "D": "He would be disappointed."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 180340,
+              "audio_end_ms": 199820
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They are worthy of a prize.",
+                "B": "They are of little value.",
+                "C": "They make good reading.",
+                "D": "They need improvement."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 199820,
+              "audio_end_ms": 217080
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He seldom writes a book straight through.",
+                "B": "He writes several books simultaneously.",
+                "C": "He draws on his real-life experiences.",
+                "D": "He often turns to his wife for help."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 217080,
+              "audio_end_ms": 235160
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Writing a book is just like watching a football match.",
+                "B": "Writers actually work every bit as hard as footballers.",
+                "C": "He likes watching a football match after finishing a book.",
+                "D": "Unlike a football match, there is no end to writing a book."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 235160,
+              "audio_end_ms": 253900
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 253900,
+          "audio_end_ms": 497060,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Achievements of black male athletes in college.",
+                "B": "Financial assistance to black athletes in college.",
+                "C": "High college dropout rates among black athletes.",
+                "D": "Undergraduate enrollments of black athletes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 387940,
+              "audio_end_ms": 405140
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They display great talent in every kind of game.",
+                "B": "They are better at sports than at academic work.",
+                "C": "They have difficulty finding money to complete their studies.",
+                "D": "They make money for the college but often fail to earn a degree."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 405140,
+              "audio_end_ms": 424600
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "About 15%.",
+                "B": "Around 40%.",
+                "C": "Slightly over 50%.",
+                "D": "Approximately 70%."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 424600,
+              "audio_end_ms": 443240
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Coaches lack the incentive to graduate them.",
+                "B": "College degrees do not count much to them.",
+                "C": "They have little interest in academic work.",
+                "D": "Schools do not deem it a serious problem."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 443240,
+              "audio_end_ms": 497060
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 497060,
+      "audio_end_ms": 923680,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 497060,
+          "audio_end_ms": 708040,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Marketing strategies.",
+                "B": "Holiday shopping.",
+                "C": "Shopping malls.",
+                "D": "Online stores."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 633720,
+              "audio_end_ms": 651660
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "About 50% of holiday shoppers.",
+                "B": "About 20-30% of holiday shoppers.",
+                "C": "About 136 million.",
+                "D": "About 183.8 million."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 651660,
+              "audio_end_ms": 670320
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They have fewer customers.",
+                "B": "They find it hard to survive.",
+                "C": "They are thriving once more.",
+                "D": "They appeal to elderly customers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 670320,
+              "audio_end_ms": 689500
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "Better quality of consumer goods.",
+                "B": "Higher employment and wages.",
+                "C": "Greater varieties of commodities.",
+                "D": "People having more leisure time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 689500,
+              "audio_end_ms": 708040
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 708040,
+          "audio_end_ms": 923680,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "They are new species of big insects.",
+                "B": "They are overprescribed antibiotics.",
+                "C": "They are life-threatening diseases.",
+                "D": "They are antibiotic-resistant bacteria."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 834020,
+              "audio_end_ms": 852060
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Antibiotics are now in short supply.",
+                "B": "Many infections are no longer curable.",
+                "C": "Large amounts of tax money are wasted.",
+                "D": "Routine operations have become complex."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 852060,
+              "audio_end_ms": 871300
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Facilities.",
+                "B": "Expertise.",
+                "C": "Money.",
+                "D": "Publicity."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 871300,
+              "audio_end_ms": 923680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 923680,
+      "audio_end_ms": 1677672,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 923680,
+          "audio_end_ms": 1150900,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It is accessible only to the talented.",
+                "B": "It improves students’ability to think.",
+                "C": "It starts a lifelong learning process.",
+                "D": "It gives birth to many eminent scholars."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1093900,
+              "audio_end_ms": 1112140
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They encourage academic democracy.",
+                "B": "They promote globalization.",
+                "C": "They uphold the presidents’authority.",
+                "D": "They protect students’rights."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1112140,
+              "audio_end_ms": 1130980
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "His thirst for knowledge.",
+                "B": "His eagerness to find a job.",
+                "C": "His contempt for authority.",
+                "D": "His potential for leadership."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1130980,
+              "audio_end_ms": 1150900
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1150900,
+          "audio_end_ms": 1410460,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Few people know how to retrieve information properly.",
+                "B": "People can enhance their memory with a few tricks.",
+                "C": "Most people have a rather poor long-term memory.",
+                "D": "People tend to underestimate their mental powers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1332720,
+              "audio_end_ms": 1351300
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They present the states in a surprisingly different order.",
+                "B": "They include more or less the same number of states.",
+                "C": "They are exactly the same as is shown in the atlas.",
+                "D": "They contain names of the most familiar states."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1351300,
+              "audio_end_ms": 1370120
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Focusing on what is likely to be tested.",
+                "B": "Having a good sleep the night before.",
+                "C": "Reviewing your lessons where the exam is to take place.",
+                "D": "Making sensible decisions while choosing your answers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1370120,
+              "audio_end_ms": 1391020
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "Discover when you can learn best.",
+                "B": "Change your time of study daily.",
+                "C": "Give yourself a double bonus afterwards.",
+                "D": "Follow the example of a marathon runner."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1391020,
+              "audio_end_ms": 1410460
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1410460,
+          "audio_end_ms": 1677672,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "He is a politician.",
+                "B": "He is a businessman.",
+                "C": "He is a sociologist.",
+                "D": "He is an economist."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1612680,
+              "audio_end_ms": 1630020
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "In slums.",
+                "B": "In Africa.",
+                "C": "In pre-industrial societies.",
+                "D": "In developing countries."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1630020,
+              "audio_end_ms": 1649940
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They have no access to health care, let alone entertainment or recreation.",
+                "B": "Their income is less than 50% of the national average family income.",
+                "C": "They work extra hours to have their basic needs met.",
+                "D": "Their children cannot afford to go to private schools."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1649940,
+              "audio_end_ms": 1677672
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2017-06_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "1bd59a75b70e7261387ba509e4ce1ff6e68102b0c2865321a9a64bd686fb09dc",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2017-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2017-06_02/meta.json",
+    "pdf_sha256": "95fc8ec30ca988da0c970f1e84c2ea40d5a25848df9c71544b43974c7416994a",
+    "meta_sha256": "728c9064f01e1fd7e9a2fad7d97e5a7daf48543394d5cf16fc376f382b142e1e",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

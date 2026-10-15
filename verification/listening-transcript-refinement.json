@@ -1,0 +1,29 @@
+{
+  "mode": "validate",
+  "structure": {
+    "total_sentences": 216,
+    "unit_counts": {
+      "conversation_1": 33,
+      "conversation_2": 50,
+      "passage_1": 25,
+      "passage_2": 29,
+      "recording_1": 26,
+      "recording_2": 27,
+      "recording_3": 26
+    },
+    "ids_and_timestamps_locked": true
+  },
+  "known_fixes": {
+    "conversation_headers": true,
+    "hauke_egermann": true,
+    "nature": true,
+    "new_horizons": true,
+    "giants_causeway": true,
+    "implementation_intentions": true,
+    "four_fifths": true,
+    "effect_of_passion": true,
+    "collectivistic_cultures": true,
+    "no_when_when": true
+  },
+  "public_json_sha256": "dcd9a264504caf1a4e292cfb65af5aaf38cab862449bfbc10506ef4cae5378f9"
+}

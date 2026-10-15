@@ -1,0 +1,201 @@
+{
+  "passed": true,
+  "sha256": "82b813ebff295a2d63f069f7e0135b77cb4f4cc559e7a5324ccbc3e21365b032",
+  "checks": [
+    "390/motion: all 5 channels, rapid tabs, single-root reading A/B/C and listening workspaces, no prolonged empty viewport, tabbar coupling, deferred context/wrong-answer highlights, splash fade/glow, real launch spinner without button resizing",
+    "390/reduce: all 5 channels, rapid tabs, single-root reading A/B/C and listening workspaces, no prolonged empty viewport, tabbar coupling, deferred context/wrong-answer highlights, splash fade/glow, real launch spinner without button resizing",
+    "1280/motion: all 5 channels, rapid tabs, single-root reading A/B/C and listening workspaces, no prolonged empty viewport, tabbar coupling, deferred context/wrong-answer highlights, splash fade/glow, real launch spinner without button resizing",
+    "1280/reduce: all 5 channels, rapid tabs, single-root reading A/B/C and listening workspaces, no prolonged empty viewport, tabbar coupling, deferred context/wrong-answer highlights, splash fade/glow, real launch spinner without button resizing"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reduced": false,
+      "splashStyle": {
+        "exit": "0.44s",
+        "logoAnimation": "splashPulse",
+        "glowAnimation": "splashGlow",
+        "shadow": "rgba(60, 40, 30, 0.06) 0px 4.78581px 13.5716px 0px, rgba(60, 40, 30, 0.13) 0px 17.5716px 38.3574px 0px",
+        "dots": [
+          {
+            "animation": "splashDot",
+            "delay": "0s"
+          },
+          {
+            "animation": "splashDot",
+            "delay": "0.16s"
+          },
+          {
+            "animation": "splashDot",
+            "delay": "0.32s"
+          }
+        ]
+      },
+      "probe": {
+        "duration": "0.2s, 0.2s",
+        "transform": "matrix(1, 0, 0, 1, 0, 4)",
+        "opacity": "0"
+      },
+      "busy": {
+        "animation": "dashboard-opening-breathe",
+        "spinner": "dashboard-opening-spin",
+        "background": "linear-gradient(115deg, rgb(181, 82, 53), rgb(167, 76, 50), rgb(181, 82, 53))",
+        "color": "rgb(255, 255, 255)",
+        "width": 166,
+        "height": 52
+      },
+      "audit": {
+        "maxEmptyFrames": 0,
+        "emptyFrames": 0,
+        "enter": 265,
+        "leave": 258,
+        "maxPages": 1
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reduced": true,
+      "splashStyle": {
+        "exit": "0s",
+        "logoAnimation": "none",
+        "glowAnimation": "none",
+        "shadow": "rgba(60, 40, 30, 0.06) 0px 4px 12px 0px, rgba(60, 40, 30, 0.12) 0px 16px 36px 0px, rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset",
+        "dots": [
+          {
+            "animation": "none",
+            "delay": "0s"
+          },
+          {
+            "animation": "none",
+            "delay": "0.16s"
+          },
+          {
+            "animation": "none",
+            "delay": "0.32s"
+          }
+        ]
+      },
+      "probe": {
+        "duration": "0s",
+        "transform": "none",
+        "opacity": "1"
+      },
+      "busy": {
+        "animation": "none",
+        "spinner": "none",
+        "background": "linear-gradient(115deg, rgb(181, 82, 53), rgb(167, 76, 50), rgb(181, 82, 53))",
+        "color": "rgb(255, 255, 255)",
+        "width": 166,
+        "height": 52
+      },
+      "audit": {
+        "maxEmptyFrames": 0,
+        "emptyFrames": 0,
+        "enter": 40,
+        "leave": 42,
+        "maxPages": 1
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "reduced": false,
+      "splashStyle": {
+        "exit": "0.44s",
+        "logoAnimation": "splashPulse",
+        "glowAnimation": "splashGlow",
+        "shadow": "rgba(60, 40, 30, 0.06) 0px 4.66316px 13.3263px 0px, rgba(60, 40, 30, 0.13) 0px 17.3263px 37.9895px 0px",
+        "dots": [
+          {
+            "animation": "splashDot",
+            "delay": "0s"
+          },
+          {
+            "animation": "splashDot",
+            "delay": "0.16s"
+          },
+          {
+            "animation": "splashDot",
+            "delay": "0.32s"
+          }
+        ]
+      },
+      "probe": {
+        "duration": "0.2s, 0.2s",
+        "transform": "matrix(1, 0, 0, 1, 0, 4)",
+        "opacity": "0"
+      },
+      "busy": {
+        "animation": "dashboard-opening-breathe",
+        "spinner": "dashboard-opening-spin",
+        "background": "linear-gradient(115deg, rgb(181, 82, 53), rgb(167, 76, 50), rgb(181, 82, 53))",
+        "color": "rgb(255, 255, 255)",
+        "width": 166,
+        "height": 52
+      },
+      "audit": {
+        "maxEmptyFrames": 0,
+        "emptyFrames": 0,
+        "enter": 265,
+        "leave": 260,
+        "maxPages": 1
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "reduced": true,
+      "splashStyle": {
+        "exit": "0s",
+        "logoAnimation": "none",
+        "glowAnimation": "none",
+        "shadow": "rgba(60, 40, 30, 0.06) 0px 4px 12px 0px, rgba(60, 40, 30, 0.12) 0px 16px 36px 0px, rgba(255, 255, 255, 0.6) 0px 1px 0px 0px inset",
+        "dots": [
+          {
+            "animation": "none",
+            "delay": "0s"
+          },
+          {
+            "animation": "none",
+            "delay": "0.16s"
+          },
+          {
+            "animation": "none",
+            "delay": "0.32s"
+          }
+        ]
+      },
+      "probe": {
+        "duration": "0s",
+        "transform": "none",
+        "opacity": "1"
+      },
+      "busy": {
+        "animation": "none",
+        "spinner": "none",
+        "background": "linear-gradient(115deg, rgb(181, 82, 53), rgb(167, 76, 50), rgb(181, 82, 53))",
+        "color": "rgb(255, 255, 255)",
+        "width": 166,
+        "height": 52
+      },
+      "audit": {
+        "maxEmptyFrames": 0,
+        "emptyFrames": 0,
+        "enter": 40,
+        "leave": 42,
+        "maxPages": 1
+      }
+    }
+  ],
+  "errors": []
+}

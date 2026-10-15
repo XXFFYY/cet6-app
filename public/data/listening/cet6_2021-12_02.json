@@ -1,0 +1,1814 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-12_02",
+  "meta": {
+    "title": "2021年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2021-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1614627
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-12/02/45fa70024be42e09e4d2783dbaf4ff5f.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 32800,
+      "audio_end_ms": 478900,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 32800,
+          "audio_end_ms": 244540,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It has given rise to much controversy.",
+                "B": "It has been very favorably received.",
+                "C": "It was primarily written for vegetarians.",
+                "D": "It offends many environmentalists."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 172500,
+              "audio_end_ms": 189710
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "She neglects people's efforts in animal protection.",
+                "B": "She tries to force people to accept her radical ideas.",
+                "C": "She ignores the various benefits of public transport.",
+                "D": "She insists vegetarians are harming the environment."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 189710,
+              "audio_end_ms": 208050
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "They are significant.",
+                "B": "They are revolutionary.",
+                "C": "They are rational.",
+                "D": "They are modest."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 208050,
+              "audio_end_ms": 226800
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It would help to protect the environment.",
+                "B": "It would generate money for public health.",
+                "C": "It would need support from the general public.",
+                "D": "It would force poor people to change their diet."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 226800,
+              "audio_end_ms": 244540
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 34980,
+              "end_ms": 38760,
+              "text": "Good morning and welcome to People in the News."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 39340,
+              "end_ms": 48020,
+              "text": "With me today is Meghan Brown, an environmental activist whose controversial new book, Beyond Recycling, is making headlines."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 48800,
+              "end_ms": 51060,
+              "text": "Hi Brian, thanks for having me today."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 51620,
+              "end_ms": 55860,
+              "text": "I'm excited to explain to the audience what my book is really about."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 56380,
+              "end_ms": 62020,
+              "text": "Critics of your book assert that you're trying to force radical changes on the entire country."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 62020,
+              "end_ms": 69340,
+              "text": "Some claim that you want to force everyone to eat a vegetarian diet and make private transport illegal."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 69740,
+              "end_ms": 73640,
+              "text": "I'm aware of those claims, but they simply aren't true."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 74160,
+              "end_ms": 78280,
+              "text": "People who haven't read the book are making assumptions about my arguments."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 78940,
+              "end_ms": 85840,
+              "text": "They know I'm a vegetarian, that I don't wear leather or fur, and that I always use public transportation."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 85840,
+              "end_ms": 95000,
+              "text": "So, they're depicting me as a radical animal rights activist and environmentalist, determined to force my beliefs on others."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 95680,
+              "end_ms": 98460,
+              "text": "But don't you want others to adopt your practices?"
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 99020,
+              "end_ms": 102000,
+              "text": "You've campaigned for animal rights and the environment for decades."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 102620,
+              "end_ms": 109000,
+              "text": "I'd love it if people chose to live as I do, but my life choices are based on my personal convictions."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 109760,
+              "end_ms": 114080,
+              "text": "They aren't my recommendations for others who don't share those convictions."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 114080,
+              "end_ms": 127820,
+              "text": "Well, in this excerpt, from your book, you argue that meat consumption and private transport are devastating the environment, and that the best choices for the planet are vegetarian diets and public transport."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 128220,
+              "end_ms": 135180,
+              "text": "I did write that, but those are examples of what I call best practices, not what I'm actually suggesting."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 135780,
+              "end_ms": 143700,
+              "text": "In my guidelines for saving the environment, I suggest modest changes, like eating vegetarian meals two days a week."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 144280,
+              "end_ms": 150720,
+              "text": "You also endorse high taxes on meat and other animal products and increased taxes on gasoline."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 151280,
+              "end_ms": 155540,
+              "text": "Those taxes could force poor people to adopt your life choices."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 156100,
+              "end_ms": 161140,
+              "text": "But the taxes I suggest aren't that high, less than 3% only."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 161600,
+              "end_ms": 167600,
+              "text": "Plus the money generated would be allocated to environmental protection, which benefits everyone."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 167600,
+              "end_ms": 172400,
+              "text": "Questions 1-4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 173200,
+              "end_ms": 173880,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 174480,
+              "end_ms": 176700,
+              "text": "What do we learn about the woman's new book?"
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 182500,
+              "end_ms": 183200,
+              "text": "I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry,"
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 190140,
+              "end_ms": 191120,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 191640,
+              "end_ms": 195060,
+              "text": "What do some critics say about the author of the book?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 202820,
+              "end_ms": 204220,
+              "text": "I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry,"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 208320,
+              "end_ms": 209180,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 209720,
+              "end_ms": 213720,
+              "text": "What is the woman claim about the diet changes she suggested?"
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 218540,
+              "end_ms": 218660,
+              "text": "I'm going to have a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little"
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 218660,
+              "end_ms": 218940,
+              "text": "bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of"
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 218940,
+              "end_ms": 218960,
+              "text": "a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 227060,
+              "end_ms": 228060,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 228580,
+              "end_ms": 232380,
+              "text": "What does the woman say about her suggested tax increase?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 244540,
+          "audio_end_ms": 478900,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Where successful people's strengths come from.",
+                "B": "Why many people fight so hard for success.",
+                "C": "How she achieved her life's goal.",
+                "D": "What makes people successful."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 379920,
+              "audio_end_ms": 396540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Having someone who has confidence in them.",
+                "B": "Having someone who is ready to help them.",
+                "C": "Having a firm belief in their own ability.",
+                "D": "Having a realistic attitude towards life."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 396540,
+              "audio_end_ms": 414860
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They adjust their goals accordingly.",
+                "B": "They try hard to appear optimistic.",
+                "C": "They stay positive.",
+                "D": "They remain calm."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 414860,
+              "audio_end_ms": 434000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "An understanding leadership.",
+                "B": "A nurturing environment.",
+                "C": "Mutual respect among colleagues.",
+                "D": "Highly cooperative teammates."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 434000,
+              "audio_end_ms": 478900
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 36,
+              "start_ms": 246040,
+              "end_ms": 255080,
+              "text": "Conversation Two. With me in the studio today is Ms. Jane Logan, author of a new book, Secrets to Success."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 255580,
+              "end_ms": 259340,
+              "text": "She claims to have uncovered how people achieve success."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 259760,
+              "end_ms": 265340,
+              "text": "So Ms. Logan, in your book you claim that successful people have many things in common."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 265880,
+              "end_ms": 269360,
+              "text": "For instance, they know their strengths when pursuing a goal."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 269780,
+              "end_ms": 270600,
+              "text": "That's right."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 270600,
+              "end_ms": 275840,
+              "text": "They also tend to be motivated by a negative or positive life event."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 276260,
+              "end_ms": 281220,
+              "text": "They credit their success to having someone in their life who believes in them."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 281600,
+              "end_ms": 293580,
+              "text": "You also write that there are a number of different factors related to success, and while successful people are driven to achieve their goals, the ultra-successful have even greater ambition."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 294100,
+              "end_ms": 301900,
+              "text": "Yes, greater ambition, as well as a burning desire to be the best of the best, is also a common characteristic."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 302560,
+              "end_ms": 312700,
+              "text": "Right, so those who are determined don't see obstacles as something that prevents success, but mere inconveniences that need to be overcome."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 313320,
+              "end_ms": 314020,
+              "text": "Absolutely."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 314880,
+              "end_ms": 325400,
+              "text": "Successful people are also optimistic, as it is important to stay positive while being aware of obstacles that can deter us from achieving our goals."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 325820,
+              "end_ms": 326900,
+              "text": "That's a good point."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 326900,
+              "end_ms": 330880,
+              "text": "But all too often, people give up at the first hurdle."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 331260,
+              "end_ms": 335560,
+              "text": "Would you say then that most successful people make it all by themselves?"
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 336160,
+              "end_ms": 336940,
+              "text": "Not exactly."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 337540,
+              "end_ms": 342580,
+              "text": "They are usually good at cooperating with people and understanding the needs of others."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 343180,
+              "end_ms": 345800,
+              "text": "So people will be willing to help them, I guess."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 346360,
+              "end_ms": 355740,
+              "text": "That's correct, and this often leads to a great deal of mutual respect, whether it's with a colleague, an assistant, or even a receptionist."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 355740,
+              "end_ms": 360260,
+              "text": "Most successful people I know are very passionate about their work."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 360600,
+              "end_ms": 364140,
+              "text": "Would you say that passion is the single biggest key to success?"
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 364760,
+              "end_ms": 367560,
+              "text": "Not entirely, there's a prerequisite."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 368140,
+              "end_ms": 372160,
+              "text": "That is, you have to work in an environment that nurtures passion."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 372780,
+              "end_ms": 375420,
+              "text": "If that exists, success will follow."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 376300,
+              "end_ms": 380000,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 380000,
+              "end_ms": 384240,
+              "text": "Question 5: What has the woman revealed in her book?"
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 397400,
+              "end_ms": 398380,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 398960,
+              "end_ms": 402520,
+              "text": "What do successful people attribute their achievements to?"
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 415700,
+              "end_ms": 416820,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 417400,
+              "end_ms": 421040,
+              "text": "What do successful people do when faced with difficulties?"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 427220,
+              "end_ms": 427480,
+              "text": "I'm sorry."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 434380,
+              "end_ms": 435260,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 435880,
+              "end_ms": 439740,
+              "text": "What is one prerequisite for passionate work according to the woman?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 453000,
+              "end_ms": 454660,
+              "text": "Section B. Directions:"
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 455440,
+              "end_ms": 457560,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 458220,
+              "end_ms": 461840,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 462540,
+              "end_ms": 465800,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 466240,
+              "end_ms": 473500,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 473880,
+              "end_ms": 478800,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 478900,
+      "audio_end_ms": 876780,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 478900,
+          "audio_end_ms": 656200,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They use their sense of hearing to capture their prey.",
+                "B": "Their food mainly consists of small animals and fish.",
+                "C": "They have big eyes and distinctive visual centers.",
+                "D": "Their ancestor is different from that of micro bats."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 599900,
+              "audio_end_ms": 615999
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "With the help of moonlight.",
+                "B": "By means of echolocation.",
+                "C": "With the aid of daylight vision.",
+                "D": "By means of vision and smell."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 615999,
+              "audio_end_ms": 635750
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "To make up for their natural absence of vision.",
+                "B": "To adapt themselves to a particular lifestyle.",
+                "C": "To facilitate their travel over long distances.",
+                "D": "To survive in the ever-changing weather."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 635750,
+              "audio_end_ms": 656200
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 75,
+              "start_ms": 481800,
+              "end_ms": 485440,
+              "text": "The saying blind as a bat simply isn't correct."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 486120,
+              "end_ms": 497580,
+              "text": "The truth is that all 1,100 bat species can see, and often their vision is pretty good, although not as excellent as other night-hunting animals."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 498160,
+              "end_ms": 506780,
+              "text": "There are two main groups of bats which are believed to have evolved independently essentially of each other, but both from a common ancestor."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 507360,
+              "end_ms": 516880,
+              "text": "The first group, known as megabats, are mostly medium-sized or large bats, who eat fruits, flowers, and sometimes small animals or fish."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 517640,
+              "end_ms": 521480,
+              "text": "These species have distinctive visual centers and big eyes."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 522220,
+              "end_ms": 525540,
+              "text": "They use senses of vision and smell to capture their prey."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 526200,
+              "end_ms": 532820,
+              "text": "For example, flying foxes not only see well during daylight, but can also distinguish colors."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 532820,
+              "end_ms": 539120,
+              "text": "They actually rely on their daylight vision and cannot fly during the night with no moonlight."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 539800,
+              "end_ms": 545680,
+              "text": "The second group, called microbats, are smaller in size and mostly eat insects."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 546360,
+              "end_ms": 551400,
+              "text": "These species use echolocation to find their way and identify food."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 552240,
+              "end_ms": 559520,
+              "text": "Scientists have proven that despite their poorly developed small eyes, these bats still can see during the day."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 559520,
+              "end_ms": 571740,
+              "text": "When we consider the nightly lifestyle of these bats, we will see they have to be sensitive to the changing light levels because this is how they sense when to start hunting."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 572440,
+              "end_ms": 580460,
+              "text": "Moreover, vision is used by microbats to travel over long distances beyond the range of echolocation."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 581240,
+              "end_ms": 585080,
+              "text": "So the truth is, there are no bats which are naturally blind."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 585080,
+              "end_ms": 594400,
+              "text": "Some species use their sense of hearing more than their eyes as a matter of adaptation to a particular lifestyle, but their eyes are still functional."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 595260,
+              "end_ms": 599320,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 600320,
+              "end_ms": 601080,
+              "text": "Question 9. What do we learn about megabats?"
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 601580,
+              "end_ms": 603520,
+              "text": "Question 9: What do we learn about megabats?"
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 617060,
+              "end_ms": 618080,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 618760,
+              "end_ms": 622800,
+              "text": "How do microbats find their way and identify food?"
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 636280,
+              "end_ms": 637320,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 638160,
+              "end_ms": 643340,
+              "text": "Why do some species of bats use their sense of hearing more than their eyes?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 656200,
+          "audio_end_ms": 876780,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They acquire knowledge not found in books.",
+                "B": "They learn how to interact with their peers.",
+                "C": "They become more emotionally aggressive.",
+                "D": "They get much better prepared for school."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 774000,
+              "audio_end_ms": 794050
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They are far from emotionally prepared.",
+                "B": "They tend to be more attracted by images.",
+                "C": "They can't follow the conflicts in the show.",
+                "D": "They lack the cognitive and memory skills."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 794050,
+              "audio_end_ms": 814629
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Choose appropriate programs for their children.",
+                "B": "Help their children understand the program's plot.",
+                "C": "Outline the program's plot for their children first.",
+                "D": "Monitor their children's watching of TV programs."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 814629,
+              "audio_end_ms": 832199
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Explain its message to their children.",
+                "B": "Check if their children have enjoyed it.",
+                "C": "Encourage their children to retell the story.",
+                "D": "Ask their children to describe its characters."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 832199,
+              "audio_end_ms": 876780
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 97,
+              "start_ms": 656200,
+              "end_ms": 665320,
+              "text": "A study has found that educational TV shows come with an added lesson that influences a child's behavior."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 666300,
+              "end_ms": 673060,
+              "text": "Children spending more time watching educational programs increase their emotional aggression toward other children."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 673620,
+              "end_ms": 677900,
+              "text": "This shows that children can learn the educational lesson that was intended."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 678660,
+              "end_ms": 682380,
+              "text": "However, they're also learning other things along the way."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 682380,
+              "end_ms": 692560,
+              "text": "This unintended impact has to do with the portrayal of conflict in media and how preschool-aged children comprehend that conflict."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 693200,
+              "end_ms": 697680,
+              "text": "TV and movie producers often incorporate an element of bad behavior."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 698360,
+              "end_ms": 701940,
+              "text": "This is to teach children a lesson at the end of the program."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 702980,
+              "end_ms": 707800,
+              "text": "Educational shows have pro-education and pro-social goals."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 708500,
+              "end_ms": 719240,
+              "text": "However, conflict between characters is often depicted with characters being unkind to each other, or they may use emotionally aggressive tactics with each other."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 720160,
+              "end_ms": 724180,
+              "text": "Preschool children really don't get the moral of the story."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 724620,
+              "end_ms": 730040,
+              "text": "That's because it requires that they understand how all the parts of the show fit together."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 730660,
+              "end_ms": 736000,
+              "text": "You need pretty complicated cognitive skills and memory skills to be able to do that."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 736600,
+              "end_ms": 739160,
+              "text": "These are still developing in young children."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 739160,
+              "end_ms": 739220,
+              "text": "However,"
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 740080,
+              "end_ms": 743900,
+              "text": "parents shouldn't completely constrain children's viewing."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 744580,
+              "end_ms": 749460,
+              "text": "Parents should instead watch with their kids and help them to understand the plot."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 750480,
+              "end_ms": 755580,
+              "text": "Parents can comment along the way, and then explain the message at the end."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 756180,
+              "end_ms": 760920,
+              "text": "They should explain how certain types of behavior were not appropriate."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 761680,
+              "end_ms": 768240,
+              "text": "This will help children interpret and get the message and help them learn to watch the show for those messages."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 769080,
+              "end_ms": 773860,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 774920,
+              "end_ms": 775880,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 776580,
+              "end_ms": 780840,
+              "text": "What does the passage say about children watching educational programs?"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 796400,
+              "end_ms": 800920,
+              "text": "Question 13. Why can't preschool children get the moral conveyed in the TV programs?"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 814560,
+              "end_ms": 815800,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 816620,
+              "end_ms": 819060,
+              "text": "What does the passage suggest parents do?"
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 832580,
+              "end_ms": 833940,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 834660,
+              "end_ms": 837940,
+              "text": "What should parents do right after watching the TV program?"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 851420,
+              "end_ms": 853000,
+              "text": "Section C. Directions:"
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 853840,
+              "end_ms": 860140,
+              "text": "In this section, you will hear three recordings of lectures or talks, followed by three or four questions."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 860820,
+              "end_ms": 862820,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 863300,
+              "end_ms": 870720,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 871100,
+              "end_ms": 876160,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 876780,
+      "audio_end_ms": 1614627,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 876780,
+          "audio_end_ms": 1096999,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They are afraid of injuring their feet.",
+                "B": "They have never developed the habit.",
+                "C": "They believe a little dirt harms no one.",
+                "D": "They find it rather troublesome to do so."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1037050,
+              "audio_end_ms": 1056120
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Different types of bacteria existed on public-toilet floors.",
+                "B": "There were more bacteria on sidewalks than in the home.",
+                "C": "Office carpets collected more bacteria than elsewhere.",
+                "D": "A large number of bacteria collected on a single shoe."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1056120,
+              "audio_end_ms": 1076250
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The chemicals on shoes can deteriorate air quality.",
+                "B": "Shoes can upset family members with their noise.",
+                "C": "The marks left by shoes are hard to erase.",
+                "D": "Shoes can leave scratches on the floor."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1076250,
+              "audio_end_ms": 1096999
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 129,
+              "start_ms": 876780,
+              "end_ms": 878400,
+              "text": "Recording 1."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 879560,
+              "end_ms": 887960,
+              "text": "While it has long been a practice in Asian countries, many people in Western countries have yet to embrace the no-shoes-in-house rule."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 888660,
+              "end_ms": 894880,
+              "text": "For many in those countries, wiping their shoes before going inside is regarded as sufficient."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 895580,
+              "end_ms": 899100,
+              "text": "After all, they may think a little dirt doesn't hurt anyone."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 899660,
+              "end_ms": 906640,
+              "text": "But I can give you several good reasons why people should remove their shoes before going inside their homes."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 907600,
+              "end_ms": 909080,
+              "text": "Bacteria are everywhere."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 909720,
+              "end_ms": 916560,
+              "text": "They collect on your shoes when you walk along sidewalks, public toilet floors, and even office carpets."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 916960,
+              "end_ms": 924440,
+              "text": "In one study conducted at an American university, researchers collected microscopic germs from footwear."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 924840,
+              "end_ms": 932900,
+              "text": "They found that up to 421,000 units of bacteria can collect on the outside of a single shoe."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 932900,
+              "end_ms": 937300,
+              "text": "And it only takes a little bit of dirt to damage your timber floors."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 937800,
+              "end_ms": 943680,
+              "text": "The more dirt you track in, the more it scratches and the more often you have to clean."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 944300,
+              "end_ms": 947400,
+              "text": "The extra scrubbing will harm your floors over time."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 948120,
+              "end_ms": 955200,
+              "text": "Shoes can also leave marks and scratches on floors, especially high heels or shoes with pointy or hard parts."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 955920,
+              "end_ms": 958060,
+              "text": "These can dent and scratch your floor."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 958060,
+              "end_ms": 967980,
+              "text": "And, if you live in an apartment building, removing your noisy shoes is the polite thing to do out of consideration for your downstairs neighbors."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 969040,
+              "end_ms": 972600,
+              "text": "Walking around with bare feet is actually better for your feet."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 973180,
+              "end_ms": 975180,
+              "text": "It strengthens the muscles in your feet."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 975860,
+              "end_ms": 987380,
+              "text": "Though many people are accustomed to wearing shoes during all their waking hours, the more time you spend wearing shoes, the more likely you are to incur foot injuries as a result."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 987380,
+              "end_ms": 993440,
+              "text": "And if people aren't yet convinced by my arguments, I can give one final reason."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 993940,
+              "end_ms": 1002320,
+              "text": "The dust and toxic chemicals you bring into your house via your shoes can deteriorate the air quality in your home."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1003000,
+              "end_ms": 1005540,
+              "text": "Toxic chemicals are everywhere in our lives."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1006000,
+              "end_ms": 1012640,
+              "text": "Insect-killing chemicals used on public grass areas, cleaning chemicals on the floors of public areas."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1012640,
+              "end_ms": 1019200,
+              "text": "By kicking off your shoes before you enter the home, you are denying entry to these harmful chemicals."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1019700,
+              "end_ms": 1031700,
+              "text": "Given the amount of time we spend in classrooms and the number of shoes that pass through them every day, you may well understand me if I were to propose a no-shoes-in-the-classroom rule."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1032500,
+              "end_ms": 1036560,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1037480,
+              "end_ms": 1038400,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1038400,
+              "end_ms": 1043060,
+              "text": "Why don't many Westerners take off shoes before entering a house?"
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1056480,
+              "end_ms": 1057520,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1057900,
+              "end_ms": 1063280,
+              "text": "What is the finding of one study by researchers at an American university?"
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1076700,
+              "end_ms": 1077760,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1078500,
+              "end_ms": 1083440,
+              "text": "What is the final reason the speaker gives for removing shoes before entering a house?"
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1085980,
+              "end_ms": 1086380,
+              "text": "I'm sorry."
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1096999,
+          "audio_end_ms": 1327220,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is sinful and immoral.",
+                "B": "It is deemed uncivilized.",
+                "C": "It is an uncontrollable behavior.",
+                "D": "It is a violation of faith and trust."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1271790,
+              "audio_end_ms": 1290070
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Assess their consequences.",
+                "B": "Guard against their harm.",
+                "C": "Accept them as normal.",
+                "D": "Find out their causes."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1290070,
+              "audio_end_ms": 1307840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Try to understand what messages they convey.",
+                "B": "Pay attention to their possible consequences.",
+                "C": "Consider them from different perspectives.",
+                "D": "Make sure they are brought under control."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1307840,
+              "audio_end_ms": 1327220
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 161,
+              "start_ms": 1096999,
+              "end_ms": 1098099,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1099059,
+              "end_ms": 1103219,
+              "text": "Emotions are an essential and inseparable part of our consciousness."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1103759,
+              "end_ms": 1110699,
+              "text": "They are part of a built-in mechanism which allows us to cope with the ups and downs of our lives both physically and mentally."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1111539,
+              "end_ms": 1118419,
+              "text": "When we hide our emotions and our true feelings, we stop being genuine, spontaneous and authentic in our relationships."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1119179,
+              "end_ms": 1125099,
+              "text": "When we put on cultivated and polished faces in the company of others, we stop being true to ourselves."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1125099,
+              "end_ms": 1133299,
+              "text": "Socially, it may be a good tactic to hide our true emotions, but morally it is also a breach of faith and trust."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1133959,
+              "end_ms": 1142579,
+              "text": "Although humans are more advanced and intelligent, animals are more genuine and authentic in their behaviour and responses than human beings."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1143619,
+              "end_ms": 1147799,
+              "text": "The more educated we are, the less transparent and reliable we become."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1148659,
+              "end_ms": 1152019,
+              "text": "We are drawn to our pets because pets do not lie."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1152939,
+              "end_ms": 1159459,
+              "text": "One of the first steps in dealing with emotions such as anger or fear is to acknowledge them as normal and human."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1160239,
+              "end_ms": 1168139,
+              "text": "There is nothing sinful or immoral about being emotional unless your emotions make you inhuman, insensitive and cruel to others."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1168899,
+              "end_ms": 1175299,
+              "text": "Feelings of guilt associated with emotions are more devastating and damaging than the experience of emotion itself."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1176119,
+              "end_ms": 1186459,
+              "text": "So when you deal with the problem of emotions, you should learn not only how to control them but also how to accept them and manage the guilt and anguish arising from them."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1187199,
+              "end_ms": 1194099,
+              "text": "Our brains are made up of a primitive inner core and a more evolved and rational outer core."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1194759,
+              "end_ms": 1204379,
+              "text": "Most of the time, the rational part of the mind controls the information coming from the primitive core and makes its own decisions as to what to do and how to respond."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1204379,
+              "end_ms": 1217199,
+              "text": "However, during critical situations, especially when a threat is perceived, the outer core loses control and fails to regulate the impulses and instinctive responses coming from the primitive brain."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1217799,
+              "end_ms": 1224819,
+              "text": "As a result, we let disturbing thoughts and emotions arise in our consciousness and surrender to our primitive behaviour."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1225739,
+              "end_ms": 1237219,
+              "text": "In times of emotional turmoil, remember that emotions arise because your senses are wired to the primitive part of your mind which is self-regulated, autonomous and spontaneous."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1237839,
+              "end_ms": 1242119,
+              "text": "Your rational mind does not always deal with the messages coming from it effectively."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1242819,
+              "end_ms": 1250959,
+              "text": "These messages are part of your survival mechanism and should not be stifled simply because emotions are unhealthy and betray your weaknesses."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1251999,
+              "end_ms": 1259679,
+              "text": "When emotions arise, instead of stifling them, pay attention to them and try to understand the messages they are trying to deliver."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1259679,
+              "end_ms": 1265579,
+              "text": "By this way, you make use of your emotions without losing your balance and inner stability."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1266719,
+              "end_ms": 1271419,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1272519,
+              "end_ms": 1273419,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1274279,
+              "end_ms": 1277679,
+              "text": "What does the speaker say about hiding one's emotions?"
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1290879,
+              "end_ms": 1292199,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1292659,
+              "end_ms": 1295459,
+              "text": "What should we do first in dealing with emotions?"
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1308999,
+              "end_ms": 1310219,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1311059,
+              "end_ms": 1314059,
+              "text": "What are we advised to do when emotions arise?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1327220,
+          "audio_end_ms": 1614627,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Cultivation of new varieties of crops.",
+                "B": "Measures to cope with climate change.",
+                "C": "Development of more effective pesticides.",
+                "D": "Application of more nitrogen-rich fertilizers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1531324,
+              "audio_end_ms": 1550760
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The expansion of farmland in developing countries.",
+                "B": "The research on crop rotation in developing countries.",
+                "C": "The cooperation of the world's agricultural scientists.",
+                "D": "The improvement of agricultural infrastructure."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1550760,
+              "audio_end_ms": 1570799
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "For encouraging farmers to embrace new farming techniques.",
+                "B": "For aligning their research with advances in farming technology.",
+                "C": "For turning their focus to the needs of farmers in poorer countries.",
+                "D": "For cooperating closely with policymakers in developing countries."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1570799,
+              "audio_end_ms": 1591230
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Rapid transition to become a food exporter.",
+                "B": "Substantial funding in agricultural research.",
+                "C": "Quick rise to become a leading grain producer.",
+                "D": "Assumption of humanitarian responsibilities."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1591230,
+              "audio_end_ms": 1614627
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 190,
+              "start_ms": 1329660,
+              "end_ms": 1330680,
+              "text": "Good morning, class."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1331180,
+              "end_ms": 1334440,
+              "text": "My topic today is how to feed a hungry world."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1335120,
+              "end_ms": 1342540,
+              "text": "The world's population is expected to grow from 6.8 billion today to 9.1 billion by 2050."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1343280,
+              "end_ms": 1351780,
+              "text": "Meanwhile, the world's population more than doubled from 3 billion between 1961 and 2007."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1352460,
+              "end_ms": 1358220,
+              "text": "Some routinely food production has been constrained by a lack of scientific research."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1358800,
+              "end_ms": 1365160,
+              "text": "Still, the task of feeding the world's population in 2050 seems easily possible."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1366200,
+              "end_ms": 1368840,
+              "text": "What is needed is a second green revolution."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1369700,
+              "end_ms": 1375740,
+              "text": "This is an approach that is described as the sustainable growth of global agriculture."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1376640,
+              "end_ms": 1383560,
+              "text": "Such a revolution will require a wholesale shift of priorities in agricultural research."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1384020,
+              "end_ms": 1387260,
+              "text": "There is an urgent need for new crop varieties."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1388000,
+              "end_ms": 1394700,
+              "text": "They must offer higher yields but use less water, nitrogen rich fertilizers or other inputs."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1395720,
+              "end_ms": 1400600,
+              "text": "These new crops must also be more resistant to drought, heat and pests."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1400600,
+              "end_ms": 1411620,
+              "text": "Equally crucial is lower tech research into basics such as crop rotation and mixed farming of animals and plants on small farms."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1412820,
+              "end_ms": 1423160,
+              "text": "Developing nations could score substantial gains in productivity by making better use of modern technologies and practices, but that requires money."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1423160,
+              "end_ms": 1432320,
+              "text": "It is estimated that to meet the 2050 challenge, investment must double to 83 billion US dollars a year."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1432920,
+              "end_ms": 1442100,
+              "text": "Most of that money needs to go towards improving agricultural infrastructure, everything from production to storage, and processing must improve."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1442980,
+              "end_ms": 1450240,
+              "text": "However, research agendas need to be focused on the needs of the poorest and most resource limited countries."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1450240,
+              "end_ms": 1458880,
+              "text": "It is there that most of the world's population lives, and it is there that population growth over the next decade will be the greatest."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1459980,
+              "end_ms": 1465740,
+              "text": "To their credit, the world's agricultural scientists are embracing such a broad view."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1466400,
+              "end_ms": 1479940,
+              "text": "In March, for example, they came together at the first global conference on agricultural research to begin working out how to change research agendas to help meet the needs of farmers in poorer nations."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1480820,
+              "end_ms": 1487000,
+              "text": "But these plans will not bear fruit, unless they get considerably more support from policymakers."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1488100,
+              "end_ms": 1495560,
+              "text": "The growth in public agricultural research spending peaked in the 1970s and has been shrinking ever since."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1496300,
+              "end_ms": 1502780,
+              "text": "The big exception is China, where spending has far surpassed other countries over the past decade."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1503560,
+              "end_ms": 1515180,
+              "text": "China seems set to transition to become the key supplier of relevant science and technology to poorer countries, but developed countries have a humanitarian responsibility too."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1516020,
+              "end_ms": 1525040,
+              "text": "Caused by scientists for large increases in the appropriation of funds for public spending on agricultural research are more than justified."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1526140,
+              "end_ms": 1530680,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1531440,
+              "end_ms": 1532640,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1533300,
+              "end_ms": 1538440,
+              "text": "What is an urgent need for feeding the world's population in 2050 according to the speaker?"
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1551560,
+              "end_ms": 1552780,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1553500,
+              "end_ms": 1558220,
+              "text": "Where should most of the money be invested to feed the ever-growing population?"
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1571620,
+              "end_ms": 1572880,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1573640,
+              "end_ms": 1578000,
+              "text": "Why does the speaker give credit to the world's agricultural scientists?"
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1591520,
+              "end_ms": 1592820,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1593380,
+              "end_ms": 1597780,
+              "text": "What makes China exceptional in comparison with the rest of the world?"
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1600200,
+              "end_ms": 1600600,
+              "text": "I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry,"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1606780,
+              "end_ms": 1606900,
+              "text": "I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry, I'm sorry,"
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1606900,
+              "end_ms": 1606940,
+              "text": "I'm sorry, I'm sorry,"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1610400,
+              "end_ms": 1613940,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2021-12_02/meta.json",
+    "pdf_sha256": "fa424d7c8fc83ce3f8bbf537a34f0f5704be89582370443febf6be97a0523989",
+    "meta_sha256": "14446f7e86a52ce706bb1add14d9fbed050bdf55e18265b8b9e3c41530a150dd",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "4def541dccdfc0f8c7d9bce327e93b39fcb49291f60848cebc859be8486eb89d",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2021-12_02/audio.mp3",
+    "generated_at": "2026-10-09T16:58:47.498338+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1614707,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:23:58.860539+00:00"
+  }
+}

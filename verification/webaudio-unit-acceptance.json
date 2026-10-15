@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "suiteCount": 15,
+  "checkCount": 129,
+  "suites": [
+    {
+      "file": "tests/unit/test_ai_followup.cjs",
+      "passed": 5
+    },
+    {
+      "file": "tests/unit/test_audio_session.cjs",
+      "passed": 11
+    },
+    {
+      "file": "tests/unit/test_dashboard_loading.cjs",
+      "passed": 5
+    },
+    {
+      "file": "tests/unit/test_shanbay.cjs",
+      "passed": 9
+    },
+    {
+      "file": "tests/unit/test_shanbay_strategy.cjs",
+      "passed": 19
+    },
+    {
+      "file": "tests/unit/test_shanbay_strict_storage.cjs",
+      "passed": 8
+    },
+    {
+      "file": "tests/unit/test_study_audio.cjs",
+      "passed": 4
+    },
+    {
+      "file": "tests/unit/test_study_p4.cjs",
+      "passed": 9
+    },
+    {
+      "file": "tests/unit/test_study_transition.cjs",
+      "passed": 7
+    },
+    {
+      "file": "tests/unit/test_vocabulary_books.cjs",
+      "passed": 11
+    },
+    {
+      "file": "tests/unit/test_vocabulary_ia.cjs",
+      "passed": 6
+    },
+    {
+      "file": "tests/unit/test_weakness_analysis.cjs",
+      "passed": 8
+    },
+    {
+      "file": "tests/unit/test_webaudio.cjs",
+      "passed": 13
+    },
+    {
+      "file": "scripts/test_ebbinghaus.cjs",
+      "passed": 5
+    },
+    {
+      "file": "scripts/test_speech.cjs",
+      "passed": 9
+    }
+  ]
+}

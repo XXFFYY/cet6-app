@@ -1,0 +1,59 @@
+{
+  "published": true,
+  "sha256": "677abb0948f6b0b4f9f9f49df79bd394a35fd4d16cfacd202b0a080c95ba1cc4",
+  "files": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "sha256": "677abb0948f6b0b4f9f9f49df79bd394a35fd4d16cfacd202b0a080c95ba1cc4",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-workspace.html",
+      "sha256": "677abb0948f6b0b4f9f9f49df79bd394a35fd4d16cfacd202b0a080c95ba1cc4",
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-demo.html",
+      "sha256": "677abb0948f6b0b4f9f9f49df79bd394a35fd4d16cfacd202b0a080c95ba1cc4",
+      "verified": true
+    }
+  ],
+  "semantics": "count is new-word base N; total=N*(1+k)",
+  "base40Default": {
+    "newWords": 40,
+    "review": 120,
+    "total": 160
+  },
+  "base40Ratio1to4": {
+    "newWords": 40,
+    "review": 160,
+    "total": 200
+  },
+  "strategyTests": 15,
+  "reviewTests": 14,
+  "otherUnitTests": 15,
+  "e2e": [
+    "batchBaseAndCompactPopover",
+    "vocabularyIA",
+    "studyHIG"
+  ],
+  "consoleErrors": 0,
+  "popoverGeometry": [
+    {
+      "x": 99,
+      "y": 450.96875,
+      "width": 250,
+      "height": 226
+    },
+    {
+      "x": 645,
+      "y": 373.96875,
+      "width": 250,
+      "height": 226
+    }
+  ],
+  "screenshots": [
+    "verification/shanbay-batch-popover-390.png",
+    "verification/shanbay-batch-popover-1280.png"
+  ]
+}

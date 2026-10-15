@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "unitFilesPassed": 9,
+  "unitChecksPassed": 72,
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "fullVocabularyIARegression": true,
+  "descriptionPanelRemoved": true,
+  "publicPreview": "http://82.157.95.75:8080/files/cet6-app.html",
+  "deployedFile": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+  "publicArtifactMatchesBuild": true,
+  "sha256": "a0241d38e5e70f42ea8ee97967ae9bb1867b1165ec846077d632acab643e795a"
+}

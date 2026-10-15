@@ -1,0 +1,1837 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2016-06_02",
+  "meta": {
+    "title": "2016年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2016-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1688616
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2016-06/02/97e13332551968a75f2b287c9c0b22bb.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 41240,
+      "audio_end_ms": 518560,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 41240,
+          "audio_end_ms": 273380,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "The project the man managed at CucinTech.",
+                "B": "The updating of technology at CucinTech.",
+                "C": "The man's switch to a new career.",
+                "D": "The restructuring of her company."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 190540,
+              "audio_end_ms": 212020
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Talented personnel.",
+                "B": "Strategic innovation.",
+                "C": "Competitive products.",
+                "D": "Effective promotion."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 212020,
+              "audio_end_ms": 232840
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Expand the market.",
+                "B": "Recruit more talents.",
+                "C": "Innovate constantly.",
+                "D": "Watch out for his competitors."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 232840,
+              "audio_end_ms": 252960
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Possible bankruptcy.",
+                "B": "Unforeseen difficulties.",
+                "C": "Conflicts within the company.",
+                "D": "Imitation by one's competitors."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 252960,
+              "audio_end_ms": 273380
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 41240,
+              "end_ms": 42360,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 43520,
+              "end_ms": 47480,
+              "text": "So, Mike, you managed the innovation project at CucinTech."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 47980,
+              "end_ms": 48880,
+              "text": "I did indeed."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 49560,
+              "end_ms": 51220,
+              "text": "Well then, first, congratulations."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 52040,
+              "end_ms": 53960,
+              "text": "It seems to have been very successful."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 54600,
+              "end_ms": 54860,
+              "text": "Thanks."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 55340,
+              "end_ms": 55480,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 56080,
+              "end_ms": 58680,
+              "text": "It really helped things turn around at CucinTech."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 59380,
+              "end_ms": 63520,
+              "text": "Was the revival in their fortunes entirely due to strategic innovation?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 64200,
+              "end_ms": 64460,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 64940,
+              "end_ms": 65900,
+              "text": "Yes, I think it was."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 66660,
+              "end_ms": 74580,
+              "text": "CucinTech was a company who were very much following the pack, doing what everyone else was doing and getting rapidly left behind."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 75160,
+              "end_ms": 81880,
+              "text": "I could see there was a lot of talent there and some great potential, particularly in their product development."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 82560,
+              "end_ms": 84560,
+              "text": "I just had to harness that somehow."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 84900,
+              "end_ms": 87300,
+              "text": "Was innovation at the core of the project?"
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 87940,
+              "end_ms": 88440,
+              "text": "Absolutely."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 89160,
+              "end_ms": 95480,
+              "text": "If it doesn't sound like too much of a cliché, our world is constantly changing and it's changing quickly."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 96180,
+              "end_ms": 99660,
+              "text": "We need to be innovating constantly to keep up with this."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 100280,
+              "end_ms": 101860,
+              "text": "Stand still and you're lost."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 102420,
+              "end_ms": 104120,
+              "text": "No stopping to sniff the roses?"
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 104680,
+              "end_ms": 107360,
+              "text": "Well, I'll do that in my personal life, sure."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 108000,
+              "end_ms": 111400,
+              "text": "But as a business strategy, I'm afraid there's no stopping."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 111860,
+              "end_ms": 114920,
+              "text": "What exactly is strategic innovation then?"
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 115480,
+              "end_ms": 118980,
+              "text": "Strategic innovation is the process of managing innovation,"
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 119460,
+              "end_ms": 122840,
+              "text": "of making sure it takes place at all levels of the company,"
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 123280,
+              "end_ms": 126280,
+              "text": "and that it's related to the company's overall strategy."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 126280,
+              "end_ms": 127500,
+              "text": "I see."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 128160,
+              "end_ms": 144720,
+              "text": "So, instead of innovation for innovation's sake and new products being created simply because the technology is there, the company culture must switch from these point-in-time innovations to a continuous pipeline of innovations from everywhere and everyone."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 145500,
+              "end_ms": 148580,
+              "text": "How did you align strategies throughout the company?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 149080,
+              "end_ms": 151920,
+              "text": "I soon became aware that campaigning is useless."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 152760,
+              "end_ms": 153800,
+              "text": "People take no notice."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 153800,
+              "end_ms": 153980,
+              "text": "Instead,"
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 154420,
+              "end_ms": 158140,
+              "text": "simply, it came about through good practice trickling down."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 158920,
+              "end_ms": 159960,
+              "text": "This built consent."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 160600,
+              "end_ms": 162780,
+              "text": "People could see it was the best way to work."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 163560,
+              "end_ms": 167660,
+              "text": "Does innovation on this scale really give a competitive advantage?"
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 168300,
+              "end_ms": 173660,
+              "text": "I'm certain of it, absolutely, especially if it's difficult for a competitor to copy."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 174460,
+              "end_ms": 178620,
+              "text": "The risk is, of course, that innovation may frequently lead to imitation."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 179200,
+              "end_ms": 180640,
+              "text": "But not if it's strategic?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 181060,
+              "end_ms": 181700,
+              "text": "Precisely."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 181700,
+              "end_ms": 183460,
+              "text": "Thanks for talking to us."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 183880,
+              "end_ms": 184020,
+              "text": "Sure."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 185120,
+              "end_ms": 189360,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 190540,
+              "end_ms": 191280,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 192440,
+              "end_ms": 196440,
+              "text": "What seems to have been very successful according to the woman speaker?"
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 211840,
+              "end_ms": 212820,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 213060,
+              "end_ms": 217260,
+              "text": "What did the company lack before the man's scheme was implemented?"
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 232660,
+              "end_ms": 233580,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 234540,
+              "end_ms": 237160,
+              "text": "What does the man say he should do in his business?"
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 252780,
+              "end_ms": 253740,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 254700,
+              "end_ms": 257500,
+              "text": "What does the man say is the risk of innovation?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 273380,
+          "audio_end_ms": 518560,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "The job of an interpreter.",
+                "B": "The stress felt by professionals.",
+                "C": "The importance of language proficiency.",
+                "D": "The best way to effective communication."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 408360,
+              "audio_end_ms": 427540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Promising.",
+                "B": "Admirable.",
+                "C": "Rewarding.",
+                "D": "Meaningful."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 427540,
+              "audio_end_ms": 446820
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They all have a strong interest in language.",
+                "B": "They all have professional qualifications.",
+                "C": "They have all passed language proficiency tests.",
+                "D": "They have all studied cross-cultural differences."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 446820,
+              "audio_end_ms": 467260
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It requires a much larger vocabulary.",
+                "B": "It attaches more importance to accuracy.",
+                "C": "It is more stressful than simultaneous interpreting.",
+                "D": "It puts one's long-term memory under more stress.."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 467260,
+              "audio_end_ms": 518560
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 52,
+              "start_ms": 273380,
+              "end_ms": 281520,
+              "text": "Conversation Two. Today, my guest is Dana Ivanovich, who has worked for the last 20 years as an interpreter."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 282300,
+              "end_ms": 283100,
+              "text": "Dana, welcome."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 283800,
+              "end_ms": 284300,
+              "text": "Thank you."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 284680,
+              "end_ms": 294940,
+              "text": "Now, I'd like to begin by saying that I have on occasion used an interpreter myself as a foreign correspondent, so I'm full of admiration for what you do."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 295720,
+              "end_ms": 303360,
+              "text": "But I think your profession is sometimes underrated, and many people think anyone who speaks more than one language can do it."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 303880,
+              "end_ms": 308960,
+              "text": "There aren't any interpreters I know who don't have professional qualifications and training."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 309580,
+              "end_ms": 312620,
+              "text": "You only really get proficient after many years in the job."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 313880,
+              "end_ms": 322040,
+              "text": "Am I right in saying you can divide what you do into two distinct methods, simultaneous and consecutive interpreting?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 322540,
+              "end_ms": 323120,
+              "text": "That's right."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 323720,
+              "end_ms": 329280,
+              "text": "The techniques you use are different, and a lot of interpreters will say one is easier than the other."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 329280,
+              "end_ms": 330480,
+              "text": "Less stressful."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 331340,
+              "end_ms": 340020,
+              "text": "Simultaneous interpreting, putting someone's words into another language more or less as they speak, sounds to me like the more difficult."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 340620,
+              "end_ms": 342180,
+              "text": "Well, actually no."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 342640,
+              "end_ms": 347220,
+              "text": "Most people in the business would agree that consecutive interpreting is the more stressful."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 347820,
+              "end_ms": 357820,
+              "text": "You have to wait for the speaker to deliver quite a chunk of language before you then put it into the second language, which puts your short-term memory under intense stress."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 357820,
+              "end_ms": 359760,
+              "text": "You make notes, I presume."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 360240,
+              "end_ms": 360680,
+              "text": "Absolutely."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 361320,
+              "end_ms": 368160,
+              "text": "Anything like numbers, names, places have to be noted down, but the rest is never translated word for word."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 368680,
+              "end_ms": 372480,
+              "text": "You have to find a way of summarizing it so that the message is there."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 373300,
+              "end_ms": 381180,
+              "text": "Turning every single word into the target language would put too much strain on the interpreter and slow down the whole process too much."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 381180,
+              "end_ms": 388120,
+              "text": "But, with simultaneous interpreting, you start translating almost as soon as the other person starts speaking."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 388720,
+              "end_ms": 390940,
+              "text": "You must have some preparation beforehand."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 391740,
+              "end_ms": 396860,
+              "text": "Well, hopefully the speakers will let you have an outline of the topic a day or two in advance."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 397600,
+              "end_ms": 402380,
+              "text": "You have a little time to do research, prepare technical expressions, and so on."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 403340,
+              "end_ms": 407160,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 407160,
+              "end_ms": 409120,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 409820,
+              "end_ms": 411940,
+              "text": "What are the speakers mainly talking about?"
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 427340,
+              "end_ms": 428240,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 428800,
+              "end_ms": 431200,
+              "text": "What does the man think of Dana's profession?"
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 446640,
+              "end_ms": 447560,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 448240,
+              "end_ms": 451400,
+              "text": "What does Dana say about the interpreters she knows?"
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 467060,
+              "end_ms": 467920,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 468760,
+              "end_ms": 472280,
+              "text": "What do most interpreters think of consecutive interpreting?"
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 487920,
+              "end_ms": 488920,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 489900,
+              "end_ms": 490540,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 490900,
+              "end_ms": 493760,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 494600,
+              "end_ms": 498460,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 499240,
+              "end_ms": 502780,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 503800,
+              "end_ms": 511400,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 512120,
+              "end_ms": 517460,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 518560,
+      "audio_end_ms": 930600,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 518560,
+          "audio_end_ms": 694300,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It might affect mothers'health.",
+                "B": "It might disturb infants'sleep.",
+                "C": "It might increase the risk of infants, death.",
+                "D": "It might increase mothers'mental distress."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 630600,
+              "audio_end_ms": 652420
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Mothers who breast-feed their babies have a harder time falling asleep.",
+                "B": "Mothers who sleep with their babies need a little more sleep each night.",
+                "C": "Sleeping patterns of mothers greatly affect their newborn babies'health.",
+                "D": "Sleeping with infants in the same room has a negative impact on mothers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 652420,
+              "audio_end_ms": 672680
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Change their sleep patterns to adapt to their newborn babies'.",
+                "B": "Sleep in the same room but not in the same bed as their babies.",
+                "C": "Sleep in the same house but not in the same room as their babies.",
+                "D": "Take precautions to reduce the risk of sudden infant death syndrome."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 672680,
+              "audio_end_ms": 694300
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 92,
+              "start_ms": 518560,
+              "end_ms": 519340,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 520380,
+              "end_ms": 531100,
+              "text": "Mothers have been warned for years that sleeping with their newborn infant is a bad idea, because it increases the risk that the baby might die unexpectedly during the night."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 531920,
+              "end_ms": 541860,
+              "text": "But now, Israeli researchers are reporting that even sleeping in the same room can have negative consequences, not for the child, but for the mother."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 543080,
+              "end_ms": 553260,
+              "text": "Mothers who slept in the same room as their infants, whether in the same bed, or just the same room, had poorer sleep than mothers whose babies slept elsewhere in the house."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 554160,
+              "end_ms": 562600,
+              "text": "They woke up more frequently, were awake approximately 20 minutes longer per night, and had shorter periods of uninterrupted sleep."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 563500,
+              "end_ms": 570920,
+              "text": "These results held true, even taking into account that many of the women in the study were breastfeeding their babies."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 571940,
+              "end_ms": 578960,
+              "text": "Infants on the other hand didn't appear to have worse sleep, whether they slept in the same or different room from their mothers."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 580080,
+              "end_ms": 589240,
+              "text": "The researchers acknowledged that since the families they studied were all middle-class Israelis, it's possible the results would be different in different cultures."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 590420,
+              "end_ms": 603500,
+              "text": "Lead author, Liat Tikotzky, wrote in an email that the research team also didn't measure fathers' sleep, so it's possible that their sleep patterns could also be causing the sleep disruptions for moms."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 604760,
+              "end_ms": 616900,
+              "text": "Right now, to reduce the risk of sudden infant death syndrome, the American Academy of Pediatrics recommends that mothers not sleep in the same bed as their babies, but sleep in the same room."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 617760,
+              "end_ms": 624200,
+              "text": "The Israeli study suggests that doing so may be best for the baby, but may take a toll on mom."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 625460,
+              "end_ms": 629620,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 629620,
+              "end_ms": 631520,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 632220,
+              "end_ms": 636820,
+              "text": "What is the long-held view about mothers sleeping with newborn babies?"
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 652240,
+              "end_ms": 653260,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 653960,
+              "end_ms": 656880,
+              "text": "What do the Israeli researchers' findings show?"
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 672480,
+              "end_ms": 673420,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 674320,
+              "end_ms": 678700,
+              "text": "What does the American Academy of Pediatrics recommend mothers do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 694300,
+          "audio_end_ms": 930600,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "A lot of native languages have already died out in the US.",
+                "B": "The US ranks first in the number of endangered languages.",
+                "C": "The efforts to preserve Indian languages have proved fruitless.",
+                "D": "More money is needed to record the native languages in the US."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 820220,
+              "audio_end_ms": 839300
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To set up more language schools.",
+                "B": "To document endangered languages.",
+                "C": "To educate native American children.",
+                "D": "To revitalise America's native languages."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 839300,
+              "audio_end_ms": 860360
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "The US govemment's policy of Americanising Indian children.",
+                "B": "The failure of American Indian languages to gain an official status.",
+                "C": "The US government's unwillingness to spend money educating Indians.",
+                "D": "The long-time isolation of American Indians from the outside world."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 860360,
+              "audio_end_ms": 881720
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It is being utilised to teach native languages.",
+                "B": "It tells traditional stories during family time.",
+                "C": "It speeds up the extinction of native languages.",
+                "D": "It is widely used in language immersion schools."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 881720,
+              "audio_end_ms": 930600
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 110,
+              "start_ms": 694300,
+              "end_ms": 695140,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 695910,
+              "end_ms": 696740,
+              "text": "The U.S."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 696980,
+              "end_ms": 711540,
+              "text": "has already lost more than a third of the native languages that existed before European colonization, and the remaining 192 are classed by UNESCO as ranging between unsafe and extinct."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 712950,
+              "end_ms": 722920,
+              "text": "We need more funding and more effort to return these languages to everyday use, says Fred Nahwooks of the National Museum of the American Indian."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 722920,
+              "end_ms": 730600,
+              "text": "We are making progress, but money needs to be spent on revitalizing languages, not just documenting them."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 731920,
+              "end_ms": 743240,
+              "text": "Some 40 languages, mainly in California and Oklahoma, where thousands of Indians were forced to relocate in the 19th century, have fewer than 10 native speakers."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 744120,
+              "end_ms": 753560,
+              "text": "Part of the issue is that tribal groups themselves don't always believe their languages are endangered until they are down to the last handful of speakers."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 754360,
+              "end_ms": 766540,
+              "text": "But progress is being made through immersion schools, because if you teach children when they are young, it will stay with them as adults, and that's the future, says Mr. Nahwooks, a Comanche Indian."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 767900,
+              "end_ms": 779080,
+              "text": "Such schools have become a model in Hawaii, but the islanders' local language is still classed by UNESCO as critically endangered because only 1,000 people speak it."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 779080,
+              "end_ms": 784180,
+              "text": "The decline in American Indian languages has historical roots."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 784960,
+              "end_ms": 794120,
+              "text": "In the mid-19th century, the US government adopted a policy of Americanizing Indian children by removing them from their homes and culture."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 795360,
+              "end_ms": 799280,
+              "text": "Within a few generations, most had forgotten their native tongues."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 800520,
+              "end_ms": 803640,
+              "text": "Another challenge to language survival is television."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 803640,
+              "end_ms": 813660,
+              "text": "It has brought English into homes and pushed out traditional storytelling and family time together, accelerating the extinction of native languages."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 814860,
+              "end_ms": 818980,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 819820,
+              "end_ms": 820980,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 821860,
+              "end_ms": 823480,
+              "text": "What do we learn from the report?"
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 839100,
+              "end_ms": 840160,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 840920,
+              "end_ms": 844580,
+              "text": "For what purpose does Fred Nahwooks appeal for more funding?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 860160,
+              "end_ms": 861160,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 861880,
+              "end_ms": 865920,
+              "text": "What is the historical cause of the decline in American Indian languages?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 881520,
+              "end_ms": 882560,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 883180,
+              "end_ms": 885840,
+              "text": "What does the speaker say about television?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 901760,
+              "end_ms": 902680,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 903400,
+              "end_ms": 904100,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 904700,
+              "end_ms": 911740,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 912660,
+              "end_ms": 914900,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 916020,
+              "end_ms": 923320,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 923320,
+              "end_ms": 929100,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 930600,
+      "audio_end_ms": 1688616,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 930600,
+          "audio_end_ms": 1184920,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It pays them up to half of their previous wages while they look for work.",
+                "B": "It covers their mortgage payments and medical expenses for 99 weeks.",
+                "C": "It pays their living expenses until they find employment again.",
+                "D": "It provides them with the basic necessities of everyday life."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1117660,
+              "audio_end_ms": 1137840
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Creating jobs for the huge army of unemployed workers.",
+                "B": "Providing training and guidance for unemployed workers.",
+                "C": "Convincing local lawmakers to extend unemployment benefits.",
+                "D": "Raising funds to help those having no unemployment insurance."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1137840,
+              "audio_end_ms": 1160320
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "To offer them loans they need to start their own businesses.",
+                "B": "To allow them to postpone their monthly mortgage payments.",
+                "C": "To create more jobs by encouraging private investments in local companies.",
+                "D": "To encourage big businesses to hire back workers with government subsidies."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1160320,
+              "audio_end_ms": 1184920
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 139,
+              "start_ms": 930600,
+              "end_ms": 931780,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 933020,
+              "end_ms": 939920,
+              "text": "Craig Rosen lost his job as a sales manager nearly three years ago and is still unemployed."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 940460,
+              "end_ms": 948840,
+              "text": "It literally is like something in a dream to remember what it's like to actually be able to go out and put in a day's work and receive a day's pay."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 949740,
+              "end_ms": 955180,
+              "text": "At first, Rosen bought groceries and made house payments with the help from unemployment insurance."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 955180,
+              "end_ms": 961240,
+              "text": "It pays laid-off workers up to half of their previous wages while they look for work."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 961800,
+              "end_ms": 966600,
+              "text": "But now that insurance has run out for him, and he has to make tough choices."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 967460,
+              "end_ms": 972360,
+              "text": "He's cut back on medications, and he no longer helps support his disabled mother."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 972980,
+              "end_ms": 974780,
+              "text": "It is a devastating experience."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 975960,
+              "end_ms": 981500,
+              "text": "New research says the US recession is now over, but many people remain unemployed,"
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 981500,
+              "end_ms": 985100,
+              "text": "and unemployed workers face difficult odds."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 985480,
+              "end_ms": 996900,
+              "text": "There is literally only one job opening for every five unemployed workers, so four out of five unemployed workers have actually no chance of finding a new job."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 998300,
+              "end_ms": 1006340,
+              "text": "Businesses have downsized or shut down across America, leaving fewer job opportunities for those in search of work."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1007280,
+              "end_ms": 1019840,
+              "text": "Experts who monitor unemployment statistics here in Bucks County, Pennsylvania say about 28,000 people are unemployed, and many of them are jobless due to no fault of their own."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1020960,
+              "end_ms": 1024040,
+              "text": "That's where the Bucks County CareerLink comes in."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1024900,
+              "end_ms": 1033120,
+              "text": "Local Director Elizabeth Walsh says they provide training and guidance to help unemployed workers find local job opportunities."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1033120,
+              "end_ms": 1040000,
+              "text": "So here's the job opening, here's the job seeker, match them together under one roof, she says."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1040740,
+              "end_ms": 1045480,
+              "text": "But the lack of work opportunities in Bucks County limits how much she can help."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1046560,
+              "end_ms": 1049460,
+              "text": "Rosen says he hopes Congress will take action."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1050420,
+              "end_ms": 1060220,
+              "text": "This month, he launched the 99ers Union, an umbrella organization of 18 Internet-based grassroots groups of 99ers."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1060220,
+              "end_ms": 1065840,
+              "text": "Their goal is to convince lawmakers to extend unemployment benefits."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1066820,
+              "end_ms": 1075480,
+              "text": "But Pennsylvania State Representative Scott Petri says governments simply do not have enough money to extend unemployment insurance."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1076540,
+              "end_ms": 1086280,
+              "text": "He thinks the best way to help the long-term unemployed is to allow private citizens to invest in local companies that can create more jobs."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1086880,
+              "end_ms": 1091920,
+              "text": "But the boost in investor confidence needed for the plan to work will take time."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1092720,
+              "end_ms": 1097900,
+              "text": "Time that Rosen says still requires him to buy food and make monthly mortgage payments."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1099020,
+              "end_ms": 1106740,
+              "text": "Rosen says he'll use the last of his savings to try to hang onto the home he worked for more than 20 years to buy."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1107580,
+              "end_ms": 1111560,
+              "text": "But once that money is gone, he says he doesn't know what he'll do."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1111560,
+              "end_ms": 1116540,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1117140,
+              "end_ms": 1118600,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1119440,
+              "end_ms": 1122320,
+              "text": "How does unemployment insurance help the unemployed?"
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1137640,
+              "end_ms": 1138720,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1139680,
+              "end_ms": 1144480,
+              "text": "What is local director Elizabeth Walsh of the Bucks County CareerLink doing?"
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1160120,
+              "end_ms": 1161080,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1162120,
+              "end_ms": 1168960,
+              "text": "What does Pennsylvania State Representative Scott Petri say is the best way to help the long-term unemployed?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1184920,
+          "audio_end_ms": 1438160,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They measured the depths of sea water.",
+                "B": "They analyzed the water content.",
+                "C": "They explored the ocean floor.",
+                "D": "They investigated the ice."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1356080,
+              "audio_end_ms": 1376980
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Eighty percent of the ice disappears in summer time.",
+                "B": "Most of the ice was accumulated over the past centuries.",
+                "C": "The ice ensures the survival of many endangered species.",
+                "D": "The ice decrease is more evident than previously thought."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1376980,
+              "audio_end_ms": 1397220
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Arctic ice is a major source of the world's fresh water.",
+                "B": "The melting Arctic ice has drowned many coastal cities.",
+                "C": "The decline of Arctic ice is irreversible.",
+                "D": "Arctic ice is essential to human survival."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1397220,
+              "audio_end_ms": 1418340
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "It will do a lot of harm to mankind.",
+                "B": "There is no easy way to understand it.",
+                "C": "It will advance nuclear technology.",
+                "D": "There is no easy technological solution to it."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1418340,
+              "audio_end_ms": 1438160
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 172,
+              "start_ms": 1184920,
+              "end_ms": 1198100,
+              "text": "Earlier this year, British explorer Pen Hadow and his team trekked for three months across the frozen Arctic Ocean, taking measurements and recording observations about the ice."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1198860,
+              "end_ms": 1209840,
+              "text": "Well, we'd been led to believe that we would encounter a good proportion of this older, thicker, technically multi-year ice that's been around for a few years and just gets thicker and thicker."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1210480,
+              "end_ms": 1213780,
+              "text": "We actually found there wasn't any multi-year ice at all."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1214560,
+              "end_ms": 1226540,
+              "text": "Satellite observations and submarine surveys over the past few years had shown less ice in the polar region, but the recent measurements show the loss is more pronounced than previously thought."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1226920,
+              "end_ms": 1236880,
+              "text": "We're looking at roughly an 80% loss of ice cover on the Arctic Ocean in 10 years, roughly 10 years, and 100% loss in nearly 20 years."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1236880,
+              "end_ms": 1246960,
+              "text": "Cambridge scientist Peter Wadhams, who's been measuring and monitoring the Arctic since 1971, says the decline is irreversible."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1247360,
+              "end_ms": 1250180,
+              "text": "The more you lose, the more open water is created."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1250740,
+              "end_ms": 1254000,
+              "text": "The more warming goes on in that open water during the summer."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1254540,
+              "end_ms": 1258780,
+              "text": "The less ice forms in the winter, the more melt there is the following summer."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1259600,
+              "end_ms": 1264640,
+              "text": "It becomes a breakdown process where everything ends up accelerating until it's all gone."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1264640,
+              "end_ms": 1272060,
+              "text": "Martin Sommerkorn runs the Arctic program for the environmental charity, the World Wildlife Fund."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1272420,
+              "end_ms": 1279740,
+              "text": "The Arctic sea ice holds a central position in the Earth's climate system, and it's deteriorating faster than expected."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1280560,
+              "end_ms": 1287100,
+              "text": "Actually, it has to translate into more urgency to deal with the climate change problem and reduce emissions."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1287820,
+              "end_ms": 1298200,
+              "text": "Sommerkorn says a plan to reduce greenhouse gas emissions, blamed for global warming, needs to come out of the Copenhagen climate change summit in December."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1298780,
+              "end_ms": 1302820,
+              "text": "We have to basically achieve there the commitment to deal with the problem now."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1303360,
+              "end_ms": 1304300,
+              "text": "That's the minimum."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1305080,
+              "end_ms": 1309020,
+              "text": "We have to do that equitably, and we have to find a commitment that is quick."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1309960,
+              "end_ms": 1312100,
+              "text": "Wadhams echoes the need for urgency."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1312640,
+              "end_ms": 1317620,
+              "text": "The carbon that we've put into the atmosphere keeps having a warming effect for 100 years."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1318200,
+              "end_ms": 1325520,
+              "text": "So we have to cut back rapidly now, because it will take a long time to work its way through into a response by the atmosphere."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1326340,
+              "end_ms": 1330060,
+              "text": "We can't switch off global warming just by being good in the future."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1330580,
+              "end_ms": 1332320,
+              "text": "We have to start being good now."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1333180,
+              "end_ms": 1337760,
+              "text": "Wadhams says there is no easy technological fix to climate change."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1338300,
+              "end_ms": 1349340,
+              "text": "He and other scientists say there are basically two options to replacing fossil fuels: generating energy with renewables or embracing nuclear power."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1350720,
+              "end_ms": 1354940,
+              "text": "Questions 19 to 22 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1356080,
+              "end_ms": 1357020,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1357020,
+              "end_ms": 1361200,
+              "text": "What did Pen Hadow and his team do in the Arctic Ocean?"
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1376800,
+              "end_ms": 1377780,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1378580,
+              "end_ms": 1381300,
+              "text": "What does the report say about the Arctic region?"
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1397040,
+              "end_ms": 1398140,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1399000,
+              "end_ms": 1402620,
+              "text": "What does Cambridge scientist Peter Wadhams say in his study?"
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1418140,
+              "end_ms": 1419220,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1420020,
+              "end_ms": 1422360,
+              "text": "How does Peter Wadhams view climate change?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1438160,
+          "audio_end_ms": 1688616,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "The reason why New Zealand children seem to have better self-control.",
+                "B": "The relation between children's self-control and their future success.",
+                "C": "The health problems of children raised by a single parent.",
+                "D": "The deciding factor in children's academic performance."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1623940,
+              "audio_end_ms": 1643700
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Children raised by single parents will have a hard time in their thirties.",
+                "B": "Those with a criminal record mostly come from single parent families.",
+                "C": "Parents must learn to exercise self-control in front of their children.",
+                "D": "Lack of self-control in parents is a disadvantage for their children."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1643700,
+              "audio_end_ms": 1663820
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Self-control can be improved through education.",
+                "B": "Self-control can improve one's financial situation.",
+                "C": "Self-control problems may be detected early in children.",
+                "D": "Self-control problems will diminish as one grows up."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1663820,
+              "audio_end_ms": 1688616
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 205,
+              "start_ms": 1438160,
+              "end_ms": 1438980,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1439760,
+              "end_ms": 1444940,
+              "text": "From a very early age, some children exhibit better self-control than others."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1445740,
+              "end_ms": 1459120,
+              "text": "Now a new study that began with about 1,000 children in New Zealand has tracked how a child's low self-control can predict poor health, money troubles, and even a criminal record in their adult years."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1460160,
+              "end_ms": 1463740,
+              "text": "Researchers have been studying this group of children for decades now."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1463740,
+              "end_ms": 1470000,
+              "text": "Some of their earliest observations have to do with the level of self-control the youngsters displayed."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1470820,
+              "end_ms": 1479980,
+              "text": "Parents, teachers, even the kids themselves scored the youngsters on measures like acting before thinking and persistence in reaching goals."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1481000,
+              "end_ms": 1484760,
+              "text": "The children of the study are now adults in their 30s."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1484980,
+              "end_ms": 1496740,
+              "text": "Terrie Moffitt of Duke University and her research colleagues found that kids with self-control issues tended to grow up to become adults with a far more troubling set of issues to deal with."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1497700,
+              "end_ms": 1515840,
+              "text": "The children who had the lowest self-control when they were age 3 to 10, later on, had the most health problems in their 30s, and they had the worst financial situation, and they were more likely to have a criminal record and to be raising a child as a single parent on a very low income."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1516600,
+              "end_ms": 1526620,
+              "text": "Speaking from New Zealand via Skype, Moffitt explained that self-control problems were widely observed and weren't just a feature of a small group of misbehaving kids."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1527000,
+              "end_ms": 1533920,
+              "text": "Even the children who had above-average self-control as preschoolers could have benefited from more self-control training."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1534500,
+              "end_ms": 1540980,
+              "text": "They could have improved their financial situation and their physical and mental health situation 30 years later."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1541620,
+              "end_ms": 1549000,
+              "text": "So children with minor self-control problems were likely as adults to have minor health problems and so on."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1549960,
+              "end_ms": 1563220,
+              "text": "Moffitt said it's still unclear why some children have better self-control than others, though she says other researchers have found that it's mostly a learned behavior, with relatively little genetic influence."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1564100,
+              "end_ms": 1573600,
+              "text": "But good self-control can be said to run in families in that children who have good self-control are more likely to grow up to be healthy and prosperous parents."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1574320,
+              "end_ms": 1596580,
+              "text": "Whereas some of the low self-control study members are more likely to be a single parent with a very low income and the parent is in poor health and likely to be a heavy substance abuser, so that's not a good atmosphere for a child, so it looks as though self-control is something that in one generation can disadvantage the next generation."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1597120,
+              "end_ms": 1605280,
+              "text": "But the good news is that Moffitt says self-control can be taught by parents and through school curricula that have proved to be effective."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1606520,
+              "end_ms": 1616760,
+              "text": "Terrie Moffitt's paper on the link between childhood self-control and adult status decades later is published in the Proceedings of the National Academy of Sciences."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1617560,
+              "end_ms": 1622520,
+              "text": "Questions 23 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1623820,
+              "end_ms": 1624920,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1625840,
+              "end_ms": 1627620,
+              "text": "What is the new study about?"
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1643500,
+              "end_ms": 1644720,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1645420,
+              "end_ms": 1647580,
+              "text": "What does the study seem to show?"
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1663620,
+              "end_ms": 1664900,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1665400,
+              "end_ms": 1669040,
+              "text": "What does Moffitt say is the good news from their study?"
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1685120,
+              "end_ms": 1687300,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2016-06_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "9cf7cfbd907fe7562a287559d9187d18e4c6cb1d2fe27a7b883a69b74092cf85",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2016-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2016-06_02/meta.json",
+    "pdf_sha256": "10d7cd6349b1e1a78a2a26942e397def6067132c2a4d5faba6e68b94c6813ffd",
+    "meta_sha256": "a024257836afd3a34384c15e23fb24b41d7ce8e68f166c5d7ccbd1962a8c2f93",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "9cf7cfbd907fe7562a287559d9187d18e4c6cb1d2fe27a7b883a69b74092cf85",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2016-06_02/audio.mp3",
+    "generated_at": "2026-10-09T15:55:40.289379+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1688616,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:14:54.174497+00:00"
+  }
+}

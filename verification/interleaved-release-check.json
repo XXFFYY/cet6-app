@@ -1,0 +1,103 @@
+{
+  "task": "cet6-vocab-interleaved-and-audio-preload-20261013",
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8",
+  "publishedAt": "2026-10-13T01:25:59.241533+00:00",
+  "publishedFileHashMatches": true,
+  "build": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "unitSuites": 17,
+  "unitChecks": 145,
+  "currentBuildChecks": {
+    "interleaved-acceptance.json": {
+      "passed": true,
+      "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8"
+    },
+    "interleaved-public-acceptance.json": {
+      "passed": true,
+      "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8"
+    },
+    "webaudio-chromium-local-acceptance.json": {
+      "passed": true,
+      "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8"
+    },
+    "webaudio-webkit-local-acceptance.json": {
+      "passed": true,
+      "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8"
+    },
+    "webaudio-chromium-live.json": {
+      "passed": true,
+      "sha256": "d33b0203df8131222952df49027d16bafe276d8e5c936b9d8a7ae95bd783cba8"
+    }
+  },
+  "earlierPassingRegressions": {
+    "transition-cooldown-acceptance.json": {
+      "passed": true,
+      "sha256": "6d9b3ba7efebcc3c0bd99f3b76ffc5a8d7c10ca899f7e6b38941ddfe9cc4e96c"
+    },
+    "vocabulary-ia-acceptance.json": {
+      "passed": true,
+      "sha256": "6d9b3ba7efebcc3c0bd99f3b76ffc5a8d7c10ca899f7e6b38941ddfe9cc4e96c"
+    },
+    "p4-step2-acceptance.json": {
+      "passed": true,
+      "sha256": "6d9b3ba7efebcc3c0bd99f3b76ffc5a8d7c10ca899f7e6b38941ddfe9cc4e96c"
+    },
+    "p4-step3-acceptance.json": {
+      "passed": true,
+      "sha256": "6d9b3ba7efebcc3c0bd99f3b76ffc5a8d7c10ca899f7e6b38941ddfe9cc4e96c"
+    },
+    "vocabulary-books-public-acceptance.json": {
+      "passed": true,
+      "sha256": "94ce69d26491911831dbc803f7272f4c51d4bb87e91a71d521417274ace46c53"
+    },
+    "webaudio-webkit-live.json": {
+      "passed": true,
+      "sha256": "94ce69d26491911831dbc803f7272f4c51d4bb87e91a71d521417274ace46c53"
+    }
+  },
+  "publicMetrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reviewBarrier": "49/53 held until 53/53",
+      "boards": 7,
+      "summaryReadOnly": true,
+      "coldResume": true,
+      "warmCardMs": 10.800000190734863,
+      "maxConcurrentProxyRequests": 3,
+      "quietPreload": true,
+      "dayArchive": true,
+      "scorePreserved": true,
+      "freshDayTask": true,
+      "noHorizontalOverflow320": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "reviewBarrier": "49/53 held until 53/53",
+      "boards": 7,
+      "summaryReadOnly": true,
+      "coldResume": true,
+      "warmCardMs": 10.199999809265137,
+      "maxConcurrentProxyRequests": 3,
+      "quietPreload": true,
+      "dayArchive": true,
+      "scorePreserved": true,
+      "freshDayTask": true,
+      "noHorizontalOverflow320": true
+    }
+  ],
+  "limits": [
+    "Spacing uses the available same-stage cards when fewer than five remain.",
+    "Warm-buffer playback is measured; cold caches and network failures still require loading/retries.",
+    "No physical iPhone audio hardware acceptance was performed."
+  ]
+}

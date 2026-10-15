@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "unitFiles": 9,
+  "unitChecks": 72,
+  "unitResults": [
+    {
+      "file": "test_ai_followup.cjs",
+      "passed": 5
+    },
+    {
+      "file": "test_dashboard_loading.cjs",
+      "passed": 5
+    },
+    {
+      "file": "test_shanbay.cjs",
+      "passed": 8
+    },
+    {
+      "file": "test_shanbay_strategy.cjs",
+      "passed": 19
+    },
+    {
+      "file": "test_shanbay_strict_storage.cjs",
+      "passed": 8
+    },
+    {
+      "file": "test_study_audio.cjs",
+      "passed": 4
+    },
+    {
+      "file": "test_study_p4.cjs",
+      "passed": 9
+    },
+    {
+      "file": "test_vocabulary_ia.cjs",
+      "passed": 6
+    },
+    {
+      "file": "test_weakness_analysis.cjs",
+      "passed": 8
+    }
+  ],
+  "vocabularyIARegression": true,
+  "contextReturnOffsetErrors": [
+    0,
+    0
+  ],
+  "publicPreviewScrollVerification": true,
+  "sha256": "58b406ec8d6ea0f69b7d5aa7baeafd90e327cc7fabc70593a21ef38d8dd55bef"
+}

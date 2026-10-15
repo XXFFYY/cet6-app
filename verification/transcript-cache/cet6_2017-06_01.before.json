@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2017-06_01",
+  "meta": {
+    "title": "2017年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2017-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1607785
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2017-06/01/87a1eeb49dab3be17eddc06c2c2a10c4.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 42000,
+      "audio_end_ms": 509280,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 42000,
+          "audio_end_ms": 268020,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Doing enjoyable work.",
+                "B": "Having friendly colleagues.",
+                "C": "Earning a competitive salary.",
+                "D": "Working for supportive bosses."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 191280,
+              "audio_end_ms": 209960
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "31%.",
+                "B": "20%.",
+                "C": "25%.",
+                "D": "73%."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 209960,
+              "audio_end_ms": 230020
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Those of a small size.",
+                "B": "Those run by women.",
+                "C": "Those that are well managed.",
+                "D": "Those full of skilled workers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 230020,
+              "audio_end_ms": 248140
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "They can hop from job to job easily.",
+                "B": "They can win recognition of their work.",
+                "C": "They can better balance work and life.",
+                "D": "They can take on more than one job."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 248140,
+              "audio_end_ms": 268020
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 268020,
+          "audio_end_ms": 509280,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It is a book of European history.",
+                "B": "It is an introduction to music.",
+                "C": "It is about the city of Bruges.",
+                "D": "It is a collection of photos."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 406020,
+              "audio_end_ms": 424400
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "When painting the concert hall of Bruges.",
+                "B": "When vacationing in an Italian coastal city.",
+                "C": "When taking pictures for a concert catalogue.",
+                "D": "When writing about Belgium’s coastal regions."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 424400,
+              "audio_end_ms": 442000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "The entire European coastline will be submerged.",
+                "B": "The rich heritage of Europe will be lost completely.",
+                "C": "The seawater of Europe will be seriously polluted.",
+                "D": "The major European scenic spots will disappear."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 442000,
+              "audio_end_ms": 460280
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Its waterways are being increasingly polluted.",
+                "B": "People cannot get around without using boats.",
+                "C": "It attracts large numbers of tourists from home and abroad.",
+                "D": "Tourists use wooden paths to reach their hotels in the morning."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 460280,
+              "audio_end_ms": 509280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 509280,
+      "audio_end_ms": 908820,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 509280,
+          "audio_end_ms": 700600,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They make careful preparations beforehand.",
+                "B": "They take too many irrelevant factors into account.",
+                "C": "They spend too much time anticipating their defeat.",
+                "D": "They try hard to avoid getting off on the wrong foot."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 626260,
+              "audio_end_ms": 644720
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "A person’s nervous system is more complicated than imagined.",
+                "B": "Golfers usually have positive mental images of themselves.",
+                "C": "Mental images often interfere with athletes’performance.",
+                "D": "Thinking has the same effect on the nervous system as doing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 644720,
+              "audio_end_ms": 663380
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Anticipate possible problems.",
+                "B": "Make a list of do’s and don’ts.",
+                "C": "Picture themselves succeeding.",
+                "D": "Try to appear more professional."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 663380,
+              "audio_end_ms": 682700
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "She wore a designer dress.",
+                "B": "She won her first jury trial.",
+                "C": "She did not speak loud enough.",
+                "D": "She presented moving pictures."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 682700,
+              "audio_end_ms": 700600
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 700600,
+          "audio_end_ms": 908820,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "Its long-term effects are yet to be proved.",
+                "B": "Its health benefits have been overestimated.",
+                "C": "It helps people to avoid developing breast cancer.",
+                "D": "It enables patients with diabetes to recover sooner."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 820700,
+              "audio_end_ms": 840400
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It focused on their ways of life during young adulthood.",
+                "B": "It tracked their change in food preferences for 20 years.",
+                "C": "It focused on their difference from men in fiber intake.",
+                "D": "It tracked their eating habits since their adolescence."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 840400,
+              "audio_end_ms": 859560
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Fiber may help to reduce hormones in the body.",
+                "B": "Fiber may bring more benefits to women than men.",
+                "C": "Fiber may improve the function of heart muscles.",
+                "D": "Fiber may make blood circulation more smooth."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 859560,
+              "audio_end_ms": 908820
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 908820,
+      "audio_end_ms": 1607785,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 908820,
+          "audio_end_ms": 1134580,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Observing the changes in marketing.",
+                "B": "Conducting research on consumer behaviour.",
+                "C": "Studying the hazards of young people drinking.",
+                "D": "Investigating the impact of media on government."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1079820,
+              "audio_end_ms": 1097960
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It is the cause of many street riots.",
+                "B": "It is getting worse year by year.",
+                "C": "It is a chief concern of parents.",
+                "D": "It is an act of socialising."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1097960,
+              "audio_end_ms": 1116220
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They spent a week studying their own purchasing behaviour.",
+                "B": "They researched the impact of mobile phones on young people.",
+                "C": "They analysed their family budgets over the years.",
+                "D": "They conducted a thorough research on advertising."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1116220,
+              "audio_end_ms": 1134580
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1134580,
+          "audio_end_ms": 1371760,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is helping its banks to improve efficiency.",
+                "B": "It is trying hard to do away with dirty money.",
+                "C": "It is the first country to use credit cards in the world.",
+                "D": "It is likely to give up paper money in the near future."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1298100,
+              "audio_end_ms": 1315200
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Whether it is possible to travel without carrying any physical currency.",
+                "B": "Whether it is possible to predict how much money one is going to spend.",
+                "C": "Whether the absence of physical currency causes a person to spend more.",
+                "D": "Whether the absence of physical currency is going to affect everyday life."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1315200,
+              "audio_end_ms": 1333720
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "There was no food service on the train.",
+                "B": "The service on the train was not good.",
+                "C": "The restaurant car accepted cash only.",
+                "D": "The cash in her handbag was missing."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1333720,
+              "audio_end_ms": 1352080
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "By putting money into envelopes.",
+                "B": "By drawing money week by week.",
+                "C": "By limiting their day-to-day spending.",
+                "D": "By refusing to buy anything on credit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1352080,
+              "audio_end_ms": 1371760
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1371760,
+          "audio_end_ms": 1607785,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "Population explosion.",
+                "B": "Chronic hunger.",
+                "C": "Extinction of rare species.",
+                "D": "Environmental deterioration."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1543600,
+              "audio_end_ms": 1564000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They contribute to overpopulation.",
+                "B": "About half of them are unintended.",
+                "C": "They have been brought under control.",
+                "D": "The majority of them tend to end halfway."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1564000,
+              "audio_end_ms": 1583200
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "It is essential to the wellbeing of all species on earth.",
+                "B": "It is becoming a subject of interdisciplinary research.",
+                "C": "It is neglected in many of the developing countries.",
+                "D": "It is beginning to attract postgraduates’attention."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1583200,
+              "audio_end_ms": 1607785
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2017-06_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "a8000ea95aa669ab4205939ae86fa0faace43b75797d97852678c2c589ba4e38",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2017-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2017-06_01/meta.json",
+    "pdf_sha256": "216d0376df880ab7eae1a16bbf98d13e904a04a6e48a9b388d5feb2813411fb8",
+    "meta_sha256": "ca3ee8ff8b2dff355a0241603d6b26b2c720c54fcdd669772a4bb013d8c129ec",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

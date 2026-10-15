@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:46567/files/cet6-app.html",
+  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "checks": [
+    "chromium: cached comparison without a definition gets offline Chinese definition; all examples and More precede the comparison card, notebook follows, both gaps are exactly 20px without overflow; generic analysis heading and dynamic book/fallback dialog titles have no algorithm hints",
+    "chromium: a failure in the last planned group creates the next hidden review; pass 1 books +2/+3 and survives closing, cold reload and pending advance without early daily completion; progress is verified from session state while mechanism text stays absent",
+    "chromium: tail recall alternates without intermediate summaries; again resets the streak, exactly three goods show one final summary, Finish closes study and opens vocabulary-only check-in, dismissal lands on Dashboard",
+    "webkit: cached comparison without a definition gets offline Chinese definition; all examples and More precede the comparison card, notebook follows, both gaps are exactly 20px without overflow; generic analysis heading and dynamic book/fallback dialog titles have no algorithm hints",
+    "webkit: a failure in the last planned group creates the next hidden review; pass 1 books +2/+3 and survives closing, cold reload and pending advance without early daily completion; progress is verified from session state while mechanism text stays absent",
+    "webkit: tail recall alternates without intermediate summaries; again resets the streak, exactly three goods show one final summary, Finish closes study and opens vocabulary-only check-in, dismissal lands on Dashboard"
+  ],
+  "metrics": [
+    {
+      "engine": "chromium",
+      "width": 390,
+      "reservation": 5,
+      "rounds": [
+        {
+          "pass": 1,
+          "round": 6,
+          "target": 8
+        },
+        {
+          "pass": 2,
+          "round": 8,
+          "target": 10
+        },
+        {
+          "pass": 3,
+          "round": 10,
+          "target": 10
+        }
+      ],
+      "geometry": {
+        "afterAllExamples": true,
+        "afterMore": true,
+        "beforeNotebook": true,
+        "topGap": 20,
+        "bottomGap": 20,
+        "noOverflow": true,
+        "definition": "adj. 效率高的"
+      }
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "reservation": 5,
+      "rounds": [
+        {
+          "pass": 1,
+          "round": 6,
+          "target": 9
+        },
+        {
+          "pass": 2,
+          "round": 9,
+          "target": 12
+        },
+        {
+          "pass": 3,
+          "round": 12,
+          "target": 12
+        }
+      ],
+      "geometry": {
+        "afterAllExamples": true,
+        "afterMore": true,
+        "beforeNotebook": true,
+        "topGap": 20,
+        "bottomGap": 20,
+        "noOverflow": true,
+        "definition": "adj. 效率高的"
+      }
+    }
+  ],
+  "errors": []
+}

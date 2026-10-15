@@ -1,0 +1,70 @@
+{
+  "passed": 7,
+  "checks": [
+    "actual exam word selection shows a speaker and uses only the word; expanding to a phrase hides it",
+    "full lookup exposes pronunciation for a single word and hides it for a phrase",
+    "notebook cards support manual word playback, omit phrase speakers and preserve delete/stage layout",
+    "first review card autoplays once; answer autoplays once; manual mouse/keyboard speaker clicks on both faces never flip the card",
+    "new and retry cards autoplay; cloze hides the word speaker until reveal; phrases are never spoken; completion cancels playback",
+    "a single-word again loop autoplays its new card exactly once; closing cancels the sound",
+    "play rejection safely falls back to en-US system speech; offline playback avoids online audio"
+  ],
+  "pageErrors": [],
+  "testUrl": "http://127.0.0.1:8080/files/cet6-app.html",
+  "screenshots": [
+    "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-popover-mobile.png",
+    "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-lookup-mobile.png",
+    "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-notebook-mobile.png",
+    "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-review-front-mobile.png",
+    "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-review-back-mobile.png"
+  ],
+  "audioBackend": "mocked Audio and SpeechSynthesis; actual production UI",
+  "pronunciation": {
+    "urls": [
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=memory&type=2",
+      "https://dict.youdao.com/dictvoice?audio=memory&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+      "https://dict.youdao.com/dictvoice?audio=rights&type=2"
+    ],
+    "spoken": [
+      {
+        "text": "rights",
+        "lang": "en-US"
+      },
+      {
+        "text": "rights",
+        "lang": "en-US"
+      }
+    ],
+    "paused": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

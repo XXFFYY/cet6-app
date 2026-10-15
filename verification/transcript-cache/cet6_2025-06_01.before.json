@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-06_01",
+  "meta": {
+    "title": "2025年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2025-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1558016
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-06/01/6583d2c976e6e07442871262611ecd59.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39000,
+      "audio_end_ms": 450000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39000,
+          "audio_end_ms": 223000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Met the computer technician.",
+                "B": "Told the man about her trouble.",
+                "C": "Called the man’s company.",
+                "D": "Visited Alpha Maintenance."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 153000,
+              "audio_end_ms": 170000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Consulted someone in charge.",
+                "B": "Came as soon as possible.",
+                "C": "Informed the central office at once.",
+                "D": "Designated an engineer to the case."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 170000,
+              "audio_end_ms": 187000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Frustration.",
+                "B": "Intimidation.",
+                "C": "Desperation.",
+                "D": "Indignation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 187000,
+              "audio_end_ms": 206000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Whether the contents have been backed up.",
+                "B": "Whether they can find help somewhere else.",
+                "C": "Whether all data stored on the hard drive has got lost.",
+                "D": "Whether they need to wipe the system directories clean."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 206000,
+              "audio_end_ms": 223000
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 223000,
+          "audio_end_ms": 450000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It’s boring.",
+                "B": "It’s challenging.",
+                "C": "It’s a beautiful thing.",
+                "D": "It’s unlike most jobs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 346000,
+              "audio_end_ms": 364000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Arbitrating between disagreeing solicitors.",
+                "B": "Preventing disputes from escalating.",
+                "C": "Buying and selling property.",
+                "D": "Mediating land disputes."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 364000,
+              "audio_end_ms": 382000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Courts are intended for fixing major legal disputes.",
+                "B": "Courts are getting too bureaucratic to function.",
+                "C": "Courts can be frustrating and expensive.",
+                "D": "Courts can be frightening and arbitrary."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 382000,
+              "audio_end_ms": 402000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "The ability to make arguments in a unique way.",
+                "B": "The skill of preventing conflicts between parties concerned.",
+                "C": "The skill of foreseeing any potential stakes in their work.",
+                "D": "The ability to express themselves clearly and forcefully."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 402000,
+              "audio_end_ms": 450000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 450000,
+      "audio_end_ms": 846400,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 450000,
+          "audio_end_ms": 628000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They looked into the relationship between one’s prior knowledge and creativity.",
+                "B": "They offered novel ways to help older adults to keep their memories from aging.",
+                "C": "They proposed an explanation for old people’s difficulty in retrieving memories.",
+                "D": "They advanced a new model concerning human information storage and retrieval."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 572000,
+              "audio_end_ms": 592000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Young adults rely on memory while older adults keep notes as a reminder.",
+                "B": "Older adults often retrieve irrelevant memories along with what they want.",
+                "C": "Young adults accumulate knowledge much more quickly than older adults.",
+                "D": "Older adults generally perform cognitive tasks much slower than young adults."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 592000,
+              "audio_end_ms": 610000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They show preserved, and sometimes enhanced, creativity.",
+                "B": "They frequently suffer from disorderly crowded memories.",
+                "C": "They can rely on their accumulated wisdom in an emergency.",
+                "D": "They may well be served by forgetting their prior knowledge."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 610000,
+              "audio_end_ms": 628000
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 628000,
+          "audio_end_ms": 846400,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They are actually proud of the goods and services they produce.",
+                "B": "They are worried about being alienated from the outside world.",
+                "C": "They are rarely in control of many things related to their work.",
+                "D": "They are longing to share the profits made from their work."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 748000,
+              "audio_end_ms": 766000
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "The steady decrease in productivity.",
+                "B": "The adverse effect on physical health.",
+                "C": "The feeling of being time-poor.",
+                "D": "The rising economic inequality."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 766000,
+              "audio_end_ms": 785000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It alters the structure of work.",
+                "B": "It puts jobs and wages at risk.",
+                "C": "It liberates people from tedious and laborious work.",
+                "D": "It creates new work opportunities in the IT industry."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 785000,
+              "audio_end_ms": 802000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Finding meaning in work.",
+                "B": "Prioritizing life over work.",
+                "C": "Improving relationships in the community.",
+                "D": "Realizing one’s social value in the workplace."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 802000,
+              "audio_end_ms": 846400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 846400,
+      "audio_end_ms": 1558016,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 846400,
+          "audio_end_ms": 1090000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Affect our attitude to novel tasks.",
+                "B": "Distinguish us in the social world.",
+                "C": "Outweigh IQ in importance.",
+                "D": "Impact academic achievements."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1033000,
+              "audio_end_ms": 1052000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "By pressing a hidden button.",
+                "B": "By pushing a big button on top.",
+                "C": "By pressing two buttons at the same time.",
+                "D": "By helping the babies push the right button."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1052000,
+              "audio_end_ms": 1071000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Perform difficult tasks successfully just by observing how adults acted.",
+                "B": "Make generalizable inferences about persistence from a few examples.",
+                "C": "Adapt themselves to different social contexts.",
+                "D": "Work hard to interact with experimenters."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1071000,
+              "audio_end_ms": 1090000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1090000,
+          "audio_end_ms": 1309000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Offering advice on overcoming habitual lateness.",
+                "B": "Exemplifying various recreational opportunities.",
+                "C": "Scrutinizing individuals’defining traits.",
+                "D": "Suggesting ways for setting priorities."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1253000,
+              "audio_end_ms": 1271000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Make the breakfast simpler.",
+                "B": "Take the alarms seriously.",
+                "C": "Ready yourself in the early dawn.",
+                "D": "Get prepared the night before."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1271000,
+              "audio_end_ms": 1289000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Finish the prior task 30 minutes earlier.",
+                "B": "Keep ourselves from hitting a bump.",
+                "C": "Leave time in between activities.",
+                "D": "Try to avoid possible hold-ups."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1289000,
+              "audio_end_ms": 1309000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1309000,
+          "audio_end_ms": 1558016,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Their lifestyles vary.",
+                "B": "Their traits vary.",
+                "C": "They have different customs.",
+                "D": "They have different feels."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1478000,
+              "audio_end_ms": 1496000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They are not as willing to help strangers.",
+                "B": "They are not as patient with one another.",
+                "C": "They violate traffic rules more frequently.",
+                "D": "They become more easily irritated in public."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1496000,
+              "audio_end_ms": 1517000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It was practiced by Boston’s founding fathers.",
+                "B": "It is not deemed exotic by Proper Bostonians.",
+                "C": "It was adopted by Boston’s upper class.",
+                "D": "It is not part of Boston’s local culture."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1517000,
+              "audio_end_ms": 1537000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Stick to its own way of showing courtesy to strangers.",
+                "B": "Follow the examples set by Paris and New York City.",
+                "C": "Learn from the world’s major cities in promoting tourism.",
+                "D": "Take pride in its history and adhere to its cultural tradition."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1537000,
+              "audio_end_ms": 1558016
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2025-06_01/meta.json",
+    "pdf_sha256": "e9204d7d82b502a69898862bbcd794be019fe0977f28ab5d1ab4243d730cfc16",
+    "meta_sha256": "c84d4705affc70314d6f9820a6f35ffa2f8ec17444b9a61ace36c2c109c09f4c",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

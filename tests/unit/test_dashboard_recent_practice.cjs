@@ -1,0 +1,20 @@
+const assert=require('node:assert/strict'),{buildSync}=require('esbuild'),path=require('node:path');
+const root=path.resolve(__dirname,'../..');
+const code=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export * from './src/services/dashboardPlanner';"},bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
+const m={exports:{}};new Function('module','exports',code)(m,m.exports);const api=m.exports;
+const now=Date.now(),base={attempts:[],notebook:[],wrongQuestions:[],retests:{},book:null,progress:{}};
+const reading=api.readingUnits.find(u=>u.unitIndex===1&&u.paperId!=='cet6_2023-12_01'),audio=api.listeningUnits.find(u=>u.unitIndex===1);
+const r={paperId:reading.paperId,sectionMode:'sectionC',unitIndex:reading.unitIndex,questionNumber:reading.numbers[2],sentenceId:null,paragraphLetter:null,answered:0,correct:0,total:5,updatedAt:now-20};
+const l={paperId:audio.paperId,sectionIndex:audio.sectionIndex,unitIndex:audio.unitIndex,questionNumber:audio.numbers[0],sentenceId:null,timeMs:120000,updatedAt:now-10};
+const answers=Object.fromEntries(reading.numbers.map((n,i)=>[`q_${reading.paperId}_${n}`,{question_id:`q_${reading.paperId}_${n}`,selected_option_id:'A',timestamp:now-100+i,is_correct:true}]));
+const source={...base,attempts:[{paper_id:reading.paperId,answers}]};
+const candidates=api.extractResumeCandidates(source,[r,{...r,updatedAt:now-30}],[l],now);
+assert.equal(candidates.length,2);assert.equal(candidates[0].task.kind,'listening');
+const completed=candidates.find(c=>c.task.kind==='reading');assert.equal(completed.task.status,'completed');assert.match(completed.summary,/已完成全部题目.*重做巩固/);assert.equal(completed.button,'重新练习');assert.equal(completed.readingAnchor.questionNumber,r.questionNumber);
+const cards=api.moduleTasks(source,[...candidates].reverse(),null,now);assert.equal(cards.reading.task.paperId,reading.paperId);assert.equal(cards.reading.task.unitIndex,1);
+// With no anchor, the most recent saved answer still selects its exact paper/passage.
+const recovered=api.extractResume(source,[],[],now);assert.equal(recovered.task.paperId,reading.paperId);assert.equal(recovered.task.unitIndex,1);assert.equal(recovered.readingAnchor.questionNumber,reading.numbers.at(-1));assert.equal(recovered.updatedAt,now-100+reading.numbers.length-1);
+const listeningAnswers=Object.fromEntries(audio.numbers.map(n=>[`listen_q_${n}`,{question_id:`listen_q_${n}`,selected_option_id:'A',timestamp:now+10,is_correct:true}]));
+const withAudio={...source,attempts:[...source.attempts,{paper_id:audio.paperId,answers:listeningAnswers}]};
+const latest=api.extractResume(withAudio,[r],[l],now);assert.equal(latest.task.kind,'listening');assert.equal(latest.task.status,'completed');assert.equal(latest.task.unitIndex,1);assert.equal(latest.updatedAt,now+10);assert.match(latest.summary,/重做巩固/);assert.equal(latest.button,'重新练习');
+console.log(JSON.stringify({passed:4,checks:['Latest anchor wins after deduplication; completed practice remains resumable','Module cards defensively sort recency and preserve exact passage','Saved answer timestamps reconstruct missing anchors','Recent completed listening outranks older anchors and reading']},null,2));

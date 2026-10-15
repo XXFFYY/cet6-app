@@ -1,0 +1,2035 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2018-06_01",
+  "meta": {
+    "title": "2018年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2018-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1650722
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2018-06/01/9e439535cd19998c93711e01e60f78d5.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40200,
+      "audio_end_ms": 485400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40200,
+          "audio_end_ms": 251220,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is a typical salad.",
+                "B": "It is a Spanish soup.",
+                "C": "It is a weird vegetable.",
+                "D": "It is a kind of spicy food."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 182660,
+              "audio_end_ms": 199440
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "To make it thicker.",
+                "B": "To make it more nutritious.",
+                "C": "To add to its appeal.",
+                "D": "To replace an ingredient."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 199440,
+              "audio_end_ms": 217240
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It contains very little fat.",
+                "B": "It uses olive oil in cooking.",
+                "C": "It uses no artificial additives.",
+                "D": "It is mainly made of vegetables."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 217240,
+              "audio_end_ms": 234300
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It does not go stale for two years.",
+                "B": "It takes no special skill to prepare.",
+                "C": "It comes from a special kind of pig.",
+                "D": "It is a delicacy blended with bread."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 234300,
+              "audio_end_ms": 251220
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 40200,
+              "end_ms": 41440,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42620,
+              "end_ms": 43580,
+              "text": "What's all that?"
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 44120,
+              "end_ms": 45220,
+              "text": "Are you going to make a salad?"
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 45860,
+              "end_ms": 47900,
+              "text": "No, I'm going to make a gazpacho."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 48600,
+              "end_ms": 49160,
+              "text": "What's that?"
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 49780,
+              "end_ms": 52520,
+              "text": "Gazpacho is a cold soup from Spain."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 52920,
+              "end_ms": 54060,
+              "text": "It's mostly vegetables."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 54820,
+              "end_ms": 57420,
+              "text": "I guess you could call it a liquid salad."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 58060,
+              "end_ms": 59040,
+              "text": "Cold soup?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 59380,
+              "end_ms": 60220,
+              "text": "Sounds weird."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 60720,
+              "end_ms": 61480,
+              "text": "It's delicious."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 61760,
+              "end_ms": 62260,
+              "text": "Trust me."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 62680,
+              "end_ms": 66420,
+              "text": "I tried it for the first time during my summer vacation in Spain."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 66420,
+              "end_ms": 70760,
+              "text": "You see, in the south of Spain it gets very hot in the summer,"
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 71460,
+              "end_ms": 73120,
+              "text": "up to 40 degrees Celsius."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 73660,
+              "end_ms": 76380,
+              "text": "So a cold gazpacho is very refreshing."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 77300,
+              "end_ms": 83320,
+              "text": "The main ingredients are tomato, cucumber, bell peppers, olive oil and stale bread."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 83920,
+              "end_ms": 84960,
+              "text": "Stale bread?"
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 85460,
+              "end_ms": 88300,
+              "text": "Surely you mean bread for dipping into the soup?"
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 88800,
+              "end_ms": 93500,
+              "text": "No, bread is crushed and blended in like everything else."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 93500,
+              "end_ms": 96640,
+              "text": "It adds texture and thickness to the soup."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 97180,
+              "end_ms": 97580,
+              "text": "Hmm."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 98240,
+              "end_ms": 99240,
+              "text": "And is it healthy?"
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 99720,
+              "end_ms": 100180,
+              "text": "Sure."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 100640,
+              "end_ms": 102680,
+              "text": "As I said earlier, it's mostly vegetables."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 103480,
+              "end_ms": 109620,
+              "text": "You can also add different things if you like, such as hard-boiled egg or cured ham."
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 110040,
+              "end_ms": 110740,
+              "text": "Cured ham?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 111220,
+              "end_ms": 111700,
+              "text": "What's that?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 112260,
+              "end_ms": 114220,
+              "text": "That's another Spanish delicacy."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 114900,
+              "end_ms": 116140,
+              "text": "Have you never heard of it?"
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 116320,
+              "end_ms": 117280,
+              "text": "It's quite famous."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 117800,
+              "end_ms": 118080,
+              "text": "No."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 118560,
+              "end_ms": 119480,
+              "text": "Is it good, too?"
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 119960,
+              "end_ms": 121080,
+              "text": "Oh, yeah, definitely."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 121400,
+              "end_ms": 122100,
+              "text": "It's amazing."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 122100,
+              "end_ms": 132620,
+              "text": "It's a little dry and salty, and it's very expensive because it comes from a special type of pig that only eats a special type of food."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 133180,
+              "end_ms": 139660,
+              "text": "The ham is covered in salt to dry and preserve it, and left to hang for up to two years."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 140340,
+              "end_ms": 142200,
+              "text": "It has a very distinct flavour."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 142840,
+              "end_ms": 144620,
+              "text": "Hmm, sounds interesting."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 145260,
+              "end_ms": 146180,
+              "text": "Where can I find some?"
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 146760,
+              "end_ms": 159760,
+              "text": "It used to be difficult to get Spanish produce here, but it's now a lot more common. Most large supermarket chains have cured ham in little packets, but in Spain you can buy a whole leg."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 160280,
+              "end_ms": 161600,
+              "text": "A whole pig leg?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 162100,
+              "end_ms": 164200,
+              "text": "Why would anybody want so much ham?"
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 164780,
+              "end_ms": 170340,
+              "text": "In Spain, many people buy a whole leg for special group events such as Christmas."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 170980,
+              "end_ms": 175740,
+              "text": "They cut it themselves into very thin slices with a long, flat knife."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 176640,
+              "end_ms": 181640,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 183060,
+              "end_ms": 183900,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 183900,
+              "end_ms": 187000,
+              "text": "What do we learn about gazpacho?"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 199240,
+              "end_ms": 200240,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 200840,
+              "end_ms": 204840,
+              "text": "For what purpose is stale bread mixed into gazpacho?"
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 217040,
+              "end_ms": 217960,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 219080,
+              "end_ms": 221920,
+              "text": "Why does the woman think gazpacho is healthy?"
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 234120,
+              "end_ms": 235100,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 235980,
+              "end_ms": 238720,
+              "text": "What does the woman say about cured ham?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 251220,
+          "audio_end_ms": 485400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They come in a great variety.",
+                "B": "They do not make decent gifts.",
+                "C": "They do not vary much in price.",
+                "D": "They go well with Italian food."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 385180,
+              "audio_end_ms": 401540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "$30-$40.",
+                "B": "$40-$50.",
+                "C": "$50-$60.",
+                "D": "Around $150."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 401540,
+              "audio_end_ms": 418940
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They are a healthy choice for elderly people.",
+                "B": "They are especially popular among Italians.",
+                "C": "They symbolize good health and longevity.",
+                "D": "They go well with different kinds of food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 418940,
+              "audio_end_ms": 435480
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It is wine imported from California.",
+                "B": "It is less spicy than all other red wines.",
+                "C": "It is far more expensive than he expected.",
+                "D": "It is Italy’s most famous type of red wine."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 435480,
+              "audio_end_ms": 485400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 55,
+              "start_ms": 251220,
+              "end_ms": 252500,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 253840,
+              "end_ms": 254040,
+              "text": "Hello."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 254600,
+              "end_ms": 256040,
+              "text": "I wish to buy a bottle of wine."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 256540,
+              "end_ms": 257240,
+              "text": "Hi, yes."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 257600,
+              "end_ms": 259500,
+              "text": "What kind of wine would you like?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 260060,
+              "end_ms": 260680,
+              "text": "I don't know."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 261100,
+              "end_ms": 261540,
+              "text": "Sorry."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 262080,
+              "end_ms": 263400,
+              "text": "I don't know much about wine."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 263840,
+              "end_ms": 265220,
+              "text": "That's no problem at all."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 265460,
+              "end_ms": 268120,
+              "text": "What's the occasion and how much would you like to spend?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 268900,
+              "end_ms": 269860,
+              "text": "It's for my boss."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 270460,
+              "end_ms": 271180,
+              "text": "It's his birthday."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 271880,
+              "end_ms": 274680,
+              "text": "I know he likes wine, but I don't know what type."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 275200,
+              "end_ms": 277740,
+              "text": "I also do not want anything too expensive,"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 277740,
+              "end_ms": 279400,
+              "text": "maybe mid-range."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 279880,
+              "end_ms": 283860,
+              "text": "How much would you say is a mid-range bottle of wine approximately?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 284680,
+              "end_ms": 286760,
+              "text": "Well, it varies greatly."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 287420,
+              "end_ms": 292840,
+              "text": "Our lowest prices are around $6 a bottle, but those are table wines."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 293400,
+              "end_ms": 296900,
+              "text": "They are not very special, and I would not suggest them as a gift."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 297600,
+              "end_ms": 302280,
+              "text": "On the other end, our most expensive bottles are over $150."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 303060,
+              "end_ms": 312040,
+              "text": "If you are looking for something priced in the middle, I would say anything between $30 and $60 would make a decent gift."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 312780,
+              "end_ms": 313620,
+              "text": "How does that sound?"
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 314180,
+              "end_ms": 314980,
+              "text": "Hmm, yeah."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 315580,
+              "end_ms": 319520,
+              "text": "I guess something in the vicinity of $30 or $40 would be good."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 320080,
+              "end_ms": 321320,
+              "text": "Which type would you recommend?"
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 322020,
+              "end_ms": 326120,
+              "text": "I would say the safest option is always a red wine."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 326640,
+              "end_ms": 332560,
+              "text": "They are generally more popular than whites, and can usually be paired with food more easily."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 333380,
+              "end_ms": 339720,
+              "text": "Our specialty here are Italian wines, and these tend to be fruity with medium acidity."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 340360,
+              "end_ms": 346200,
+              "text": "This one here is a Chianti, which is perhaps Italy's most famous type of red wine."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 347000,
+              "end_ms": 354620,
+              "text": "Alternatively, you may wish to try and surprise your boss with something less common, such as a Zinfandel."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 355240,
+              "end_ms": 363900,
+              "text": "The grapes are originally native to Croatia, but this winery is in eastern Italy, and it has a more spicy and peppery flavor."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 364440,
+              "end_ms": 371000,
+              "text": "So, to summarize, the Chianti is more classical, and the Zinfandel more exciting."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 371600,
+              "end_ms": 374960,
+              "text": "Both are similarly priced at just under $40."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 375840,
+              "end_ms": 378040,
+              "text": "I will go with Chianti then."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 378720,
+              "end_ms": 379100,
+              "text": "Thanks."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 380420,
+              "end_ms": 384520,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 384520,
+              "end_ms": 388960,
+              "text": "Question 5: What does the woman think of table wines?"
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 401360,
+              "end_ms": 402580,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 403260,
+              "end_ms": 406480,
+              "text": "What is the price range of wine the man will consider?"
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 418740,
+              "end_ms": 419980,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 420680,
+              "end_ms": 422880,
+              "text": "Why does the woman recommend red wines?"
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 435300,
+              "end_ms": 436340,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 437260,
+              "end_ms": 440320,
+              "text": "What do we learn about the wine the man finally bought?"
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 452640,
+              "end_ms": 454420,
+              "text": "Section B. Directions:"
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 455040,
+              "end_ms": 458140,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 459020,
+              "end_ms": 463300,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 464400,
+              "end_ms": 468220,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 469260,
+              "end_ms": 477020,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 477020,
+              "end_ms": 483680,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 485400,
+      "audio_end_ms": 876480,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 485400,
+          "audio_end_ms": 659920,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Learning others’secrets.",
+                "B": "Searching for information.",
+                "C": "Decoding secret messages.",
+                "D": "Spreading sensational news."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 609660,
+              "audio_end_ms": 626540
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They helped the U.S. army in World War II.",
+                "B": "They could write down spoken codes promptly.",
+                "C": "They were assigned to decode enemy messages.",
+                "D": "They were good at breaking enemy secret codes."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 626540,
+              "audio_end_ms": 643640
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Important battles fought in the Pacific War.",
+                "B": "Decoding of secret messages in war times.",
+                "C": "A military code that was never broken.",
+                "D": "Navajo Indians’contribution to code breaking."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 643640,
+              "audio_end_ms": 659920
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 104,
+              "start_ms": 485400,
+              "end_ms": 486200,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 486940,
+              "end_ms": 489040,
+              "text": "Many people enjoy secret codes."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 489820,
+              "end_ms": 493820,
+              "text": "The harder the code, the more some people will try to figure it out."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 494420,
+              "end_ms": 497500,
+              "text": "In wartime, codes are especially important."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 498340,
+              "end_ms": 503080,
+              "text": "They help armies send news about battles and the size of enemy forces."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 503820,
+              "end_ms": 506500,
+              "text": "Neither side wants its code broken by the other."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 507320,
+              "end_ms": 510260,
+              "text": "One very important code was never broken."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 510940,
+              "end_ms": 514160,
+              "text": "It was used during World War II by the Americans."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 514160,
+              "end_ms": 514440,
+              "text": "Indians."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 514800,
+              "end_ms": 521400,
+              "text": "It was a spoken code, never written down, and it was developed and used by Navajo Indians."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 522140,
+              "end_ms": 525320,
+              "text": "They were called the Navajo Code Talkers."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 525960,
+              "end_ms": 529360,
+              "text": "The Navajos created the code in their own language."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 530160,
+              "end_ms": 533800,
+              "text": "Navajo is hard to learn, and only a few people know it."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 534300,
+              "end_ms": 540080,
+              "text": "So it was pretty certain that the enemy would not be able to understand the code talkers."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 540080,
+              "end_ms": 544040,
+              "text": "In addition, the talkers used code words."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 544700,
+              "end_ms": 551220,
+              "text": "They called a submarine an iron fish, and a small bomb thrown by hand a potato."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 552320,
+              "end_ms": 557420,
+              "text": "If they wanted to spell something, they used code words for letters of the alphabet."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 558180,
+              "end_ms": 562820,
+              "text": "For instance, the letter A was ant, or apple, or ax."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 563820,
+              "end_ms": 568200,
+              "text": "The code talkers worked mostly in the islands in the Pacific."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 568200,
+              "end_ms": 572460,
+              "text": "One or two would be assigned to a group of soldiers."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 573240,
+              "end_ms": 582020,
+              "text": "They would send messages by field telephone to the Code Talker in the next group, and he would relay the information to his commander."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 583000,
+              "end_ms": 587300,
+              "text": "The Code Talkers played an important part in several battles."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 588040,
+              "end_ms": 592020,
+              "text": "They helped troops coordinate their movements and attacks."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 592680,
+              "end_ms": 598280,
+              "text": "After the war, the US government honored them for what they had accomplished."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 599180,
+              "end_ms": 603360,
+              "text": "Theirs was the most successful wartime code ever used."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 604560,
+              "end_ms": 608540,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 608540,
+              "end_ms": 610400,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 611180,
+              "end_ms": 614180,
+              "text": "What does the speaker say many people enjoy doing?"
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 626340,
+              "end_ms": 627480,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 628440,
+              "end_ms": 631400,
+              "text": "What do we learn about the Navajo code talkers?"
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 643440,
+              "end_ms": 644500,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 645320,
+              "end_ms": 647540,
+              "text": "What is the speaker mainly talking about?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 659920,
+          "audio_end_ms": 876480,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "All services will be personalized.",
+                "B": "A lot of knowledge-intensive jobs will be replaced.",
+                "C": "Technology will revolutionize all sectors of industry.",
+                "D": "More information will be available."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 777580,
+              "audio_end_ms": 795180
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "In the robotics industry.",
+                "B": "In the information service.",
+                "C": "In the personal care sector.",
+                "D": "In high-end manufacturing."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 795180,
+              "audio_end_ms": 813020
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They charge high prices.",
+                "B": "They need lots of training.",
+                "C": "They cater to the needs of young people.",
+                "D": "They focus on customers’specific needs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 813020,
+              "audio_end_ms": 830240
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "The rising demand in education and healthcare in the next 20 years.",
+                "B": "The disruption caused by technology in traditionally well-paid jobs.",
+                "C": "The tremendous changes new technology will bring to people’s lives.",
+                "D": "The amazing amount of personal attention people would like to have."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 830240,
+              "audio_end_ms": 876480
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 136,
+              "start_ms": 659920,
+              "end_ms": 660800,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 661400,
+              "end_ms": 667240,
+              "text": "If you are young and thinking about your career, you'll want to know where you can make a living."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 667900,
+              "end_ms": 680820,
+              "text": "Well, there's going to be a technological replacement of a lot of knowledge-intensive jobs in the next 20 years, particularly in the two largest sectors of the labour force with professional skills."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 681740,
+              "end_ms": 684920,
+              "text": "One is teaching and the other is healthcare."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 685780,
+              "end_ms": 694820,
+              "text": "You have so many applications and software and platforms that are going to come in and provide information and service in these two fields,"
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 695620,
+              "end_ms": 703360,
+              "text": "which means a lot of healthcare and education sectors will be radically changed and a lot of jobs will be lost."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 704100,
+              "end_ms": 707000,
+              "text": "Now, where will the new jobs be found?"
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 707780,
+              "end_ms": 717700,
+              "text": "Well, the one sector of the economy that can't be easily duplicated by even smart technologies is the caring sector, the personal care sector."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 718440,
+              "end_ms": 732260,
+              "text": "That is, you can't really get a robot to do a great massage or physical therapy, or you can't get the kind of personal attention you need with regard to therapy or any other personal service."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 733060,
+              "end_ms": 736360,
+              "text": "There could be very high-end personal services."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 737120,
+              "end_ms": 739400,
+              "text": "Therapists do charge a lot of money."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 739980,
+              "end_ms": 747740,
+              "text": "I think there's no limit to the amount of personal attention and personal care people would like if they could afford it."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 748220,
+              "end_ms": 757460,
+              "text": "But the real question in the future is how can people afford these things if they don't have money because they can't get a job that pays enough?"
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 758200,
+              "end_ms": 770820,
+              "text": "That's why I wrote this book, which is about how to reorganize the economy for the future when technology brings about disruptive changes to what we used to consider high-income work."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 772060,
+              "end_ms": 776580,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 777580,
+              "end_ms": 778520,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 779180,
+              "end_ms": 782800,
+              "text": "What does the speaker say will happen in the next 20 years?"
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 795000,
+              "end_ms": 796140,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 796940,
+              "end_ms": 800480,
+              "text": "Where will young people have more chances to find jobs?"
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 812860,
+              "end_ms": 813960,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 814740,
+              "end_ms": 817540,
+              "text": "What does the speaker say about therapists?"
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 830040,
+              "end_ms": 831080,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 831480,
+              "end_ms": 833920,
+              "text": "What is the speaker's book about?"
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 846140,
+              "end_ms": 856400,
+              "text": "Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 857420,
+              "end_ms": 860000,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 860860,
+              "end_ms": 868360,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 868920,
+              "end_ms": 874920,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 876480,
+      "audio_end_ms": 1650722,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 876480,
+          "audio_end_ms": 1108880,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It was the longest road in ancient Egypt.",
+                "B": "It was constructed some 500 years ago.",
+                "C": "It lay 8 miles from the monument sites.",
+                "D": "It linked a stone pit to some waterways."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1055560,
+              "audio_end_ms": 1074800
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Saws used for cutting stone.",
+                "B": "Traces left by early explorers.",
+                "C": "An ancient geographical map.",
+                "D": "Some stone tool segments."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1074800,
+              "audio_end_ms": 1091900
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "To transport stones to block floods.",
+                "B": "To provide services for the stone pit.",
+                "C": "To link the various monument sites.",
+                "D": "To connect the villages along the Nile."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1091900,
+              "audio_end_ms": 1108880
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 163,
+              "start_ms": 876480,
+              "end_ms": 886260,
+              "text": "Recording One. American researchers have discovered the world's oldest paved road, a 4,600-year-old highway."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 886900,
+              "end_ms": 894500,
+              "text": "It linked a stone pit in the Egyptian desert to waterways that carried blocks to monument sites along the Nile."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 895500,
+              "end_ms": 901540,
+              "text": "The 8-mile road is at least 500 years older than any previously discovered road."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 901540,
+              "end_ms": 911140,
+              "text": "It is the only paved road discovered in ancient Egypt, said geologist Thomas Bown of the United States Geological Survey."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 911820,
+              "end_ms": 914060,
+              "text": "He reported the discovery on Friday."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 915000,
+              "end_ms": 927580,
+              "text": "The road probably doesn't rank with the pyramids as a construction feat, but it is a major engineering achievement, said his colleague, geologist James Harrell of the University of Toledo."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 927580,
+              "end_ms": 927700,
+              "text": "Not only is the road earlier than we thought possible, we didn't even think they built roads."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 928300,
+              "end_ms": 934140,
+              "text": "The researchers also made a discovery in the stone pit at the northern end of the road,"
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 935140,
+              "end_ms": 940780,
+              "text": "the first evidence that the Egyptians used rock saws."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 941440,
+              "end_ms": 945060,
+              "text": "This is the oldest example of saws being used for cutting stone, said Bown's colleague James Hoffmeier of Wheaton College in Illinois."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 945860,
+              "end_ms": 955480,
+              "text": "That's two technologies we didn't know they had, Harrell said."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 956420,
+              "end_ms": 960220,
+              "text": "And we don't know why they were both abandoned."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 961180,
+              "end_ms": 963720,
+              "text": "The road was discovered in the Faiyum Depression, about 45 miles southwest of Cairo."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 965100,
+              "end_ms": 970940,
+              "text": "Short segments of the road had been observed by earlier explorers, Bown said."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 971660,
+              "end_ms": 976720,
+              "text": "But they failed to realise its significance or follow up on their observations."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 977400,
+              "end_ms": 982240,
+              "text": "Bown and his colleagues stumbled across it while they were doing geological mapping in the region."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 982240,
+              "end_ms": 982540,
+              "text": "The road was clearly built to provide services for the newly discovered stone pit."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 983300,
+              "end_ms": 988480,
+              "text": "Bown and Harrell have found the camp that housed workers at the stone pit."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 989600,
+              "end_ms": 994560,
+              "text": "The road appears today to go nowhere, ending in the middle of the desert."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 995400,
+              "end_ms": 999780,
+              "text": "When it was built, though, its terminus was a dock on the shore of Lake Moeris, which had an elevation of about 66 feet above sea level, the same as the dock."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1000520,
+              "end_ms": 1005140,
+              "text": "Lake Moeris received its water from the annual floods of the Nile."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1005920,
+              "end_ms": 1017360,
+              "text": "At the time of the floods, the river and lake were at the same level and connected through a gap in the hills near the modern villages of El-Lahun and Hawara."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1018340,
+              "end_ms": 1022400,
+              "text": "Harrell and Bown believe that blocks were loaded onto barges during the dry season, then floated over to the Nile during the floods to be shipped off to the monument sites at Giza and Saqqara."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1023200,
+              "end_ms": 1033710,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1034550,
+              "end_ms": 1047750,
+              "text": "Question 16. What do we learn from the lecture about the world's oldest paved road in Egypt?"
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1049210,
+              "end_ms": 1053870,
+              "text": "Question 17. What did the researchers discover in the stone pit?"
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1056850,
+              "end_ms": 1062310,
+              "text": "Question 18. For what purpose was the paved road built?"
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1074620,
+              "end_ms": 1075760,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1076620,
+              "end_ms": 1079560,
+              "text": "What did the researchers discover in the stone pit?"
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1091740,
+              "end_ms": 1092820,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1093720,
+              "end_ms": 1096520,
+              "text": "For what purpose was the paved road built?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1108880,
+          "audio_end_ms": 1367960,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Dr. Gong didn’t give him any conventional tests.",
+                "B": "Dr. Gong marked his office with a hand-painted sign.",
+                "C": "Dr. Gong didn’t ask him any questions about his pain.",
+                "D": "Dr. Gong slipped in needles where he felt no pain."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1313160,
+              "audio_end_ms": 1329920
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "He had heard of the wonders acupuncture could work.",
+                "B": "Dr. Gong was very famous in New York’s Chinatown.",
+                "C": "Previous medical treatments failed to relieve his pain.",
+                "D": "He found the expensive medical tests unaffordable."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1329920,
+              "audio_end_ms": 1346840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "More and more patients ask for the treatment.",
+                "B": "Acupuncture techniques have been perfected.",
+                "C": "It doesn’t need the conventional medical tests.",
+                "D": "It does not have any negative side effects."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1346840,
+              "audio_end_ms": 1367960
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 194,
+              "start_ms": 1108880,
+              "end_ms": 1109980,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1110620,
+              "end_ms": 1115160,
+              "text": "The thin, extremely sharp needles didn't hurt at all going in."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1116140,
+              "end_ms": 1121680,
+              "text": "Dr. Gong pierced them into my left arm around the elbow that had been bothering me."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1122440,
+              "end_ms": 1131020,
+              "text": "Other needles were slipped into my left wrist and strangely into my right arm and then into both my closed eyelids."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1131960,
+              "end_ms": 1135940,
+              "text": "There wasn't any discomfort, just a mild warming sensation."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1135940,
+              "end_ms": 1140360,
+              "text": "However, I did begin to wonder what had driven me here,"
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1141160,
+              "end_ms": 1145140,
+              "text": "to the office of Dr. James Gong in New York's Chinatown."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1145920,
+              "end_ms": 1149820,
+              "text": "Then I remembered the torturing pain in that left elbow."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1150980,
+              "end_ms": 1159020,
+              "text": "Several trips to a hospital and two expensive, uncomfortable medical tests had failed to produce even a diagnosis."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1159020,
+              "end_ms": 1166940,
+              "text": "Maybe you lean on your left arm too much, the doctor concluded, suggesting I see a bone doctor."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1167920,
+              "end_ms": 1176060,
+              "text": "During the hours spent waiting in vain to see a bone doctor, I decided to take another tack and try acupuncture."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1176940,
+              "end_ms": 1180200,
+              "text": "A Chinese American friend recommended Dr. Gong."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1180920,
+              "end_ms": 1186520,
+              "text": "I took the subway to Gong's second-floor office, marked with a hand-painted sign."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1186520,
+              "end_ms": 1186680,
+              "text": "sign."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1187540,
+              "end_ms": 1190380,
+              "text": "Dr. Gong speaks English, but not often."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1191220,
+              "end_ms": 1198480,
+              "text": "Most of my questions to him were greeted with a friendly laugh, but I managed to let him know where my arm hurt."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1199160,
+              "end_ms": 1204740,
+              "text": "He asked me to go into a room, had me lie down on a bed, and went to work."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1205480,
+              "end_ms": 1210420,
+              "text": "In the next room, I learned a woman dancer was also getting a treatment."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1211300,
+              "end_ms": 1218420,
+              "text": "As I lay there a while, I drifted into a dreamlike state and fantasized about what she looked like."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1219720,
+              "end_ms": 1225600,
+              "text": "Acupuncturists today are as likely to be found on Park Avenue as on Mott Street."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1226580,
+              "end_ms": 1232060,
+              "text": "In all, there are an estimated 10,000 acupuncturists in the country."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1232640,
+              "end_ms": 1239580,
+              "text": "Nowadays, a lot of medical doctors have learned acupuncture techniques; so have a number of dentists."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1239580,
+              "end_ms": 1247000,
+              "text": "The reason: patient demand. Few though can adequately explain how acupuncture works."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1248080,
+              "end_ms": 1253540,
+              "text": "Acupuncturists may say that the body has more than 800 acupuncture points."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1253800,
+              "end_ms": 1258160,
+              "text": "A life force called qi circulates through the body."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1258900,
+              "end_ms": 1265740,
+              "text": "Points on the skin are energetically connected to specific organs, body structures, and systems."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1266600,
+              "end_ms": 1270940,
+              "text": "Acupuncture points are stimulated to balance the circulation of qi."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1271720,
+              "end_ms": 1277880,
+              "text": "The truth is, though acupuncture is at least 2,200 years old,"
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1278380,
+              "end_ms": 1287960,
+              "text": "nobody really knows what's happening, says Paul Zmiewski, a PhD in Chinese studies who practices acupuncture in Philadelphia."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1289360,
+              "end_ms": 1296860,
+              "text": "After five treatments, there has been dramatic improvement in my arm, and the pain is a fraction of what it was."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1298100,
+              "end_ms": 1304040,
+              "text": "The mainly silent Dr. Gong finally even offered a diagnosis for what troubled me."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1304780,
+              "end_ms": 1306180,
+              "text": "Pinched nerve, he said."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1307920,
+              "end_ms": 1312340,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1312340,
+              "end_ms": 1314100,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1314880,
+              "end_ms": 1317540,
+              "text": "What does the speaker find especially strange?"
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1329740,
+              "end_ms": 1330980,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1331660,
+              "end_ms": 1334480,
+              "text": "Why did the speaker go see Dr. Gong?"
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1346660,
+              "end_ms": 1348120,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 232,
+              "start_ms": 1348800,
+              "end_ms": 1355500,
+              "text": "What accounts for the growing popularity of acupuncture in the United States according to the speaker?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1367960,
+          "audio_end_ms": 1650722,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They were on the verge of breaking up.",
+                "B": "They were compatible despite differences.",
+                "C": "They quarreled a lot and never resolved their arguments.",
+                "D": "They argued persistently about whether to have children."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1573900,
+              "audio_end_ms": 1593500
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Neither of them has any brothers or sisters.",
+                "B": "Neither of them won their parents’favor.",
+                "C": "They weren’t spoiled in their childhood.",
+                "D": "They didn’t like to be the apple of their parents’eyes."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1593500,
+              "audio_end_ms": 1610340
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They are usually good at making friends.",
+                "B": "They tend to be adventurous and creative.",
+                "C": "They are often content with what they have.",
+                "D": "They tend to be self-assured and responsible."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1610340,
+              "audio_end_ms": 1629180
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They enjoy making friends.",
+                "B": "They tend to be well adjusted.",
+                "C": "They are least likely to take initiative.",
+                "D": "They usually have successful marriages."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1629180,
+              "audio_end_ms": 1650722
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 233,
+              "start_ms": 1367960,
+              "end_ms": 1369060,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 234,
+              "start_ms": 1369760,
+              "end_ms": 1385160,
+              "text": "Ronald and Lois, married for two decades, consider themselves a happy couple, but in the early years of their marriage, both were disturbed by persistent arguments that seemed to fade away without ever being truly resolved."
+            },
+            {
+              "sentence_id": 235,
+              "start_ms": 1385840,
+              "end_ms": 1399020,
+              "text": "They uncovered clues to what was going wrong by researching a fascinating subject: how birth order affects not only your personality, but also how compatible you are with your mate."
+            },
+            {
+              "sentence_id": 236,
+              "start_ms": 1400320,
+              "end_ms": 1408140,
+              "text": "Ronald and Lois are only children, and onlies grow up accustomed to being the apple of their parents' eyes."
+            },
+            {
+              "sentence_id": 237,
+              "start_ms": 1409060,
+              "end_ms": 1421700,
+              "text": "Match two onlies, and you have partners who subconsciously expect each other to continue fulfilling this expectation, while neither has much experience on the giving end."
+            },
+            {
+              "sentence_id": 238,
+              "start_ms": 1422340,
+              "end_ms": 1431000,
+              "text": "Here's a list of common birth order characteristics, and some thoughts on the best and worst marital matches for each."
+            },
+            {
+              "sentence_id": 239,
+              "start_ms": 1432380,
+              "end_ms": 1440340,
+              "text": "The oldest tends to be self-assured, responsible, a high achiever, and relatively serious and reserved."
+            },
+            {
+              "sentence_id": 240,
+              "start_ms": 1441160,
+              "end_ms": 1446700,
+              "text": "He may be slow to make friends, perhaps content with only one companion."
+            },
+            {
+              "sentence_id": 241,
+              "start_ms": 1447640,
+              "end_ms": 1453920,
+              "text": "The best matches are with a youngest, an only, or a mate raised in a large family."
+            },
+            {
+              "sentence_id": 242,
+              "start_ms": 1454720,
+              "end_ms": 1462460,
+              "text": "The worst match is with another oldest, since the two will be too sovereign to share a household comfortably."
+            },
+            {
+              "sentence_id": 243,
+              "start_ms": 1463660,
+              "end_ms": 1475440,
+              "text": "The youngest child of the family thrives on attention and tends to be outgoing, adventurous, optimistic, creative, and less ambitious than others in the family."
+            },
+            {
+              "sentence_id": 244,
+              "start_ms": 1475440,
+              "end_ms": 1481260,
+              "text": "He may lack self-discipline and have difficulty making decisions on his own."
+            },
+            {
+              "sentence_id": 245,
+              "start_ms": 1481960,
+              "end_ms": 1490900,
+              "text": "A youngest brother of brothers, often unpredictable and romantic, will match best with an oldest sister of brothers."
+            },
+            {
+              "sentence_id": 246,
+              "start_ms": 1491840,
+              "end_ms": 1499640,
+              "text": "The youngest sister of brothers is best matched with an oldest brother of sisters, who will happily indulge these traits."
+            },
+            {
+              "sentence_id": 247,
+              "start_ms": 1500660,
+              "end_ms": 1512160,
+              "text": "The middle child is influenced by many variables; however, middles are less likely to take initiative, and more anxious and self-critical than others."
+            },
+            {
+              "sentence_id": 248,
+              "start_ms": 1513040,
+              "end_ms": 1516360,
+              "text": "Middles often successfully marry other middles,"
+            },
+            {
+              "sentence_id": 249,
+              "start_ms": 1516960,
+              "end_ms": 1523980,
+              "text": "since both are strong on tact, not so strong on aggressiveness, and tend to crave affection."
+            },
+            {
+              "sentence_id": 250,
+              "start_ms": 1523980,
+              "end_ms": 1538160,
+              "text": "The only child is often most comfortable when alone, but since an only tends to be a well-adjusted individual, she'll eventually learn to relate to any chosen spouse."
+            },
+            {
+              "sentence_id": 251,
+              "start_ms": 1539160,
+              "end_ms": 1545540,
+              "text": "The male only child expects his wife to make life easier without getting much in return."
+            },
+            {
+              "sentence_id": 252,
+              "start_ms": 1546320,
+              "end_ms": 1550360,
+              "text": "He is sometimes best matched with a younger sister of brothers."
+            },
+            {
+              "sentence_id": 253,
+              "start_ms": 1550360,
+              "end_ms": 1562200,
+              "text": "The female only child, who tends to be slightly more flexible, is well matched with an older man who will indulge her tendency to test his love."
+            },
+            {
+              "sentence_id": 254,
+              "start_ms": 1562880,
+              "end_ms": 1563960,
+              "text": "Her worst match?"
+            },
+            {
+              "sentence_id": 255,
+              "start_ms": 1564660,
+              "end_ms": 1566220,
+              "text": "Another only, of course."
+            },
+            {
+              "sentence_id": 256,
+              "start_ms": 1567760,
+              "end_ms": 1572780,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 257,
+              "start_ms": 1573920,
+              "end_ms": 1575020,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 258,
+              "start_ms": 1575940,
+              "end_ms": 1581200,
+              "text": "What does the speaker say about Ronald and Lois's early years of married life?"
+            },
+            {
+              "sentence_id": 259,
+              "start_ms": 1593320,
+              "end_ms": 1594680,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 260,
+              "start_ms": 1595280,
+              "end_ms": 1598000,
+              "text": "What do we learn about Ronald and Lois?"
+            },
+            {
+              "sentence_id": 261,
+              "start_ms": 1610160,
+              "end_ms": 1616760,
+              "text": "Question 24. What does the speaker say about the oldest child in a family?"
+            },
+            {
+              "sentence_id": 262,
+              "start_ms": 1629000,
+              "end_ms": 1634240,
+              "text": "Question 25. What does the speaker say about the only children?"
+            },
+            {
+              "sentence_id": 263,
+              "start_ms": 1646500,
+              "end_ms": 1649280,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2018-06_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "7fdc1fe6747ff3a82e89160010d33715959cda434b433317547e39793f2dde77",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2018-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2018-06_01/meta.json",
+    "pdf_sha256": "94aa007c5e3a9346cc14bd35ec2232e75db9abd53716209a87fc583d3cbae364",
+    "meta_sha256": "901510fab859dcf90db7326be88c97f737d99d98614400bfdde2eefd4c372788",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "7fdc1fe6747ff3a82e89160010d33715959cda434b433317547e39793f2dde77",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2018-06_01/audio.mp3",
+    "generated_at": "2026-10-09T16:17:08.897527+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1650704,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:17:25.829328+00:00"
+  }
+}

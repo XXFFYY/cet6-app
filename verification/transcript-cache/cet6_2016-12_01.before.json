@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2016-12_01",
+  "meta": {
+    "title": "2016年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2016-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1617408
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2016-12/01/1d4c3c3ece51b9809183cbcc134b7338.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 41820,
+      "audio_end_ms": 478520,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 41820,
+          "audio_end_ms": 251260,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It focuses on the efforts countries can make to deal with global warming.",
+                "B": "It links the science of climate change to economic and policy issues.",
+                "C": "It studies the impacts of global climate change on people’s lives.",
+                "D": "It tries to predict the possible trends of global climate change."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 168900,
+              "audio_end_ms": 188980
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It would be more costly to deal with its consequences than to avoid it.",
+                "B": "It will take a long time before a consensus is reached on its impact.",
+                "C": "It is the most pressing issue confronting all countries.",
+                "D": "It is bound to cause endless disputes among nations."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 188980,
+              "audio_end_ms": 208360
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "The raising of people’s awareness.",
+                "B": "The signing of a global agreement.",
+                "C": "The cooperation among world major powers.",
+                "D": "The transition to low-carbon energy systems."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 208360,
+              "audio_end_ms": 229900
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Plan well in advance.",
+                "B": "Adopt new technology.",
+                "C": "Carry out more research on it.",
+                "D": "Cut down energy consumption."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 229900,
+              "audio_end_ms": 251260
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 251260,
+          "audio_end_ms": 478520,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "When luck plays a role.",
+                "B": "Whether practice makes perfect.",
+                "C": "What determines success.",
+                "D": "How important natural talent is."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 367080,
+              "audio_end_ms": 386500
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It knocks at your door only once in a while.",
+                "B": "It means being good at seizing opportunities.",
+                "C": "It is something that no one can possibly create.",
+                "D": "It comes naturally out of one’s self-confidence."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 386500,
+              "audio_end_ms": 404640
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Practice is essential to becoming good at something.",
+                "B": "One should always be ready to seize opportunities.",
+                "C": "One must have natural talent to be successful.",
+                "D": "Luck rarely contributes to a person’s success."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 404640,
+              "audio_end_ms": 424040
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "People who love what they do care little about money.",
+                "B": "Being passionate about work can make one wealthy.",
+                "C": "Putting time and effort into fun things is profitable.",
+                "D": "People in need of money work hard automatically."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 424040,
+              "audio_end_ms": 478520
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 478520,
+      "audio_end_ms": 874680,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 478520,
+          "audio_end_ms": 664740,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "A tall chimney.",
+                "B": "A huge piece of rock.",
+                "C": "The peak of a mountain.",
+                "D": "The stump of a giant tree."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 590060,
+              "audio_end_ms": 607440
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Human activity.",
+                "B": "Chemical processes.",
+                "C": "Wind and water.",
+                "D": "Fire and fury."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 607440,
+              "audio_end_ms": 626040
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It was built in ancient times.",
+                "B": "It is a historical monument.",
+                "C": "It was created by supernatural powers.",
+                "D": "It is Indians’sacred place for worship."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 626040,
+              "audio_end_ms": 644960
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "By killing the attacking bears.",
+                "B": "By sheltering them in a cave.",
+                "C": "By lifting them well above the ground.",
+                "D": "By taking them to the top of a mountain."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 644960,
+              "audio_end_ms": 664740
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 664740,
+          "audio_end_ms": 874680,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "They will pick up some souvenirs or gift items.",
+                "B": "They will have their vehicles washed or serviced.",
+                "C": "They will take advantage of the time to rest a while.",
+                "D": "They will buy something from the convenience stores."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 780880,
+              "audio_end_ms": 801780
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They may eventually drive one to bankruptcy.",
+                "B": "They should be done away with altogether.",
+                "C": "They are meant for the extremely wealthy.",
+                "D": "They can bring only temporary pleasures."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 801780,
+              "audio_end_ms": 821800
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Small daily savings can make a big difference in one’s life.",
+                "B": "A vacation will be affordable if one saves 20 dollars a week.",
+                "C": "Retirement savings should come first in one’s family budgeting.",
+                "D": "A good way to socialize is to have daily lunch with one’s colleagues."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 821800,
+              "audio_end_ms": 874680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 874680,
+      "audio_end_ms": 1617408,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 874680,
+          "audio_end_ms": 1122280,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They are harmful to health.",
+                "B": "They enrich our experience.",
+                "C": "They are necessary in our lives.",
+                "D": "They should be done away with."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1058280,
+              "audio_end_ms": 1082620
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They are anxious to free themselves from life’s troubles.",
+                "B": "They feel too overwhelmed to deal with life’s problems.",
+                "C": "They are exhausted even without doing any heavy work.",
+                "D": "They feel stressed out even without any challenges in life."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1082620,
+              "audio_end_ms": 1103580
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They lessen our burdens.",
+                "B": "They narrow our focus.",
+                "C": "They prolong our lives.",
+                "D": "They expand our mind."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1103580,
+              "audio_end_ms": 1122280
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1122280,
+          "audio_end_ms": 1368280,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is not easily breakable.",
+                "B": "It represents the latest style.",
+                "C": "It came from a 3D printer.",
+                "D": "It was made by a fashion designer."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1288640,
+              "audio_end_ms": 1306720
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "When she attended a fashion show nine months ago.",
+                "B": "When she was studying at a fashion design school.",
+                "C": "When she had just graduated from her college.",
+                "D": "When she attended a conference in New York"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1306720,
+              "audio_end_ms": 1328020
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It was hard and breakable.",
+                "B": "It was extremely expensive.",
+                "C": "It was difficult to print.",
+                "D": "It was hard to come by."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1328020,
+              "audio_end_ms": 1347840
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "It is the latest model of a 3D printer.",
+                "B": "It is a plastic widely used in 3D printing.",
+                "C": "It marks a breakthrough in printing material.",
+                "D": "It gives fashion designers room for imagination."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1347840,
+              "audio_end_ms": 1368280
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1368280,
+          "audio_end_ms": 1617408,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "They can’t be solved without government support.",
+                "B": "They are easy to solve with modern technology.",
+                "C": "They have not been examined in detail so far.",
+                "D": "They arise from the advances in technology."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1549280,
+              "audio_end_ms": 1570820
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It is intensely competitive.",
+                "B": "It focuses on new products.",
+                "C": "It demands huge investment.",
+                "D": "It is attractive to entrepreneurs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1570820,
+              "audio_end_ms": 1591740
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Cooperation with big companies.",
+                "B": "Sharing of costs with each other.",
+                "C": "Recruiting more qualified staff.",
+                "D": "In-service training of IT personnel."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1591740,
+              "audio_end_ms": 1617408
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2016-12_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "cfb1f29cc876c3d9d8186a353343f4e86a7c87bcaa98e65cf4bd12ad37af1889",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2016-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2016-12_01/meta.json",
+    "pdf_sha256": "d7b71cf994975301d9a6a2fcc05f8825b0753ea7520041aee81906464df345ff",
+    "meta_sha256": "3f6ab3940c0b384590926f1bfc0ded6226b6543dcda1a72abc415b2a572aeb4b",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

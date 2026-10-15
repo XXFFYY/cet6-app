@@ -1,0 +1,33 @@
+{
+  "requested_model": "gemini-3.8-flash-high",
+  "headers_and_payload": "exported from frontend source",
+  "timeout_seconds": 20,
+  "total": 2,
+  "passed": 2,
+  "results": [
+    {
+      "round": 1,
+      "endpoint": "http://127.0.0.1:8080/api/cpa/v1/chat/completions",
+      "requested_model": "gemini-3.8-flash-high",
+      "text_en": "Education plays an important role in promoting social progress.",
+      "status": 200,
+      "response_model": "gemini-3.8-flash-n",
+      "translation_zh": "教育在促进社会进步方面发挥着重要作用。",
+      "content_ok": true,
+      "ok": true,
+      "elapsed_seconds": 2.982
+    },
+    {
+      "round": 1,
+      "endpoint": "http://127.0.0.1:8317/v1/chat/completions",
+      "requested_model": "gemini-3.8-flash-high",
+      "text_en": "Education plays an important role in promoting social progress.",
+      "status": 200,
+      "response_model": "gemini-3.8-flash-n",
+      "translation_zh": "教育在促进社会进步中起着重要作用。",
+      "content_ok": true,
+      "ok": true,
+      "elapsed_seconds": 2.777
+    }
+  ]
+}

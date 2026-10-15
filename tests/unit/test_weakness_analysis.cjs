@@ -1,0 +1,28 @@
+const assert=require('node:assert/strict');
+const path=require('node:path');
+const Module=require('node:module');
+const {buildSync}=require('esbuild');
+const root=path.resolve(__dirname,'../..');
+const bundle=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export * from './src/services/analysisService'; export * from './src/services/questionMetadata';"},bundle:true,write:false,platform:'node',format:'cjs'});
+const fixture=new Module(path.join(root,'analysis-test.cjs'),module);fixture._compile(bundle.outputFiles[0].text,path.join(root,'analysis-test.cjs'));
+const {computeWeaknessAnalysis,questionMetadata,optionLabel,wrongQuestionId}=fixture.exports;
+const paperId='cet6_2023-12_01',checks=[];
+function answer(id,correct,timestamp=1){const m=questionMetadata(paperId,id),o=m.options.find(o=>(o.label===optionLabel(m.correctOptionId))===correct);return {question_id:id,selected_option_id:o.id,is_correct:correct,timestamp};}
+function attempt(id,answers){return {attempt_id:id,paper_id:paperId,start_time:1,answers:Object.fromEntries(answers.map(x=>[x.question_id,x]))};}
+function wrong(q,timestamp,reviewed=false){const m=questionMetadata(paperId,q),a=answer(q,false,timestamp);return {...m,id:wrongQuestionId(paperId,m.sourceQuestionId),selectedOptionId:a.selected_option_id,timestamp,reviewed};}
+const empty=computeWeaknessAnalysis([],[],{});assert.equal(empty.totalAnswered,0);assert.equal(empty.accuracyRate,0);assert.equal(empty.primaryWeakness,null);assert.match(empty.diagnosisSummary,/先完成一篇阅读或一段听力/);assert.equal(empty.actionableAdvice.length,2);checks.push('empty data produces beginner guidance, finite zero counts and two real practice actions');
+const data=[attempt('C',[answer('q46',true),answer('q47',true),answer('q48',false),answer('q49',true)]),attempt('A',[answer('secA_26',true),answer('secA_27',false),answer('secA_28',false)]),attempt('B',[answer('secB_36',true),answer('secB_37',true),answer('secB_38',true)]),attempt('L',[answer('listen_q_1',true),answer('listen_q_2',false),answer('listen_q_3',true)]),attempt('C-again',[answer('q48',false,2)])];
+for(const a of data.filter(x=>['A','B','L'].includes(x.attempt_id)))for(const row of Object.values(a.answers))row.is_correct=false;
+data[0].answers.q50={question_id:'q50',selected_option_id:'',is_correct:false,timestamp:3};
+const wrongs=[wrong('secA_27',1),wrong('secA_28',1,true),wrong('q48',2),wrong('listen_q_2',1)];
+const l=wrongs[3],a=wrongs[0];
+const retests={[l.id]:{retestCount:1,lastRetestCorrect:false,sourceTimestamp:1,sourceSelectedOptionId:l.selectedOptionId},[a.id]:{retestCount:9,lastRetestCorrect:false,sourceTimestamp:0,sourceSelectedOptionId:a.selectedOptionId}};
+const before=JSON.stringify([data,wrongs,retests]),report=computeWeaknessAnalysis(data,wrongs,retests);
+assert.equal(report.totalAnswered,14);assert.equal(report.correctCount,9);assert.ok(Math.abs(report.accuracyRate-900/14)<1e-10);assert.equal(report.sections.sectionC.totalAnswered,5);assert.equal(report.sections.sectionC.correctCount,3);assert.equal(report.sections.sectionB.accuracyRate,100);assert.equal(report.sections.sectionA.correctCount,1);assert.equal(report.primaryWeakness,'sectionA');assert.equal(report.advantageCategory,'sectionB');checks.push('all saved answer observations count per attempt; blank answers excluded; A/B/listening placeholder false flags reconciled with real answer keys');
+assert.equal(report.pendingWrongCount,3);assert.equal(report.repeatedWrongCount,2);assert.equal(report.sections.sectionC.repeatedWrongCount,1);assert.equal(report.sections.listening.repeatedWrongCount,1);assert.equal(report.sections.sectionA.repeatedWrongCount,0);checks.push('distinct unresolved repeated questions include multiple historical mistakes and latest failed retests; reviewed/stale retest versions are excluded');
+assert.equal(report.sections.sectionA.level,'亟需强化');assert.equal(report.sections.sectionC.level,'稳步提升');assert.equal(report.sections.sectionB.level,'表现良好');assert.equal(report.actionableAdvice.length,3);assert.ok(report.actionableAdvice.some(x=>x.kind==='batch'));assert.ok(report.actionableAdvice.some(x=>x.kind==='vocabulary'));assert.equal(JSON.stringify([data,wrongs,retests]),before);checks.push('threshold labels, lowest/strongest modules and three evidence-linked actions are deterministic and pure');
+const tiny=computeWeaknessAnalysis([attempt('tiny',[answer('q46',false),answer('q47',false),answer('q48',false),answer('q49',true)])],[],{});assert.equal(tiny.primaryWeakness,null);assert.equal(tiny.isBeginner,true);checks.push('under-five observations never claim a primary weakness');
+const sparse=computeWeaknessAnalysis([attempt('sparse',[answer('q46',true),answer('q47',true),answer('secA_26',true),answer('secA_27',true),answer('listen_q_1',true),answer('listen_q_2',true)])],[],{});assert.equal(sparse.isBeginner,false);assert.equal(sparse.primaryWeakness,null);assert.equal(sparse.sections.sectionA.level,'样本偏少');checks.push('no category with three observations yields sample-building guidance instead of an invented weakness');
+const resolved=computeWeaknessAnalysis(data,wrongs.map(x=>({...x,reviewed:true})),retests);assert.equal(resolved.pendingWrongCount,0);assert.equal(resolved.repeatedWrongCount,0);assert.equal(resolved.accuracyRate,report.accuracyRate);checks.push('conquest state changes pending/repeated counts without inflating historical answer accuracy');
+const alias={...data[0],paper_id:'cet6_2023_12_set1',answers:{...data[0].answers,alias:{...answer('q46',true),question_id:'q_cet6_2023-12_01_46'}}};assert.equal(computeWeaknessAnalysis([alias],[],{}).totalAnswered,4);checks.push('paper/question aliases within one saved attempt are deduplicated');
+console.log(JSON.stringify({passed:checks.length,checks},null,2));

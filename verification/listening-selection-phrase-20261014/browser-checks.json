@@ -1,0 +1,216 @@
+{
+  "passed": 8,
+  "checks": [
+    "390: fixed follow button/toolbar/list geometry and typography are identical in both states",
+    "390: playing row taps interrupt smooth scrolling; ten injected stale decoder frames never rebound; rapid forward/backward and immediate post-scroll taps seek accurately",
+    "390: close button, punctuation inside text, row seek, progress drag and active question change all remove popover, handles and orange pins",
+    "390: distractor saves no borrowed context, including details; phrase speakers play in popover, full lookup, notebook and review; empty/unrelated contexts are hidden and matching phrases retained",
+    "1280: fixed follow button/toolbar/list geometry and typography are identical in both states",
+    "1280: playing row taps interrupt smooth scrolling; ten injected stale decoder frames never rebound; rapid forward/backward and immediate post-scroll taps seek accurately",
+    "1280: close button, punctuation inside text, row seek, progress drag and active question change all remove popover, handles and orange pins",
+    "1280: distractor saves no borrowed context, including details; phrase speakers play in popover, full lookup, notebook and review; empty/unrelated contexts are hidden and matching phrases retained"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "following": {
+        "toolbar": {
+          "x": 213.9375,
+          "y": 323.375,
+          "width": 161.0625,
+          "height": 44
+        },
+        "button": {
+          "x": 313,
+          "y": 323.375,
+          "width": 62,
+          "height": 44
+        },
+        "listHeight": 354,
+        "fontSize": "11px",
+        "padding": "6px",
+        "height": "44px"
+      },
+      "paused": {
+        "toolbar": {
+          "x": 213.9375,
+          "y": 323.375,
+          "width": 161.0625,
+          "height": 44
+        },
+        "button": {
+          "x": 313,
+          "y": 323.375,
+          "width": 62,
+          "height": 44
+        },
+        "listHeight": 354,
+        "fontSize": "11px",
+        "padding": "6px",
+        "height": "44px"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "staleTimeUpdates": [
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "following": {
+        "toolbar": {
+          "x": 763.9375,
+          "y": 348,
+          "width": 161.0625,
+          "height": 44
+        },
+        "button": {
+          "x": 863,
+          "y": 348,
+          "width": 62,
+          "height": 44
+        },
+        "listHeight": 385,
+        "fontSize": "11px",
+        "padding": "6px",
+        "height": "44px"
+      },
+      "paused": {
+        "toolbar": {
+          "x": 763.9375,
+          "y": 348,
+          "width": 161.0625,
+          "height": 44
+        },
+        "button": {
+          "x": 863,
+          "y": 348,
+          "width": 62,
+          "height": 44
+        },
+        "listHeight": 385,
+        "fontSize": "11px",
+        "padding": "6px",
+        "height": "44px"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "staleTimeUpdates": [
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        },
+        {
+          "active": 3,
+          "time": 43640,
+          "focused": 3
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

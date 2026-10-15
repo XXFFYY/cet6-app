@@ -1,0 +1,15 @@
+{
+  "passed": 8,
+  "checks": [
+    "a real word click shows all local/AI senses, highlights the river sense and saves only that sense",
+    "detail retains all senses and highlight; editable collection text persists to IndexedDB",
+    "different contexts select different senses; expand/shrink selection still works",
+    "no-context local lookup parses every sense without a request and labels the default honestly",
+    "malformed AI output keeps all available local senses and never renders JSON as a meaning",
+    "both-endpoint failure for an unknown word remains retryable and updates the structured list",
+    "25 senses remain available in a scrollable popover and modal on a short mobile viewport",
+    "late replies cannot overwrite another word, its current sense or its loading state in either surface"
+  ],
+  "model": "gemini-3.8-flash-high",
+  "pageErrors": []
+}

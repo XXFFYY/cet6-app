@@ -1,0 +1,19 @@
+{
+  "passed": 9,
+  "checks": [
+    "drawer open, close/reopen, immediate successful rendering",
+    "switching sentences while requests are pending preserves the active translation",
+    "changed text under the same sentence ID rejects stale in-memory responses",
+    "both-endpoint failure is logged; retry succeeds and clears drawer error",
+    "preset translations skip requests; removing a preset starts translation",
+    "concurrent duplicate requests share one fetch; IndexedDB cache avoids repeat fetches",
+    "batch cache verifies source text rather than only sentence ID",
+    "dictionary, question analysis, follow-up, and section A/B all use the fixed model and valid key",
+    "20-second timeout aborts the proxy request; a fresh fallback signal succeeds using the same model"
+  ],
+  "observedModels": [
+    "gemini-3.8-flash-high"
+  ],
+  "requestCount": 18,
+  "pageErrors": []
+}

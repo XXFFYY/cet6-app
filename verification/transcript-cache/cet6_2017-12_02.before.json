@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2017-12_02",
+  "meta": {
+    "title": "2017年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2017-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1625757
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2017-12/02/8d923f10440ce40f32a4276b2c5c5cc0.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 41360,
+      "audio_end_ms": 469300,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 41360,
+          "audio_end_ms": 237160,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Say a few words to thank the speaker.",
+                "B": "Introduce the speaker to the audience.",
+                "C": "Give a lecture on the history of the town.",
+                "D": "Host a talk on how to give a good speech."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 167520,
+              "audio_end_ms": 184680
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He was the founder of the local history society.",
+                "B": "He has worked with Miss Bligh for 20 years.",
+                "C": "He has published a book on public speaking.",
+                "D": "He joined the local history society when young."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 184680,
+              "audio_end_ms": 201020
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "She was obviously better at talking than writing.",
+                "B": "She had a good knowledge of the town’s history.",
+                "C": "Her speech was so funny as to amuse the audience.",
+                "D": "Her ancestors came to the town in the 18th century"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 201020,
+              "audio_end_ms": 218060
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "He read exactly what was written in his notes.",
+                "B": "He kept forgetting what he was going to say.",
+                "C": "He made an embarrassing remark.",
+                "D": "He was too nervous to speak up."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 218060,
+              "audio_end_ms": 237160
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 237160,
+          "audio_end_ms": 469300,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "What their retailers demand.",
+                "B": "What their rivals are doing.",
+                "C": "How they are going to beat their rivals.",
+                "D": "How dramatically the market is changing."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 368120,
+              "audio_end_ms": 385340
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They should be taken seriously.",
+                "B": "They are rapidly catching up.",
+                "C": "How they are going to beat their rivals.",
+                "D": "How dramatically the market is changing."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 385340,
+              "audio_end_ms": 402720
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "She had given it to Tom.",
+                "B": "It simply made her go frantic.",
+                "C": "She had not seen it yet.",
+                "D": "It was not much of a big concern."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 402720,
+              "audio_end_ms": 421740
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Restructuring the whole company.",
+                "B": "Employing more forwarding agents.",
+                "C": "Promoting cooperation with Jayal Motors.",
+                "D": "Exporting their motorbikes to Indonesia."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 421740,
+              "audio_end_ms": 469300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 469300,
+      "audio_end_ms": 875100,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 469300,
+          "audio_end_ms": 638720,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It makes claims in conflict with the existing research.",
+                "B": "It focuses on the link between bedtime and nutrition.",
+                "C": "It cautions against the overuse of coffee and alcohol.",
+                "D": "It shows that “night owls” work much less efficiently."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 580420,
+              "audio_end_ms": 598040
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They pay greater attention to food choice.",
+                "B": "They tend to achieve less than their peers.",
+                "C": "They run a higher risk of gaining weight.",
+                "D": "They stand a greater chance to fall sick."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 598040,
+              "audio_end_ms": 618860
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Get up late.",
+                "B": "Sleep 8 hours a day.",
+                "C": "Exercise more.",
+                "D": "Go to bed earlier."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 618860,
+              "audio_end_ms": 638720
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 638720,
+          "audio_end_ms": 875100,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "All of the acting nominees are white.",
+                "B": "It has got too much publicity on TV.",
+                "C": "It is prejudiced against foreign films.",
+                "D": "Only 7% of the nominees are female."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 772980,
+              "audio_end_ms": 791080
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "22 percent of movie directors were people of color.",
+                "B": "Half of the TV programs were ethnically balanced.",
+                "C": "Only one-fifth of TV shows had black characters.",
+                "D": "Only 3.4 percent of film directors were women."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 791080,
+              "audio_end_ms": 808720
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Non-white males.",
+                "B": "Program creators.",
+                "C": "Females of color over 40.",
+                "D": "Asian speaking characters."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 808720,
+              "audio_end_ms": 828820
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They constitute 17% of Hollywood movie characters.",
+                "B": "They are most underrepresented across TV and film.",
+                "C": "They contribute little to the U.S. film industry.",
+                "D": "They account for 8.5% of the U.S. population."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 828820,
+              "audio_end_ms": 875100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 875100,
+      "audio_end_ms": 1625757,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 875100,
+          "audio_end_ms": 1101980,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "One that can provide for emergency needs.",
+                "B": "One that can pay for their medical expenses.",
+                "C": "One that covers their debts and burial expenses.",
+                "D": "One that ensures a healthy life for their later years."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1045000,
+              "audio_end_ms": 1064620
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Purchase insurance for their children.",
+                "B": "Save sufficient money for a rainy day.",
+                "C": "Buy a home with a small down payment.",
+                "D": "Add more insurance on the breadwinner."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1064620,
+              "audio_end_ms": 1083860
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "When their children grow up and leave home.",
+                "B": "When they have saved enough for retirement.",
+                "C": "When their family move to a different place.",
+                "D": "When they have found better-paying jobs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1083860,
+              "audio_end_ms": 1101980
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1101980,
+          "audio_end_ms": 1372040,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They do more harm than good.",
+                "B": "They have often been ignored.",
+                "C": "They do not help build friendship.",
+                "D": "They may not always be negative."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1295980,
+              "audio_end_ms": 1314760
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Biased sources of information.",
+                "B": "Ignorance of cultural differences.",
+                "C": "Misinterpretation of Shakespeare.",
+                "D": "Tendency to jump to conclusions."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1314760,
+              "audio_end_ms": 1333360
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They are hard to dismiss once attached to a certain group.",
+                "B": "They may have a negative impact on people they apply to.",
+                "C": "They persist even when circumstances have changed.",
+                "D": "They are often applied to minorities and ethnic people."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1333360,
+              "audio_end_ms": 1352160
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "They impact people more or less in the same way.",
+                "B": "Some people are more sensitive to them than others.",
+                "C": "A positive stereotype may help one achieve better results.",
+                "D": "A negative stereotype sticks while a positive one does not."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1352160,
+              "audio_end_ms": 1372040
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1372040,
+          "audio_end_ms": 1625757,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "Use some over-the-counter medicine instead.",
+                "B": "Quit taking the medicine immediately.",
+                "C": "Take some drug to relieve the side effect.",
+                "D": "Ask your pharmacist to explain why it occurs."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1562840,
+              "audio_end_ms": 1581820
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It may help patients fall asleep.",
+                "B": "It may lead to mental problems.",
+                "C": "It may cause serious harm to one’s liver.",
+                "D": "It may increase the effect of certain drugs."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1581820,
+              "audio_end_ms": 1600000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Tell their children to treat medicines with respect.",
+                "B": "Keep medicines out of the reach of their children.",
+                "C": "Make sure their children use quality medicines.",
+                "D": "Ask their children to use legitimate medicines."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1600000,
+              "audio_end_ms": 1625757
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2017-12_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "39081cb072d577c76644e985e64964610ab7955d252c22d1c687847d1a34b8cf",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2017-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2017-12_02/meta.json",
+    "pdf_sha256": "f16aa2a6b6fdd8c701633235ea4f2db51c24c27542568ee50d627f0a2a818167",
+    "meta_sha256": "8a8880ada0edb6cdecc5bcc101e47f1c9e7048047049940d7fa13c8f2ab23396",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

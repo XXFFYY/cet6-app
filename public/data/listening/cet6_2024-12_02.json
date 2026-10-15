@@ -1,0 +1,1760 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-12_02",
+  "meta": {
+    "title": "2024年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2024-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1658508
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-12/02/9a725918bebc4026e6a981cbde3929a3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35490,
+      "audio_end_ms": 462620,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35490,
+          "audio_end_ms": 232760,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Changing his major.",
+                "B": "His family situation.",
+                "C": "Revising his graduation thesis.",
+                "D": "His passion for Art History."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 161800,
+              "audio_end_ms": 179750
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He doesn’t think it legitimate to depend on his father.",
+                "B": "He thinks his financial situation has now changed.",
+                "C": "He doesn’t think it will provide him with a living.",
+                "D": "He thinks it nourishes the financially secure only."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 179750,
+              "audio_end_ms": 197360
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Try his best to socialize and build a network in the art industry.",
+                "B": "Seek financially viable employment opportunities after graduation.",
+                "C": "Investigate all possible ways to become a celebrity in the art world.",
+                "D": "Strike a balance between intellectual pursuits and financial security."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 197360,
+              "audio_end_ms": 214800
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Money.",
+                "B": "Time.",
+                "C": "Determination.",
+                "D": "Optimism."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 214800,
+              "audio_end_ms": 232760
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 35490,
+              "end_ms": 38490,
+              "text": "Hi, Alan."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 38950,
+              "end_ms": 40730,
+              "text": "Sorry for not calling you back sooner."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 41450,
+              "end_ms": 44410,
+              "text": "You said on the phone you had something you needed to discuss with me."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 45170,
+              "end_ms": 49930,
+              "text": "Well, to get right down to it, I'm having second thoughts about my major."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 50730,
+              "end_ms": 61030,
+              "text": "With my family situation getting more complicated, and the end of my university education nearing, persisting with art history just doesn't seem the right choice."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 61030,
+              "end_ms": 68490,
+              "text": "Alan, in the last three years, I have heard nothing but how passionate you are about the art history program."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 69330,
+              "end_ms": 75270,
+              "text": "You often told fellow classmates how fabulous the instructors were and that you finally felt accepted."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 76030,
+              "end_ms": 77950,
+              "text": "What would cause you to abandon it?"
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 78810,
+              "end_ms": 88530,
+              "text": "My father's current financial situation has helped me realize that a more financially viable employment opportunity is not necessarily a bad thing."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 89250,
+              "end_ms": 95830,
+              "text": "Art history nourishes my soul, but does nothing to put food on my plate."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 96750,
+              "end_ms": 100250,
+              "text": "What about all the work opportunities I discussed with you last month?"
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 101030,
+              "end_ms": 107910,
+              "text": "Have you gone to those places of business to investigate whether any legitimate positions might be available for someone with your background?"
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 109150,
+              "end_ms": 117670,
+              "text": "Well, look, Alan, if your heart is set on working in the art industry, you need to be more assertive and start talking with people."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 118610,
+              "end_ms": 119690,
+              "text": "Networking is key."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 120150,
+              "end_ms": 123830,
+              "text": "If you want to become a celebrity in the world of museums and galleries..."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 124910,
+              "end_ms": 127650,
+              "text": "Time is a very precious commodity right now."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 128230,
+              "end_ms": 130310,
+              "text": "My social life does not exist."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 130650,
+              "end_ms": 135750,
+              "text": "I can barely keep up with my studies and thesis is due by the end of this year."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 136770,
+              "end_ms": 142190,
+              "text": "When can I find time to research jobs when I have so much to do as it is?"
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 142190,
+              "end_ms": 145910,
+              "text": "What you do now will determine your future options."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 146550,
+              "end_ms": 149950,
+              "text": "Now is the optimum time to put forth your best effort."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 150870,
+              "end_ms": 154070,
+              "text": "I will take what you said into consideration."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 154670,
+              "end_ms": 156530,
+              "text": "The advice is much appreciated."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 157830,
+              "end_ms": 161470,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 162230,
+              "end_ms": 163010,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 163610,
+              "end_ms": 166090,
+              "text": "What did the man want to discuss with the woman?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 179590,
+              "end_ms": 180610,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 181150,
+              "end_ms": 183690,
+              "text": "Why does the man want to give up art history?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 197270,
+              "end_ms": 201130,
+              "text": "Question 3. What does the woman advise the man to do?"
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 214590,
+              "end_ms": 219190,
+              "text": "Question 4. What does the man say he really lacks right now?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 232760,
+          "audio_end_ms": 462620,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Their decision on investigating beef consumption.",
+                "B": "Their original ideas about the domestic market.",
+                "C": "Their different approaches to a case study.",
+                "D": "Their end-of-semester business projects."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 362740,
+              "audio_end_ms": 380910
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Expanding farmland out west.",
+                "B": "Importing most of the beef.",
+                "C": "Raising cattle domestically.",
+                "D": "Continuing to boost economic growth."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 380910,
+              "audio_end_ms": 398270
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Technical equipment.",
+                "B": "Business consultancy.",
+                "C": "Beef.",
+                "D": "Carwashing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 398270,
+              "audio_end_ms": 417180
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Car owners of all walks of life.",
+                "B": "High-end customers in big cities.",
+                "C": "Consumers craving for professional service.",
+                "D": "Well-off dealers seeking a profitable markup."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 417180,
+              "audio_end_ms": 462620
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 31,
+              "start_ms": 232760,
+              "end_ms": 233980,
+              "text": "Conversation Two."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 235040,
+              "end_ms": 239600,
+              "text": "Have you decided yet what your end-of-semester business project will be on?"
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 240100,
+              "end_ms": 240300,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 240780,
+              "end_ms": 241360,
+              "text": "How about you?"
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 242600,
+              "end_ms": 243060,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 243520,
+              "end_ms": 243940,
+              "text": "Go on."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 244360,
+              "end_ms": 245080,
+              "text": "You go first."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 245600,
+              "end_ms": 247320,
+              "text": "I'm going to do it about beef."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 248180,
+              "end_ms": 248540,
+              "text": "Beef?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 249100,
+              "end_ms": 249420,
+              "text": "Yeah."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 249860,
+              "end_ms": 250000,
+              "text": "Beef."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 250660,
+              "end_ms": 256700,
+              "text": "I'm going to design a business case study for a cattle farm that supplies beef for the domestic market."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 257280,
+              "end_ms": 259860,
+              "text": "Well, that sounds very interesting and original."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 262720,
+              "end_ms": 265340,
+              "text": "I don't know, it just came to me, I guess."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 266020,
+              "end_ms": 267100,
+              "text": "But think about it."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 267680,
+              "end_ms": 278620,
+              "text": "Beef consumption has been rising strongly over the past 20 years. As the economy continues to grow, consumer demand is expected to continue to increase for the foreseeable future."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 279340,
+              "end_ms": 286580,
+              "text": "And currently, most of the beef is imported, which brings with it added fees, so why not raise cattle here?"
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 287380,
+              "end_ms": 288200,
+              "text": "Of course."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 288880,
+              "end_ms": 290160,
+              "text": "Makes perfect sense."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 290780,
+              "end_ms": 297560,
+              "text": "There's plenty of land out west, so if done right, it should be very profitable to raise our own cattle."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 298280,
+              "end_ms": 298840,
+              "text": "Exactly."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 300260,
+              "end_ms": 302760,
+              "text": "Seriously, that sounds like a great idea."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 303400,
+              "end_ms": 306740,
+              "text": "You should genuinely look into it once we get our degrees."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 307300,
+              "end_ms": 307820,
+              "text": "Thanks."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 308280,
+              "end_ms": 309500,
+              "text": "So, your turn now."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 309960,
+              "end_ms": 311600,
+              "text": "What are you doing your case study on?"
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 312440,
+              "end_ms": 318620,
+              "text": "I was thinking about a car wash, but it now seems like such a boring notion after hearing your brilliant idea."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 319160,
+              "end_ms": 319680,
+              "text": "That's cool."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 320000,
+              "end_ms": 320900,
+              "text": "I could see that working."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 321500,
+              "end_ms": 326760,
+              "text": "After all, there's plenty of cars about, and those aren't going away anytime soon."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 327360,
+              "end_ms": 334260,
+              "text": "While many people don't care how their car looks, many other people do. You got yourself a vast and continual market."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 335320,
+              "end_ms": 335920,
+              "text": "Right."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 336800,
+              "end_ms": 344460,
+              "text": "So the idea is a large self-cleaning car wash, but I mean really big and well-outfitted, like they have in America."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 344460,
+              "end_ms": 349560,
+              "text": "I was thinking of having it cater to high-end consumers in large cities."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 350080,
+              "end_ms": 357100,
+              "text": "It could charge a profitable markup by offering just a bit more technical equipment and professional service than competitors."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 358120,
+              "end_ms": 361960,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 362780,
+              "end_ms": 363660,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 364300,
+              "end_ms": 367240,
+              "text": "What are the speakers mainly talking about in the conversation?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 380540,
+              "end_ms": 381740,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 382300,
+              "end_ms": 384900,
+              "text": "What does the man say makes perfect sense?"
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 397960,
+              "end_ms": 399220,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 399740,
+              "end_ms": 403600,
+              "text": "What business does the woman say has a vast and continual market?"
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 416420,
+              "end_ms": 418100,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 419080,
+              "end_ms": 422000,
+              "text": "Who would the man's imagined business cater to?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 435320,
+              "end_ms": 437260,
+              "text": "Section B, Directions."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 438040,
+              "end_ms": 440500,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 441080,
+              "end_ms": 444660,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 445160,
+              "end_ms": 448400,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 448940,
+              "end_ms": 455960,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 456480,
+              "end_ms": 461520,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 462620,
+      "audio_end_ms": 906180,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 462620,
+          "audio_end_ms": 663050,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Parents’talking with them during TV time raises their curiosity levels.",
+                "B": "Their daily television exposure cuts parent-child conversation time.",
+                "C": "The more TV they watch the poorer their progress in development.",
+                "D": "Their socioeconomic levels impact their academic achievement."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 605800,
+              "audio_end_ms": 624550
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Kids’enhanced learning.",
+                "B": "Kids’curiosity levels.",
+                "C": "Kids’reading and math.",
+                "D": "Kids’behavioral development."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 624550,
+              "audio_end_ms": 643520
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It can hinder kids from getting on with their peers.",
+                "B": "It can cut into kids’time on exploratory activities.",
+                "C": "It can arouse kids’interest in how people interact in real life.",
+                "D": "It can widen the gap between kids from different economic statuses."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 643520,
+              "audio_end_ms": 663050
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 81,
+              "start_ms": 465220,
+              "end_ms": 471580,
+              "text": "Increased television time for young children has long been linked with poorer progress in some areas of development."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 472300,
+              "end_ms": 477680,
+              "text": "One possible way to counter those negative effects is talking while watching the screen."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 478520,
+              "end_ms": 490960,
+              "text": "As a new study suggests, the more parents engaged in conversation with preschoolers during TV time, the more likely those children were to have higher curiosity levels when they reached kindergarten."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 490960,
+              "end_ms": 496840,
+              "text": "This was particularly true for children with socioeconomic disadvantages."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 498280,
+              "end_ms": 505620,
+              "text": "Our findings reinforce the importance of parent conversation to promote early childhood development and curiosity,"
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 506080,
+              "end_ms": 512940,
+              "text": "said lead author Prachi Shah at University of Michigan Health C.S. Mott Children's Hospital."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 513880,
+              "end_ms": 527620,
+              "text": "Researchers assessed hours of daily television exposure and frequency of parent screen-time conversation among 1,500 preschoolers, and then measured early childhood curiosity in kindergarten."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 528760,
+              "end_ms": 547180,
+              "text": "The study specifically focused on curiosity levels, which are associated with enhanced learning and higher academic achievement in reading and math at kindergarten, and behavioral developmental benefits, especially for children from families with lower socioeconomic status."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 548340,
+              "end_ms": 562460,
+              "text": "While many young children are now growing up with digital media exposure through mobile devices like tablets and phones, television remains a dominant screen activity, accounting for 72% of all screen time."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 563540,
+              "end_ms": 585520,
+              "text": "TVs are in 98% of all homes, keeping television exposure a relevant developmental context in young children. Excessive media exposure, including television, can displace exploratory activities such as play and parent-child interactions, which are believed to be key to cultivating curiosity in kids."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 586240,
+              "end_ms": 598420,
+              "text": "Our findings suggest the importance of parents finding opportunities to foster conversational exchanges in daily routines with their young children, including while watching television."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 600880,
+              "end_ms": 605340,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 606260,
+              "end_ms": 607020,
+              "text": "Question 9: What do we learn from a new study about young children?"
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 607740,
+              "end_ms": 610940,
+              "text": "What do we learn from a new study about young children?"
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 623900,
+              "end_ms": 625460,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 626160,
+              "end_ms": 630040,
+              "text": "What did Prachi Shah's study specifically focus on?"
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 642840,
+              "end_ms": 649400,
+              "text": "Question 11: What does the passage say about excessive media exposure?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 663050,
+          "audio_end_ms": 906180,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Exerting ourselves too hard in order to attain our life’s goals.",
+                "B": "Being possessed with a single thought of professional success.",
+                "C": "Trying every means to beat others in terms of personal aspirations.",
+                "D": "Being mindlessly driven to possess more and more material things."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 800630,
+              "audio_end_ms": 819520
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "We might isolate ourselves from our fellow beings.",
+                "B": "We might acquire an incorrect sense of well-being.",
+                "C": "We might end up pursuing all the wrong things.",
+                "D": "We might make a mess of our personal lives."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 819520,
+              "audio_end_ms": 838880
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They should be based on solid theoretical concepts.",
+                "B": "They should take personal interests into account.",
+                "C": "They should include goals to help other people.",
+                "D": "They should increase our sense of worthiness."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 838880,
+              "audio_end_ms": 858910
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Drifting through life aimlessly.",
+                "B": "Giving up the chance to fulfill yourself.",
+                "C": "Abandoning all that life has to offer.",
+                "D": "Spoiling your character and integrity."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 858910,
+              "audio_end_ms": 906180
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 98,
+              "start_ms": 663050,
+              "end_ms": 664010,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 665470,
+              "end_ms": 668850,
+              "text": "Humans are aspirational goal-seeking beings."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 669370,
+              "end_ms": 673030,
+              "text": "Each of us, according to research, has an inborn drive to acquire."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 673870,
+              "end_ms": 688310,
+              "text": "The dark side of this drive to acquire is being mindlessly driven to possess more and more things, and to socially compare our stuff with all the stuff other people have in their lives."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 689210,
+              "end_ms": 699110,
+              "text": "So the question is, how do we ensure we tap into our drive to acquire in positive ways that will benefit our well-being?"
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 700290,
+              "end_ms": 704110,
+              "text": "One way is to become more intentionally aspirational."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 704570,
+              "end_ms": 714490,
+              "text": "To be intentionally aspirational includes consciously aspiring to be the person you need to be to succeed in your professional and personal life."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 715050,
+              "end_ms": 723370,
+              "text": "It also includes consciously aspiring to acquire things in your life that will positively impact your sense of well-being."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 724370,
+              "end_ms": 737610,
+              "text": "If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire, you might be mindlessly pursuing all the wrong things."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 738570,
+              "end_ms": 753550,
+              "text": "While your intentional aspirational goals will include the pursuit of acquiring things that will increase your sense of well-being, they ought to also include goals to help other people in your various life roles."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 754630,
+              "end_ms": 765610,
+              "text": "Your intentional aspirational goals will also include striving to be your personal best, a person of good character, integrity and trustworthiness."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 766350,
+              "end_ms": 771210,
+              "text": "Think about this from a practical, rather than theoretical viewpoint."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 772490,
+              "end_ms": 778410,
+              "text": "If you're not pursuing intentional, aspirational goals, you have nothing to strive for."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 778930,
+              "end_ms": 794170,
+              "text": "If you have nothing to strive for, you're putting yourself in the dangerous position of simply drifting through life, and you'll not be able to experience, live and enjoy all that life has to offer."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 795710,
+              "end_ms": 799790,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 800730,
+              "end_ms": 801570,
+              "text": "Question 12: What is the dark side of our inborn drive to acquire?"
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 802350,
+              "end_ms": 805870,
+              "text": "Question 13: What might happen if we do not harness our inborn drive to acquire?"
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 818830,
+              "end_ms": 825330,
+              "text": "Question 14: What does the passage say about our intentional aspirational goals?"
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 837550,
+              "end_ms": 839950,
+              "text": "Question 15: What will you end up doing without pursuing intentional aspirational goals?"
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 840710,
+              "end_ms": 845370,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 858110,
+              "end_ms": 865430,
+              "text": "Directions:"
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 878430,
+              "end_ms": 879690,
+              "text": "In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 880150,
+              "end_ms": 880990,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 881230,
+              "end_ms": 888550,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 889270,
+              "end_ms": 892030,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 892490,
+              "end_ms": 899710,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 900130,
+              "end_ms": 904830,
+              "text": "Global sea levels are rising."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 906180,
+      "audio_end_ms": 1658508,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 906180,
+          "audio_end_ms": 1145000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Grade-raising ways and means.",
+                "B": "Pressure-alleviating exercise.",
+                "C": "Revision-conducting approaches.",
+                "D": "Brain-boosting food and drink."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1088250,
+              "audio_end_ms": 1106170
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Buying it from coffee shops.",
+                "B": "Building up a tolerance of it.",
+                "C": "Drinking it after 2 pm.",
+                "D": "Consuming it with sugar."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1106170,
+              "audio_end_ms": 1126020
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "By taking varied vitamin supplements.",
+                "B": "By consuming a rich variety of foods.",
+                "C": "By eating both oranges and frozen berries.",
+                "D": "By getting components packaged in tablets."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1126020,
+              "audio_end_ms": 1145000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 125,
+              "start_ms": 906180,
+              "end_ms": 907220,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 908560,
+              "end_ms": 911760,
+              "text": "It's revision time for exams and dissertations."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 912340,
+              "end_ms": 918360,
+              "text": "The pressure is on, so you'll want all the help you can get to aid your memory and raise your grades."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 919420,
+              "end_ms": 925820,
+              "text": "As a nutrition expert, I want to say that eating well can make a real difference to your revision regime."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 926620,
+              "end_ms": 930240,
+              "text": "So what brain-boosting food and drink would I recommend?"
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 930240,
+              "end_ms": 930440,
+              "text": "Coffee?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 931160,
+              "end_ms": 933260,
+              "text": "Coffee can have numerous benefits."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 933940,
+              "end_ms": 941400,
+              "text": "However, while coffee may make you more alert, individuals can build up a tolerance, meaning this is short-lived."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 942420,
+              "end_ms": 947840,
+              "text": "Coffee can also increase blood sugar and eventually cause lack of focus and energy."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 948620,
+              "end_ms": 952180,
+              "text": "It's also worth noting that people react differently to coffee."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 952740,
+              "end_ms": 960700,
+              "text": "Some people can drink it at midnight and go straight to sleep, whereas others get feelings of anxiety after a small amount."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 961580,
+              "end_ms": 967420,
+              "text": "Also remember that coffee from a coffee shop may be stronger than coffee made at home."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 968320,
+              "end_ms": 970540,
+              "text": "So stop drinking coffee by 2:00 p.m.,"
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 971080,
+              "end_ms": 973840,
+              "text": "and have a maximum of two cups of coffee a day."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 974680,
+              "end_ms": 977760,
+              "text": "But be aware of your own reaction to it."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 979300,
+              "end_ms": 981680,
+              "text": "Whole grain foods will ward off hunger."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 981680,
+              "end_ms": 985460,
+              "text": "Good examples include porridge and whole-wheat bread."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 986360,
+              "end_ms": 994900,
+              "text": "Combining whole grain foods with protein will help keep your blood sugar levels balanced, which is essential for mood and concentration."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 996540,
+              "end_ms": 999900,
+              "text": "Berries and nuts are a convenient and nutritious snack."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 1000940,
+              "end_ms": 1008080,
+              "text": "Blueberries, like many dark-colored fruits and vegetables, can slow down brain damage and age-related decline."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 1008080,
+              "end_ms": 1008280,
+              "text": "Decline."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 1009140,
+              "end_ms": 1011420,
+              "text": "Frozen berries are also a good choice."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1012140,
+              "end_ms": 1017160,
+              "text": "They are usually cheap, last longer, and don't lose their nutrients when frozen."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1018400,
+              "end_ms": 1025080,
+              "text": "But flavored and coated nuts are less healthy, as they contain added oil, salt, and sugar."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1026720,
+              "end_ms": 1045860,
+              "text": "Doctors often recommend taking vitamin supplements to top up on the nutrients you need, but I would say food should always come before supplements, and the key to getting as many nutrients as possible is to eat a varied diet, with lots of different colors such as frozen berries and dark green vegetables."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1046860,
+              "end_ms": 1049680,
+              "text": "It's better to get everything you need from food and drink."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1051080,
+              "end_ms": 1062160,
+              "text": "For example, oranges contain not only vitamin C, which boosts the immune system, but also fibre and other components that you can't get packaged together in a tablet."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1063120,
+              "end_ms": 1071520,
+              "text": "Don't forget to drink a proper amount of water, which can boost attention by almost 25% and can elevate your mood as well."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1072860,
+              "end_ms": 1074780,
+              "text": "Finally, don't skip meals."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1075520,
+              "end_ms": 1081120,
+              "text": "Eating regularly will help keep blood sugar balanced and feed the brain with the fuel it needs."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1082220,
+              "end_ms": 1087140,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1088120,
+              "end_ms": 1089220,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1090020,
+              "end_ms": 1092540,
+              "text": "What does the speaker recommend in this talk?"
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1105680,
+              "end_ms": 1107480,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1107480,
+              "end_ms": 1112420,
+              "text": "What does the speaker warn against about coffee?"
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1125440,
+              "end_ms": 1131900,
+              "text": "Question 18. How can we get sufficient nutrients according to the speaker?"
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1136300,
+              "end_ms": 1144980,
+              "text": "I'm sorry."
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1145000,
+          "audio_end_ms": 1394990,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Many people across advanced economies think the world is going from bad to worse.",
+                "B": "The news focuses on reporting catastrophes that occur across the world.",
+                "C": "A significant part of the world is experiencing another great recession.",
+                "D": "Many people have no idea of those living under miserable conditions."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1338490,
+              "audio_end_ms": 1358260
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It has experienced ups and downs like any other historical trend.",
+                "B": "It is hailed as a miracle by both economists and ordinary people.",
+                "C": "It is the only way for all countries to share economic prosperity.",
+                "D": "It has given more and more countries a rare chance to thrive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1358260,
+              "audio_end_ms": 1376110
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Their fortunes may take a downturn.",
+                "B": "They can be classified as middle class.",
+                "C": "Their living standards have been deteriorating.",
+                "D": "They are experiencing a radical transformation."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1376110,
+              "audio_end_ms": 1394990
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 162,
+              "start_ms": 1145000,
+              "end_ms": 1152840,
+              "text": "The late Swedish academic Hans Rosling has identified a worrying trend."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1153620,
+              "end_ms": 1164680,
+              "text": "Not only do many people across advanced economies have no idea that the world is becoming a much better place, but they actually even think the opposite."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1165700,
+              "end_ms": 1174260,
+              "text": "This is no wonder when the news focuses on reporting catastrophes, terrorist attacks, wars and famines."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1175300,
+              "end_ms": 1184820,
+              "text": "Who wants to hear about the fact that every day some 200,000 people around the world are lifted above the two-dollar-a-day poverty line?"
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1185560,
+              "end_ms": 1193560,
+              "text": "Or that more than 300,000 people get access to electricity and clean water for the first time every day?"
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1194520,
+              "end_ms": 1201060,
+              "text": "These stories of people in low-income countries simply don't make for exciting news coverage."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1201740,
+              "end_ms": 1210020,
+              "text": "But as Rosling pointed out in his book Factfulness, it's important to put all the bad news in perspective."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1211120,
+              "end_ms": 1226940,
+              "text": "While it is true that globalization has put some downward pressure on middle-class wages in advanced economies in recent decades, it has also helped lift hundreds of millions of people above the global poverty line."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1226940,
+              "end_ms": 1242960,
+              "text": "If we really care about global welfare, globalization is the only way forward to ensure that economic prosperity is shared among all countries and not only a select few advanced economies."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1244260,
+              "end_ms": 1261320,
+              "text": "While some people glorify the past, one of the big facts of economic history is that until quite recently, a significant part of the world population has lived under quite miserable conditions, and this has been true throughout most of human history."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1262500,
+              "end_ms": 1275020,
+              "text": "While there were many long-lasting ups and downs, like the Great Depression or the recent Great Recession, the constancy of the long-run growth rate is actually quite miraculous."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1275980,
+              "end_ms": 1286960,
+              "text": "Low-income countries, including China and India, have been growing at a significantly faster pace in recent decades and are quickly catching up to the West."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1287680,
+              "end_ms": 1295420,
+              "text": "A 10% growth rate over a prolonged period means that income levels double roughly every seven years."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1296380,
+              "end_ms": 1301680,
+              "text": "It is obviously good news if prosperity is more shared across the globe."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1302960,
+              "end_ms": 1314140,
+              "text": "While inequality within countries has gone up as a result of globalization, global inequality has been on a steady downward trend for several decades."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1315360,
+              "end_ms": 1322280,
+              "text": "This is mostly a result of the improvement of hundreds of millions of people's living standards."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1322820,
+              "end_ms": 1331560,
+              "text": "In fact, for the first time ever since the Industrial Revolution, about half of the global population can be considered middle class."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1332880,
+              "end_ms": 1337420,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1337420,
+              "end_ms": 1339400,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1340040,
+              "end_ms": 1344280,
+              "text": "What is the worrying trend the late Swedish academic has identified?"
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1357780,
+              "end_ms": 1362100,
+              "text": "Question 20. What does the speaker say about globalization?"
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1376040,
+              "end_ms": 1380760,
+              "text": "Question 21. What do we learn about half of the global population?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1394990,
+          "audio_end_ms": 1658508,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Why smells can activate emotional memories.",
+                "B": "How powerful the sense of smell can become.",
+                "C": "How scent particles revive memories forgotten.",
+                "D": "Why the scent of bread has a strong mental impact."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1571290,
+              "audio_end_ms": 1590660
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The brain cells’processing of memories experienced as strongly emotional.",
+                "B": "The activation of the brain’s emotion processing area by chemical particles.",
+                "C": "The interaction between chemical particles and the brain cells responsible for smell.",
+                "D": "The sensations of scents going directly to the brain’s emotional and memory centers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1590660,
+              "audio_end_ms": 1612750
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Imagination.",
+                "B": "Association.",
+                "C": "Experience.",
+                "D": "Context."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1612750,
+              "audio_end_ms": 1632990
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Inaccuracy and alterability.",
+                "B": "Susceptibility to polar interpretations.",
+                "C": "Being personal and individualistic.",
+                "D": "Being dependent on relevant scenarios."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1632990,
+              "audio_end_ms": 1658508
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 184,
+              "start_ms": 1394990,
+              "end_ms": 1395990,
+              "text": "Recording Three."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1397110,
+              "end_ms": 1399830,
+              "text": "We all know that the sense of smell is powerful."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1400610,
+              "end_ms": 1404510,
+              "text": "The delicious scent of bread, for example, can act like a time machine."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1405210,
+              "end_ms": 1408430,
+              "text": "One sniff can bring back a memory from many years ago."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1409490,
+              "end_ms": 1414950,
+              "text": "Indeed, scent particles, in general, can revive memories that have been long forgotten."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1415630,
+              "end_ms": 1421070,
+              "text": "But why do smells sometimes trigger powerful memories, especially emotional ones?"
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1421750,
+              "end_ms": 1428210,
+              "text": "The short answer is that the brain regions that handle smells, memories, and emotions are linked."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1429150,
+              "end_ms": 1440970,
+              "text": "A scent is a chemical particle that floats in through the nose and into the region of the brain responsible for smell, where the sensation is first processed into a form that the brain can read."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1442230,
+              "end_ms": 1453970,
+              "text": "Brain cells then carry that information to the area of the brain where emotions are processed, and then to an adjacent area of the brain where learning and memory formation take place."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1454910,
+              "end_ms": 1461650,
+              "text": "Scents are the only sensations that travel such a direct path to the emotional and memory centers of the brain."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1462410,
+              "end_ms": 1474910,
+              "text": "That results in an intimate connection between emotions, memories, and scents, which is why memories triggered by scents are experienced as more emotional than those triggered by sight or sound."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1474910,
+              "end_ms": 1475050,
+              "text": "sound."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1476090,
+              "end_ms": 1479830,
+              "text": "Let's take a closer look at how those memories are activated."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1480950,
+              "end_ms": 1492030,
+              "text": "Usually, when a person smells something that's connected to a meaningful event in their past, they'll first have an emotional response to the sensation, and then a memory might follow."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1492810,
+              "end_ms": 1495990,
+              "text": "But sometimes, the memory doesn't come to the surface."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1496670,
+              "end_ms": 1502470,
+              "text": "The person might feel the emotion of something that happened in the past, but won't remember what they experienced."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1503270,
+              "end_ms": 1505470,
+              "text": "What causes this baffling phenomenon?"
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1506410,
+              "end_ms": 1508310,
+              "text": "The explanation is context."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1509250,
+              "end_ms": 1510250,
+              "text": "Imagine this scenario."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1510970,
+              "end_ms": 1518890,
+              "text": "A person is walking down the street, smelling a scent that they first encountered decades ago, which activates an emotional response."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1519970,
+              "end_ms": 1533510,
+              "text": "If the person had first come across that smell in a very different context, it will be much more difficult to recover the associated memory because the brain uses the context to give meaning to the information and find that memory."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1534730,
+              "end_ms": 1541410,
+              "text": "The special nature of memories brought back by scents notwithstanding, they have the same drawbacks as other memories."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1542130,
+              "end_ms": 1545430,
+              "text": "They aren't always accurate, and they can change over time."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1546170,
+              "end_ms": 1550890,
+              "text": "In fact, each time we remember something, that memory can become distorted."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1550890,
+              "end_ms": 1564030,
+              "text": "But because of the strong emotional associations these memories evoke, people who remember something due to a scent are often convinced that the memories are accurate, even when they aren't."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1565270,
+              "end_ms": 1570070,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1571450,
+              "end_ms": 1572330,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1573190,
+              "end_ms": 1577150,
+              "text": "What question does the speaker try to answer in this talk?"
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1590230,
+              "end_ms": 1591810,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1592430,
+              "end_ms": 1598250,
+              "text": "What is said to result in an intimate connection between emotions, memories,"
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1605430,
+              "end_ms": 1606830,
+              "text": "and scents?"
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1611790,
+              "end_ms": 1613810,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1614710,
+              "end_ms": 1619570,
+              "text": "What does the brain use to give meaning to information and find a memory?"
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1632070,
+              "end_ms": 1641010,
+              "text": "Question 25. What drawback do memories of scents share with other memories?"
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1654190,
+              "end_ms": 1656990,
+              "text": "That's the end of Listening Comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2024-12_02/meta.json",
+    "pdf_sha256": "69e9ef6fe86844241dd608af7009cbc41944811575aa48ba20a22995b78152b0",
+    "meta_sha256": "fb30b86b8b6b57e5a41f8584817e75087388b99b36361e49a4dc698c5ec034ad",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "5a750214a346fd173fd7459f5b4bd6cc4b68c257073dfc10d2437e23ae055cb3",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2024-12_02/audio.mp3",
+    "generated_at": "2026-10-09T17:28:17.771870+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1658540,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:28:56.922939+00:00"
+  }
+}

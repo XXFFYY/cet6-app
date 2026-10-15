@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "sha256": "85620da7f0f1849c66b6209e1ed50188296693143f55602b34bcee26fe4061a6",
+  "checks": [
+    "390: 1854/464 card, blind recall and reveal, official URL/native audio, 44px targets, notebook bridge, weak-word recurrence, 12-attempt completion, persisted feedback/queue, speech fallback, search and preserved one-word preview",
+    "1280: 1854/464 card, blind recall and reveal, official URL/native audio, 44px targets, notebook bridge, weak-word recurrence, 12-attempt completion, persisted feedback/queue, speech fallback, search and preserved one-word preview"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "dialog": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "controlsMinHeight": 44,
+      "batchSize": 10,
+      "attempts": 12,
+      "officialAudioRequests": 4,
+      "completedBookStats": {
+        "total": 1854,
+        "learning": 319,
+        "mastered": 155,
+        "unlearned": 1380,
+        "started": 474,
+        "percent": 26
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "dialog": {
+        "x": 340,
+        "y": 40,
+        "width": 600,
+        "height": 820
+      },
+      "controlsMinHeight": 44,
+      "batchSize": 10,
+      "attempts": 12,
+      "officialAudioRequests": 4,
+      "completedBookStats": {
+        "total": 1854,
+        "learning": 319,
+        "mastered": 155,
+        "unlearned": 1380,
+        "started": 474,
+        "percent": 26
+      }
+    }
+  ],
+  "errors": [],
+  "data": "actual 1854-word static asset; native IndexedDB persistence",
+  "audio": "official URL selection + native HTMLMediaElement decode of WAV fixtures; system speech spy for failure case"
+}

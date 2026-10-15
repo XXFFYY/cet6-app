@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "sha256": "8353efdcf8b96d923747cb9a267f19c53043c5156d9b7b6024b192856928a099",
+  "checks": [
+    "390: 120/40 daily checklist, English-only hint/recovery, four cross-day stages/no repeat promotion, blind/reveal stable DOM, atomic failure guards, correction before/after refresh, singleton recording/TTS, notebook, persisted preference/view, dark/reduced motion, AX5 flow, completion/focus",
+    "1280: 120/40 daily checklist, English-only hint/recovery, four cross-day stages/no repeat promotion, blind/reveal stable DOM, atomic failure guards, correction before/after refresh, singleton recording/TTS, notebook, persisted preference/view, dark/reduced motion, AX5 flow, completion/focus"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "sheet": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "ratingButtons": [
+        {
+          "width": 160,
+          "height": 44
+        },
+        {
+          "width": 160,
+          "height": 44
+        }
+      ],
+      "transactionFailureKeptCard": true,
+      "correctionCount": 1,
+      "initialCorpus": {
+        "total": 1854,
+        "localLearned": 464,
+        "mastered": 144,
+        "learning": 320,
+        "examExamples": 2984
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "sheet": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 800
+      },
+      "ratingButtons": [
+        {
+          "width": 160,
+          "height": 44
+        },
+        {
+          "width": 160,
+          "height": 44
+        }
+      ],
+      "transactionFailureKeptCard": true,
+      "correctionCount": 1,
+      "initialCorpus": {
+        "total": 1854,
+        "localLearned": 464,
+        "mastered": 144,
+        "learning": 320,
+        "examExamples": 2984
+      }
+    }
+  ],
+  "errors": [],
+  "media": "official URL routing with native WAV decode; controlled TTS start/end events; live original MP3 probe is separate",
+  "deviceLimit": "Chromium mobile simulation; iPhone Safari/VoiceOver hardware not available"
+}

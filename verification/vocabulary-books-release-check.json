@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "unitFiles": 10,
+  "unitChecks": 84,
+  "unitResults": [
+    {
+      "file": "test_ai_followup.cjs",
+      "passed": 5
+    },
+    {
+      "file": "test_dashboard_loading.cjs",
+      "passed": 5
+    },
+    {
+      "file": "test_shanbay.cjs",
+      "passed": 9
+    },
+    {
+      "file": "test_shanbay_strategy.cjs",
+      "passed": 19
+    },
+    {
+      "file": "test_shanbay_strict_storage.cjs",
+      "passed": 8
+    },
+    {
+      "file": "test_study_audio.cjs",
+      "passed": 4
+    },
+    {
+      "file": "test_study_p4.cjs",
+      "passed": 9
+    },
+    {
+      "file": "test_vocabulary_books.cjs",
+      "passed": 11
+    },
+    {
+      "file": "test_vocabulary_ia.cjs",
+      "passed": 6
+    },
+    {
+      "file": "test_weakness_analysis.cjs",
+      "passed": 8
+    }
+  ],
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "vocabularyIA": true,
+  "localMultiBookE2E": true,
+  "publicMultiBookE2E": true,
+  "builtinBookCounts": [
+    1854,
+    6731,
+    4264,
+    5422
+  ],
+  "responsiveWidths": [
+    320,
+    390,
+    1280
+  ],
+  "publicPreview": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "01c9f34870f9824da9b4b6b86dbd794fc17e1fee493abf4e52c316909f475ce8",
+  "datasetReport": "vocabulary-books-datasets.json",
+  "deploymentReport": "github-ground-truth-deployment.json"
+}

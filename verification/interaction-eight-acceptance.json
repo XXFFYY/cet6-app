@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "checks": [
+    "390: no replacement button; persisted latest nondefault passage/question resumes after reload; completed passage can be reopened",
+    "390: cloze action has readable white text on terracotta",
+    "390: all three reading modes display paragraph fallback in first animation frame and replace it with delayed sentence translation",
+    "390: wheel inactivity resumes smoothly after 3s; new interaction resets countdown; pause cancels timer and preserves scroll through timeupdate",
+    "390: word short click seeks/plays; >8px touch scroll suppresses click and native tap highlight",
+    "390: crossing into next material selects its first question; global translation toggle displays Chinese stem and all four options; repeat and remount use cache",
+    "1280: no replacement button; persisted latest nondefault passage/question resumes after reload; completed passage can be reopened",
+    "1280: cloze action has readable white text on terracotta",
+    "1280: all three reading modes display paragraph fallback in first animation frame and replace it with delayed sentence translation",
+    "1280: wheel inactivity resumes smoothly after 3s; new interaction resets countdown; pause cancels timer and preserves scroll through timeupdate",
+    "1280: word short click seeks/plays; >8px touch scroll suppresses click and native tap highlight",
+    "1280: crossing into next material selects its first question; global translation toggle displays Chinese stem and all four options; repeat and remount use cache"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "button": {
+        "text": "核对与解析",
+        "bg": "rgb(194, 94, 64)",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fallback": {
+        "ms": 10.199999809265137,
+        "text": "测试中文翻译。",
+        "badge": "段落参考译文",
+        "expected": "测试中文翻译。"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fallback": {
+        "ms": 6,
+        "text": "长篇阅读段落参考中文。",
+        "badge": "段落参考译文",
+        "expected": "长篇阅读段落参考中文。"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "fallback": {
+        "ms": 2.59999942779541,
+        "text": "仔细阅读段落参考中文。",
+        "badge": "段落参考译文",
+        "expected": "仔细阅读段落参考中文。"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "button": {
+        "text": "核对与解析",
+        "bg": "rgb(194, 94, 64)",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "fallback": {
+        "ms": 7.899999618530273,
+        "text": "测试中文翻译。",
+        "badge": "段落参考译文",
+        "expected": "测试中文翻译。"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "fallback": {
+        "ms": 2.8000001907348633,
+        "text": "长篇阅读段落参考中文。",
+        "badge": "段落参考译文",
+        "expected": "长篇阅读段落参考中文。"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "fallback": {
+        "ms": 4.800000190734863,
+        "text": "仔细阅读段落参考中文。",
+        "badge": "段落参考译文",
+        "expected": "仔细阅读段落参考中文。"
+      }
+    }
+  ],
+  "errors": [],
+  "fixtures": "seekable native PCM audio and delayed deterministic AI responses"
+}

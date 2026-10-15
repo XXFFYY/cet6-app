@@ -1,0 +1,52 @@
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const {buildSync} = require('esbuild');
+const root = path.resolve(__dirname, '../..');
+const compiled = buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export {renderMarkdown} from './src/utils/renderMarkdown'; export {requestCPA,createCPAPayload,CPA_TIMEOUT_MS,CPARequestError} from './src/services/cpa'; export {askFollowUpQuestion,getOrGenerateExplanation} from './src/services/aiExplanation';"},bundle:true,write:false,platform:'node',format:'cjs'});
+const loaded={exports:{}};new Function('module','exports',compiled.outputFiles[0].text)(loaded,loaded.exports);
+const {renderMarkdown,requestCPA,CPA_TIMEOUT_MS,CPARequestError,askFollowUpQuestion,getOrGenerateExplanation}=loaded.exports;
+const checks=[];
+(async()=>{
+  const globals={fetch:global.fetch,localStorage:global.localStorage,setTimeout:global.setTimeout,clearTimeout:global.clearTimeout,error:console.error};
+  try {
+    const html=renderMarkdown('**state** 与 `status`\r\n这是第二行。\r\n\r\n1. 内在状态\n2. 身份地位\n\n* 一个要点\n- 另一个要点\n\n> 口诀：看**内在**，选 `state`。');
+    assert.match(html,/<strong>state<\/strong>/);assert.match(html,/<code class="md-code">status<\/code>/);
+    assert.match(html,/这是第二行。<\/p>/);assert.match(html,/<ol start="1"><li>内在状态<\/li><li>身份地位<\/li><\/ol>/);
+    assert.match(html,/<ul><li>一个要点<\/li><li>另一个要点<\/li><\/ul>/);assert.match(html,/<blockquote class="md-quote">口诀/);
+    assert.ok(html.includes('\n这是第二行。'));assert.ok(!html.includes('**'));
+    checks.push('Markdown paragraphs, soft line breaks, bold, inline code, ordered/unordered lists and quotes');
+    const attack=renderMarkdown('<script>globalThis.pwned=1</script>\n\n**<img src=x onerror="pwned=1">**\n\n`**literal** <svg/onload=alert(1)>`\n\n[click](javascript:alert(1))\n\n> <iframe srcdoc="<script>alert(1)</script>">');
+    assert.ok(!/<(?:script|img|svg|iframe|a)[\s>]/i.test(attack));assert.ok(attack.includes('&lt;script&gt;'));
+    assert.match(attack,/<code class="md-code">\*\*literal\*\* &lt;svg\/onload/);assert.ok(attack.includes('&quot;'));
+    assert.equal(renderMarkdown(''), '');assert.equal(renderMarkdown('plain & < >'), '<p>plain &amp; &lt; &gt;</p>');
+    assert.equal(renderMarkdown('**`<tag>`**'),'<p><strong><code class="md-code">&lt;tag&gt;</code></strong></p>');
+    assert.equal(renderMarkdown('```html\n<img src=x onerror=alert(1)>\n```'), '<pre class="md-code-block"><code>&lt;img src=x onerror=alert(1)&gt;</code></pre>');
+    checks.push('Untrusted HTML and attributes stay escaped, code stays literal, Markdown links cannot execute');
+    const requests=[],timeLimits=[],cleared=[];
+    global.setTimeout=(fn,ms)=>{timeLimits.push(ms);return globals.setTimeout(fn,ms);};
+    global.clearTimeout=id=>{cleared.push(id);globals.clearTimeout(id);};
+    global.localStorage={getItem:()=>null,setItem:()=>{}};
+    global.fetch=async(endpoint,init)=>{
+      const payload=JSON.parse(init.body);requests.push({endpoint,payload});
+      const content=payload.response_format?JSON.stringify({clue_sentence:'The evidence.',clue_sentence_zh:'证据。',clue_paragraph:1,why_correct:'同义替换。',why_wrong:{B:'不符。'}}):'**state** 是内在状态。';
+      return {ok:true,json:async()=>({choices:[{message:{content}}]})};
+    };
+    const params={questionNumber:46,stem:'What does state mean?',options:[{label:'A',text:'condition'},{label:'B',text:'status'}],correctLabel:'A',passageText:'The evidence.'};
+    const history=[{role:'user',content:'先解释 state。'},{role:'assistant',content:'state 是内在状态。'}];
+    await askFollowUpQuestion({...params,history,questionText:'state 和 status 有什么区别？'});
+    const followup=requests.at(-1).payload;
+    assert.equal(followup.reasoning_effort,'low');assert.ok(!('thinking' in followup)&&!('thinking_budget' in followup)&&!('response_format' in followup));
+    assert.deepEqual(followup.messages.slice(-3),[...history,{role:'user',content:'state 和 status 有什么区别？'}]);assert.equal(timeLimits.at(-1),30000);
+    checks.push('Real follow-up service sends low reasoning without disabled thinking, preserves conversation, uses 30s timeout');
+    await getOrGenerateExplanation({...params,questionId:'ai-followup-unit-fixture'});
+    const base=requests.at(-1).payload;assert.equal(base.reasoning_effort,'none');assert.deepEqual(base.thinking,{type:'disabled'});assert.equal(base.thinking_budget,0);assert.deepEqual(base.response_format,{type:'json_object'});assert.equal(timeLimits.at(-1),25000);assert.equal(CPA_TIMEOUT_MS,25000);
+    assert.equal(cleared.length,requests.length);
+    checks.push('Structured explanation stays none + disabled thinking + JSON; default timeout 25s, timers cleaned');
+    let attempts=0;console.error=()=>{};
+    global.fetch=(endpoint,init)=>new Promise((resolve,reject)=>{attempts++;init.signal.addEventListener('abort',()=>reject(new Error('aborted')),{once:true});});
+    await assert.rejects(requestCPA({messages:[{role:'user',content:'timeout'}],timeoutMs:15}),e=>e instanceof CPARequestError&&e.isTimeout&&e.message.includes('0.015 秒'));
+    assert.equal(attempts,2);assert.deepEqual(timeLimits.slice(-2),[15,15]);assert.equal(cleared.length,4);
+    checks.push('Configured timeout aborts each endpoint independently and reports the effective limit');
+    console.log(JSON.stringify({passed:checks.length,checks},null,2));
+  } finally {global.fetch=globals.fetch;global.localStorage=globals.localStorage;global.setTimeout=globals.setTimeout;global.clearTimeout=globals.clearTimeout;console.error=globals.error;}
+})().catch(error=>{console.error(error);process.exitCode=1;});

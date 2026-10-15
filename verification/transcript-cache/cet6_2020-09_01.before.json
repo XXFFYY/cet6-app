@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2020-09_01",
+  "meta": {
+    "title": "2020年9月英语六级真题(第1套) 听力理解",
+    "exam_session": "2020-09",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1576101
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2020-09/01/6ee7bbc83a0d6271c78f2b76b601eca3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 33450,
+      "audio_end_ms": 460400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 33450,
+          "audio_end_ms": 234720,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "She can devote all her life to pursuing her passion.",
+                "B": "Her accumulated expertise helps her to achieve her goals.",
+                "C": "She can spread her academic ideas on a weekly TV show.",
+                "D": "Her research findings are widely acclaimed in the world."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 162410,
+              "audio_end_ms": 180010
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Provision of guidance for nuclear labs in Europe.",
+                "B": "Touring the globe to attend science TV shows.",
+                "C": "Overseeing two research groups at Oxford.",
+                "D": "Science education and scientific research."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 180010,
+              "audio_end_ms": 197190
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "A better understanding of a subject.",
+                "B": "A stronger will to meet challenges.",
+                "C": "A broader knowledge of related fields.",
+                "D": "A closer relationship with young people."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 197190,
+              "audio_end_ms": 216060
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "By applying the latest research methods.",
+                "B": "By making full use of the existing data.",
+                "C": "By building upon previous discoveries.",
+                "D": "By utilizing more powerful computers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 216060,
+              "audio_end_ms": 234720
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 234720,
+          "audio_end_ms": 460400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They can predict future events.",
+                "B": "They have no special meanings.",
+                "C": "They have cultural connotations.",
+                "D": "They cannot be easily explained."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 358400,
+              "audio_end_ms": 376010
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It was canceled due to bad weather.",
+                "B": "She overslept and missed the flight.",
+                "C": "She dreamed of a plane crash.",
+                "D": "It was postponed to the following day."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 376010,
+              "audio_end_ms": 394150
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They can be affected by people's childhood experiences.",
+                "B": "They may sometimes seem ridiculous to a rational mind.",
+                "C": "They usually result from people's unpleasant memories.",
+                "D": "They can have an impact as great as rational thinking. 第 1/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 394150,
+              "audio_end_ms": 412070
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "They call for scientific methods to interpret.",
+                "B": "They mirror their long-cherished wishes.",
+                "C": "They reflect their complicated emotions.",
+                "D": "They are often related to irrational feelings."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 412070,
+              "audio_end_ms": 460400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 460400,
+      "audio_end_ms": 853380,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 460400,
+          "audio_end_ms": 633760,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Radio waves.",
+                "B": "Sound waves.",
+                "C": "Robots.",
+                "D": "Satellites."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 578060,
+              "audio_end_ms": 598130
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It may be freezing fast beneath the glacier.",
+                "B": "It may have micro-organisms living in it.",
+                "C": "It may have certain rare minerals in it.",
+                "D": "It may be as deep as four kilometers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 598130,
+              "audio_end_ms": 615730
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Help understand life in freezing conditions.",
+                "B": "Help fmd new sources of fresh water.",
+                "C": "Provide information about other planets.",
+                "D": "Shed light on possible life in outer space."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 615730,
+              "audio_end_ms": 633760
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 633760,
+          "audio_end_ms": 853380,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "He found there had been little research on their language.",
+                "B": "He was trying to preserve the languages of the Indian tribes.",
+                "C": "His contact with a social worker had greatly aroused his interest in the tribe.",
+                "D": "His meeting with Gonzalez had made him eager to learn more about the tribe."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 748040,
+              "audio_end_ms": 768310
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "He taught Copeland to speak the Tarahumaras language.",
+                "B": "He persuaded the Tarahumaras to accept Copeland's gifts.",
+                "C": "He recommended one of his best friends as an interpreter.",
+                "D": "He acted as an intermediary between Copeland and the villagers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 768310,
+              "audio_end_ms": 787000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Unpredictable.",
+                "B": "Unjustifiable.",
+                "C": "Laborious.",
+                "D": "Tedious. 第 2/12页"
+              },
+              "official_answer": "C",
+              "audio_start_ms": 787000,
+              "audio_end_ms": 806660
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Their appreciation of help from the outsiders.",
+                "B": "Their sense of sharing and caring.",
+                "C": "Their readiness to adapt to technology.",
+                "D": "Their belief in creating wealth for themselves."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 806660,
+              "audio_end_ms": 853380
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 853380,
+      "audio_end_ms": 1576101,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 853380,
+          "audio_end_ms": 1090500,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They tend to be silenced into submission.",
+                "B": "They find it hard to defend themselves.",
+                "C": "They will feel proud of being pioneers.",
+                "D": "They will feel somewhat encouraged."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1035480,
+              "audio_end_ms": 1053810
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "One who advocates violence in effecting change.",
+                "B": "One who craves for relentless transformations.",
+                "C": "One who acts in the interests of the oppressed.",
+                "D": "One who rebels against the existing social order."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1053810,
+              "audio_end_ms": 1071390
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They tried to effect social change by force.",
+                "B": "They disrupted the nation's social stability.",
+                "C": "They served as a driving force for progress.",
+                "D": "They did more harm than good to humanity."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1071390,
+              "audio_end_ms": 1090500
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1090500,
+          "audio_end_ms": 1313490,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Few of us can ignore changes in our immediate environment.",
+                "B": "It is impossible for us to be immune from outside influence.",
+                "C": "Few of us can remain unaware of what happens around us.",
+                "D": "It is important for us to keep in touch with our own world."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1256420,
+              "audio_end_ms": 1275400
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Make up his mind to start all over again.",
+                "B": "Stop making unfair judgments of others.",
+                "C": "Try to find a more exciting job somewhere else.",
+                "D": "Recognise the negative impact of his coworkers. 第 3/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1275400,
+              "audio_end_ms": 1295560
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They are quite susceptible to suicide.",
+                "B": "They improve people's quality of life.",
+                "C": "They suffer a great deal from ill health.",
+                "D": "They help people solve mental problems."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1295560,
+              "audio_end_ms": 1313490
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1313490,
+          "audio_end_ms": 1576101,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Few people can identify its texture.",
+                "B": "Few people can describe it precisely.",
+                "C": "Its real value is open to interpretation.",
+                "D": "Its importance is often over-estimated."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1493000,
+              "audio_end_ms": 1510580
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It has never seen any change.",
+                "B": "It has much to do with color.",
+                "C": "It is a well-protected government secret.",
+                "D": "It is a subject of study by many forgers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1510580,
+              "audio_end_ms": 1530420
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "People had little faith in paper money.",
+                "B": "They could last longer in circulation.",
+                "C": "It predicted their value would increase.",
+                "D": "They were more difficult to counterfeit."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1530420,
+              "audio_end_ms": 1550470
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The stabilization of the dollar value.",
+                "B": "The issuing of government securities.",
+                "C": "A gold standard for American currency.",
+                "D": "A steady appreciation of the U.S. dollar."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1550470,
+              "audio_end_ms": 1576101
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2020-09_01/exam.pdf",
+    "meta_file": "papers/cet6_2020-09_01/meta.json",
+    "pdf_sha256": "a7b0eb8e0af8085c2bdff534b16a82e511fcd14348c3a5dfc9c9518566b82d55",
+    "meta_sha256": "fca6e3e77c8f2296203a7f663f6b674fbbd6ccc7cc116056e57c55964fe6d8d4",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

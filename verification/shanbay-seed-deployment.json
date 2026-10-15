@@ -1,0 +1,36 @@
+{
+  "published": true,
+  "sha256": "1aad0db9cdb51dd281e5c8406be2242ab691de7e5fdee1057a842e8ecef2d8f2",
+  "aliases": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "sha256": "1aad0db9cdb51dd281e5c8406be2242ab691de7e5fdee1057a842e8ecef2d8f2",
+      "bytes": 4630020,
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-workspace.html",
+      "sha256": "1aad0db9cdb51dd281e5c8406be2242ab691de7e5fdee1057a842e8ecef2d8f2",
+      "bytes": 4630020,
+      "verified": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-demo.html",
+      "sha256": "1aad0db9cdb51dd281e5c8406be2242ab691de7e5fdee1057a842e8ecef2d8f2",
+      "bytes": 4630020,
+      "verified": true
+    }
+  ],
+  "dataResourceVerified": true,
+  "reviewTests": 14,
+  "shanbayTests": 14,
+  "nativeIndexedDB": {
+    "atomicRollback": true,
+    "retryImported": 464,
+    "concurrentIdempotency": true,
+    "existingProgressPreserved": true,
+    "dailyAndQueuePreserved": true,
+    "notebookAndAttemptsPreserved": true,
+    "explicitBookReset": true
+  }
+}

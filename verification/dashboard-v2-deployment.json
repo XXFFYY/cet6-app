@@ -1,0 +1,26 @@
+{
+  "published": true,
+  "sha256": "12717ea1ab991fc54ed8f6d7e4f40bffc1831ed6b7bd3e057ac4981cd3c7bb81",
+  "buildWarnings": 0,
+  "buildErrors": 0,
+  "dashboardAcceptance": true,
+  "vocabularyRegression": true,
+  "coreBookMatches": true,
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "12717ea1ab991fc54ed8f6d7e4f40bffc1831ed6b7bd3e057ac4981cd3c7bb81",
+      "matchesBuild": true
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "12717ea1ab991fc54ed8f6d7e4f40bffc1831ed6b7bd3e057ac4981cd3c7bb81",
+      "matchesBuild": true
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "12717ea1ab991fc54ed8f6d7e4f40bffc1831ed6b7bd3e057ac4981cd3c7bb81",
+      "matchesBuild": true
+    }
+  ]
+}

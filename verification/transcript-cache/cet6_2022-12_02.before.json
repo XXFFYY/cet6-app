@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2022-12_02",
+  "meta": {
+    "title": "2022年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2022-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1586039
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2022-12/02/99991cda1ba8689f5ea501408a973804.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 34170,
+      "audio_end_ms": 460659,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 34170,
+          "audio_end_ms": 242110,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Prioritizing happiness over money.",
+                "B": "Joining the club to get her new book.",
+                "C": "Managing one’s personal finances wisely.",
+                "D": "Consuming more only when earning more"
+              },
+              "official_answer": "A",
+              "audio_start_ms": 169829,
+              "audio_end_ms": 188550
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "She was in debt.",
+                "B": "She was a financial adviser.",
+                "C": "She earned $30,000 a month.",
+                "D": "She enjoyed a happy life."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 188550,
+              "audio_end_ms": 206560
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It reflects one’s earning power.",
+                "B": "It varies with one’s environment.",
+                "C": "It mirrors one’s sense of wellbeing.",
+                "D": "It changes with one’s goals in life."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 206560,
+              "audio_end_ms": 224490
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It would give him more time to be with his loved ones.",
+                "B": "It would be good for those who value relationships.",
+                "C": "It would mean major sacrifices for him.",
+                "D": "It would deprive him of his individuality."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 224490,
+              "audio_end_ms": 242110
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 242110,
+          "audio_end_ms": 460659,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It was the artist’s first landscape.",
+                "B": "It was a painting by Christopher.",
+                "C": "It was donated by the artist herself.",
+                "D": "It was displayed at a retirement party."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 357490,
+              "audio_end_ms": 376690
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It was the painting that instantly made her rich.",
+                "B": "It has cost him a lot of money to purchase it.",
+                "C": "It was recently purchased by the gallery.",
+                "D": "It is owned by an anonymous collector."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 376690,
+              "audio_end_ms": 396920
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "It reflects her emotions.",
+                "B": "It contains ample details.",
+                "C": "It appears perfectly symmetrical.",
+                "D": "It depicts the beauty of desolation."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 396920,
+              "audio_end_ms": 414800
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "She is eccentric like any other artist.",
+                "B": "She is a very nice and intelligent artist.",
+                "C": "She is as lucky as any acclaimed artist.",
+                "D": "She is one of the most productive artists."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 414800,
+              "audio_end_ms": 460659
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 460659,
+      "audio_end_ms": 866940,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 460659,
+          "audio_end_ms": 635190,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is vital to one’s mental health.",
+                "B": "It leads to reconciliation and peace.",
+                "C": "It promotes interpersonal relationship.",
+                "D": "It keeps one from traumatic experience."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 582620,
+              "audio_end_ms": 600000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "When the offender has power over the victim.",
+                "B": "When the offender is not willing to apologize.",
+                "C": "When the offender is not duly penalized",
+                "D": "When the offender adds insult to injury."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 600000,
+              "audio_end_ms": 617490
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Talk with the offender calmly.",
+                "B": "Accept the offender’s apology.",
+                "C": "Find out why he committed the offense.",
+                "D": "Determine how serious the offense was."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 617490,
+              "audio_end_ms": 635190
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 635190,
+          "audio_end_ms": 866940,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "The number of passengers dropped sharply.",
+                "B": "It served more and more commuters.",
+                "C": "The number of stations increased to 50.",
+                "D": "It became the longest in the United Kingdom."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 766220,
+              "audio_end_ms": 785410
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "To increase capacity to meet growing needs.",
+                "B": "To make way for other means of transport.",
+                "C": "To have its systems modernised.",
+                "D": "To avoid further financial losses."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 785410,
+              "audio_end_ms": 803870
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It is generally recognised as a world heritage site.",
+                "B": "It is the fastest way to reach the city’s south side.",
+                "C": "It constitutes a source of revenue for the city.",
+                "D": "It helps reduce traffic jams in the city centre."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 803870,
+              "audio_end_ms": 821920
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They are usually crowded.",
+                "B": "They use high-tech systems.",
+                "C": "They accept smartcards only.",
+                "D": "They are colourfully decorated."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 821920,
+              "audio_end_ms": 866940
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 866940,
+      "audio_end_ms": 1586039,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 866940,
+          "audio_end_ms": 1100310,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They are quite friendly to humans.",
+                "B": "They are shrinking in numbers.",
+                "C": "They are unafraid of humans.",
+                "D": "They are especially fond of garbage."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1039109,
+              "audio_end_ms": 1059950
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It is strictly forbidden.",
+                "B": "It is an uncommon sight.",
+                "C": "It is a gesture of human generosity.",
+                "D": "It is allowed only in certain areas."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1059950,
+              "audio_end_ms": 1079870
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Share their food with the bear they see.",
+                "B": "Be prepared to run into a hungry bear.",
+                "C": "Try to be friendly with the bear they meet.",
+                "D": "Refrain from teasing bears with cubs."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1079870,
+              "audio_end_ms": 1100310
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1100310,
+          "audio_end_ms": 1340610,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It refers to opinions that are radical and widespread.",
+                "B": "It means making judgments without adequate knowledge.",
+                "C": "It refers to deep-rooted beliefs about someone or something.",
+                "D": "It means sticking to one’s judgments even when proved wrong."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1285520,
+              "audio_end_ms": 1302650
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They often lead to war between religious groups.",
+                "B": "They keep certain occupations from thriving.",
+                "C": "They allow myths and half-truths to persist.",
+                "D": "They prevent us from getting to the truth."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1302650,
+              "audio_end_ms": 1321300
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "When we start to feel superior.",
+                "B": "When we mix with prejudiced people.",
+                "C": "When we live in an isolated neighborhood.",
+                "D": "When we try to keep up with those around us."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1321300,
+              "audio_end_ms": 1340610
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1340610,
+          "audio_end_ms": 1586039,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Motivated.",
+                "B": "Disappointed.",
+                "C": "Perplexed.",
+                "D": "Shocked."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1508400,
+              "audio_end_ms": 1526500
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They would change with the passage of time.",
+                "B": "They would benefit young people’s adult life.",
+                "C": "They would help kids grow.",
+                "D": "They would last a lifetime"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1526500,
+              "audio_end_ms": 1545190
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "He had become mature.",
+                "B": "He suffered poor health.",
+                "C": "He had lots of stories to tell.",
+                "D": "He regretted leaving Vietnam."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1545190,
+              "audio_end_ms": 1564970
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Make friends with his students.",
+                "B": "Show his students how to do their best.",
+                "C": "Help his students get through the growing pains.",
+                "D": "Share his personal experience with his students."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1564970,
+              "audio_end_ms": 1586039
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2022-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2022-12_02/meta.json",
+    "pdf_sha256": "09443b883347009a029d6778c30186a50136549e43f612f729120439606ddd0a",
+    "meta_sha256": "b6b1bb805e6c2fce5c192b0e36e78d4513ab8985b32d7852f2af5b70308335c9",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

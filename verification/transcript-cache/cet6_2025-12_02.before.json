@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-12_02",
+  "meta": {
+    "title": "2025年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2025-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1554347
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-12/02/c4fd5c0ad42e7ff8603a7aa8eff7c992.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 36000,
+      "audio_end_ms": 459000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 36000,
+          "audio_end_ms": 231000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is absurdly expensive.",
+                "B": "It is appropriately priced.",
+                "C": "It brings shame on the university.",
+                "D": "It caters to students and teachers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 157200,
+              "audio_end_ms": 175000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They never really appeal to her.",
+                "B": "They are never actually good value.",
+                "C": "They are within students’budgets.",
+                "D": "They always come at a high speed."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 175000,
+              "audio_end_ms": 195000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "The food.",
+                "B": "The space.",
+                "C": "The speed.",
+                "D": "The environment."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 195000,
+              "audio_end_ms": 213000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "A complete refurnishing.",
+                "B": "A ruinous burning down.",
+                "C": "A substantial expansion.",
+                "D": "A massive renovation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 213000,
+              "audio_end_ms": 231000
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 231000,
+          "audio_end_ms": 459000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They have a poor work ethic.",
+                "B": "They don’t get along with managers.",
+                "C": "They are struggling in the workplace.",
+                "D": "They aren’t as varied as their predecessors."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 352000,
+              "audio_end_ms": 372000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Learning about the way they adhere to their own values.",
+                "B": "Recognizing how they try to strike a work-life balance.",
+                "C": "Knowing how they struggle to connect with managers.",
+                "D": "Understanding the way they seek career advancement."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 372000,
+              "audio_end_ms": 392000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "In terms of the number of hours spent.",
+                "B": "By the amount of work they perform.",
+                "C": "In terms of the work done in 8 hours.",
+                "D": "By the quality of the work they do."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 392000,
+              "audio_end_ms": 411000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Those whose culture facilitates their advancement.",
+                "B": "Those allowing them to do projects of their choice.",
+                "C": "Those whose values align with their own.",
+                "D": "Those refraining from discrediting their perspectives."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 411000,
+              "audio_end_ms": 459000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 459000,
+      "audio_end_ms": 859000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 459000,
+          "audio_end_ms": 640500,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They may unconsciously help customers choose greener dishes.",
+                "B": "They may unintentionally encourage customers to eat meat.",
+                "C": "They raise customers’environmental awareness.",
+                "D": "They enable customers to eat in a healthy way."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 582400,
+              "audio_end_ms": 603000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "By inviting them to taste different kinds of food.",
+                "B": "By observing the eating behavior of strict vegetarians.",
+                "C": "By comparing participants eating vegetarian food frequently with those doing so rarely.",
+                "D": "By requiring participants to choose a meal as if they were feasting at a family gathering."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 603000,
+              "audio_end_ms": 621300
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They are less likely to choose a vegetarian dish.",
+                "B": "They find vegetarian dishes become more appealing.",
+                "C": "They tend to consume larger portions of unhealthy food.",
+                "D": "They are less likely to choose dishes recommended by chefs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 621300,
+              "audio_end_ms": 640500
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 640500,
+          "audio_end_ms": 859000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They have found a solution to the global problem of air pollution.",
+                "B": "They have managed to freeze polluting particles to around –18 °C.",
+                "C": "They have been seeking a way to prevent pollutants from penetrating indoors.",
+                "D": "They have been cooperating closely on developing a new type of air-conditioner."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 753000,
+              "audio_end_ms": 774300
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They can be costly and inefficient.",
+                "B": "They are constantly being perfected.",
+                "C": "They are by-products of health research.",
+                "D": "They can save over 40,000 lives each year."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 774300,
+              "audio_end_ms": 795000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They keep their windows closed.",
+                "B": "They spend a lot more time indoors.",
+                "C": "They make more use of air-conditioners.",
+                "D": "They try various ways to purify indoor air."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 795000,
+              "audio_end_ms": 814000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It shows the importance of eliminating indoor pollution.",
+                "B": "It may change the way of future environmental research.",
+                "C": "It demonstrates the fruitful cooperation between UK and Chinese scientists.",
+                "D": "It may make household appliances serve an additional air cleaner function."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 814000,
+              "audio_end_ms": 859000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 859000,
+      "audio_end_ms": 1554347,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 859000,
+          "audio_end_ms": 1088000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It distinguishes different species of animals.",
+                "B": "It reflects distinct traits in animal behavior.",
+                "C": "It demonstrates animals’ability to recognize themselves.",
+                "D": "It gauges the level of intelligence of various animal species."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1032400,
+              "audio_end_ms": 1050000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It meets few of the behavioral criteria set in the mirror test.",
+                "B": "It behaves similarly to animals capable of self-recognition.",
+                "C": "It removes marks from itself to show self-awareness.",
+                "D": "It matches children over 18 months in intelligence."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1050000,
+              "audio_end_ms": 1070000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They have conclusively established the criteria of animal intelligence.",
+                "B": "They have advanced the concept of self-awareness to a higher level.",
+                "C": "They incorporate more perspectives than one.",
+                "D": "They raise more questions than answers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1070000,
+              "audio_end_ms": 1088000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1088000,
+          "audio_end_ms": 1324000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Small children are even more keen on screens than their elders.",
+                "B": "Both parents and children preferred to read electronic books.",
+                "C": "Parents differed from children in reading behavior.",
+                "D": "Children reading electronic books learned more."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1264200,
+              "audio_end_ms": 1283000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They came to conflicting conclusions.",
+                "B": "They were based on small samples.",
+                "C": "They yielded unanticipated findings.",
+                "D": "They were focused on younger kids."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1283000,
+              "audio_end_ms": 1303000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Those that prove simple enough for them to comprehend.",
+                "B": "Those that produce both audio and visual effects on them.",
+                "C": "Those that draw their attention to the educational content.",
+                "D": "Those that contribute to their increased interest in reading."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1303000,
+              "audio_end_ms": 1324000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1324000,
+          "audio_end_ms": 1554347,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Regret having wasted much time in making them.",
+                "B": "Think how different we could have made them.",
+                "C": "Keep ourselves from regretting them.",
+                "D": "Live with them for the time being."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1476200,
+              "audio_end_ms": 1495000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It has made us the person we are now.",
+                "B": "It has been made with a lot of thinking.",
+                "C": "It stems from our valuable knowledge.",
+                "D": "It benefits us greatly one way or another."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1495000,
+              "audio_end_ms": 1514000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Challenging things to do.",
+                "B": "Beautiful things to share.",
+                "C": "Choices to make.",
+                "D": "Lessons to learn."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1514000,
+              "audio_end_ms": 1532000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Foreseeing the possibility for regret later.",
+                "B": "Making proper use of the lessons learned.",
+                "C": "Perfecting the decision-making strategies.",
+                "D": "Seeing them as obstacles to moving forward."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1532000,
+              "audio_end_ms": 1554347
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2025-12_02/meta.json",
+    "pdf_sha256": "b103d8f0a56418713e5c7ff4a185b234b0b86578a8c2211f4261810e92006fd1",
+    "meta_sha256": "f06fc957b50d6921a3900c65b617bc70402969876a296c5fa508c2a147db7e79",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:34889/files/cet6-app.html",
+  "sha256": "4e8441c39da5cb20f3d71de156fa58863b732973960f26dc8ed298e50b3083e1",
+  "checks": [
+    "chromium: the real 333-word data provides dashed key definitions on word and final-summary cards; unsupported exam frequency stays hidden and no example is added",
+    "chromium: dynamic card shows 0/115 review and 0/40 new, footer 155, and Start really schedules precisely 115+40",
+    "chromium: Hint + remembered persists unmastered pass 1, correction/undo restores 0/1, exactly two unaided recalls close the preview without premature completion or check-in",
+    "webkit: the real 333-word data provides dashed key definitions on word and final-summary cards; unsupported exam frequency stays hidden and no example is added",
+    "webkit: dynamic card shows 0/115 review and 0/40 new, footer 155, and Start really schedules precisely 115+40",
+    "webkit: Hint + remembered persists unmastered pass 1, correction/undo restores 0/1, exactly two unaided recalls close the preview without premature completion or check-in"
+  ],
+  "errors": []
+}

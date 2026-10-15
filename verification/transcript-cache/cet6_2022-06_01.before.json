@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2022-06_01",
+  "meta": {
+    "title": "2022年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2022-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1707317
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2022-06/01/b8325602bf6b49b14a470775076cfdc4.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39500,
+      "audio_end_ms": 512070,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39500,
+          "audio_end_ms": 261990,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He is a staff writer.",
+                "B": "He is an adventurer.",
+                "C": "He is an author of fiction.",
+                "D": "He is a father of four kids."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 184900,
+              "audio_end_ms": 205060
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They are interested in fairy tales.",
+                "B": "They are curious and autonomous.",
+                "C": "They are a headache to their parents.",
+                "D": "They are ignorant of politics."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 205060,
+              "audio_end_ms": 223640
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He offers them ample editorial guidance.",
+                "B": "He recommends model essays to them.",
+                "C": "He gives them encouragement.",
+                "D": "He teaches them proofreading."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 223640,
+              "audio_end_ms": 242630
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Her tastes in books changed.",
+                "B": "She realized the power of reading.",
+                "C": "Her reading opened her eyes to the world.",
+                "D": "She began to perceive the world differently."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 242630,
+              "audio_end_ms": 261990
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 261990,
+          "audio_end_ms": 512070,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "She is a website designer.",
+                "B": "She is a university graduate.",
+                "C": "She is a main street store owner.",
+                "D": "She is a successful entrepreneur."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 407640,
+              "audio_end_ms": 424620
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "They were repeatedly rejected by shops.",
+                "B": "They were popular with her classmates.",
+                "C": "They showed her natural talent.",
+                "D": "They were mostly failures."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 424620,
+              "audio_end_ms": 442990
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "She had a strong interest in doing it.",
+                "B": "She did not like ready-made clothes.",
+                "C": "She could not find clothes of her size.",
+                "D": "She found clothes in shops unaffordable."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 442990,
+              "audio_end_ms": 463030
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Study fashion design at college.",
+                "B": "Improve her marketing strategy.",
+                "C": "Add designs for women.",
+                "D": "Expand her business."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 463030,
+              "audio_end_ms": 512070
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 512070,
+      "audio_end_ms": 949250,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 512070,
+          "audio_end_ms": 710700,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Utilizing artificial intelligence to find a powerful new antibiotic.",
+                "B": "Discovering bacteria which are resistant to all known antibiotics.",
+                "C": "Identifying bacterial strains that are most harmful to human health.",
+                "D": "Removing a deadly strain of bacteria in humans with a new antibiotic."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 650470,
+              "audio_end_ms": 669160
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Ever-increasing strains of bacteria.",
+                "B": "Bacteria's resistance to antibiotics.",
+                "C": "The similarity between known drugs.",
+                "D": "The growing threat of bacteria to health."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 669160,
+              "audio_end_ms": 689400
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Dispense with experimental testing.",
+                "B": "Predict whether compounds are toxic.",
+                "C": "Foresee human reaction to antibiotics.",
+                "D": "Combat bacteria's resistance to antibiotics."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 689400,
+              "audio_end_ms": 710700
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 710700,
+          "audio_end_ms": 949250,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "By theorization.",
+                "B": "By generalization.",
+                "C": "By observation.",
+                "D": "By conversation."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 838900,
+              "audio_end_ms": 859100
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "They are easy to detect.",
+                "B": "They are well intended.",
+                "C": "They are groundless.",
+                "D": "They are harmless."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 859100,
+              "audio_end_ms": 877630
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Mostly by chance.",
+                "B": "Basically objective.",
+                "C": "Subject to their mental alertness.",
+                "D": "Dependent on their analytical ability."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 877630,
+              "audio_end_ms": 897799
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Looking the speaker in the eye.",
+                "B": "Listening carefully to the speaker.",
+                "C": "Measuring the speaker's breathing rate.",
+                "D": "Focusing on the speaker's facial expressions."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 897799,
+              "audio_end_ms": 949250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 949250,
+      "audio_end_ms": 1707317,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 949250,
+          "audio_end_ms": 1194900,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They don't treat patients with due respect.",
+                "B": "They witness a lot of doctor-patient conflicts.",
+                "C": "They have to deal with social workers9 strikes.",
+                "D": "They don't care how much patients have to pay."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1136370,
+              "audio_end_ms": 1155400
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Appear submissive and grateful to doctors and nurses.",
+                "B": "Express a strong desire to be consulted or informed.",
+                "C": "Refrain from saying anything that sounds negative.",
+                "D": "Note down the names of all the doctors and nurses."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1155400,
+              "audio_end_ms": 1174340
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Cooperative.",
+                "B": "Appreciative.",
+                "C": "Passive.",
+                "D": "Responsive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1174340,
+              "audio_end_ms": 1194900
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1194900,
+          "audio_end_ms": 1446890,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Its members work together despite risks of failure.",
+                "B": "It prioritizes recruiting young energetic members.",
+                "C": "Its members stay in touch even after it breaks up.",
+                "D": "It grows more and more mature professionally."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1387999,
+              "audio_end_ms": 1408260
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Their differences are likely to impact productivity.",
+                "B": "Their similarity is conducive to future collaboration.",
+                "C": "Their connections strengthen with the passage of time.",
+                "D": "Their mutual understanding stems from a common goal."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1408260,
+              "audio_end_ms": 1427140
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It is characterized by diversity.",
+                "B": "Its goals are quite inconsistent.",
+                "C": "Its members have similar backgrounds.",
+                "D": "It is connected by a unique mechanism."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1427140,
+              "audio_end_ms": 1446890
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1446890,
+          "audio_end_ms": 1707317,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Putting aside twenty percent of one's earnings.",
+                "B": "Spending in anticipation of becoming wealthy.",
+                "C": "Living off a small proportion of one's income.",
+                "D": "Saving as much as one can possibly manage."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1625600,
+              "audio_end_ms": 1645000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It empowers them to cope with irrational emotions.",
+                "B": "It will guarantee the profits from their investments.",
+                "C": "It will turn them into successful financial planners.",
+                "D": "It enables them to focus on long-term investments."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1645000,
+              "audio_end_ms": 1664020
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They count on others to take the responsibility.",
+                "B": "They change their investment strategy in time.",
+                "C": "They think they themselves are to blame.",
+                "D": "They persist rather than get discouraged."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1664020,
+              "audio_end_ms": 1682620
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They do not resist novel lifestyles.",
+                "B": "They do not try to keep up with others.",
+                "C": "They do not care what they have acquired.",
+                "D": "They do not pressure themselves to get rich."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1682620,
+              "audio_end_ms": 1707317
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2022-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2022-06_01/meta.json",
+    "pdf_sha256": "c9e11e72c0bb2bebdefd6bcbfc159963f5f6da8261fd215d17461561c5079bb8",
+    "meta_sha256": "edafdba6b607084dc1c7bb9d1e1160f163ec2493ae38373299fc54355741b4c2",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

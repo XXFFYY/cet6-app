@@ -1,0 +1,176 @@
+{
+  "paper_id": "cet6_2018-12_02",
+  "title": "2018年12月英语六级真题(第2套)",
+  "exam_session": "2018-12",
+  "set_num": 2,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "While human achievements in mathematics continue to reach new levels of complexity, many of us who aren't mathematicians at heart (or engineers by trade) may struggle to remember the last time we used calculus (微积分).\n\nIt’s a fact not lost on American educators, who amid rising math failure rates are debating how math can better meet the real-life needs of students. Should we change the way math is taught in schools, or eliminate some courses entirely?\n\nAndrew Hacker, Queens College political science professor, thinks that advanced algebra and other higher-level math should be cut from curricula in favor of courses with more routine usefulness, like statistics.\n\n“We hear on all sides that we're not teaching enough mathematics, and the Chinese are running rings around us,” Hacker says. “I'm suggesting we're teaching too much mathematics to too many people...not everybody has to know calculus. If you're going to become an aeronautical (航空的) engineer, fine. But most of us aren't.”\n\nInstead, Hacker is pushing for more courses like the one he teaches at Queens College: Numeracy 101. There, his students of “citizen statistics” learn to analyze public information like the federal budget and corporate reports. Such courses, Hacker argues, are a remedy for the numerical illiteracy of adults who have completed high-level math like algebra but are unable to calculate the price of, say, a carpet by area.\n\nHacker's argument has met with opposition from other math educators who say what's needed is to help students develop a better relationship with math earlier, rather than teaching them less math altogether.\n\nMaria Droujkova is a founder of Natural Math, and has taught basic calculus concepts to 5-year-olds. For Droujkova, high-level math is important, and what it could use in American classrooms is an injection of childlike wonder.\n\n“Make mathematics more available,” Droujkova says. “Redesign it so it's more accessible to more kinds of people: young children, adults who worry about it, adults who may have had bad experiences.”\n\nPamela Harris, a lecturer at the University of Texas at Austin, has a similar perspective. Harris says that American education is suffering from an epidemic of “fake math”—an emphasis on rote memorization (死记硬背) of formulas and steps, rather than an understanding of how math can influence the ways we see the world.\n\nS Andrew Hacker, for the record, remains skeptical.\n\n“I'm going to leave it to those who are in mathematics to work out the ways to make their subject interesting and exciting so students want to take it,” Hacker says. “All that I ask is that alternatives be offered instead of putting all of us on the road to calculus.”",
+      "paragraphs": [
+        "While human achievements in mathematics continue to reach new levels of complexity, many of us who aren't mathematicians at heart (or engineers by trade) may struggle to remember the last time we used calculus (微积分).",
+        "It’s a fact not lost on American educators, who amid rising math failure rates are debating how math can better meet the real-life needs of students. Should we change the way math is taught in schools, or eliminate some courses entirely?",
+        "Andrew Hacker, Queens College political science professor, thinks that advanced algebra and other higher-level math should be cut from curricula in favor of courses with more routine usefulness, like statistics.",
+        "“We hear on all sides that we're not teaching enough mathematics, and the Chinese are running rings around us,” Hacker says. “I'm suggesting we're teaching too much mathematics to too many people...not everybody has to know calculus. If you're going to become an aeronautical (航空的) engineer, fine. But most of us aren't.”",
+        "Instead, Hacker is pushing for more courses like the one he teaches at Queens College: Numeracy 101. There, his students of “citizen statistics” learn to analyze public information like the federal budget and corporate reports. Such courses, Hacker argues, are a remedy for the numerical illiteracy of adults who have completed high-level math like algebra but are unable to calculate the price of, say, a carpet by area.",
+        "Hacker's argument has met with opposition from other math educators who say what's needed is to help students develop a better relationship with math earlier, rather than teaching them less math altogether.",
+        "Maria Droujkova is a founder of Natural Math, and has taught basic calculus concepts to 5-year-olds. For Droujkova, high-level math is important, and what it could use in American classrooms is an injection of childlike wonder.",
+        "“Make mathematics more available,” Droujkova says. “Redesign it so it's more accessible to more kinds of people: young children, adults who worry about it, adults who may have had bad experiences.”",
+        "Pamela Harris, a lecturer at the University of Texas at Austin, has a similar perspective. Harris says that American education is suffering from an epidemic of “fake math”—an emphasis on rote memorization (死记硬背) of formulas and steps, rather than an understanding of how math can influence the ways we see the world.",
+        "S Andrew Hacker, for the record, remains skeptical.",
+        "“I'm going to leave it to those who are in mathematics to work out the ways to make their subject interesting and exciting so students want to take it,” Hacker says. “All that I ask is that alternatives be offered instead of putting all of us on the road to calculus.”"
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "What does the author say about ordinary Americans?",
+          "options": {
+            "A": "They struggle to solve math problems.",
+            "B": "They think math is a complex subject.",
+            "C": "They find high-level math of little use.",
+            "D": "They work hard to learn high-level math."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 47,
+          "stem": "What is the general complaint about America's math education according to Hacker?",
+          "options": {
+            "A": "America is not doing as well as China.",
+            "B": "Math professors are not doing a good job.",
+            "C": "It doesn't help students develop their literacy.",
+            "D": "There has hardly been any innovation for years."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 48,
+          "stem": "What does Andrew Hacker's Numeracy 101 aim to do?",
+          "options": {
+            "A": "Allow students to learn high-level math step by step.",
+            "B": "Enable students to make practical use of basic math.",
+            "C": "Lay a solid foundation for advanced math studies.",
+            "D": "Help students to develop their analytical abilities."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 49,
+          "stem": "What does Maria Droujkova suggest math teachers do in class?",
+          "options": {
+            "A": "Make complex concepts easy to understand.",
+            "B": "Start teaching children math at an early age.",
+            "C": "Help children work wonders with calculus.",
+            "D": "Try to arouse students' curiosity in math."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 50,
+          "stem": "What does Pamela Harris think should be the goal of math education?",
+          "options": {
+            "A": "To enable learners to understand the world better.",
+            "B": "To help learners to tell fake math from real math.",
+            "C": "To broaden Americans' perspectives on math.",
+            "D": "To exert influence on world development."
+          },
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "For years, the U.S. has experienced a shortage of registered nurses. The Bureau of Labor Statistics projects that while the number of nurses will increase by 19 percent by 2022, demand will grow faster than supply, and that there will be over one million unfilled nursing jobs by then.\n\nSo what's the solution? Robots.\n\nJapan is ahead of the curve when it comes to this trend. Toyohashi University of Technology has developed Terapio, a robotic medical cart that can make hospital rounds, deliver medications and other items, and retrieve records. It follows a specific individual, such as a doctor or nurse, who can use it to record and access patient data. This type of robot will likely be one of the first to be implemented in hospitals because it has fairly minimal patient contact.\n\nRobots capable of social engagement help with loneliness as well as cognitive functioning, but the robot itself doesn't have to engage directly—it can serve as an intermediary for human communication. Telepresence robots such as MantaroBot, Vgo, and Giraff can be controlled through a computer, smartphone, or tablet, allowing family members or doctors to remotely monitor patients or Skype them, often via a screen where the robot's ‘face’ would be. If you can't get to the nursing home to visit grandma, you can use a telepresence robot to hang out with her. A 2016 study found that users had a “consistently positive attitude” about the Giraff robot's ability to enhance communication and decrease feelings of loneliness.\n\nA robot's appearance affects its ability to successfully interact with humans, which is why the RIKEN-TRI T Collaboration Center for Human-Interactive Robot Research decided to develop a robotic nurse that looks like a huge teddy bear. RIBA (Robot for Interactive Body\n\nOn the less cute and more scary side there is Actroid F, which is so human-like that some patients may not know the difference. This conversational robot companion has cameras in its eyes, which allow it to track patients and use appropriate facial expressions and body language in its interactions. During a month-long hospital trial, researchers asked 70 patients how they felt being around the robot and “only three or four said they didn't like having it around.”\n\nIt's important to note that robotic nurses don't decide courses of treatment or make diagnoses (though robot doctors and surgeons may not be far off). Instead, they perform routine and laborious tasks, freeing nurses up to attend to patients with immediate needs. This is one industry where it seems the integration of robots will lead to collaboration, not replacement.",
+      "paragraphs": [
+        "For years, the U.S. has experienced a shortage of registered nurses. The Bureau of Labor Statistics projects that while the number of nurses will increase by 19 percent by 2022, demand will grow faster than supply, and that there will be over one million unfilled nursing jobs by then.",
+        "So what's the solution? Robots.",
+        "Japan is ahead of the curve when it comes to this trend. Toyohashi University of Technology has developed Terapio, a robotic medical cart that can make hospital rounds, deliver medications and other items, and retrieve records. It follows a specific individual, such as a doctor or nurse, who can use it to record and access patient data. This type of robot will likely be one of the first to be implemented in hospitals because it has fairly minimal patient contact.",
+        "Robots capable of social engagement help with loneliness as well as cognitive functioning, but the robot itself doesn't have to engage directly—it can serve as an intermediary for human communication. Telepresence robots such as MantaroBot, Vgo, and Giraff can be controlled through a computer, smartphone, or tablet, allowing family members or doctors to remotely monitor patients or Skype them, often via a screen where the robot's ‘face’ would be. If you can't get to the nursing home to visit grandma, you can use a telepresence robot to hang out with her. A 2016 study found that users had a “consistently positive attitude” about the Giraff robot's ability to enhance communication and decrease feelings of loneliness.",
+        "A robot's appearance affects its ability to successfully interact with humans, which is why the RIKEN-TRI T Collaboration Center for Human-Interactive Robot Research decided to develop a robotic nurse that looks like a huge teddy bear. RIBA (Robot for Interactive Body",
+        "On the less cute and more scary side there is Actroid F, which is so human-like that some patients may not know the difference. This conversational robot companion has cameras in its eyes, which allow it to track patients and use appropriate facial expressions and body language in its interactions. During a month-long hospital trial, researchers asked 70 patients how they felt being around the robot and “only three or four said they didn't like having it around.”",
+        "It's important to note that robotic nurses don't decide courses of treatment or make diagnoses (though robot doctors and surgeons may not be far off). Instead, they perform routine and laborious tasks, freeing nurses up to attend to patients with immediate needs. This is one industry where it seems the integration of robots will lead to collaboration, not replacement."
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What does the author say about Japan?",
+          "options": {
+            "A": "It delivers the best medications for the elderly.",
+            "B": "It takes the lead in providing robotic care.",
+            "C": "It provides retraining for registered nurses.",
+            "D": "It sets the trend in future robotics technology."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 52,
+          "stem": "What do we learn about the robot Terapio?",
+          "options": {
+            "A": "It has been put to use in many Japanese hospitals.",
+            "B": "It provides specific individualized care to patients.",
+            "C": "It does not have much direct contact with patients.",
+            "D": "It has not revolutionized medical service in Japan."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 53,
+          "stem": "What are telepresence robots designed to do?",
+          "options": {
+            "A": "Directly interact with patients to prevent them from feeling lonely.",
+            "B": "Cater to the needs of patients for recovering their cognitive capacity.",
+            "C": "Closely monitor the patients' movements and conditions around the clock.",
+            "D": "Facilitate communication between patients and doctors or family members."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 54,
+          "stem": "What is one special feature of the robot Actroid F?",
+          "options": {
+            "A": "It interacts with patients just like a human companion.",
+            "B": "It operates quietly without patients realizing its presence.",
+            "C": "It likes to engage in everyday conversations with patients.",
+            "D": "It uses body language even more effectively than words."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 55,
+          "stem": "What can we infer from the last paragraph?",
+          "options": {
+            "A": "Doctors and surgeons will soon be laid off.",
+            "B": "The robotics industry will soon take off.",
+            "C": "Robots will not make nurses redundant.",
+            "D": "Collaboration will not replace competition."
+          },
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "path": "六级真题/2018.12/真题PDF/2018.12六级真题第2套.pdf",
+      "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+      "blob_sha": "23a36ee69803af309d947da8ac90817350f740d9",
+      "sha256": "8366e179cf9dde9eba4c72e1ec9733a5ecdcab786ea14c10a942be2fcef8abb8",
+      "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2018.12/%E7%9C%9F%E9%A2%98PDF/2018.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC2%E5%A5%97.pdf"
+    },
+    "paragraph_source": {
+      "type": "local_pdf_coordinates_verified_github",
+      "local_paper_id": "cet6_2018-12_02",
+      "full_article_similarity": [
+        0.9997673877645964,
+        0.9997646505060014
+      ],
+      "verification_source": "六级真题/2018.12/真题PDF/2018.12六级真题第2套.pdf",
+      "github_text_preserved": true
+    },
+    "answer_evidence": {}
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "svg_bytes": 10144,
+  "reference_silhouette_iou": 0.95589,
+  "raster_sizes": {
+    "apple-touch-icon.png": 180,
+    "cet6-icon-192.png": 192,
+    "cet6-icon-512.png": 512
+  },
+  "published": [
+    {
+      "name": "cet6-icon.svg",
+      "status": 200,
+      "bytes": 10144,
+      "sha256": "7db7e77d98119cf34e8b8e4c9cd8526837beba80f070fdf7248c633e2d7a00d0"
+    },
+    {
+      "name": "apple-touch-icon.png",
+      "status": 200,
+      "bytes": 18814,
+      "sha256": "308357cee6c97b8a565d787e54c9f4b1e1adf8bc21218fba06ccde2ef3304083"
+    },
+    {
+      "name": "cet6-icon-192.png",
+      "status": 200,
+      "bytes": 20618,
+      "sha256": "e41745b3fbc3ef1fe03046373f199846385a1fd7e65a89a06dda6e535afb564f"
+    },
+    {
+      "name": "cet6-icon-512.png",
+      "status": 200,
+      "bytes": 69834,
+      "sha256": "2beaa7c25a18dcc8643e60720f286d93f7e28bfa68009155e1adc80ab3a46c75"
+    },
+    {
+      "name": "cet6-app.html",
+      "status": 200,
+      "bytes": 2972372,
+      "sha256": "e6e2f8ffed2ec7f8b72b6442cf0d1c2ae9c132d86f7f1ab7a47aec4624362923"
+    },
+    {
+      "name": "cet6-master-workspace.html",
+      "status": 200,
+      "bytes": 2972372,
+      "sha256": "e6e2f8ffed2ec7f8b72b6442cf0d1c2ae9c132d86f7f1ab7a47aec4624362923"
+    },
+    {
+      "name": "cet6-master-demo.html",
+      "status": 200,
+      "bytes": 2972372,
+      "sha256": "e6e2f8ffed2ec7f8b72b6442cf0d1c2ae9c132d86f7f1ab7a47aec4624362923"
+    }
+  ]
+}

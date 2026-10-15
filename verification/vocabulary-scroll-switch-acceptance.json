@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "58b406ec8d6ea0f69b7d5aa7baeafd90e327cc7fabc70593a21ef38d8dd55bef",
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "saved": {
+        "id": "scroll-word-39",
+        "offset": 676.46875,
+        "scrollTop": 200
+      },
+      "wordAnchor": {
+        "id": "scroll-word-30",
+        "offset": -191.453125,
+        "scrollTop": 4420
+      },
+      "baseline": {
+        "scrollTop": 0,
+        "headerTop": 79,
+        "switchTop": 158.984375
+      },
+      "switches": [
+        {
+          "track": "notebook",
+          "frames": 44,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "notebook",
+          "frames": 42,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "notebook",
+          "frames": 42,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "core",
+          "frames": 42,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        }
+      ],
+      "coldEntryAtTop": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "saved": {
+        "offset": 0,
+        "scrollTop": 200
+      },
+      "wordAnchor": {
+        "id": "scroll-word-30",
+        "offset": -148.5625,
+        "scrollTop": 3996
+      },
+      "baseline": {
+        "scrollTop": 0,
+        "headerTop": 79,
+        "switchTop": 158.984375
+      },
+      "switches": [
+        {
+          "track": "notebook",
+          "frames": 41,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "notebook",
+          "frames": 42,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "notebook",
+          "frames": 40,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        },
+        {
+          "track": "core",
+          "frames": 41,
+          "maxScrollTop": 0,
+          "maxHeaderDelta": 0,
+          "maxSwitchDelta": 0
+        }
+      ],
+      "coldEntryAtTop": true
+    }
+  ],
+  "errors": []
+}

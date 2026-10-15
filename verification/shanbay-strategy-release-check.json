@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "d9615d0bc87d232f53a6f5a352330a6246297d6b2379a959068a2e1949c97a3b"
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "d9615d0bc87d232f53a6f5a352330a6246297d6b2379a959068a2e1949c97a3b"
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "sha256": "d9615d0bc87d232f53a6f5a352330a6246297d6b2379a959068a2e1949c97a3b"
+    }
+  ]
+}

@@ -1,0 +1,1814 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-06_01",
+  "meta": {
+    "title": "2021年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2021-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1690135
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-06/01/f36f61a93081f71be67fe2e37eab5dc3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 42300,
+      "audio_end_ms": 476400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 42300,
+          "audio_end_ms": 239600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He is going to leave his present job.",
+                "B": "He is going to attend a job interview.",
+                "C": "He will meet his new manager in two weeks.",
+                "D": "He will tell the management how he really feels."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 164080,
+              "audio_end_ms": 181630
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It should be carefully analyzed.",
+                "B": "It should be kept private.",
+                "C": "It can be quite useful to senior managers.",
+                "D": "It can improve interviewees'job prospects."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 181630,
+              "audio_end_ms": 200580
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It may do harm to his fellow employees.",
+                "B": "It may displease his immediate.superiors.",
+                "C": "It may adversely affect his future career prospects.",
+                "D": "It may leave a negative impression on the interviewer."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 200580,
+              "audio_end_ms": 222550
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Pour out his frustrations on a rate-your-employer website.",
+                "B": "Network with his close friends to find a better employer.",
+                "C": "Do some practice for the exit interview.",
+                "D": "Prepare a comprehensive exit report."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 222550,
+              "audio_end_ms": 239600
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 43860,
+              "end_ms": 44820,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 45340,
+              "end_ms": 46840,
+              "text": "It's my last day at work tomorrow."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 47520,
+              "end_ms": 49260,
+              "text": "I start my new job in two weeks."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 49880,
+              "end_ms": 54100,
+              "text": "My human resources manager wants to conduct an interview with me before I leave."
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 54680,
+              "end_ms": 56300,
+              "text": "Ah, an exit interview."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 56880,
+              "end_ms": 58100,
+              "text": "Are you looking forward to it?"
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 58520,
+              "end_ms": 60240,
+              "text": "I'm not sure how I feel about it."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 60760,
+              "end_ms": 67980,
+              "text": "I resigned because I've been unhappy at that company for a long time, but I'm not sure if I should tell them how I really feel."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 68520,
+              "end_ms": 77000,
+              "text": "To my way of thinking, there are two main potential benefits that come from unleashing an agitated stream of truth during an exit interview."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 77600,
+              "end_ms": 87980,
+              "text": "The first is release: unburdening yourself of frustration and perhaps even anger to someone who isn't a friend or close colleague can be wonderfully freeing."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 88300,
+              "end_ms": 100700,
+              "text": "And let me guess, the second is that the criticism will, theoretically, help the organization I'm leaving to improve, making sure employees of the future are less likely to encounter what I did?"
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 101100,
+              "end_ms": 106860,
+              "text": "That's right, but the problem with the company improvement part is that very often it doesn't happen."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 107420,
+              "end_ms": 111360,
+              "text": "An exit interview is supposed to be private, but often isn't."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 111860,
+              "end_ms": 123580,
+              "text": "In my company, the information gained from these interviews is often not confidential, and the information is used as dirt against another manager, or it can be traded among senior managers."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 124080,
+              "end_ms": 127940,
+              "text": "Now you've got me rethinking what I'll disclose in the interview."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 128460,
+              "end_ms": 133820,
+              "text": "There is always the chance that it could affect my reputation and my ability to network in the industry."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 134340,
+              "end_ms": 136680,
+              "text": "It is a pretty small industry after all."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 137220,
+              "end_ms": 145960,
+              "text": "Anything you initially gain from the instant satisfaction of telling it like it is, you might lose down the track by injuring your future career prospects."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 145960,
+              "end_ms": 146900,
+              "text": "Right."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 147960,
+              "end_ms": 153560,
+              "text": "Perhaps I would be better getting things off my chest by going to one of those rate-your-employer websites."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 154060,
+              "end_ms": 154460,
+              "text": "You could."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 155120,
+              "end_ms": 156580,
+              "text": "And don't do the interview at all."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 157180,
+              "end_ms": 159100,
+              "text": "Exit interviews are not mandatory."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 160040,
+              "end_ms": 163600,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 164580,
+              "end_ms": 165400,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 166260,
+              "end_ms": 168680,
+              "text": "What do we learn about the man from the conversation?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 182060,
+              "end_ms": 183020,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 183900,
+              "end_ms": 187720,
+              "text": "What does the woman think about the information gained from an exit interview?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 201320,
+              "end_ms": 202420,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 203540,
+              "end_ms": 209060,
+              "text": "Why does the man want to rethink what he will say in the coming exit interview?"
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 222500,
+              "end_ms": 223580,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 224400,
+              "end_ms": 226420,
+              "text": "What does the man think he had better do?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 239600,
+          "audio_end_ms": 476400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Her career as a botanist.",
+                "B": "Her latest documentary.",
+                "C": "Her month-long expedition.",
+                "D": "Her unsuccessful journey."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 371800,
+              "audio_end_ms": 389580
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "She was caught in a hurricane.",
+                "B": "She had to live like a vegetarian.",
+                "C": "She suffered from water shortage.",
+                "D": "She had to endure many hardships."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 389580,
+              "audio_end_ms": 408970
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They could no longer bear the humidity.",
+                "B": "They had no more food in the canoe.",
+                "C": "A flood was approaching.",
+                "D": "A hurricane was coming."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 408970,
+              "audio_end_ms": 429000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It was memorable.",
+                "B": "It was unbearable.",
+                "C": "It was fruitful.",
+                "D": "It was uneventful. '."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 429000,
+              "audio_end_ms": 476400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 33,
+              "start_ms": 240240,
+              "end_ms": 246660,
+              "text": "Conversation Two. Today, I'm talking to the renowned botanist, Jane Forrester."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 247360,
+              "end_ms": 250040,
+              "text": "Thank you for inviting me to join you on the show, Henry."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 250920,
+              "end_ms": 253640,
+              "text": "Recently, Jane, you've become quite a celebrity."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 254380,
+              "end_ms": 259080,
+              "text": "Since the release of your latest documentary, can you tell us a little about it?"
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 259560,
+              "end_ms": 267900,
+              "text": "Well, it follows my expedition to study the vegetation indigenous to the rainforest in equatorial areas of Southeast Asia."
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 267900,
+              "end_ms": 272520,
+              "text": "You certainly get to travel to some very exotic locations."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 273040,
+              "end_ms": 275380,
+              "text": "It was far from glamorous, to be honest."
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 276120,
+              "end_ms": 283700,
+              "text": "The area we visited was accessible only by canoe, and the living conditions in the hut were primitive, to say the least."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 284340,
+              "end_ms": 288100,
+              "text": "There was no electricity, and our water supply was a nearby stream."
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 289120,
+              "end_ms": 291360,
+              "text": "How were the weather conditions while you were there?"
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 292020,
+              "end_ms": 297440,
+              "text": "The weather was not conducive to our work at all, since the humidity was almost unbearable."
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 297440,
+              "end_ms": 300440,
+              "text": "At midday, we stayed in the hut and did nothing."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 301020,
+              "end_ms": 303400,
+              "text": "It was too humid to either work or sleep."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 304180,
+              "end_ms": 306220,
+              "text": "How long did your team spend in the jungle?"
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 306800,
+              "end_ms": 312240,
+              "text": "Originally, we planned to be there for a month, but in the end we stayed for only two weeks."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 312960,
+              "end_ms": 314880,
+              "text": "Why did you cut the expedition short?"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 315640,
+              "end_ms": 322800,
+              "text": "Halfway through the trip, we received news that a hurricane was approaching, and we had to evacuate at very short notice."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 323180,
+              "end_ms": 325640,
+              "text": "That sounds like a fascinating anecdote."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 326260,
+              "end_ms": 327060,
+              "text": "It was frightening."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 327740,
+              "end_ms": 331320,
+              "text": "The fastest evacuation route was through river rapids."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 331900,
+              "end_ms": 334440,
+              "text": "We had to navigate them carrying all of our equipment."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 335220,
+              "end_ms": 338020,
+              "text": "So overall, was the journey unsuccessful?"
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 338680,
+              "end_ms": 339560,
+              "text": "Absolutely not."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 340020,
+              "end_ms": 343420,
+              "text": "We gathered a massive amount of data about the local plant life."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 343960,
+              "end_ms": 347180,
+              "text": "Why do you put up with such adverse conditions?"
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 347180,
+              "end_ms": 350060,
+              "text": "Botany is an obsession for me."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 350580,
+              "end_ms": 357280,
+              "text": "Many of the destinations I visit have stunning scenery, and I get to meet a variety of people from all over the world."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 357880,
+              "end_ms": 360280,
+              "text": "So where will your next destination be?"
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 360780,
+              "end_ms": 362020,
+              "text": "I haven't decided yet."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 362880,
+              "end_ms": 365040,
+              "text": "Then we can leave it for another occasion."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 365620,
+              "end_ms": 366160,
+              "text": "Thanks."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 367900,
+              "end_ms": 371060,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 371700,
+              "end_ms": 372880,
+              "text": "Question 5. What does the man want Jane Forrester to talk about?"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 373420,
+              "end_ms": 376660,
+              "text": "Question 6. Why does the woman describe her experience as far from glamorous?"
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 390220,
+              "end_ms": 391240,
+              "text": "Question 7. Why did the woman and those who went with her end their trip halfway?"
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 392000,
+              "end_ms": 395880,
+              "text": "Question 8. What does the woman think of the journey?"
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 409720,
+              "end_ms": 410740,
+              "text": "Section B"
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 411780,
+              "end_ms": 415600,
+              "text": "Directions: In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 429140,
+              "end_ms": 430020,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 430800,
+              "end_ms": 432600,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 445980,
+              "end_ms": 447600,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 448600,
+              "end_ms": 450980,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 451880,
+              "end_ms": 455440,
+              "text": "Passage One."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 456360,
+              "end_ms": 460020,
+              "text": "Passage One text begins here."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 461040,
+              "end_ms": 469400,
+              "text": "Passage One continues."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 470040,
+              "end_ms": 475660,
+              "text": "Passage One ends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 476400,
+      "audio_end_ms": 900550,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 476400,
+          "audio_end_ms": 669520,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It ensures the accuracy of their arguments.",
+                "B": "It diminishes laymen's interest in science.",
+                "C": "It hurts laymen's dignity and self-esteem.",
+                "D": "It makes their expressions more explicit."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 608820,
+              "audio_end_ms": 628000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They will see the complexity of science.",
+                "B": "They feel great respect towards scientists.",
+                "C": "They tend to disbelieve the actual science.",
+                "D": "They can learn to communicate with scientists."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 628000,
+              "audio_end_ms": 649690
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Explain all the jargon terms.",
+                "B": "Do away with jargon terms.",
+                "C": "Find appropriate topics.",
+                "D": "Stimulate their interest."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 649690,
+              "audio_end_ms": 669520
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 79,
+              "start_ms": 478520,
+              "end_ms": 483340,
+              "text": "Scientists often use specialized jargon terms while communicating with laymen."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 483940,
+              "end_ms": 487820,
+              "text": "Most of them don't realize the harmful effects of this practice."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 488560,
+              "end_ms": 503880,
+              "text": "In a new study, people exposed to jargon when reading about subjects like autonomous vehicles and surgical robots later said they were less interested in science than others who read about the same topics, but without the use of specialized terms."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 504800,
+              "end_ms": 510980,
+              "text": "They also felt less informed about science and less qualified to discuss science topics."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 511600,
+              "end_ms": 517580,
+              "text": "It's noteworthy that it made no difference if the jargon terms were defined in the text."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 518420,
+              "end_ms": 526920,
+              "text": "Even when the terms were defined, readers still felt the same lack of engagement as readers who read jargon that wasn't explained."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 527500,
+              "end_ms": 534580,
+              "text": "The problem is that the mere presence of jargon sends a discouraging message to readers."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 535420,
+              "end_ms": 541580,
+              "text": "Hillary Shulman, the author of the study, asserts that specialized words are a signal."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 542380,
+              "end_ms": 546300,
+              "text": "Jargon tells people that the message isn't for them."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 547240,
+              "end_ms": 551080,
+              "text": "There's an even darker side to how people react to jargon."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 551580,
+              "end_ms": 560680,
+              "text": "In another study, researchers found that reading scientific articles containing jargon led people to doubt the actual science."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 561830,
+              "end_ms": 569380,
+              "text": "They found the opposite when a text is easier to read, then people are more persuaded."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 570120,
+              "end_ms": 576560,
+              "text": "Thus, it's important to communicate clearly when talking about complex science subjects."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 577180,
+              "end_ms": 586780,
+              "text": "This is especially true with issues related to public health, like the safety of new medications and the benefits of vaccines."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 587940,
+              "end_ms": 599940,
+              "text": "Shulman concedes that the use of jargon is appropriate with scientific audiences, but scientists who want to communicate with the general public need to modify their language."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 600620,
+              "end_ms": 602820,
+              "text": "They need to eliminate jargon."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 603960,
+              "end_ms": 607920,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 608800,
+              "end_ms": 609660,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 609660,
+              "end_ms": 614700,
+              "text": "What does the passage say about the use of jargon terms by experts?"
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 628420,
+              "end_ms": 629360,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 630320,
+              "end_ms": 636100,
+              "text": "What do researchers find about people reading scientific articles containing jargon terms?"
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 649820,
+              "end_ms": 650740,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 651780,
+              "end_ms": 656880,
+              "text": "What does Shulman suggest scientists do when communicating with the general public?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 669520,
+          "audio_end_ms": 900550,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "There were oil deposits below a local gassy hill.",
+                "B": "The erupting gas might endanger local children.",
+                "C": "There was oiHeakage-along the Gulf Coast.",
+                "D": "The local gassy hill might start a huge fire."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 795740,
+              "audio_end_ms": 815070
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "The massive gas underground.",
+                "B": "Their lack of the needed skill.",
+                "C": "Their lack of suitable tools.",
+                "D": "The sand under the hill."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 815070,
+              "audio_end_ms": 834260
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It was not as effective as he claimed.",
+                "B": "It rendered many oil workers jobless.",
+                "C": "It gave birth to the oil drilling industry.",
+                "D": "It was not popularized until years later."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 834260,
+              "audio_end_ms": 853800
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It ruined the state's cotton and beef industries.",
+                "B": "It totally destroyed the state's rural landscape.",
+                "C": "It resulted in an oil surplus all over the world.",
+                "D": "It radically transformed the state's economy."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 853800,
+              "audio_end_ms": 900550
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 102,
+              "start_ms": 670640,
+              "end_ms": 671760,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 672980,
+              "end_ms": 686020,
+              "text": "At the beginning of the 20th century, on the Gulf Coast in the US state of Texas, there was a hill where gas leakage was so noticeable that schoolboys would sometimes set the hill on fire."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 686960,
+              "end_ms": 694420,
+              "text": "Patillo Higgins, a disreputable local businessman, became convinced that there was oil below the gassy hill."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 694420,
+              "end_ms": 697460,
+              "text": "Oil wells weren't drilled back then."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 698200,
+              "end_ms": 699380,
+              "text": "They were essentially dug."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 700060,
+              "end_ms": 706140,
+              "text": "The sand under the hill defeated several attempts by Higgins' workers to make a proper hole."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 707160,
+              "end_ms": 711800,
+              "text": "Higgins had forecast oil at a thousand feet, a totally made-up figure."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 713040,
+              "end_ms": 717300,
+              "text": "Higgins subsequently hired a mining engineer, Captain Anthony Lucas."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 718220,
+              "end_ms": 727200,
+              "text": "After encountering several setbacks, Captain Lucas decided to use a drill, and his innovations created the modern oil drilling industry."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 727560,
+              "end_ms": 745160,
+              "text": "In January 1901, at 1,020 feet, almost precisely the depth predicted by Higgins' wild guess, the well roared and suddenly ejected mud and six tons of drilling pipe out of the ground, terrifying those present."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 746260,
+              "end_ms": 753680,
+              "text": "For the next nine days until the well was capped, the well poured out more oil than all the wells in America combined."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 754680,
+              "end_ms": 765220,
+              "text": "In those days, Texas was almost entirely rural, with no large cities and practically no industry. Cotton and beef were the foundation of the economy."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 766180,
+              "end_ms": 767860,
+              "text": "Higgins' well changed that."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 768880,
+              "end_ms": 776620,
+              "text": "The boom made some prospectors millionaires, but the sudden surplus of petroleum was not entirely a blessing for Texas."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 777700,
+              "end_ms": 784800,
+              "text": "In the 1930s, prices crashed, to the point that, in some parts of the country, oil was cheaper than water."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 785660,
+              "end_ms": 790260,
+              "text": "That would become a familiar pattern of the boom-or-bust Texas economy."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 815200,
+              "end_ms": 816200,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 817260,
+              "end_ms": 821160,
+              "text": "What prevented Higgins' workers from digging a proper hole to get the oil?"
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 834600,
+              "end_ms": 835540,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 836360,
+              "end_ms": 840440,
+              "text": "What does the passage say about Captain Lucas' drilling method?"
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 853900,
+              "end_ms": 854880,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 855480,
+              "end_ms": 858480,
+              "text": "What do we learn about Texas's oil industry boom?"
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 872080,
+              "end_ms": 873680,
+              "text": "Section C: Directions."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 874600,
+              "end_ms": 881260,
+              "text": "In this section, you will hear three recordings of lectures or talks, followed by three or four questions."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 882480,
+              "end_ms": 884760,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 886100,
+              "end_ms": 893620,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 894540,
+              "end_ms": 899800,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 900550,
+      "audio_end_ms": 1690135,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 900550,
+          "audio_end_ms": 1154980,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Insufficient motivation.",
+                "B": "Tough regulations.",
+                "C": "Unsuitable jobs.",
+                "D": "Bad managers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1095270,
+              "audio_end_ms": 1117050
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Ineffective training.",
+                "B": "Toxic company culture.",
+                "C": "Overburdening of managers.",
+                "D": "Lack of regular evaluation."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1117050,
+              "audio_end_ms": 1135820
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It was based only on the perspective of employees.",
+                "B": "It provided meaningful clues to solving the problem.",
+                "C": "It was conducted from frontline managers'point of view.",
+                "D": "It collected feedback from both employers and employees."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1135820,
+              "audio_end_ms": 1154980
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 129,
+              "start_ms": 900550,
+              "end_ms": 905130,
+              "text": "Recording One: Most people dislike their jobs."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 905990,
+              "end_ms": 909130,
+              "text": "It's an astonishing, but statistical fact."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 909770,
+              "end_ms": 917610,
+              "text": "A primary cause of employee dissatisfaction, according to fresh research, is that many believe they have terrible managers."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 918590,
+              "end_ms": 923190,
+              "text": "Few describe their managers as malicious or manipulative, though."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 924050,
+              "end_ms": 927110,
+              "text": "While those types certainly exist, they are a minority."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 927110,
+              "end_ms": 931950,
+              "text": "The majority of managers seemingly just don't know any better."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 932670,
+              "end_ms": 935790,
+              "text": "They're often emulating bad managers they've had in the past."
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 936530,
+              "end_ms": 940930,
+              "text": "It's likely they've never read a management book or attended a management course."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 941670,
+              "end_ms": 949830,
+              "text": "They might not have even reflected on what good management looks like, and how it would influence their own management style."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 950730,
+              "end_ms": 953470,
+              "text": "The researchers interviewed employees about their managers,"
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 954290,
+              "end_ms": 958410,
+              "text": "beginning with a question about the worst manager they had ever had."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 959050,
+              "end_ms": 967210,
+              "text": "From this, the researchers came up with four main causes of why some managers are perceived as being simply awful at their jobs."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 968150,
+              "end_ms": 975030,
+              "text": "The first cause was company culture, which was seen by employees as enabling poor management practices."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 975910,
+              "end_ms": 994390,
+              "text": "It was specifically stressful work environments, minimal training and a lack of accountability that were found to be the most blameworthy; often a manager's superiors can effectively encourage a manager's distasteful behaviour when they fail to discipline the person's wrongdoings."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 995010,
+              "end_ms": 998210,
+              "text": "Such workplaces are sometimes described as toxic."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 999470,
+              "end_ms": 1003630,
+              "text": "The second cause was attributed to the manager's characteristics."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 1004610,
+              "end_ms": 1017030,
+              "text": "Those deemed to be most destructive were odd people, those without drive, those who allow personal problems into the workplace, and those with an unpleasant temperament or personality in general."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 1017950,
+              "end_ms": 1022850,
+              "text": "The third cause of poor management was associated with a deficiency of qualifications."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 1023870,
+              "end_ms": 1033370,
+              "text": "Not so much the formal variety one obtains from a university, but the informal variety that comes from credible work experience and professional accomplishments."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 1034530,
+              "end_ms": 1040670,
+              "text": "The fourth cause concerned managers who have been promoted for reasons other than potential."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 1040670,
+              "end_ms": 1047430,
+              "text": "One reason in particular why these people had been promoted was that they had been around the longest."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 1048250,
+              "end_ms": 1052530,
+              "text": "It wasn't their skill set or other merits that got them the job."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 1053190,
+              "end_ms": 1054090,
+              "text": "It was their tenure."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 1055110,
+              "end_ms": 1060770,
+              "text": "A point worth making is that the study was based only on the perspective of employees."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 1061770,
+              "end_ms": 1067930,
+              "text": "The researchers didn't ask senior leaders what they thought of their frontline managers."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 1068610,
+              "end_ms": 1089150,
+              "text": "It's quite possible they're content with how the individuals they promoted are now performing, merely ignorant of the damage they're actually causing, which might explain why, as the researchers conclude, those same middle managers are usually unaware that they are a bad manager."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1089150,
+              "end_ms": 1094710,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1095670,
+              "end_ms": 1096870,
+              "text": "Question 16: What is a primary cause of employee dissatisfaction according to recent research?"
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1097690,
+              "end_ms": 1103390,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1117370,
+              "end_ms": 1118490,
+              "text": "What is one of the causes for poor management practices?"
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1119230,
+              "end_ms": 1122630,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1136450,
+              "end_ms": 1137490,
+              "text": "What do we learn about the study on job dissatisfaction?"
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1138470,
+              "end_ms": 1142190,
+              "text": "Question 18."
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1154980,
+          "audio_end_ms": 1407600,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is expanding at an accelerating speed.",
+                "B": "It is bringing prosperity to the region.",
+                "C": "It is yielding an unprecedented profit.",
+                "D": "It is seeing an automation revolution."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1348510,
+              "audio_end_ms": 1367030
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It creates a lot of new jobs.",
+                "B": "It exhausts res<;mrces sooner.",
+                "C": "It causes conflicts between employers and employees.",
+                "D": "It calls for the retraining of unskilled mining workers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1367030,
+              "audio_end_ms": 1386170
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They will wait to see its effect.",
+                "B": "They welcome it with open arms.",
+                "C": "They accept it with reservations.",
+                "D": "They are strongly opposed to it."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1386170,
+              "audio_end_ms": 1407600
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 162,
+              "start_ms": 1154980,
+              "end_ms": 1156820,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1158240,
+              "end_ms": 1169180,
+              "text": "With the use of driverless vehicles seemingly inevitable, mining companies in the vast Australian desert state of Western Australia are definitely taking the lead."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1170000,
+              "end_ms": 1172960,
+              "text": "Iron ore is a key ingredient in steelmaking."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1173620,
+              "end_ms": 1179140,
+              "text": "The mining companies here produce almost 300 million tons of iron ore a year."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1179140,
+              "end_ms": 1191900,
+              "text": "The 240 giant autonomous trucks in use in the Western Australian mines can weigh 400 tons fully loaded and travel at speeds of up to 60 kilometers per hour."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1192640,
+              "end_ms": 1201280,
+              "text": "They are a technological leap, transporting iron ore along routes which run for hundreds of kilometers from mines to their destinations."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1202120,
+              "end_ms": 1209380,
+              "text": "Here, when the truck arrives at its destination, staff in the operations center direct it precisely where to unload."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1210300,
+              "end_ms": 1216140,
+              "text": "Vast quantities of iron ore are then transported by autonomous trains to ocean ports."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1216840,
+              "end_ms": 1221000,
+              "text": "Advocates argue these automated vehicles will change mining forever."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1222060,
+              "end_ms": 1228480,
+              "text": "It may only be five years before the use of automation technology leads to a fully robotic mine."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1229800,
+              "end_ms": 1235940,
+              "text": "A range of factors has pushed Western Australia's desert region to the lead of this automation revolution."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1236680,
+              "end_ms": 1243460,
+              "text": "These include the huge size of the mines, the scale of equipment, and the repetitive nature of some of the work."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1244420,
+              "end_ms": 1246540,
+              "text": "Then there's the area's remoteness."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1247160,
+              "end_ms": 1252880,
+              "text": "At 502,000 square kilometers, it can sometimes make recruiting staff a challenge."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1253620,
+              "end_ms": 1257780,
+              "text": "Another consideration is the risks when humans interact with large machinery."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1258720,
+              "end_ms": 1260980,
+              "text": "There are also the financial imperatives."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1261960,
+              "end_ms": 1270520,
+              "text": "The ongoing push by the mining corporations to be more productive and more efficient is another powerful driver in embracing automation technology."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1271560,
+              "end_ms": 1276260,
+              "text": "The concept of a fully autonomous mine is a bit of a misleading term, however."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1276760,
+              "end_ms": 1284080,
+              "text": "This is because the more technology is put into the field, the more people are needed to deploy, maintain, and improve it."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1284980,
+              "end_ms": 1290200,
+              "text": "The automation and digitization of the industry is creating a need for different jobs."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1290200,
+              "end_ms": 1296260,
+              "text": "These include data scientists and engineers in automation and artificial intelligence."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1297240,
+              "end_ms": 1304720,
+              "text": "The mining companies claim automation and robotics present opportunities to make mining more sustainable and safer."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1306240,
+              "end_ms": 1310420,
+              "text": "Employees will be offered a career that is even more fulfilling and more rewarding."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1311620,
+              "end_ms": 1321160,
+              "text": "Workers' unions have accepted the inevitability of the introduction of new technology, but they still have reservations about the rise of automation technology."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1321660,
+              "end_ms": 1325880,
+              "text": "Their main concern is the potential impact on remote communities."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1326800,
+              "end_ms": 1334660,
+              "text": "As automation spreads further, the question is how these remote communities will survive when the old jobs are eliminated."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1335300,
+              "end_ms": 1342660,
+              "text": "And this may well prove to be the most significant impact of robotic technology in many places around the world."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1343500,
+              "end_ms": 1347840,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1348740,
+              "end_ms": 1354360,
+              "text": "Question 19. What does the passage say about the mining industry in Western Australia?"
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1368060,
+              "end_ms": 1373400,
+              "text": "Question 20. What is the impact of the digitization of the mining industry?"
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1387020,
+              "end_ms": 1388060,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1388940,
+              "end_ms": 1394120,
+              "text": "What is the attitude of workers' unions towards the introduction of new technology?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1407600,
+          "audio_end_ms": 1690135,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They have experienced a gradual decline since the year of 2017.",
+                "B": "Their annual death rate is about twice that of the global average.",
+                "C": "They kill more people than any infectious disease.",
+                "D": "Their cost to the nation's economy is incalculable."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1605350,
+              "audio_end_ms": 1623700
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They are not as reliable as claimed.",
+                "B": "They rise and fall from year to year.",
+                "C": "They don't reflect the changes in individual countries.",
+                "D": "They show a difference between rich and poor nations."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1623700,
+              "audio_end_ms": 1644590
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Many of them are investing heavily in infrastructure.",
+                "B": "Many of them have seen a decline in road-death rates.",
+                "C": "Many of them are following the example set by Thailand.",
+                "D": "Many of them have increasing numbers of cars on the road."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1644590,
+              "audio_end_ms": 1662530
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Foster better driving behavior.",
+                "B": "Abolish all outdated traffic rules.",
+                "C": "Provide better training for drivers.",
+                "D": "Impose heavier penalties on speeding."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1662530,
+              "audio_end_ms": 1690135
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 194,
+              "start_ms": 1410400,
+              "end_ms": 1416840,
+              "text": "According to official statistics, Thailand's annual road death rate is almost double the global average."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1417740,
+              "end_ms": 1425020,
+              "text": "Thai people know that their roads are dangerous, but they don't know this could easily be changed."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1425940,
+              "end_ms": 1431520,
+              "text": "Globally, road accidents kill more people every year than any infectious disease."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1432500,
+              "end_ms": 1442200,
+              "text": "Researchers at the Institute for Health Metrics and Evaluation in America put the death toll in 2017 at 1.24 million."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1443260,
+              "end_ms": 1455140,
+              "text": "According to the institute, the overall number of deaths has been more or less static since the turn of the century, but that disguises a lot of changes in individual countries."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1456040,
+              "end_ms": 1461640,
+              "text": "In many poor countries, road accidents are killing more people than ever before."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1462300,
+              "end_ms": 1471280,
+              "text": "Those countries have swelling young populations, a fast-growing fleet of cars and motorbikes, and a limited supply of surgeons."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1472120,
+              "end_ms": 1484320,
+              "text": "It is impossible to know for sure because official statistics are so inadequate, but deaths are thought to have risen by 40% since 1990 in many low-income countries."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1484320,
+              "end_ms": 1489700,
+              "text": "In many rich countries, by contrast, roads are becoming even safer."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1490620,
+              "end_ms": 1499580,
+              "text": "In Estonia and Ireland, for example, the number of deaths has fallen by about two-thirds since the late 1990s."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1500220,
+              "end_ms": 1512180,
+              "text": "But the most important and intriguing changes are taking place in middle-income countries, which contain most of the world's people and have some of the most dangerous roads."
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1512180,
+              "end_ms": 1512340,
+              "text": "efforts."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1513080,
+              "end_ms": 1527640,
+              "text": "According to researchers, in China and South Africa, traffic deaths have been falling since 2000, and in India since 2012, and the Philippines reached its peak four years ago."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1528160,
+              "end_ms": 1532640,
+              "text": "The question is whether Thailand can soon follow suit."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1533820,
+              "end_ms": 1542460,
+              "text": "Rob McInerney, head of the International Road Assessment Programme, says that all countries tend to go through three phases."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1543160,
+              "end_ms": 1545940,
+              "text": "They begin with poor, slow roads."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1546720,
+              "end_ms": 1555020,
+              "text": "In the second phase, as they grow wealthier, they pave the roads, allowing traffic to move faster and pushing up the death rate."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1555860,
+              "end_ms": 1560900,
+              "text": "Lastly, in the third phase, countries act to make their roads safer."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1561780,
+              "end_ms": 1570460,
+              "text": "The trick then is to reach the third stage sooner, by focusing earlier and more closely on fatal accidents."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1571680,
+              "end_ms": 1572820,
+              "text": "How to do that?"
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1573440,
+              "end_ms": 1579100,
+              "text": "The solution lies not just in better infrastructure, but in better social incentives."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1580100,
+              "end_ms": 1586180,
+              "text": "Safe driving habits are practices which people know they should follow, but often don't."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1586860,
+              "end_ms": 1592500,
+              "text": "Dangerous driving is not a fixed cultural trait, as some imagine."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1592500,
+              "end_ms": 1598840,
+              "text": "People respond to incentives such as traffic laws that are actually enforced."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1599600,
+              "end_ms": 1604220,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1605460,
+              "end_ms": 1606420,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1607260,
+              "end_ms": 1610960,
+              "text": "What does the speaker say about traffic accidents in Thailand?"
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1624520,
+              "end_ms": 1625700,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1626300,
+              "end_ms": 1631660,
+              "text": "What do we learn from an American institute's statistics regarding road deaths?"
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1645220,
+              "end_ms": 1646360,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1647100,
+              "end_ms": 1649400,
+              "text": "What is said about middle-income countries?"
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1662960,
+              "end_ms": 1664200,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1664740,
+              "end_ms": 1670500,
+              "text": "What else could be done to reduce fatal road accidents in addition to safer roads?"
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1684120,
+              "end_ms": 1685920,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2021-06_01/meta.json",
+    "pdf_sha256": "c4d867b1e666668bca784ee4c19877cbd01435a3883172607cb3fc4f8373849b",
+    "meta_sha256": "c60db7829003766da7bc97a751768f89e45eff8c5d11e1b5c49583b8f9ef988a",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "9c92ab091dbfa440f64cfdc8a1cd903f3cbbf14a3a2dc928946eba13cb5d49b7",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2021-06_01/audio.mp3",
+    "generated_at": "2026-10-09T16:49:37.813268+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1690227,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:22:18.421905+00:00"
+  }
+}

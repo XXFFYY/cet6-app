@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "elapsedMs": 9466,
+  "requests": [
+    {
+      "model": "gemini-3.8-flash-high",
+      "reasoning": "none",
+      "format": {
+        "type": "json_object"
+      },
+      "targets": "请辨析这些词：[\"affect\"]"
+    }
+  ],
+  "result": {
+    "value": {
+      "word": "affect",
+      "items": [
+        {
+          "word": "affect",
+          "confusedWith": "effect",
+          "kind": "spelling",
+          "distinction": "前者常作动词表“影响，感染”；后者常作名词表“结果，效果”，作动词表“实现”。"
+        },
+        {
+          "word": "affect",
+          "confusedWith": "infect",
+          "kind": "meaning",
+          "distinction": "前者指一般意义上的影响或疾病侵袭某人；后者专指病毒、细菌的传染或不良情绪感染。"
+        },
+        {
+          "word": "affect",
+          "confusedWith": "influence",
+          "kind": "meaning",
+          "distinction": "前者多指外力造成的直接或负面影响；后者指潜移默化地改变他人的思想、性格或行为。",
+          "commonUsage": "前者仅作及物动词；后者兼作名词和动词，常接 on 搭配。"
+        }
+      ],
+      "updatedAt": 1791860353500
+    },
+    "cached": {
+      "word": "affect",
+      "items": [
+        {
+          "word": "affect",
+          "confusedWith": "effect",
+          "kind": "spelling",
+          "distinction": "前者常作动词表“影响，感染”；后者常作名词表“结果，效果”，作动词表“实现”。"
+        },
+        {
+          "word": "affect",
+          "confusedWith": "infect",
+          "kind": "meaning",
+          "distinction": "前者指一般意义上的影响或疾病侵袭某人；后者专指病毒、细菌的传染或不良情绪感染。"
+        },
+        {
+          "word": "affect",
+          "confusedWith": "influence",
+          "kind": "meaning",
+          "distinction": "前者多指外力造成的直接或负面影响；后者指潜移默化地改变他人的思想、性格或行为。",
+          "commonUsage": "前者仅作及物动词；后者兼作名词和动词，常接 on 搭配。"
+        }
+      ],
+      "updatedAt": 1791860353500
+    },
+    "whitelisted": true,
+    "status": {
+      "active": 0,
+      "queued": 0,
+      "pending": 0,
+      "cached": 1
+    }
+  },
+  "offlineCacheReload": true
+}

@@ -1,0 +1,1891 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-12_02",
+  "meta": {
+    "title": "2019年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2019-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1682913
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-12/02/1bef6f4ba45ce8a354d3138fcad3aff1.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 37360,
+      "audio_end_ms": 475320,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 37360,
+          "audio_end_ms": 245480,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It focuses exclusively on jazz.",
+                "B": "It sponsors major jazz concerts.",
+                "C": "It has several branches in London.",
+                "D": "It displays albums by new music talents."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 172580,
+              "audio_end_ms": 190020
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It originated with cowboys.",
+                "B": "Its market has now shrunk.",
+                "C": "Its listeners are mostly young people.",
+                "D": "It remains as widespread as hip hop music."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 190020,
+              "audio_end_ms": 207540
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Its definition is varied and complicated.",
+                "B": "It is still going through experimentation.",
+                "C": "It is frequently accompanied by singing.",
+                "D": "Its style has remained largely unchanged."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 207540,
+              "audio_end_ms": 225040
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Learn to play them.",
+                "B": "Take music lessons.",
+                "C": "Listen to them yourself.",
+                "D": "Consult jazz musicians."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 225040,
+              "audio_end_ms": 245480
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 37360,
+              "end_ms": 38500,
+              "text": "Conversation One."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 39620,
+              "end_ms": 40280,
+              "text": "Excuse me."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 40880,
+              "end_ms": 42920,
+              "text": "Where's your rock music section?"
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 43800,
+              "end_ms": 44700,
+              "text": "Rock music?"
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 45280,
+              "end_ms": 45960,
+              "text": "I'm sorry."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 46320,
+              "end_ms": 47340,
+              "text": "We're a jazz store."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 47860,
+              "end_ms": 49920,
+              "text": "We don't have any rock and roll."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 50500,
+              "end_ms": 50760,
+              "text": "Oh."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 51260,
+              "end_ms": 53300,
+              "text": "You only have jazz music?"
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 53960,
+              "end_ms": 54620,
+              "text": "Nothing else?"
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 55220,
+              "end_ms": 55960,
+              "text": "That's right."
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 56480,
+              "end_ms": 61200,
+              "text": "We're the only record store in London dedicated exclusively to jazz."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 61200,
+              "end_ms": 74460,
+              "text": "Actually, we're more than just a record store; we have a cafe and library upstairs, and a ticket office down the hall where you can buy tickets to all the major jazz concerts in the city."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 74820,
+              "end_ms": 81120,
+              "text": "Also, we have our own studio next door, where we produce albums for up-and-coming artists."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 81660,
+              "end_ms": 84540,
+              "text": "We're committed to fostering new music talent."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 84940,
+              "end_ms": 86660,
+              "text": "Wow, that's so cool."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 87440,
+              "end_ms": 90340,
+              "text": "I guess there's not much of a jazz scene anymore,"
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 90340,
+              "end_ms": 95220,
+              "text": "not like there used to be, but here you're trying to promote this great music genre."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 95680,
+              "end_ms": 96760,
+              "text": "Yes, indeed."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 97420,
+              "end_ms": 101300,
+              "text": "Nowadays, most people like to listen to pop and rock music."
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 101800,
+              "end_ms": 106080,
+              "text": "Hip-hop music from America is also getting more and more popular."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 106600,
+              "end_ms": 115040,
+              "text": "So as a result, there are fewer listeners of jazz, which is a great shame, because it's an incredibly rich genre."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 115460,
+              "end_ms": 120820,
+              "text": "But that's not to say there isn't any good new jazz music being made out there anymore."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 121380,
+              "end_ms": 122180,
+              "text": "Far from it."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 122680,
+              "end_ms": 125260,
+              "text": "It's just a much smaller market today."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 126000,
+              "end_ms": 128120,
+              "text": "So how would you define jazz?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 128840,
+              "end_ms": 133640,
+              "text": "Well, interestingly enough, there's no agreed-upon definition of jazz."
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 134240,
+              "end_ms": 137340,
+              "text": "Indeed, there are many different styles of jazz."
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 137840,
+              "end_ms": 139980,
+              "text": "Some have singing, but most don't."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 140420,
+              "end_ms": 142560,
+              "text": "Some are electric, and some aren't."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 142860,
+              "end_ms": 146380,
+              "text": "Some contain live experimentation, but not always."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 147020,
+              "end_ms": 154920,
+              "text": "While there's no simple definition for it, and while there are many different styles of jazz, you simply know it when you hear it."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 155440,
+              "end_ms": 159780,
+              "text": "Honestly, the only way to know what jazz is is listen to it yourself."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 160460,
+              "end_ms": 165960,
+              "text": "As the great trumpet player Louis Armstrong said, If you got to ask, you'll never know."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 166820,
+              "end_ms": 171240,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 172600,
+              "end_ms": 173360,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 174240,
+              "end_ms": 176780,
+              "text": "What do we learn about the woman's store?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 189820,
+              "end_ms": 190780,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 191180,
+              "end_ms": 194300,
+              "text": "What does the man say about jazz music?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 207360,
+              "end_ms": 208560,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 209300,
+              "end_ms": 211680,
+              "text": "What does the woman say about jazz?"
+            },
+            {
+              "sentence_id": 42,
+              "start_ms": 224840,
+              "end_ms": 226080,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 226960,
+              "end_ms": 232280,
+              "text": "What should you do to appreciate different styles of jazz according to the woman?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 245480,
+          "audio_end_ms": 475320,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "She paid her mortgage.",
+                "B": "She called on the man.",
+                "C": "She made a business plan.",
+                "D": "She went to the bank."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 375460,
+              "audio_end_ms": 392460
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Her previous debt hadn't been cleared yet.",
+                "B": "Her credit history was considered poor.",
+                "C": "She had apparently asked for too much.",
+                "D": "She didn't pay her mortgage in time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 392460,
+              "audio_end_ms": 410400
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Pay a debt long overdue.",
+                "B": "Buy a piece of property.",
+                "C": "Start her own business.",
+                "D": "Check her credit history. 第 1/12页"
+              },
+              "official_answer": "C",
+              "audio_start_ms": 410400,
+              "audio_end_ms": 427920
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Seek advice from an expert about fundraising.",
+                "B": "Ask for smaller loans from different lenders.",
+                "C": "Build up her own finances step by step.",
+                "D": "Revise her business proposal carefully."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 427920,
+              "audio_end_ms": 475320
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 44,
+              "start_ms": 245480,
+              "end_ms": 246640,
+              "text": "Conversation, too."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 247540,
+              "end_ms": 249700,
+              "text": "How did it go, at the bank this morning?"
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 250580,
+              "end_ms": 251280,
+              "text": "Not well."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 251780,
+              "end_ms": 253520,
+              "text": "My proposal was rejected."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 254160,
+              "end_ms": 254560,
+              "text": "Really?"
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 254980,
+              "end_ms": 255460,
+              "text": "But why?"
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 256160,
+              "end_ms": 256960,
+              "text": "Bunch of reasons."
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 257460,
+              "end_ms": 261080,
+              "text": "For starters, they said my credit history was not good enough."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 261800,
+              "end_ms": 263960,
+              "text": "Did they say how you could improve that?"
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 264600,
+              "end_ms": 265040,
+              "text": "Yes."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 265520,
+              "end_ms": 273840,
+              "text": "They said that after five more years of paying my mortgage, then I would become a more viable candidate for a business loan."
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 273840,
+              "end_ms": 277840,
+              "text": "But right now, it's too risky for them to lend me money."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 278360,
+              "end_ms": 282060,
+              "text": "They fear I will default on any business loan I'm given."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 282720,
+              "end_ms": 284320,
+              "text": "Well, that doesn't sound fair."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 284760,
+              "end_ms": 286240,
+              "text": "Your business idea is amazing."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 287020,
+              "end_ms": 288580,
+              "text": "Did you show them your business plan?"
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 289040,
+              "end_ms": 289720,
+              "text": "What did they say?"
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 290320,
+              "end_ms": 295180,
+              "text": "They didn't really articulate any position regarding the actual business plan."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 295580,
+              "end_ms": 299880,
+              "text": "They simply looked at my credit history and determined it was not good enough."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 299880,
+              "end_ms": 309620,
+              "text": "They said the bank has strict guidelines and requirements as to who they can lend money to, and I simply don't meet their financial threshold."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 310220,
+              "end_ms": 312280,
+              "text": "What have you asked for a smaller amount?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 312940,
+              "end_ms": 317860,
+              "text": "Maybe you could gather capital from other sources, smaller loans from more lenders?"
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 318320,
+              "end_ms": 319640,
+              "text": "You don't get it."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 320060,
+              "end_ms": 325400,
+              "text": "It doesn't matter the size of the loan I ask for, or the type of business I propose."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 326180,
+              "end_ms": 327900,
+              "text": "That's all inconsequential."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 327900,
+              "end_ms": 338940,
+              "text": "The first thing every bank will do is study how much money I have and how much debt I have before they decide whether or not to lend me any more money."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 339440,
+              "end_ms": 348340,
+              "text": "If I want to continue ahead with this dream of owning my own business, I have no other choice but to build up my own finances."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 348860,
+              "end_ms": 353880,
+              "text": "I need around 20% more in personal savings and 50% less debt."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 354320,
+              "end_ms": 355840,
+              "text": "That's all there is to it."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 355840,
+              "end_ms": 357420,
+              "text": "I see now."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 357980,
+              "end_ms": 362640,
+              "text": "Well, it's a huge pity that they rejected your request, but don't lose hope."
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 363260,
+              "end_ms": 368420,
+              "text": "I still think that your idea is great, and that you return it into a phenomenal success."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 369360,
+              "end_ms": 374400,
+              "text": "Questions 5-8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 374400,
+              "end_ms": 374540,
+              "text": "word."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 375180,
+              "end_ms": 376400,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 377000,
+              "end_ms": 379000,
+              "text": "What did the woman do this morning?"
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 392180,
+              "end_ms": 393420,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 394220,
+              "end_ms": 396820,
+              "text": "Why was the woman's proposal rejected?"
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 410200,
+              "end_ms": 411400,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 411940,
+              "end_ms": 414460,
+              "text": "What is the woman planning to do?"
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 427720,
+              "end_ms": 428820,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 429340,
+              "end_ms": 432100,
+              "text": "What does the man suggest the woman do?"
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 445340,
+              "end_ms": 447340,
+              "text": "Section B, directions."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 447960,
+              "end_ms": 450660,
+              "text": "In this section you will hear two passages."
+            },
+            {
+              "sentence_id": 88,
+              "start_ms": 451500,
+              "end_ms": 455300,
+              "text": "At the end of each passage you will hear three or four questions."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 456140,
+              "end_ms": 459280,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 460180,
+              "end_ms": 467680,
+              "text": "After you hear a question you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 468220,
+              "end_ms": 474080,
+              "text": "Then mark the corresponding letter on answer sheet one with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 475320,
+      "audio_end_ms": 897340,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 475320,
+          "audio_end_ms": 667520,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is profitable and environmentally friendly.",
+                "B": "It is well located and completely automated.",
+                "C": "It is small and unconventional.",
+                "D": "It is fertile and productive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 609700,
+              "audio_end_ms": 628240
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Their urge to make farming more enjoyable.",
+                "B": "Their desire to improve farming equipment.",
+                "C": "Their hope to revitalize traditional farming.",
+                "D": "Their wish to set a new farming standard"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 628240,
+              "audio_end_ms": 648440
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It saves a lot of electricity.",
+                "B": "It needs little maintenance.",
+                "C": "It causes hardly any pollution.",
+                "D": "It loosens soil while weeding."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 648440,
+              "audio_end_ms": 667520
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 92,
+              "start_ms": 476960,
+              "end_ms": 483920,
+              "text": "There's a lot about Leo Sanchez and his farm in Salinas, California that seems unusual."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 484680,
+              "end_ms": 491820,
+              "text": "The national average farm size is around 440 acres, but his is only one acre."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 492580,
+              "end_ms": 499160,
+              "text": "The average age of farmers hovers around 58 years old, but he is just 26."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 500120,
+              "end_ms": 510280,
+              "text": "And Sanchez constantly attempts to improve everything from seeding techniques out in the field to the promotion and sale of his produce online."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 511140,
+              "end_ms": 515020,
+              "text": "This is evidence of an experimental approach."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 515480,
+              "end_ms": 524420,
+              "text": "It's an approach not dictated by the confines of conventional, large-scale agriculture led by international corporations."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 525420,
+              "end_ms": 540080,
+              "text": "While farming is often difficult for both the body and mind, Sanchez stays because he and many of his fellow young farmers are motivated by a desire to set a new standard for agriculture."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 540840,
+              "end_ms": 548200,
+              "text": "Many of them are employing a multitude of technologies, some new and some not so new."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 548860,
+              "end_ms": 555720,
+              "text": "Recently, Sanchez bought a hand-operated tool which pulls out weeds and loosens soil."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 556460,
+              "end_ms": 560100,
+              "text": "It actually dates back to at least 1701."
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 560940,
+              "end_ms": 569680,
+              "text": "It stands in sharp contrast to Sanchez's other gadget, a gas-powered flame weed killer invented in 1997."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 570560,
+              "end_ms": 575200,
+              "text": "He simply doesn't discriminate when it comes to the newness of tools."
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 575740,
+              "end_ms": 577220,
+              "text": "If it works, it works."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 578180,
+              "end_ms": 582500,
+              "text": "Farmers have a long history of invention and it's no different today."
+            },
+            {
+              "sentence_id": 106,
+              "start_ms": 583440,
+              "end_ms": 590020,
+              "text": "Young farmers are guided by their love for agriculture and aided by their knowledge of technology."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 590840,
+              "end_ms": 597420,
+              "text": "To find inexpensive and appropriately sized tools, they collaborate and innovate."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 598080,
+              "end_ms": 602860,
+              "text": "Sometimes the old stuff just works better or more efficiently."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 603960,
+              "end_ms": 608680,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 609700,
+              "end_ms": 610600,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 611700,
+              "end_ms": 614900,
+              "text": "What do we learn about Leo Sanchez's farm?"
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 628040,
+              "end_ms": 629000,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 629800,
+              "end_ms": 635140,
+              "text": "What has motivated Leo Sanchez and his fellow young farmers to engage in farming?"
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 648240,
+              "end_ms": 649260,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 650280,
+              "end_ms": 654140,
+              "text": "Why did Leo Sanchez buy a hand-operated weeding tool?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 667520,
+          "audio_end_ms": 897340,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It has turned certain insects into a new food source.",
+                "B": "It has started to expand business outside the UK.",
+                "C": "It has imported some exotic foods from overseas.",
+                "D": "It has joined hands with Sainsbury's to sell pet insects."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 793780,
+              "audio_end_ms": 813340
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It was really unforgettable.",
+                "B": "It was a pleasant surprise.",
+                "C": "It hurt his throat slightly.",
+                "D": "It made him feel strange. 第 2/12页"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 813340,
+              "audio_end_ms": 832900
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They are more tasty than beef, chicken or pork.",
+                "B": "They are more nutritious than soups and salads.",
+                "C": "They contain more protein than conventional meats.",
+                "D": "They will soon gain popularity throughout the world."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 832900,
+              "audio_end_ms": 851460
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It is environmentally friendly.",
+                "B": "It is a promising industry.",
+                "C": "It requires new technology.",
+                "D": "It saves huge amounts of labour."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 851460,
+              "audio_end_ms": 897340
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 116,
+              "start_ms": 667520,
+              "end_ms": 668400,
+              "text": "Passage Two."
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 669000,
+              "end_ms": 678540,
+              "text": "Eat Grub is Britain's first new food company that breaks Western food boundaries by introducing edible insects as a new source of food."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 679220,
+              "end_ms": 685820,
+              "text": "And Sainsbury's is the first UK supermarket to stock the company's crunchy roasted crickets."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 686940,
+              "end_ms": 695200,
+              "text": "Sainsbury's insists that such food is no joke and could be a new sustainable source of protein."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 695200,
+              "end_ms": 695280,
+              "text": "So out of curiosity, I paid a visit to Sainsbury's."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 695860,
+              "end_ms": 699700,
+              "text": "As I put my hand into a packet of crickets with their tiny eyes and legs, the idea of one going in my mouth made me feel a little sick."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 700360,
+              "end_ms": 710800,
+              "text": "But the first bite was a pleasant surprise."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 711700,
+              "end_ms": 714720,
+              "text": "A little dry and lacking a punch of taste, but at least a wing didn't get stuck in my throat."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 715600,
+              "end_ms": 721700,
+              "text": "The roasted seasoning largely overpowered any other flavour, although there was a slightly bitter aftertaste."
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 722360,
+              "end_ms": 730440,
+              "text": "The texture was crunchy, but smelt a little of cat food."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 731180,
+              "end_ms": 735220,
+              "text": "Eat Grub also recommends the crickets as a topping for noodles, soups and salads."
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 735960,
+              "end_ms": 742120,
+              "text": "The company boasts that its dried crickets contain more protein than beef, chicken and pork, as well as minerals like iron and calcium."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 743000,
+              "end_ms": 752540,
+              "text": "Unlike the production of meat, bugs do not use up large amounts of land, water or feed, and insect farming also produces far fewer greenhouse gases."
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 752540,
+              "end_ms": 766300,
+              "text": "However, despite 2 billion people worldwide already supplementing their diet with insects, consumer disgust remains a large barrier in many Western countries."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 767320,
+              "end_ms": 778800,
+              "text": "I'm not sure bugs will become a popular snack anytime soon, but they're definitely food for thought."
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 778800,
+              "end_ms": 786620,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 787760,
+              "end_ms": 792860,
+              "text": "Question 12. What do we learn from the passage about the food company Eat Grub?"
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 793740,
+              "end_ms": 794820,
+              "text": "Question 13. What does the speaker say about his first bite of roasted crickets?"
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 795180,
+              "end_ms": 799960,
+              "text": "Question 14. What does Eat Grub say about its dried crickets?"
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 813140,
+              "end_ms": 814300,
+              "text": "Question 15. What does the passage say about insect farming?"
+            },
+            {
+              "sentence_id": 136,
+              "start_ms": 815180,
+              "end_ms": 819460,
+              "text": "Section C"
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 832700,
+              "end_ms": 833860,
+              "text": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 834720,
+              "end_ms": 838000,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 851260,
+              "end_ms": 852380,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 852920,
+              "end_ms": 856440,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 869560,
+              "end_ms": 871240,
+              "text": "Section C, Directions."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 872260,
+              "end_ms": 879280,
+              "text": "In this section, you'll hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 879980,
+              "end_ms": 882040,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 882640,
+              "end_ms": 889760,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 890240,
+              "end_ms": 895880,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the center."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 897340,
+      "audio_end_ms": 1682913,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 897340,
+          "audio_end_ms": 1147760,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "To categorize different types of learners.",
+                "B": "To find out what students prefer to learn.",
+                "C": "To understand the mechanism of the human brain.",
+                "D": "To see if they are inherent traits affecting learning."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1086960,
+              "audio_end_ms": 1106680
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It was defective.",
+                "B": "It was misguided.",
+                "C": "It was original in design.",
+                "D": "It was thought-provoking."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1106680,
+              "audio_end_ms": 1127160
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Auditory aids are as important as visual aids.",
+                "B": "Visual aids are helpful to all types of learners.",
+                "C": "Reading plain texts is more effective than viewing pictures.",
+                "D": "Scientific concepts are hard to understand without visual aids."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1127160,
+              "audio_end_ms": 1147760
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 146,
+              "start_ms": 897340,
+              "end_ms": 898320,
+              "text": "Recording One."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 899400,
+              "end_ms": 905260,
+              "text": "Have you ever had someone try to explain something to you a dozen times with no luck?"
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 906080,
+              "end_ms": 910980,
+              "text": "But then, when you see a picture, the idea finally clicks."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 911940,
+              "end_ms": 917080,
+              "text": "If that sounds familiar, maybe you might consider yourself a visual learner."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 917880,
+              "end_ms": 923920,
+              "text": "Or if reading or listening does the trick, maybe you feel like you're a verbal learner."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 923920,
+              "end_ms": 932120,
+              "text": "We call these labels learning styles, but is there really a way to categorize different types of students?"
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 933120,
+              "end_ms": 942740,
+              "text": "Well, it actually seems that multiple presentation formats, especially if one of them is visual, help most people learn."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 942740,
+              "end_ms": 956980,
+              "text": "When psychologists and educators test for learning styles, they're trying to figure out whether these are inherent traits that affect how well students learn, instead of just a preference."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 957900,
+              "end_ms": 966640,
+              "text": "Usually, they start by giving a survey to figure out what style a student favors, like visual or verbal learning."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 967200,
+              "end_ms": 979860,
+              "text": "Then, they try to teach the students something with a specific presentation style, like using visual aids, and do a follow-up test to see how much they learned."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 980400,
+              "end_ms": 991760,
+              "text": "That way, the researchers can see if the self-identified verbal learners really learned better when the information was just spoken aloud, for example."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 992320,
+              "end_ms": 1003120,
+              "text": "But according to a 2008 review, only one study that followed this design found that students actually learned best with their preferred style."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1003940,
+              "end_ms": 1005960,
+              "text": "But this study had some big flaws."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1006700,
+              "end_ms": 1016060,
+              "text": "The researchers excluded two-thirds of the original participants because they didn't seem to have any clear learning style from the survey at the beginning."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1016740,
+              "end_ms": 1021280,
+              "text": "And they didn't even report the actual test scores in the final paper."
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1021280,
+              "end_ms": 1028780,
+              "text": "So, it doesn't really seem like learning styles are an inherent trait that we all have."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1029440,
+              "end_ms": 1036880,
+              "text": "But that doesn't mean that all students will do amazingly if they just spend all their time reading from a textbook."
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1037640,
+              "end_ms": 1045540,
+              "text": "Instead, most people seem to learn better if they're taught in several ways, especially if one is visual."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1045540,
+              "end_ms": 1055340,
+              "text": "In one study, researchers tested whether students remembered lists of words better if they heard them, saw them, or both."
+            },
+            {
+              "sentence_id": 165,
+              "start_ms": 1056320,
+              "end_ms": 1060720,
+              "text": "And everyone seemed to do better if they got to see the words in print."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1061420,
+              "end_ms": 1067140,
+              "text": "Even the self-identified auditory learners, their preference didn't seem to matter."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1068000,
+              "end_ms": 1080420,
+              "text": "Similar studies tested whether students learned basic physics and chemistry concepts better by reading plain text or viewing pictures too, and everyone did better with the help of pictures."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1081600,
+              "end_ms": 1085900,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1086960,
+              "end_ms": 1087920,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1088920,
+              "end_ms": 1093200,
+              "text": "Why do psychologists and educators study learning styles?"
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1106480,
+              "end_ms": 1107680,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1108400,
+              "end_ms": 1113900,
+              "text": "What does the speaker say about one study mentioned in the 2008 review?"
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1127000,
+              "end_ms": 1128020,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1129000,
+              "end_ms": 1134360,
+              "text": "What message does the speaker want to convey about learning at the end of the talk?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1147760,
+          "audio_end_ms": 1384660,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Not playing a role in a workplace revolution.",
+                "B": "Not benefiting from free-market capitalism.",
+                "C": "Not earning enough money to provide for the family.",
+                "D": "Not spending enough time on family life and leisure. 第 3/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1326220,
+              "audio_end_ms": 1345380
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "People would be working only fifteen hours a week now.",
+                "B": "The balance of power in the workplace would change.",
+                "C": "Technological advances would create many new jobs.",
+                "D": "Most workers could afford to have house of their own."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1345380,
+              "audio_end_ms": 1364320
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Loss of workers'personal dignity.",
+                "B": "Deprivation of workers'creativity.",
+                "C": "Deterioration of workers'mental health.",
+                "D": "Unequal distribution of working hours."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1364320,
+              "audio_end_ms": 1384660
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 175,
+              "start_ms": 1147760,
+              "end_ms": 1148600,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1149520,
+              "end_ms": 1152280,
+              "text": "Free-market capitalism hasn't freed us."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1152820,
+              "end_ms": 1153820,
+              "text": "It has trapped us."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1154380,
+              "end_ms": 1157840,
+              "text": "It's imperative for us to embrace a workplace revolution."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1158620,
+              "end_ms": 1165160,
+              "text": "We're unlikely to spend our last moments regretting that we didn't spend enough of our lives slaving away at work."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1165880,
+              "end_ms": 1178320,
+              "text": "We may instead find ourselves feeling guilty about the time we didn't spend watching our children grow, or with our loved ones, or traveling, or on the cultural or leisure pursuits that bring us happiness."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1179220,
+              "end_ms": 1184720,
+              "text": "Unfortunately, the average full-time employee in the world works 42 hours a week,"
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1185380,
+              "end_ms": 1187920,
+              "text": "well over a third of the time we're awake."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1188520,
+              "end_ms": 1191700,
+              "text": "Some of our all-too-precious time is being stolen."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1192260,
+              "end_ms": 1204920,
+              "text": "Office workers do around 2 billion hours of unpaid overtime each year, so it's extremely welcome that some government coalitions have started looking into potentially cutting the working week to four days."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1205800,
+              "end_ms": 1212800,
+              "text": "The champions of free-market capitalism promised their way of life would bring us freedom, but it wasn't freedom at all."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1213540,
+              "end_ms": 1221520,
+              "text": "From the lack of secure, affordable housing to growing job insecurity and rising personal debt, the individual is trapped."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1222200,
+              "end_ms": 1233140,
+              "text": "Nine decades ago, leading economists predicted that technological advances and rising productivity would mean that we'd be working a 15-hour week by now."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1233700,
+              "end_ms": 1236320,
+              "text": "That target has been somewhat missed."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1237240,
+              "end_ms": 1248060,
+              "text": "Here is the most malignant threat to our personal freedom, particularly as the balance of power in the workplace has been shifted so dramatically from worker to boss."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1248760,
+              "end_ms": 1254900,
+              "text": "A huge portion of our lives involves the surrender of our freedom and personal autonomy."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1254900,
+              "end_ms": 1262720,
+              "text": "It's time in which we are directed by the needs and desires of others and denied the right to make our own choices."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1263460,
+              "end_ms": 1264740,
+              "text": "That's bad for us."
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1265560,
+              "end_ms": 1281540,
+              "text": "It's hardly surprising that over half a million workers suffer from work-related mental health conditions each year, or that 15.4 million working days were lost to work-related stress last year, a jump of nearly a quarter."
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1281540,
+              "end_ms": 1296420,
+              "text": "Yes, there are those who, far from being overworked, actually seek more hours, but a shorter working week would enable us to redistribute hours from the overworked to the underworked."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1296700,
+              "end_ms": 1302180,
+              "text": "We need to look at ways of cutting the working week without slashing living standards."
+            },
+            {
+              "sentence_id": 196,
+              "start_ms": 1302920,
+              "end_ms": 1309780,
+              "text": "After all, the world's workers have already suffered the worst reduction in wages since the early 1800s."
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1310500,
+              "end_ms": 1318760,
+              "text": "And cutting the working week would be conducive to the individual, giving millions of workers more time to spend as they see fit."
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1320000,
+              "end_ms": 1325120,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1326200,
+              "end_ms": 1327200,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1328320,
+              "end_ms": 1332060,
+              "text": "What do people often feel guilty about according to the speaker?"
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1345180,
+              "end_ms": 1346280,
+              "text": "Question 20."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1347140,
+              "end_ms": 1351000,
+              "text": "What did leading economists predict 90 years ago?"
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1364120,
+              "end_ms": 1365520,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1366320,
+              "end_ms": 1371240,
+              "text": "What is the result of denying workers' right to make their own choices?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1384660,
+          "audio_end_ms": 1682913,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "It is the worst managed airport in German history.",
+                "B": "It is now the biggest and busiest airport in Europe.",
+                "C": "It has become something of a joke among Germans.",
+                "D": "It has become a typical symbol of German efficiency."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1600660,
+              "audio_end_ms": 1619520
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The city's airports are outdated.",
+                "B": "The city had just been reunified.",
+                "C": "The city wanted to boost its economy.",
+                "D": "The city wanted to attract more tourists."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1619520,
+              "audio_end_ms": 1638220
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "The municipal government kept changing hands.",
+                "B": "The construction finn breached the contract.",
+                "C": "Shortage of funding delayed its construction.",
+                "D": "Problems of different kinds kept popping up."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1638220,
+              "audio_end_ms": 1658020
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Tourism industry in Berlin suffers.",
+                "B": "All kinds of equipment gets rusted.",
+                "C": "Huge maintenance costs accumulate.",
+                "D": "Complaints by local residents increase."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1658020,
+              "audio_end_ms": 1682913
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 205,
+              "start_ms": 1384660,
+              "end_ms": 1385500,
+              "text": "recording three."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1386400,
+              "end_ms": 1391220,
+              "text": "Today, I'm going to talk about Germany's dream airport in Berlin."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1391940,
+              "end_ms": 1399380,
+              "text": "The airport looks exactly like every other major modern airport in Europe, except for one big problem."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1400040,
+              "end_ms": 1406060,
+              "text": "More than seven years after it was originally supposed to open, it still stands empty."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1406840,
+              "end_ms": 1419400,
+              "text": "Germany is known for its efficiency and refined engineering, but when it comes to its new ghost airport, this reputation could not be further from the truth."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1420000,
+              "end_ms": 1437320,
+              "text": "Plagued by long delays, perpetual mismanagement, and ever-soaring costs, the airport has become something of a joke among Germans, and a source of frustration for local politicians, business leaders, and residents alike."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1438120,
+              "end_ms": 1441660,
+              "text": "Planning for the new airport began in 1989."
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1441660,
+              "end_ms": 1453580,
+              "text": "At the time, it became clear that the newly-reunified Berlin would need a modern airport with far greater capacity than its existing airports."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1454260,
+              "end_ms": 1458320,
+              "text": "The city broke ground on the new airport in 2006."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1459360,
+              "end_ms": 1463680,
+              "text": "The first major sign of problems came in summer 2010."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1463680,
+              "end_ms": 1471420,
+              "text": "when the construction corporation pushed the opening from October 2011 to June 2012."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1472040,
+              "end_ms": 1488080,
+              "text": "In 2012, the city planned an opening ceremony, but less than a month beforehand, inspectors found significant problems with the fire's safety system, and pushed the opening back again to 2013."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1488080,
+              "end_ms": 1488420,
+              "text": "team."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1489320,
+              "end_ms": 1495360,
+              "text": "It wasn't just the smoke system, many other major problems subsequently emerged."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1496100,
+              "end_ms": 1500540,
+              "text": "More than 90 meters of cable were incorrectly installed."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1501240,
+              "end_ms": 1504120,
+              "text": "4,000 doors were wrongly numbered."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1504720,
+              "end_ms": 1509840,
+              "text": "Escalators were too short, and there was a shortage of check-in desks."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1510400,
+              "end_ms": 1518800,
+              "text": "So why, with so many problems discovered, didn't the airport corporation decide to give up on the project and start over."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1519360,
+              "end_ms": 1520520,
+              "text": "The reason is simple."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1520960,
+              "end_ms": 1532380,
+              "text": "People are often hesitant to terminate a project when they've already invested time or resources into it, even if it might make logical sense to do so."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1533120,
+              "end_ms": 1537720,
+              "text": "The longer the delays continued, the more problems inspectors found."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1538360,
+              "end_ms": 1546500,
+              "text": "Leadership of the planning corporation has changed hands nearly as many times as the opening date has been pushed back."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1547180,
+              "end_ms": 1560620,
+              "text": "Initially rather than appointing a general contractor to run the project, the corporation decided to manage it themselves despite lack of experience with an undertaking of that scale."
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1561260,
+              "end_ms": 1567220,
+              "text": "To compound the delays, the unused airport is resulting in massive costs."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1568120,
+              "end_ms": 1573980,
+              "text": "Every month it remains unopened costs between nine and ten million euros."
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1574860,
+              "end_ms": 1593800,
+              "text": "Assuming all goes well, the airport should open in October 2020, but the still-empty airport stands as the biggest embarrassment to Germany's reputation for efficiency and a continuing drain on city and state resources."
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1594800,
+              "end_ms": 1599600,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 232,
+              "start_ms": 1599600,
+              "end_ms": 1601620,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 233,
+              "start_ms": 1602100,
+              "end_ms": 1606220,
+              "text": "What does the speaker say about the dream airport in Berlin?"
+            },
+            {
+              "sentence_id": 234,
+              "start_ms": 1619320,
+              "end_ms": 1624940,
+              "text": "Question 23, why was there a need for a new airport in Berlin?"
+            },
+            {
+              "sentence_id": 235,
+              "start_ms": 1638020,
+              "end_ms": 1639220,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 236,
+              "start_ms": 1640020,
+              "end_ms": 1644740,
+              "text": "Why did Berlin postpone the opening of its dream airport again and again?"
+            },
+            {
+              "sentence_id": 237,
+              "start_ms": 1657820,
+              "end_ms": 1659020,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 238,
+              "start_ms": 1659940,
+              "end_ms": 1663480,
+              "text": "What happens while the airport remains unused?"
+            },
+            {
+              "sentence_id": 239,
+              "start_ms": 1676720,
+              "end_ms": 1679860,
+              "text": "This is the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-12_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "7d339b6845e4e7d19f9a96acb8708bfa002bfb1a6503c854f9c13feff8ae92e3",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2019-12_02/meta.json",
+    "pdf_sha256": "275015d14d74ee1c3ae426d170a92ee1acbdf89ed57b027abed072a4cec6dd84",
+    "meta_sha256": "889926e632dc8f22d423d7b2f3c3c44208bc211ed11ce1e95f46af1b65244900",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "7d339b6845e4e7d19f9a96acb8708bfa002bfb1a6503c854f9c13feff8ae92e3",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2019-12_02/audio.mp3",
+    "generated_at": "2026-10-09T16:36:17.511810+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1682913,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:20:34.400915+00:00"
+  }
+}

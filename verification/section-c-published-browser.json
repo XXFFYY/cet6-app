@@ -1,0 +1,720 @@
+{
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "papers": 59,
+  "passages": 118,
+  "paragraphs": 883,
+  "minimumGap": 20,
+  "sentenceClicks": 4,
+  "translationModel": "gemini-3.8-flash-high",
+  "pageErrors": [],
+  "results": [
+    {
+      "paperId": "cet6_2016-06_01",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-06_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-06_02",
+      "passage": 1,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-06_02",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-06_03",
+      "passage": 1,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-06_03",
+      "passage": 2,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_01",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_01",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_02",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_02",
+      "passage": 2,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_03",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2016-12_03",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_01",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_01",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_02",
+      "passage": 1,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_02",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_03",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-06_03",
+      "passage": 2,
+      "paragraphs": 3,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_01",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_01",
+      "passage": 2,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_02",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_03",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2017-12_03",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_01",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_01",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_02",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_03",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-06_03",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_01",
+      "passage": 1,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_01",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_02",
+      "passage": 1,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_02",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_03",
+      "passage": 1,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2018-12_03",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_01",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_01",
+      "passage": 2,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_02",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_02",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_03",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-06_03",
+      "passage": 2,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_01",
+      "passage": 1,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_02",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_02",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_03",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2019-12_03",
+      "passage": 2,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-07_01",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-07_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-09_01",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-09_01",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-09_02",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-09_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-12_01",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2020-12_01",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_01",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_01",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_02",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_03",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-06_03",
+      "passage": 2,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_01",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_02",
+      "passage": 1,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_02",
+      "passage": 2,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_03",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2021-12_03",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-06_01",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-06_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-06_02",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-06_02",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_01",
+      "passage": 1,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_01",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_03",
+      "passage": 1,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2022-12_03",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_01",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_01",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_02",
+      "passage": 1,
+      "paragraphs": 5,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_02",
+      "passage": 2,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_03",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-06_03",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_01",
+      "passage": 1,
+      "paragraphs": 13,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_01",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_02",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_02",
+      "passage": 2,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_03",
+      "passage": 1,
+      "paragraphs": 12,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2023-12_03",
+      "passage": 2,
+      "paragraphs": 6,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_01",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_01",
+      "passage": 2,
+      "paragraphs": 11,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_02",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_03",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-06_03",
+      "passage": 2,
+      "paragraphs": 4,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_01",
+      "passage": 1,
+      "paragraphs": 13,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_01",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_02",
+      "passage": 2,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_03",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2024-12_03",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_01",
+      "passage": 1,
+      "paragraphs": 13,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_01",
+      "passage": 2,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_02",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_03",
+      "passage": 1,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-06_03",
+      "passage": 2,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_01",
+      "passage": 1,
+      "paragraphs": 10,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_01",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_02",
+      "passage": 2,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_03",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2025-12_03",
+      "passage": 2,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2026-06_02",
+      "passage": 1,
+      "paragraphs": 7,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2026-06_02",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2026-06_03",
+      "passage": 1,
+      "paragraphs": 9,
+      "minimumGap": 20
+    },
+    {
+      "paperId": "cet6_2026-06_03",
+      "passage": 2,
+      "paragraphs": 8,
+      "minimumGap": 20
+    }
+  ]
+}

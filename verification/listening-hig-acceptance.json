@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "checks": [
+    "390: one readable navigation bar, all four roomy options visible with >=44px targets, retained palette, active question/status dots, half/full/drag/Escape transcript sheet, readable unit picker, lookup and intact player/back flow"
+  ],
+  "errors": [],
+  "failure": "AssertionError [ERR_ASSERTION]: [{\"width\":72,\"height\":43.999996185302734},{\"width\":402,\"height\":43.999996185302734},{\"width\":44,\"height\":43.999996185302734},{\"width\":44,\"height\":43.999996185302734},{\"width\":50,\"height\":44},{\"width\":50,\"height\":44},{\"width\":50,\"height\":44},{\"width\":50,\"height\":44},{\"width\":44,\"height\":44},{\"width\":52,\"height\":52},{\"width\":44,\"height\":44},{\"width\":44,\"height\":44},{\"width\":52,\"height\":44},{\"width\":44,\"height\":44}]\n    at /home/ubuntu/cet6-app/tests/e2e/test_listening_hig_layout.cjs:61:344"
+}

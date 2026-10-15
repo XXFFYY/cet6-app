@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "sha256": "7ac425712627a948ed9c7fcb9ad93b82d31a90167b9ee7e59e36caef153d24e1",
+  "checks": [
+    "390: cloze checking, collapse, cold reload and workspace re-entry retain checked state",
+    "390: matching cards have thick green/red borders and backgrounds; correct/wrong letters use white on green/red; checked and collapsed answers stay locked; tabs are concise with no duplicate translate/reset actions",
+    "390: checked matching state and answers survive reload, paper switching and workspace exit; A and B are restored independently",
+    "390: three-dot reset requires confirmation; cancel preserves state, accept clears only B, empty reset is disabled and survives cold reload",
+    "1280: cloze checking, collapse, cold reload and workspace re-entry retain checked state",
+    "1280: matching cards have thick green/red borders and backgrounds; correct/wrong letters use white on green/red; checked and collapsed answers stay locked; tabs are concise with no duplicate translate/reset actions",
+    "1280: checked matching state and answers survive reload, paper switching and workspace exit; A and B are restored independently",
+    "1280: three-dot reset requires confirmation; cancel preserves state, accept clears only B, empty reset is disabled and survives cold reload"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "correctCard": {
+        "background": "rgba(90, 115, 89, 0.08)",
+        "color": "rgb(28, 25, 23)",
+        "border": "rgb(90, 115, 89)",
+        "width": "2px"
+      },
+      "wrongCard": {
+        "background": "rgba(194, 94, 64, 0.08)",
+        "color": "rgb(28, 25, 23)",
+        "border": "rgb(194, 94, 64)",
+        "width": "2px"
+      },
+      "correctLetter": {
+        "background": "rgb(90, 115, 89)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(90, 115, 89)",
+        "width": "1px"
+      },
+      "wrongLetter": {
+        "background": "rgb(194, 94, 64)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(194, 94, 64)",
+        "width": "1px"
+      },
+      "correctOnWrong": {
+        "background": "rgb(90, 115, 89)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(90, 115, 89)",
+        "width": "1px"
+      }
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "correctCard": {
+        "background": "rgba(90, 115, 89, 0.08)",
+        "color": "rgb(28, 25, 23)",
+        "border": "rgb(90, 115, 89)",
+        "width": "2px"
+      },
+      "wrongCard": {
+        "background": "rgba(194, 94, 64, 0.08)",
+        "color": "rgb(28, 25, 23)",
+        "border": "rgb(194, 94, 64)",
+        "width": "2px"
+      },
+      "correctLetter": {
+        "background": "rgb(90, 115, 89)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(90, 115, 89)",
+        "width": "1px"
+      },
+      "wrongLetter": {
+        "background": "rgb(194, 94, 64)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(194, 94, 64)",
+        "width": "1px"
+      },
+      "correctOnWrong": {
+        "background": "rgb(90, 115, 89)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(90, 115, 89)",
+        "width": "1px"
+      }
+    }
+  ],
+  "errors": [],
+  "fixtures": "structured analysis and translation replies mocked; production app with native localStorage/IndexedDB"
+}

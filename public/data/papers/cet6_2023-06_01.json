@@ -1,0 +1,188 @@
+{
+  "paper_id": "cet6_2023-06_01",
+  "title": "2023年6月英语六级真题(第1套)",
+  "exam_session": "2023-06",
+  "set_num": 1,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity.\n\nWhile the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person’s capacity to make choices, particularly judgments that have moral implications.\n\nAristotle argued that the capacity for making practical judgments depends on regularly making them — on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves.\n\nIn the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will.\n\nRecommendation engines, which are increasingly prevalent intermediaries in people’s consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own.\n\nAt the same time, though, this selection is optimizing for what people are likely to prefer based on what they’ve preferred in the past. We think there is some risk that people’s options will be constrained by their past in a new and unanticipated way.\n\nAs machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant.\n\nAlgorithms could soon — if they don’t already — have a better idea about which show you’d like to watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display.\n\nBut to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us.",
+      "paragraphs": [
+        "Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity.",
+        "While the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person’s capacity to make choices, particularly judgments that have moral implications.",
+        "Aristotle argued that the capacity for making practical judgments depends on regularly making them — on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves.",
+        "In the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will.",
+        "Recommendation engines, which are increasingly prevalent intermediaries in people’s consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own.",
+        "At the same time, though, this selection is optimizing for what people are likely to prefer based on what they’ve preferred in the past. We think there is some risk that people’s options will be constrained by their past in a new and unanticipated way.",
+        "As machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant.",
+        "Algorithms could soon — if they don’t already — have a better idea about which show you’d like to watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display.",
+        "But to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "What do we learn about the deeper implications of Al?",
+          "options": {
+            "A": "It is causing catastrophic levels of unemployment.",
+            "B": "It is doing physical harm to human operators.",
+            "C": "It is altering moral judgments.",
+            "D": "It is reshaping humanity."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 47,
+          "stem": "What is the consequence of algorithmic prescription replacing human judgment?",
+          "options": {
+            "A": "People lose the chance to cultivate the ability to make practical judgments.",
+            "B": "People are prevented from participating in making major decisions in the workplace.",
+            "C": "Managers no longer have the chance to decide which loan to approve.",
+            "D": "Managers do not need to take the trouble to determine who to hire or fire."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 48,
+          "stem": "What may result from increasing application of recommendation engines in our consumption of culture?",
+          "options": {
+            "A": "Consumers will have much limited choice.",
+            "B": "Consumers will actually enjoy better luck.",
+            "C": "It will be easier to decide on what to enjoy.",
+            "D": "Humans will develop tastes similar to machines’."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 49,
+          "stem": "What is likely to happen to larger parts of our daily life as machine learning algorithms improve?",
+          "options": {
+            "A": "They will turn out to be more pleasant.",
+            "B": "They will repeat our past experience.",
+            "C": "They can be completely anticipated.",
+            "D": "They may become better and better."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 50,
+          "stem": "Why does the author say the creatures living in the more and more AI-mediated world will become increasingly unlike us?",
+          "options": {
+            "A": "They will have lost the most significant human element of being intelligent.",
+            "B": "They will no longer possess the human characteristic of being unpredictable.",
+            "C": "They will not be able to understand themselves as we can do today.",
+            "D": "They will be deprived of what their predecessors were proud of about themselves."
+          },
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "Phonics, which involves sounding out words syllable (音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong.\n\nThe consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam.\n\nAmerica is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as “whole language”. Most teachers today, almost three out of four according to a survey by the EdWeek Research Centre in 2019, use a mix called “balanced literacy”. This combination of methods is ineffective. “You can’t sprinkle in a little phonics,” says Tenette Smith, executive director of elementary education and reading at Mississippi’s education department. “It has to be systematic and explicitly taught.”\n\nMississippi, often behind in social policy, has set an example here. In a state once notorious for its low reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi’s pupils are now average readers, a remarkable achievement in such a poor state.\n\nMississippi’s success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the “reading wars” and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的) awareness, fluency and comprehension, worked best.\n\nYet over two decades on, “balanced literacy” is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms.",
+      "paragraphs": [
+        "Phonics, which involves sounding out words syllable (音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong.",
+        "The consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam.",
+        "America is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as “whole language”. Most teachers today, almost three out of four according to a survey by the EdWeek Research Centre in 2019, use a mix called “balanced literacy”. This combination of methods is ineffective. “You can’t sprinkle in a little phonics,” says Tenette Smith, executive director of elementary education and reading at Mississippi’s education department. “It has to be systematic and explicitly taught.”",
+        "Mississippi, often behind in social policy, has set an example here. In a state once notorious for its low reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi’s pupils are now average readers, a remarkable achievement in such a poor state.",
+        "Mississippi’s success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the “reading wars” and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的) awareness, fluency and comprehension, worked best.",
+        "Yet over two decades on, “balanced literacy” is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms."
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What do we learn about phonics in many American classrooms?",
+          "options": {
+            "A": "It is ill reputed.",
+            "B": "It is mostly misapplied.",
+            "C": "It is arbitrarily excluded.",
+            "D": "It is misrepresented."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 52,
+          "stem": "What has America been witnessing for decades?",
+          "options": {
+            "A": "An obsession with innovating teaching methodologies of reading.",
+            "B": "An enduring debate over the approach to teaching children to read.",
+            "C": "An increasing concern with many children’s inadequacy in literacy.",
+            "D": "An ever-forceful advocacy of a combined method for teaching reading."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 53,
+          "stem": "Why does Tenette Smith think a combination of teaching methods is ineffective?",
+          "options": {
+            "A": "Elementary school children will be frustrated when taught with several methods combined.",
+            "B": "Phonics has to be systematically applied and clearly taught to achieve the desired effect.",
+            "C": "Sprinkling in a little phonics deters the progress of even adequately motivated children.",
+            "D": "Balanced literacy fails to sustain children’s interest in developing a good reading habit."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 54,
+          "stem": "What does the author say Mississippi’s success is attributed to?",
+          "options": {
+            "A": "Convening a National Reading Panel to synthesize research evidence.",
+            "B": "Placing sufficient emphasis upon both fluency and comprehension.",
+            "C": "Adopting scientifically grounded approaches to teaching reading.",
+            "D": "Obtaining support from Congress to upgrade teaching methods."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 55,
+          "stem": "What have advances in statistics and brain imaging proved ineffective?",
+          "options": {
+            "A": "The teaching of symbol-sound relationships.",
+            "B": "Explicit instruction in phonemic awareness.",
+            "C": "Efforts to end the reading wars.",
+            "D": "The immersive approach."
+          },
+          "answer": "D"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "type": "local_text_verified_github",
+      "local_paper_id": "cet6_2023-06_01",
+      "verification": {
+        "source": {
+          "path": "六级真题/2023.06/真题PDF/2023.06六级真题第1套.pdf",
+          "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+          "blob_sha": "6f2605febf789beab1e851ba1b6629f4cf1418df",
+          "sha256": "08e8b936e2a1a754ac704bb7b9a88f45e008877d8015a2867f26dde0285ee941",
+          "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.06/%E7%9C%9F%E9%A2%98PDF/2023.06%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97.pdf"
+        },
+        "matches": {
+          "A": {
+            "paper_id": "cet6_2023-06_01",
+            "score": 1.0
+          },
+          "B": {
+            "paper_id": "cet6_2023-06_01",
+            "score": 1.0
+          },
+          "C": {
+            "paper_id": "cet6_2023-06_01",
+            "score": 0.9909
+          }
+        },
+        "ocr_used": true
+      },
+      "github_assets": [
+        "六级真题/2023.06/真题PDF/2023.06六级真题第1套.pdf"
+      ]
+    },
+    "paragraph_source": null,
+    "answer_evidence": {}
+  }
+}

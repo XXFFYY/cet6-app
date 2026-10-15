@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "http_status": 200,
+  "sha256": "ac6c8d0416a2bb35fc8d8ed13a2cb357fa065454402ce6e75cc23916630f3f97",
+  "bytes": 5007680,
+  "published_at": "2026-10-13T06:26:52.222446+00:00",
+  "unit_suites": 23,
+  "unit_assertions": 184,
+  "browser_checks": 6,
+  "secondary_regressions": {
+    "confusing_words": true,
+    "native_study_audio": true
+  },
+  "build_errors": 0,
+  "build_warnings": 0,
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "ac6c8d0416a2bb35fc8d8ed13a2cb357fa065454402ce6e75cc23916630f3f97",
+      "bytes": 5007680
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "ac6c8d0416a2bb35fc8d8ed13a2cb357fa065454402ce6e75cc23916630f3f97",
+      "bytes": 5007680
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "ac6c8d0416a2bb35fc8d8ed13a2cb357fa065454402ce6e75cc23916630f3f97",
+      "bytes": 5007680
+    }
+  ],
+  "public_browser_checks": 6,
+  "public_browser_engines": [
+    "chromium",
+    "webkit"
+  ],
+  "public_browser_errors": []
+}

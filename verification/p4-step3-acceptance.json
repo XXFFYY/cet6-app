@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "sha256": "6d9b3ba7efebcc3c0bd99f3b76ffc5a8d7c10ca899f7e6b38941ddfe9cc4e96c",
+  "checks": [
+    "390: standard+exam default preview/source cleanup/more count, word->standard and silent-standard fallback, direct unknown and good/hard undo with cold persistence, red/ink/theme linkage, transactional failure retry, no duplicate review/attempts, 44px targets/320px/AX5/reduced motion",
+    "1280: standard+exam default preview/source cleanup/more count, word->standard and silent-standard fallback, direct unknown and good/hard undo with cold persistence, red/ink/theme linkage, transactional failure retry, no duplicate review/attempts, 44px targets/320px/AX5/reduced motion"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "rows": [
+        {
+          "kind": "general",
+          "source": "",
+          "label": "例句",
+          "id": "example:snxxa:3"
+        },
+        {
+          "kind": "exam",
+          "source": "2026年6月大学六级 第一套 阅读",
+          "label": "真题例句",
+          "id": "example:snxxa:0"
+        }
+      ],
+      "statusBox": {
+        "x": 20,
+        "y": 44,
+        "width": 350,
+        "height": 44
+      },
+      "reviewCount": 2,
+      "attempts": 1
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "rows": [
+        {
+          "kind": "general",
+          "source": "",
+          "label": "例句",
+          "id": "example:snxxa:3"
+        },
+        {
+          "kind": "exam",
+          "source": "2026年6月大学六级 第一套 阅读",
+          "label": "真题例句",
+          "id": "example:snxxa:0"
+        }
+      ],
+      "statusBox": {
+        "x": 300,
+        "y": 44,
+        "width": 680,
+        "height": 44
+      },
+      "reviewCount": 2,
+      "attempts": 1
+    }
+  ],
+  "errors": []
+}

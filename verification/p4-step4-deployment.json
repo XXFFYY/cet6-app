@@ -1,0 +1,27 @@
+{
+  "published": true,
+  "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+  "sha256": "8353efdcf8b96d923747cb9a267f19c53043c5156d9b7b6024b192856928a099",
+  "buildWarnings": 0,
+  "buildErrors": 0,
+  "checks": {
+    "p4-step4-acceptance.json": true,
+    "p4-step3-acceptance.json": true,
+    "hig-study-acceptance.json": true,
+    "vocabulary-ia-acceptance.json": true
+  },
+  "allUnitSuites": 9,
+  "nativeStorageAssertions": 8,
+  "httpChecks": [
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "matchesBuild": true
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "status": 200,
+      "matchesBuild": true
+    }
+  ]
+}

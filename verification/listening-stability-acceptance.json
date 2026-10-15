@@ -1,0 +1,175 @@
+{
+  "passed": true,
+  "sha256": "7b6550f40575961e42391dff311ba643618a4f8276ba4db60968c414675d6ca2",
+  "checks": [
+    "390: playing Q1 + rapid left/right/left gestures finish on Q2 on every animation frame; native timeupdate and audio continue",
+    "390: clicks protect browsing in the old interval/gap; native playback crossing Q2 releases the override",
+    "390: explicit question audio seek releases protection and subsequent audio intervals update normally",
+    "390: native Chromium swipe remains stable while actual HTMLMediaElement plays",
+    "390: playing active sentence and paused center sentence retain <5px offset on expand/collapse, including delayed multi-batch translations and cached data",
+    "1280: playing Q1 + rapid left/right/left gestures finish on Q2 on every animation frame; native timeupdate and audio continue",
+    "1280: clicks protect browsing in the old interval/gap; native playback crossing Q2 releases the override",
+    "1280: explicit question audio seek releases protection and subsequent audio intervals update normally",
+    "1280: native Chromium swipe remains stable while actual HTMLMediaElement plays",
+    "1280: playing active sentence and paused center sentence retain <5px offset on expand/collapse, including delayed multi-batch translations and cached data"
+  ],
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "playing-expand-async",
+      "anchorId": "22",
+      "offset": 127.5,
+      "placeholderDelta": 0.375,
+      "delta": 0.625
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "playing-collapse",
+      "anchorId": "22",
+      "offset": 126.875,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "playing-expand-cached",
+      "anchorId": "22",
+      "offset": 126.5,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "playing-collapse-cached",
+      "anchorId": "22",
+      "offset": 126.875,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "paused-center-expand",
+      "anchorId": "12",
+      "offset": 152.125,
+      "placeholderDelta": 0,
+      "delta": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "paused-center-collapse",
+      "anchorId": "12",
+      "offset": 152.125,
+      "placeholderDelta": 0,
+      "delta": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "label": "paused-center-expand-again",
+      "anchorId": "12",
+      "offset": 152.125,
+      "placeholderDelta": 0,
+      "delta": 0
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "playing-expand-async",
+      "anchorId": "22",
+      "offset": 138.125,
+      "placeholderDelta": 0.125,
+      "delta": 0.625
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "playing-collapse",
+      "anchorId": "22",
+      "offset": 137.5,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "playing-expand-cached",
+      "anchorId": "22",
+      "offset": 137.125,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "playing-collapse-cached",
+      "anchorId": "22",
+      "offset": 137.5,
+      "placeholderDelta": 0.375,
+      "delta": 0.375
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "paused-center-expand",
+      "anchorId": "12",
+      "offset": 166,
+      "placeholderDelta": 0.0625,
+      "delta": 0.0625
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "paused-center-collapse",
+      "anchorId": "12",
+      "offset": 166.0625,
+      "placeholderDelta": 0.0625,
+      "delta": 0.0625
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "label": "paused-center-expand-again",
+      "anchorId": "12",
+      "offset": 166,
+      "placeholderDelta": 0.0625,
+      "delta": 0.0625
+    }
+  ],
+  "errors": [],
+  "audio": "native playing HTMLMediaElement with seekable PCM fixture",
+  "translations": "delayed multi-batch CPA fixtures, real DOM measurements"
+}

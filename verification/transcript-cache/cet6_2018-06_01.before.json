@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2018-06_01",
+  "meta": {
+    "title": "2018年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2018-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1650722
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2018-06/01/9e439535cd19998c93711e01e60f78d5.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40200,
+      "audio_end_ms": 485400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40200,
+          "audio_end_ms": 251220,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is a typical salad.",
+                "B": "It is a Spanish soup.",
+                "C": "It is a weird vegetable.",
+                "D": "It is a kind of spicy food."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 182660,
+              "audio_end_ms": 199440
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "To make it thicker.",
+                "B": "To make it more nutritious.",
+                "C": "To add to its appeal.",
+                "D": "To replace an ingredient."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 199440,
+              "audio_end_ms": 217240
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It contains very little fat.",
+                "B": "It uses olive oil in cooking.",
+                "C": "It uses no artificial additives.",
+                "D": "It is mainly made of vegetables."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 217240,
+              "audio_end_ms": 234300
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It does not go stale for two years.",
+                "B": "It takes no special skill to prepare.",
+                "C": "It comes from a special kind of pig.",
+                "D": "It is a delicacy blended with bread."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 234300,
+              "audio_end_ms": 251220
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 251220,
+          "audio_end_ms": 485400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They come in a great variety.",
+                "B": "They do not make decent gifts.",
+                "C": "They do not vary much in price.",
+                "D": "They go well with Italian food."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 385180,
+              "audio_end_ms": 401540
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "$30-$40.",
+                "B": "$40-$50.",
+                "C": "$50-$60.",
+                "D": "Around $150."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 401540,
+              "audio_end_ms": 418940
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They are a healthy choice for elderly people.",
+                "B": "They are especially popular among Italians.",
+                "C": "They symbolize good health and longevity.",
+                "D": "They go well with different kinds of food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 418940,
+              "audio_end_ms": 435480
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It is wine imported from California.",
+                "B": "It is less spicy than all other red wines.",
+                "C": "It is far more expensive than he expected.",
+                "D": "It is Italy’s most famous type of red wine."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 435480,
+              "audio_end_ms": 485400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 485400,
+      "audio_end_ms": 876480,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 485400,
+          "audio_end_ms": 659920,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Learning others’secrets.",
+                "B": "Searching for information.",
+                "C": "Decoding secret messages.",
+                "D": "Spreading sensational news."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 609660,
+              "audio_end_ms": 626540
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They helped the U.S. army in World War II.",
+                "B": "They could write down spoken codes promptly.",
+                "C": "They were assigned to decode enemy messages.",
+                "D": "They were good at breaking enemy secret codes."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 626540,
+              "audio_end_ms": 643640
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Important battles fought in the Pacific War.",
+                "B": "Decoding of secret messages in war times.",
+                "C": "A military code that was never broken.",
+                "D": "Navajo Indians’contribution to code breaking."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 643640,
+              "audio_end_ms": 659920
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 659920,
+          "audio_end_ms": 876480,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "All services will be personalized.",
+                "B": "A lot of knowledge-intensive jobs will be replaced.",
+                "C": "Technology will revolutionize all sectors of industry.",
+                "D": "More information will be available."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 777580,
+              "audio_end_ms": 795180
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "In the robotics industry.",
+                "B": "In the information service.",
+                "C": "In the personal care sector.",
+                "D": "In high-end manufacturing."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 795180,
+              "audio_end_ms": 813020
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They charge high prices.",
+                "B": "They need lots of training.",
+                "C": "They cater to the needs of young people.",
+                "D": "They focus on customers’specific needs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 813020,
+              "audio_end_ms": 830240
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "The rising demand in education and healthcare in the next 20 years.",
+                "B": "The disruption caused by technology in traditionally well-paid jobs.",
+                "C": "The tremendous changes new technology will bring to people’s lives.",
+                "D": "The amazing amount of personal attention people would like to have."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 830240,
+              "audio_end_ms": 876480
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 876480,
+      "audio_end_ms": 1650722,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 876480,
+          "audio_end_ms": 1108880,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It was the longest road in ancient Egypt.",
+                "B": "It was constructed some 500 years ago.",
+                "C": "It lay 8 miles from the monument sites.",
+                "D": "It linked a stone pit to some waterways."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1055560,
+              "audio_end_ms": 1074800
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Saws used for cutting stone.",
+                "B": "Traces left by early explorers.",
+                "C": "An ancient geographical map.",
+                "D": "Some stone tool segments."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1074800,
+              "audio_end_ms": 1091900
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "To transport stones to block floods.",
+                "B": "To provide services for the stone pit.",
+                "C": "To link the various monument sites.",
+                "D": "To connect the villages along the Nile."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1091900,
+              "audio_end_ms": 1108880
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1108880,
+          "audio_end_ms": 1367960,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Dr. Gong didn’t give him any conventional tests.",
+                "B": "Dr. Gong marked his office with a hand-painted sign.",
+                "C": "Dr. Gong didn’t ask him any questions about his pain.",
+                "D": "Dr. Gong slipped in needles where he felt no pain."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1313160,
+              "audio_end_ms": 1329920
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "He had heard of the wonders acupuncture could work.",
+                "B": "Dr. Gong was very famous in New York’s Chinatown.",
+                "C": "Previous medical treatments failed to relieve his pain.",
+                "D": "He found the expensive medical tests unaffordable."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1329920,
+              "audio_end_ms": 1346840
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "More and more patients ask for the treatment.",
+                "B": "Acupuncture techniques have been perfected.",
+                "C": "It doesn’t need the conventional medical tests.",
+                "D": "It does not have any negative side effects."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1346840,
+              "audio_end_ms": 1367960
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1367960,
+          "audio_end_ms": 1650722,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They were on the verge of breaking up.",
+                "B": "They were compatible despite differences.",
+                "C": "They quarreled a lot and never resolved their arguments.",
+                "D": "They argued persistently about whether to have children."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1573900,
+              "audio_end_ms": 1593500
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Neither of them has any brothers or sisters.",
+                "B": "Neither of them won their parents’favor.",
+                "C": "They weren’t spoiled in their childhood.",
+                "D": "They didn’t like to be the apple of their parents’eyes."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1593500,
+              "audio_end_ms": 1610340
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They are usually good at making friends.",
+                "B": "They tend to be adventurous and creative.",
+                "C": "They are often content with what they have.",
+                "D": "They tend to be self-assured and responsible."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1610340,
+              "audio_end_ms": 1629180
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "They enjoy making friends.",
+                "B": "They tend to be well adjusted.",
+                "C": "They are least likely to take initiative.",
+                "D": "They usually have successful marriages."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1629180,
+              "audio_end_ms": 1650722
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2018-06_01.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "7fdc1fe6747ff3a82e89160010d33715959cda434b433317547e39793f2dde77",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2018-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2018-06_01/meta.json",
+    "pdf_sha256": "94aa007c5e3a9346cc14bd35ec2232e75db9abd53716209a87fc583d3cbae364",
+    "meta_sha256": "901510fab859dcf90db7326be88c97f737d99d98614400bfdde2eefd4c372788",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

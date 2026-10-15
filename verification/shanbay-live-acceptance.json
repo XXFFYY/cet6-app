@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "word": "behavior",
+  "bookLoaded": true,
+  "liveOfficialWordAudio": true,
+  "liveOfficialSentenceAudio": true,
+  "wordAudioUrl": "https://media-audio1.baydn.com/abc_pub_audio/83052b24d41e363d180c0ad9b32d7309.f88f4cb76d393c8d039d2f650ed5b5d6.mp3",
+  "sentenceAudioUrl": "https://media-audio1.baydn.com/words_pub_audio/7fa1fac54bfac165b5a48e5b9f053b77.mp3",
+  "errors": []
+}

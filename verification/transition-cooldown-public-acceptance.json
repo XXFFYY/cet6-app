@@ -1,0 +1,120 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "8bbc529fc84b59411a6cc4ed11ccff47838b9401eab1d94107907fe23bb89851",
+  "metrics": [
+    {
+      "reducedMotion": "no-preference",
+      "action": "main",
+      "optimisticRenderMs": 12.899999618530273,
+      "cooldownMs": 320.8999996185303,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "direct",
+      "optimisticRenderMs": 5,
+      "cooldownMs": 320.80000019073486,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "weak",
+      "optimisticRenderMs": 5,
+      "cooldownMs": 320.5999994277954,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "advance",
+      "optimisticRenderMs": 13,
+      "cooldownMs": 320.69999980926514,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "advance",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "continue",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "action": "weak",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "no-preference",
+      "appIncomingClickIgnored": true,
+      "appLockReleases": true,
+      "staleRevisionPreserved": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "main",
+      "optimisticRenderMs": 8.699999809265137,
+      "cooldownMs": 320.9000005722046,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "direct",
+      "optimisticRenderMs": 5.399999618530273,
+      "cooldownMs": 320.69999980926514,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "weak",
+      "optimisticRenderMs": 5.700000762939453,
+      "cooldownMs": 320.5999994277954,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "advance",
+      "optimisticRenderMs": 11.699999809265137,
+      "cooldownMs": 320.6000003814697,
+      "ghostClicksIgnored": true,
+      "synchronousDoubleRatingIgnored": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "advance",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "continue",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "action": "weak",
+      "atomicSaveFailureRollback": true,
+      "retryAfterFailure": true
+    },
+    {
+      "reducedMotion": "reduce",
+      "appIncomingClickIgnored": true,
+      "appLockReleases": true,
+      "staleRevisionPreserved": true
+    }
+  ],
+  "errors": []
+}

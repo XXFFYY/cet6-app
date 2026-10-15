@@ -1,0 +1,124 @@
+{
+  "published_at": "2026-10-09T08:58:17.614444+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261009-085817-web",
+  "files": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "sha256": "88ecc2fad922fe6b042c9fd65b6612e11bc55da9dd2742781c47e01a3c9919ef",
+      "bytes": 3018043,
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "http_status": 200
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "sha256": "88ecc2fad922fe6b042c9fd65b6612e11bc55da9dd2742781c47e01a3c9919ef",
+      "bytes": 3018043,
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "http_status": 200
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "sha256": "88ecc2fad922fe6b042c9fd65b6612e11bc55da9dd2742781c47e01a3c9919ef",
+      "bytes": 3018043,
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "http_status": 200
+    }
+  ],
+  "assets": [
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon.svg",
+      "sha256": "7db7e77d98119cf34e8b8e4c9cd8526837beba80f070fdf7248c633e2d7a00d0",
+      "bytes": 10144
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/apple-touch-icon.png",
+      "sha256": "308357cee6c97b8a565d787e54c9f4b1e1adf8bc21218fba06ccde2ef3304083",
+      "bytes": 18814
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-192.png",
+      "sha256": "e41745b3fbc3ef1fe03046373f199846385a1fd7e65a89a06dda6e535afb564f",
+      "bytes": 20618
+    },
+    {
+      "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-icon-512.png",
+      "sha256": "2beaa7c25a18dcc8643e60720f286d93f7e28bfa68009155e1adc80ab3a46c75",
+      "bytes": 69834
+    }
+  ],
+  "speech_browser_verification": {
+    "passed": 7,
+    "checks": [
+      "actual exam word selection shows a speaker and uses only the word; expanding to a phrase hides it",
+      "full lookup exposes pronunciation for a single word and hides it for a phrase",
+      "notebook cards support manual word playback, omit phrase speakers and preserve delete/stage layout",
+      "first review card autoplays once; answer autoplays once; manual mouse/keyboard speaker clicks on both faces never flip the card",
+      "new and retry cards autoplay; cloze hides the word speaker until reveal; phrases are never spoken; completion cancels playback",
+      "a single-word again loop autoplays its new card exactly once; closing cancels the sound",
+      "play rejection safely falls back to en-US system speech; offline playback avoids online audio"
+    ],
+    "pageErrors": [],
+    "testUrl": "http://127.0.0.1:8080/files/cet6-app.html",
+    "screenshots": [
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-popover-mobile.png",
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-lookup-mobile.png",
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-notebook-mobile.png",
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-review-front-mobile.png",
+      "/home/ubuntu/.hermes-personal/briefing-site/public/files/speech-review-back-mobile.png"
+    ],
+    "audioBackend": "mocked Audio and SpeechSynthesis; actual production UI",
+    "pronunciation": {
+      "urls": [
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=memory&type=2",
+        "https://dict.youdao.com/dictvoice?audio=memory&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2",
+        "https://dict.youdao.com/dictvoice?audio=rights&type=2"
+      ],
+      "spoken": [
+        {
+          "text": "rights",
+          "lang": "en-US"
+        },
+        {
+          "text": "rights",
+          "lang": "en-US"
+        }
+      ],
+      "paused": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "live_audio_probe": {
+    "status": 200,
+    "content_type": "audio/mpeg",
+    "bytes": 7533
+  }
+}

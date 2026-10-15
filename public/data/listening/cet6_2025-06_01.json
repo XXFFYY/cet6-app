@@ -1,0 +1,1862 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-06_01",
+  "meta": {
+    "title": "2025年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2025-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1558016
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-06/01/6583d2c976e6e07442871262611ecd59.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 39000,
+      "audio_end_ms": 450000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 39000,
+          "audio_end_ms": 223000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Met the computer technician.",
+                "B": "Told the man about her trouble.",
+                "C": "Called the man’s company.",
+                "D": "Visited Alpha Maintenance."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 153000,
+              "audio_end_ms": 170000
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "Consulted someone in charge.",
+                "B": "Came as soon as possible.",
+                "C": "Informed the central office at once.",
+                "D": "Designated an engineer to the case."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 170000,
+              "audio_end_ms": 187000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Frustration.",
+                "B": "Intimidation.",
+                "C": "Desperation.",
+                "D": "Indignation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 187000,
+              "audio_end_ms": 206000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Whether the contents have been backed up.",
+                "B": "Whether they can find help somewhere else.",
+                "C": "Whether all data stored on the hard drive has got lost.",
+                "D": "Whether they need to wipe the system directories clean."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 206000,
+              "audio_end_ms": 223000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 1,
+              "start_ms": 39000,
+              "end_ms": 42000,
+              "text": "Conversation 1. Good morning."
+            },
+            {
+              "sentence_id": 2,
+              "start_ms": 42520,
+              "end_ms": 43820,
+              "text": "My name is Bob Fetteman."
+            },
+            {
+              "sentence_id": 3,
+              "start_ms": 44240,
+              "end_ms": 45400,
+              "text": "I'm the computer technician."
+            },
+            {
+              "sentence_id": 4,
+              "start_ms": 45960,
+              "end_ms": 47840,
+              "text": "Didn't I call for you last week?"
+            },
+            {
+              "sentence_id": 5,
+              "start_ms": 48440,
+              "end_ms": 48760,
+              "text": "Maybe."
+            },
+            {
+              "sentence_id": 6,
+              "start_ms": 49320,
+              "end_ms": 50740,
+              "text": "I work for Alpha Maintenance."
+            },
+            {
+              "sentence_id": 7,
+              "start_ms": 51160,
+              "end_ms": 56520,
+              "text": "I imagine someone from your office called our central office, and I'm the engineer designated to your case."
+            },
+            {
+              "sentence_id": 8,
+              "start_ms": 56960,
+              "end_ms": 57280,
+              "text": "Yeah."
+            },
+            {
+              "sentence_id": 9,
+              "start_ms": 57600,
+              "end_ms": 61420,
+              "text": "I spoke to a lady there last Tuesday, which is now ten days ago."
+            },
+            {
+              "sentence_id": 10,
+              "start_ms": 61860,
+              "end_ms": 66980,
+              "text": "I made it clear it was an urgent matter and please send someone as soon as possible."
+            },
+            {
+              "sentence_id": 11,
+              "start_ms": 67600,
+              "end_ms": 69880,
+              "text": "Couldn't you or someone else have come sooner?"
+            },
+            {
+              "sentence_id": 12,
+              "start_ms": 70740,
+              "end_ms": 73700,
+              "text": "I'm sorry, but I'm not in charge of scheduling or logistics."
+            },
+            {
+              "sentence_id": 13,
+              "start_ms": 74240,
+              "end_ms": 75160,
+              "text": "I simply do not know."
+            },
+            {
+              "sentence_id": 14,
+              "start_ms": 75680,
+              "end_ms": 79500,
+              "text": "All I can tell you is I got the call this week and came as soon as I could."
+            },
+            {
+              "sentence_id": 15,
+              "start_ms": 80080,
+              "end_ms": 80540,
+              "text": "I see."
+            },
+            {
+              "sentence_id": 16,
+              "start_ms": 81140,
+              "end_ms": 86040,
+              "text": "Well, I'll have you know my manager is rather indignant that it's taken you this long to come."
+            },
+            {
+              "sentence_id": 17,
+              "start_ms": 86540,
+              "end_ms": 92460,
+              "text": "I understand it might not be your fault, but nevertheless, you should know what the feeling is around here."
+            },
+            {
+              "sentence_id": 18,
+              "start_ms": 92940,
+              "end_ms": 95620,
+              "text": "I understand, and I'm sorry for any inconvenience."
+            },
+            {
+              "sentence_id": 19,
+              "start_ms": 96080,
+              "end_ms": 100040,
+              "text": "I will try to resolve your computer problem as swiftly and optimally as I can."
+            },
+            {
+              "sentence_id": 20,
+              "start_ms": 100660,
+              "end_ms": 102020,
+              "text": "What and where is the issue?"
+            },
+            {
+              "sentence_id": 21,
+              "start_ms": 102500,
+              "end_ms": 103840,
+              "text": "It's this machine right here."
+            },
+            {
+              "sentence_id": 22,
+              "start_ms": 104240,
+              "end_ms": 108420,
+              "text": "It was running slow for a while, I guess, and gradually got worse and worse."
+            },
+            {
+              "sentence_id": 23,
+              "start_ms": 109080,
+              "end_ms": 111740,
+              "text": "Last Tuesday, it just stopped working altogether."
+            },
+            {
+              "sentence_id": 24,
+              "start_ms": 112320,
+              "end_ms": 114480,
+              "text": "If you switch it on, you will see what I mean."
+            },
+            {
+              "sentence_id": 25,
+              "start_ms": 115060,
+              "end_ms": 115380,
+              "text": "Okay."
+            },
+            {
+              "sentence_id": 26,
+              "start_ms": 116300,
+              "end_ms": 117620,
+              "text": "Do you know if it's backed up?"
+            },
+            {
+              "sentence_id": 27,
+              "start_ms": 118040,
+              "end_ms": 118820,
+              "text": "Backed up?"
+            },
+            {
+              "sentence_id": 28,
+              "start_ms": 119160,
+              "end_ms": 123020,
+              "text": "I mean, do you know if its contents have been copied and saved somewhere else?"
+            },
+            {
+              "sentence_id": 29,
+              "start_ms": 123500,
+              "end_ms": 124220,
+              "text": "I don't know."
+            },
+            {
+              "sentence_id": 30,
+              "start_ms": 124220,
+              "end_ms": 138940,
+              "text": "Well, depending on the ensuing operative scenario, if I need to wipe the system directories clean in order to reconfigure default protocols, then my first intervention should be to intricately retrieve all inventories that I can."
+            },
+            {
+              "sentence_id": 31,
+              "start_ms": 139620,
+              "end_ms": 143880,
+              "text": "Otherwise, all data that was stored on its hard drive will be forever lost."
+            },
+            {
+              "sentence_id": 32,
+              "start_ms": 144380,
+              "end_ms": 146780,
+              "text": "My manager would know, let me go get him."
+            },
+            {
+              "sentence_id": 33,
+              "start_ms": 148140,
+              "end_ms": 151880,
+              "text": "Questions 1 to 4 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 34,
+              "start_ms": 151880,
+              "end_ms": 153680,
+              "text": "Question 1."
+            },
+            {
+              "sentence_id": 35,
+              "start_ms": 154100,
+              "end_ms": 156760,
+              "text": "What did the woman do last Tuesday?"
+            },
+            {
+              "sentence_id": 36,
+              "start_ms": 170300,
+              "end_ms": 171120,
+              "text": "Question 2."
+            },
+            {
+              "sentence_id": 37,
+              "start_ms": 171880,
+              "end_ms": 174540,
+              "text": "What does the man say he did when he got the call?"
+            },
+            {
+              "sentence_id": 38,
+              "start_ms": 187880,
+              "end_ms": 188720,
+              "text": "Question 3."
+            },
+            {
+              "sentence_id": 39,
+              "start_ms": 189580,
+              "end_ms": 192780,
+              "text": "What is the feeling about the problem around the woman's workplace?"
+            },
+            {
+              "sentence_id": 40,
+              "start_ms": 206460,
+              "end_ms": 207320,
+              "text": "Question 4."
+            },
+            {
+              "sentence_id": 41,
+              "start_ms": 208180,
+              "end_ms": 210300,
+              "text": "What does the woman say her manager would know?"
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 223000,
+          "audio_end_ms": 450000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "It’s boring.",
+                "B": "It’s challenging.",
+                "C": "It’s a beautiful thing.",
+                "D": "It’s unlike most jobs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 346000,
+              "audio_end_ms": 364000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Arbitrating between disagreeing solicitors.",
+                "B": "Preventing disputes from escalating.",
+                "C": "Buying and selling property.",
+                "D": "Mediating land disputes."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 364000,
+              "audio_end_ms": 382000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Courts are intended for fixing major legal disputes.",
+                "B": "Courts are getting too bureaucratic to function.",
+                "C": "Courts can be frustrating and expensive.",
+                "D": "Courts can be frightening and arbitrary."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 382000,
+              "audio_end_ms": 402000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "The ability to make arguments in a unique way.",
+                "B": "The skill of preventing conflicts between parties concerned.",
+                "C": "The skill of foreseeing any potential stakes in their work.",
+                "D": "The ability to express themselves clearly and forcefully."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 402000,
+              "audio_end_ms": 450000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 42,
+              "start_ms": 224120,
+              "end_ms": 225120,
+              "text": "Conversation 2."
+            },
+            {
+              "sentence_id": 43,
+              "start_ms": 225780,
+              "end_ms": 228080,
+              "text": "Have you given more thought to studying law?"
+            },
+            {
+              "sentence_id": 44,
+              "start_ms": 228680,
+              "end_ms": 230840,
+              "text": "I've been thinking about it a lot, yes."
+            },
+            {
+              "sentence_id": 45,
+              "start_ms": 231440,
+              "end_ms": 233940,
+              "text": "In fact, this is why I wished to speak to you."
+            },
+            {
+              "sentence_id": 46,
+              "start_ms": 234300,
+              "end_ms": 236360,
+              "text": "I wanted to hear more about what it's like."
+            },
+            {
+              "sentence_id": 47,
+              "start_ms": 237160,
+              "end_ms": 239820,
+              "text": "A career in law is a beautiful thing, in my opinion."
+            },
+            {
+              "sentence_id": 48,
+              "start_ms": 240400,
+              "end_ms": 243540,
+              "text": "Many people will say it's a boring field, but I disagree."
+            },
+            {
+              "sentence_id": 49,
+              "start_ms": 244280,
+              "end_ms": 248360,
+              "text": "The thing is, there are many different branches of law and many different jobs."
+            },
+            {
+              "sentence_id": 50,
+              "start_ms": 248940,
+              "end_ms": 252160,
+              "text": "You are involved with buildings and construction, right?"
+            },
+            {
+              "sentence_id": 51,
+              "start_ms": 252160,
+              "end_ms": 252880,
+              "text": "Correct."
+            },
+            {
+              "sentence_id": 52,
+              "start_ms": 253480,
+              "end_ms": 256100,
+              "text": "I'm a solicitor, specialising in real estate."
+            },
+            {
+              "sentence_id": 53,
+              "start_ms": 256600,
+              "end_ms": 259140,
+              "text": "Most of my work involves mediating land disputes."
+            },
+            {
+              "sentence_id": 54,
+              "start_ms": 259740,
+              "end_ms": 261440,
+              "text": "Do you mind giving me an example?"
+            },
+            {
+              "sentence_id": 55,
+              "start_ms": 261960,
+              "end_ms": 262220,
+              "text": "Sure."
+            },
+            {
+              "sentence_id": 56,
+              "start_ms": 263180,
+              "end_ms": 268080,
+              "text": "So, in many cases, I am employed to arbitrate between two clashing parties."
+            },
+            {
+              "sentence_id": 57,
+              "start_ms": 268580,
+              "end_ms": 276120,
+              "text": "Let's say, for example, there are two landowners who are in a thorny disagreement about something, like the borders of their adjacent plots."
+            },
+            {
+              "sentence_id": 58,
+              "start_ms": 276800,
+              "end_ms": 280580,
+              "text": "Someone may employ me to break the deadlock and resolve the dispute."
+            },
+            {
+              "sentence_id": 59,
+              "start_ms": 281120,
+              "end_ms": 284900,
+              "text": "Often my work involves negotiating agreements, plain and simple."
+            },
+            {
+              "sentence_id": 60,
+              "start_ms": 285500,
+              "end_ms": 296000,
+              "text": "So you are saying that a lot of what you do is fix people's legal issues, like you try to find a solution that benefits everyone and that prevents a problem from escalating."
+            },
+            {
+              "sentence_id": 61,
+              "start_ms": 296640,
+              "end_ms": 305120,
+              "text": "Exactly, well put. You need to remember that courts, like all bureaucracies really, can be very messy, frustrating and expensive."
+            },
+            {
+              "sentence_id": 62,
+              "start_ms": 305700,
+              "end_ms": 310680,
+              "text": "For this reason, it's usually better to resolve problems outside of court whenever possible."
+            },
+            {
+              "sentence_id": 63,
+              "start_ms": 311100,
+              "end_ms": 311560,
+              "text": "I see."
+            },
+            {
+              "sentence_id": 64,
+              "start_ms": 312140,
+              "end_ms": 316420,
+              "text": "So besides knowing the law inside out, you need good people skills, right?"
+            },
+            {
+              "sentence_id": 65,
+              "start_ms": 316800,
+              "end_ms": 317140,
+              "text": "Of course."
+            },
+            {
+              "sentence_id": 66,
+              "start_ms": 317880,
+              "end_ms": 326320,
+              "text": "Any job that involves people requires good interpersonal skills, and any law professional needs to be very eloquent at articulating their argument."
+            },
+            {
+              "sentence_id": 67,
+              "start_ms": 326320,
+              "end_ms": 330300,
+              "text": "Right, so I've been thinking about studying criminal law."
+            },
+            {
+              "sentence_id": 68,
+              "start_ms": 330680,
+              "end_ms": 332220,
+              "text": "I think it sounds very interesting."
+            },
+            {
+              "sentence_id": 69,
+              "start_ms": 332720,
+              "end_ms": 333580,
+              "text": "Hmm, yes."
+            },
+            {
+              "sentence_id": 70,
+              "start_ms": 334320,
+              "end_ms": 338700,
+              "text": "I'd say there's more money in property law, but the stakes are higher in criminal law."
+            },
+            {
+              "sentence_id": 71,
+              "start_ms": 339160,
+              "end_ms": 341100,
+              "text": "I can see how you would find it more interesting."
+            },
+            {
+              "sentence_id": 72,
+              "start_ms": 342140,
+              "end_ms": 345980,
+              "text": "Questions 5 to 8 are based on the conversation you have just heard."
+            },
+            {
+              "sentence_id": 73,
+              "start_ms": 347000,
+              "end_ms": 347820,
+              "text": "Question 5."
+            },
+            {
+              "sentence_id": 74,
+              "start_ms": 348440,
+              "end_ms": 351160,
+              "text": "What will many people say about a career in law?"
+            },
+            {
+              "sentence_id": 75,
+              "start_ms": 364220,
+              "end_ms": 365260,
+              "text": "Question 6."
+            },
+            {
+              "sentence_id": 76,
+              "start_ms": 366380,
+              "end_ms": 368960,
+              "text": "What does the man say most of his work involves?"
+            },
+            {
+              "sentence_id": 77,
+              "start_ms": 382460,
+              "end_ms": 383400,
+              "text": "Question 7."
+            },
+            {
+              "sentence_id": 78,
+              "start_ms": 384020,
+              "end_ms": 389460,
+              "text": "Why does the man say it's usually better to resolve problems outside of court whenever possible?"
+            },
+            {
+              "sentence_id": 79,
+              "start_ms": 402900,
+              "end_ms": 403800,
+              "text": "Question 8."
+            },
+            {
+              "sentence_id": 80,
+              "start_ms": 404360,
+              "end_ms": 407500,
+              "text": "What does the man think is required of any law professional?"
+            },
+            {
+              "sentence_id": 81,
+              "start_ms": 420720,
+              "end_ms": 421600,
+              "text": "Section B."
+            },
+            {
+              "sentence_id": 82,
+              "start_ms": 422240,
+              "end_ms": 422900,
+              "text": "Directions."
+            },
+            {
+              "sentence_id": 83,
+              "start_ms": 423480,
+              "end_ms": 425860,
+              "text": "In this section, you will hear two passages."
+            },
+            {
+              "sentence_id": 84,
+              "start_ms": 426640,
+              "end_ms": 430360,
+              "text": "At the end of each passage, you will hear three or four questions."
+            },
+            {
+              "sentence_id": 85,
+              "start_ms": 431160,
+              "end_ms": 434680,
+              "text": "Both the passage and the questions will be spoken only once."
+            },
+            {
+              "sentence_id": 86,
+              "start_ms": 435380,
+              "end_ms": 442600,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C and D."
+            },
+            {
+              "sentence_id": 87,
+              "start_ms": 443180,
+              "end_ms": 448820,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 450000,
+      "audio_end_ms": 846400,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 450000,
+          "audio_end_ms": 628000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They looked into the relationship between one’s prior knowledge and creativity.",
+                "B": "They offered novel ways to help older adults to keep their memories from aging.",
+                "C": "They proposed an explanation for old people’s difficulty in retrieving memories.",
+                "D": "They advanced a new model concerning human information storage and retrieval."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 572000,
+              "audio_end_ms": 592000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Young adults rely on memory while older adults keep notes as a reminder.",
+                "B": "Older adults often retrieve irrelevant memories along with what they want.",
+                "C": "Young adults accumulate knowledge much more quickly than older adults.",
+                "D": "Older adults generally perform cognitive tasks much slower than young adults."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 592000,
+              "audio_end_ms": 610000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They show preserved, and sometimes enhanced, creativity.",
+                "B": "They frequently suffer from disorderly crowded memories.",
+                "C": "They can rely on their accumulated wisdom in an emergency.",
+                "D": "They may well be served by forgetting their prior knowledge."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 610000,
+              "audio_end_ms": 628000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 88,
+              "start_ms": 451880,
+              "end_ms": 459600,
+              "text": "When a person tries to access a memory, their brain quickly examines everything stored in it to find the relevant information."
+            },
+            {
+              "sentence_id": 89,
+              "start_ms": 460500,
+              "end_ms": 464380,
+              "text": "But as we age, many of us have difficulty retrieving memories."
+            },
+            {
+              "sentence_id": 90,
+              "start_ms": 464980,
+              "end_ms": 475380,
+              "text": "In a review published in the journal Trends in Cognitive Sciences on February 11th, researchers propose an explanation for why this might be happening."
+            },
+            {
+              "sentence_id": 91,
+              "start_ms": 475880,
+              "end_ms": 485260,
+              "text": "The brains of older adults allocate more space to accumulated knowledge and have more material to navigate when attempting to access memories."
+            },
+            {
+              "sentence_id": 92,
+              "start_ms": 486180,
+              "end_ms": 492920,
+              "text": "While this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has its upsides."
+            },
+            {
+              "sentence_id": 93,
+              "start_ms": 493500,
+              "end_ms": 497440,
+              "text": "This life experience can aid with creativity and decision-making."
+            },
+            {
+              "sentence_id": 94,
+              "start_ms": 498440,
+              "end_ms": 520900,
+              "text": "Researchers Tarek Amer, Jordana Wynn, and Lynn Hasher looked at several behavioral and brain-imaging studies, which show that older adults have difficulty suppressing information that is no longer relevant, and that when searching for a specific memory, they often retrieve other, irrelevant memories along with it."
+            },
+            {
+              "sentence_id": 95,
+              "start_ms": 521360,
+              "end_ms": 530100,
+              "text": "The studies also showed that when given a cognitive task, older adults rely more heavily on previous knowledge than younger adults do."
+            },
+            {
+              "sentence_id": 96,
+              "start_ms": 530100,
+              "end_ms": 544100,
+              "text": "While the researchers focus primarily on the difficulties that these disorderly, crowded memories may pose, they also highlight a few situations in which these same memory patterns may be useful."
+            },
+            {
+              "sentence_id": 97,
+              "start_ms": 545200,
+              "end_ms": 555080,
+              "text": "Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function of enriched memories, the researchers write."
+            },
+            {
+              "sentence_id": 98,
+              "start_ms": 555920,
+              "end_ms": 566100,
+              "text": "They further hypothesize that older adults may be well served by their prior knowledge when it comes to decision-making, where they can pull on their accumulated wisdom."
+            },
+            {
+              "sentence_id": 99,
+              "start_ms": 567700,
+              "end_ms": 571480,
+              "text": "Questions 9 to 11 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 100,
+              "start_ms": 572480,
+              "end_ms": 573100,
+              "text": "Question 9."
+            },
+            {
+              "sentence_id": 101,
+              "start_ms": 574020,
+              "end_ms": 579160,
+              "text": "What did the researchers do in their review in the journal Trends in Cognitive Sciences?"
+            },
+            {
+              "sentence_id": 102,
+              "start_ms": 592580,
+              "end_ms": 593400,
+              "text": "Question 10."
+            },
+            {
+              "sentence_id": 103,
+              "start_ms": 594100,
+              "end_ms": 597540,
+              "text": "What do several behavioral and brain-imaging studies show?"
+            },
+            {
+              "sentence_id": 104,
+              "start_ms": 610620,
+              "end_ms": 611680,
+              "text": "Question 11."
+            },
+            {
+              "sentence_id": 105,
+              "start_ms": 612660,
+              "end_ms": 615440,
+              "text": "What does evidence suggest regarding older adults?"
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 628000,
+          "audio_end_ms": 846400,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They are actually proud of the goods and services they produce.",
+                "B": "They are worried about being alienated from the outside world.",
+                "C": "They are rarely in control of many things related to their work.",
+                "D": "They are longing to share the profits made from their work."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 748000,
+              "audio_end_ms": 766000
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "The steady decrease in productivity.",
+                "B": "The adverse effect on physical health.",
+                "C": "The feeling of being time-poor.",
+                "D": "The rising economic inequality."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 766000,
+              "audio_end_ms": 785000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It alters the structure of work.",
+                "B": "It puts jobs and wages at risk.",
+                "C": "It liberates people from tedious and laborious work.",
+                "D": "It creates new work opportunities in the IT industry."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 785000,
+              "audio_end_ms": 802000
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Finding meaning in work.",
+                "B": "Prioritizing life over work.",
+                "C": "Improving relationships in the community.",
+                "D": "Realizing one’s social value in the workplace."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 802000,
+              "audio_end_ms": 846400
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 106,
+              "start_ms": 630560,
+              "end_ms": 634760,
+              "text": "There are at least four major problems with work in America today."
+            },
+            {
+              "sentence_id": 107,
+              "start_ms": 635600,
+              "end_ms": 638300,
+              "text": "First, work can be alienating."
+            },
+            {
+              "sentence_id": 108,
+              "start_ms": 639360,
+              "end_ms": 649260,
+              "text": "Workers are often not in control of how they work, when they work, what is done with the goods and services they produce, and what is done with the profits made from their work."
+            },
+            {
+              "sentence_id": 109,
+              "start_ms": 650120,
+              "end_ms": 654220,
+              "text": "Second, workers are not paid the full value of their labour."
+            },
+            {
+              "sentence_id": 110,
+              "start_ms": 654900,
+              "end_ms": 662220,
+              "text": "Real wages have not kept pace with productivity, driving economic inequality and a decline in labour's share of income."
+            },
+            {
+              "sentence_id": 111,
+              "start_ms": 663480,
+              "end_ms": 666920,
+              "text": "Third, people are time-poor in the US."
+            },
+            {
+              "sentence_id": 112,
+              "start_ms": 667920,
+              "end_ms": 675000,
+              "text": "Full-time employees work an average of 8.72 hours per day despite productivity increases."
+            },
+            {
+              "sentence_id": 113,
+              "start_ms": 675760,
+              "end_ms": 683320,
+              "text": "Long working hours contribute to the feeling of time poverty, which has an adverse effect on psychological well-being."
+            },
+            {
+              "sentence_id": 114,
+              "start_ms": 684420,
+              "end_ms": 689060,
+              "text": "Fourth, automation puts jobs and wages at risk."
+            },
+            {
+              "sentence_id": 115,
+              "start_ms": 689700,
+              "end_ms": 704000,
+              "text": "Technological innovation could in theory liberate people from the 40-hour work week, but unless changes are made to the structure of work, automation will simply exert downward pressure on wages and further diminish work opportunities."
+            },
+            {
+              "sentence_id": 116,
+              "start_ms": 705200,
+              "end_ms": 708540,
+              "text": "So, what can be done to alleviate these problems?"
+            },
+            {
+              "sentence_id": 117,
+              "start_ms": 709280,
+              "end_ms": 713100,
+              "text": "There are competing visions of the best way to arrive at a solution."
+            },
+            {
+              "sentence_id": 118,
+              "start_ms": 714340,
+              "end_ms": 717360,
+              "text": "One vision is what's known as the post-work position."
+            },
+            {
+              "sentence_id": 119,
+              "start_ms": 718060,
+              "end_ms": 725760,
+              "text": "The post-work theorists believe that work should not hold a central position in our lives or take up so much of our time."
+            },
+            {
+              "sentence_id": 120,
+              "start_ms": 726340,
+              "end_ms": 737740,
+              "text": "They assert that, although doing some work might be necessary, meaning, purpose and social value reside in the communities and relationships built and sustained outside of the workplace."
+            },
+            {
+              "sentence_id": 121,
+              "start_ms": 738720,
+              "end_ms": 741940,
+              "text": "Thus, life should be seen as an end in itself."
+            },
+            {
+              "sentence_id": 122,
+              "start_ms": 743340,
+              "end_ms": 747340,
+              "text": "Questions 12 to 15 are based on the passage you have just heard."
+            },
+            {
+              "sentence_id": 123,
+              "start_ms": 747340,
+              "end_ms": 749140,
+              "text": "Question 12."
+            },
+            {
+              "sentence_id": 124,
+              "start_ms": 749740,
+              "end_ms": 752800,
+              "text": "What do we learn about American workers from the passage?"
+            },
+            {
+              "sentence_id": 125,
+              "start_ms": 766320,
+              "end_ms": 767340,
+              "text": "Question 13."
+            },
+            {
+              "sentence_id": 126,
+              "start_ms": 768040,
+              "end_ms": 771740,
+              "text": "What does the passage say long working hours contribute to?"
+            },
+            {
+              "sentence_id": 127,
+              "start_ms": 785120,
+              "end_ms": 786160,
+              "text": "Question 14."
+            },
+            {
+              "sentence_id": 128,
+              "start_ms": 786840,
+              "end_ms": 789280,
+              "text": "What does automation do according to the passage?"
+            },
+            {
+              "sentence_id": 129,
+              "start_ms": 802780,
+              "end_ms": 803860,
+              "text": "Question 15."
+            },
+            {
+              "sentence_id": 130,
+              "start_ms": 804520,
+              "end_ms": 806720,
+              "text": "What do post-work theorists advocate?"
+            },
+            {
+              "sentence_id": 131,
+              "start_ms": 820180,
+              "end_ms": 821200,
+              "text": "Section C."
+            },
+            {
+              "sentence_id": 132,
+              "start_ms": 821940,
+              "end_ms": 829660,
+              "text": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions."
+            },
+            {
+              "sentence_id": 133,
+              "start_ms": 830320,
+              "end_ms": 832340,
+              "text": "The recordings will be played only once."
+            },
+            {
+              "sentence_id": 134,
+              "start_ms": 833020,
+              "end_ms": 839420,
+              "text": "After you hear a question, you must choose the best answer from the four choices marked A, B, C, and D."
+            },
+            {
+              "sentence_id": 135,
+              "start_ms": 839940,
+              "end_ms": 845320,
+              "text": "Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 846400,
+      "audio_end_ms": 1558016,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 846400,
+          "audio_end_ms": 1090000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Affect our attitude to novel tasks.",
+                "B": "Distinguish us in the social world.",
+                "C": "Outweigh IQ in importance.",
+                "D": "Impact academic achievements."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1033000,
+              "audio_end_ms": 1052000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "By pressing a hidden button.",
+                "B": "By pushing a big button on top.",
+                "C": "By pressing two buttons at the same time.",
+                "D": "By helping the babies push the right button."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1052000,
+              "audio_end_ms": 1071000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Perform difficult tasks successfully just by observing how adults acted.",
+                "B": "Make generalizable inferences about persistence from a few examples.",
+                "C": "Adapt themselves to different social contexts.",
+                "D": "Work hard to interact with experimenters."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1071000,
+              "audio_end_ms": 1090000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 136,
+              "start_ms": 846400,
+              "end_ms": 855240,
+              "text": "Recent studies show that self-control and persistence increase academic outcomes independent of IQ."
+            },
+            {
+              "sentence_id": 137,
+              "start_ms": 856140,
+              "end_ms": 860000,
+              "text": "Even our personal beliefs about effort can affect academic outcomes."
+            },
+            {
+              "sentence_id": 138,
+              "start_ms": 860820,
+              "end_ms": 866900,
+              "text": "Children who think effort leads to achievement outperform those who believe ability is a fixed trait."
+            },
+            {
+              "sentence_id": 139,
+              "start_ms": 867440,
+              "end_ms": 875560,
+              "text": "Given the link between persistence and academic success, decisions about effort are particularly important in childhood."
+            },
+            {
+              "sentence_id": 140,
+              "start_ms": 875560,
+              "end_ms": 882260,
+              "text": "Yet, relatively little research has explored how young children learn what's worth the effort."
+            },
+            {
+              "sentence_id": 141,
+              "start_ms": 883140,
+              "end_ms": 899920,
+              "text": "We all know that infants are keen observers of the social world, but they're not just idly watching."
+            },
+            {
+              "sentence_id": 142,
+              "start_ms": 899920,
+              "end_ms": 900100,
+              "text": "They are tiny learning machines; they can generalize such abstract concepts as causal relationships and social roles from just a few examples."
+            },
+            {
+              "sentence_id": 143,
+              "start_ms": 900900,
+              "end_ms": 906200,
+              "text": "Even a 15-month-old infant can outperform a high-level computer in such tasks."
+            },
+            {
+              "sentence_id": 144,
+              "start_ms": 907320,
+              "end_ms": 913240,
+              "text": "Could infants also make broad, generalizable inferences from a few examples when it comes to effort?"
+            },
+            {
+              "sentence_id": 145,
+              "start_ms": 913780,
+              "end_ms": 917880,
+              "text": "If so, then maybe persistence isn't simply a character trait."
+            },
+            {
+              "sentence_id": 146,
+              "start_ms": 918700,
+              "end_ms": 923640,
+              "text": "Maybe it's flexible and adaptable based on social context."
+            },
+            {
+              "sentence_id": 147,
+              "start_ms": 924120,
+              "end_ms": 938320,
+              "text": "To explore this question, we showed 15-month-old babies one of two things: an experimenter working hard to achieve two different goals, or an experimenter who effortlessly reached each goal."
+            },
+            {
+              "sentence_id": 148,
+              "start_ms": 939200,
+              "end_ms": 947240,
+              "text": "Then we introduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button on top."
+            },
+            {
+              "sentence_id": 149,
+              "start_ms": 948100,
+              "end_ms": 952460,
+              "text": "The button could be pressed down but didn't actually activate anything."
+            },
+            {
+              "sentence_id": 150,
+              "start_ms": 953500,
+              "end_ms": 960300,
+              "text": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard the toy making music."
+            },
+            {
+              "sentence_id": 151,
+              "start_ms": 961080,
+              "end_ms": 964140,
+              "text": "We gave the babies the music toy and left the room."
+            },
+            {
+              "sentence_id": 152,
+              "start_ms": 964780,
+              "end_ms": 976860,
+              "text": "Then analysts who didn't know which condition each baby was in watched videotapes of the experiment and counted how many times babies tried to activate the toy by pressing the button."
+            },
+            {
+              "sentence_id": 153,
+              "start_ms": 977760,
+              "end_ms": 991260,
+              "text": "Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed pushed the button about twice as many times as those who saw an adult effortlessly succeed."
+            },
+            {
+              "sentence_id": 154,
+              "start_ms": 991920,
+              "end_ms": 1000660,
+              "text": "In other words, babies learned that effort was valuable after watching just two examples of an adult working hard and succeeding."
+            },
+            {
+              "sentence_id": 155,
+              "start_ms": 1001680,
+              "end_ms": 1012380,
+              "text": "Part of what's exciting about this finding is that the babies didn't just imitate the adult's actions; instead, they generalized the value of effort to a novel task."
+            },
+            {
+              "sentence_id": 156,
+              "start_ms": 1012960,
+              "end_ms": 1017520,
+              "text": "The experimenter never demonstrated pushing a button or trying to make music."
+            },
+            {
+              "sentence_id": 157,
+              "start_ms": 1018060,
+              "end_ms": 1026280,
+              "text": "Instead, the babies learned from different examples of effortful actions that the new toy probably also required persistence."
+            },
+            {
+              "sentence_id": 158,
+              "start_ms": 1027220,
+              "end_ms": 1031860,
+              "text": "Questions 16 to 18 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 159,
+              "start_ms": 1033280,
+              "end_ms": 1034560,
+              "text": "Question 16."
+            },
+            {
+              "sentence_id": 160,
+              "start_ms": 1034980,
+              "end_ms": 1039700,
+              "text": "What does the speaker say even our personal beliefs about effort can do?"
+            },
+            {
+              "sentence_id": 161,
+              "start_ms": 1052840,
+              "end_ms": 1053900,
+              "text": "Question 17."
+            },
+            {
+              "sentence_id": 162,
+              "start_ms": 1054660,
+              "end_ms": 1058240,
+              "text": "How did the researchers turn on the music toy in their experiment?"
+            },
+            {
+              "sentence_id": 163,
+              "start_ms": 1071600,
+              "end_ms": 1072560,
+              "text": "Question 18."
+            },
+            {
+              "sentence_id": 164,
+              "start_ms": 1073080,
+              "end_ms": 1076740,
+              "text": "What could the infants do in the experiment, according to the speaker?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1090000,
+          "audio_end_ms": 1309000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Offering advice on overcoming habitual lateness.",
+                "B": "Exemplifying various recreational opportunities.",
+                "C": "Scrutinizing individuals’defining traits.",
+                "D": "Suggesting ways for setting priorities."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1253000,
+              "audio_end_ms": 1271000
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Make the breakfast simpler.",
+                "B": "Take the alarms seriously.",
+                "C": "Ready yourself in the early dawn.",
+                "D": "Get prepared the night before."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1271000,
+              "audio_end_ms": 1289000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Finish the prior task 30 minutes earlier.",
+                "B": "Keep ourselves from hitting a bump.",
+                "C": "Leave time in between activities.",
+                "D": "Try to avoid possible hold-ups."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1289000,
+              "audio_end_ms": 1309000
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 165,
+              "start_ms": 1090000,
+              "end_ms": 1091080,
+              "text": "Recording Two."
+            },
+            {
+              "sentence_id": 166,
+              "start_ms": 1092780,
+              "end_ms": 1105720,
+              "text": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely that you're losing out on job offers, recreational opportunities, friendships, and more."
+            },
+            {
+              "sentence_id": 167,
+              "start_ms": 1106580,
+              "end_ms": 1114800,
+              "text": "If you're showing up late to your own life, get organized, prioritize punctuality, and address any underlying causes."
+            },
+            {
+              "sentence_id": 168,
+              "start_ms": 1114800,
+              "end_ms": 1121120,
+              "text": "When you have to be somewhere, try to arrive 15 to 30 minutes before you need to."
+            },
+            {
+              "sentence_id": 169,
+              "start_ms": 1121680,
+              "end_ms": 1127260,
+              "text": "If you always run late, that means you must be failing to account for something you always do."
+            },
+            {
+              "sentence_id": 170,
+              "start_ms": 1128260,
+              "end_ms": 1131880,
+              "text": "Anticipate that by giving yourself extra time to arrive."
+            },
+            {
+              "sentence_id": 171,
+              "start_ms": 1132860,
+              "end_ms": 1136240,
+              "text": "Keep track of whether or not you actually do arrive early."
+            },
+            {
+              "sentence_id": 172,
+              "start_ms": 1136920,
+              "end_ms": 1141680,
+              "text": "You might find that leaving early gets you to places exactly on time."
+            },
+            {
+              "sentence_id": 173,
+              "start_ms": 1142680,
+              "end_ms": 1143960,
+              "text": "Set two alarms."
+            },
+            {
+              "sentence_id": 174,
+              "start_ms": 1144840,
+              "end_ms": 1152120,
+              "text": "Set one alarm that lets you know it's time to drop what you're doing, and a second alarm that means you need to walk out the door."
+            },
+            {
+              "sentence_id": 175,
+              "start_ms": 1153120,
+              "end_ms": 1154240,
+              "text": "Obey the alarms."
+            },
+            {
+              "sentence_id": 176,
+              "start_ms": 1155020,
+              "end_ms": 1158320,
+              "text": "As soon as the first alarm goes off, stop what you're doing."
+            },
+            {
+              "sentence_id": 177,
+              "start_ms": 1158960,
+              "end_ms": 1165240,
+              "text": "If it's something you'll be coming back to, like a project for work, make a note to remind yourself where you left off."
+            },
+            {
+              "sentence_id": 178,
+              "start_ms": 1166120,
+              "end_ms": 1170160,
+              "text": "Grab everything you need and make sure you know how to get where you're going."
+            },
+            {
+              "sentence_id": 179,
+              "start_ms": 1170940,
+              "end_ms": 1175620,
+              "text": "Aim to be out the door and on your way before the second alarm rings."
+            },
+            {
+              "sentence_id": 180,
+              "start_ms": 1176420,
+              "end_ms": 1183140,
+              "text": "This will only work if you take the alarms seriously, so make sure you react as soon as you hear them."
+            },
+            {
+              "sentence_id": 181,
+              "start_ms": 1184520,
+              "end_ms": 1185900,
+              "text": "Prepare for the day ahead."
+            },
+            {
+              "sentence_id": 182,
+              "start_ms": 1186520,
+              "end_ms": 1195860,
+              "text": "Have all of your notes and materials organized well in advance of each event, so that all you have to do is grab them and go when it's the actual day."
+            },
+            {
+              "sentence_id": 183,
+              "start_ms": 1196560,
+              "end_ms": 1202360,
+              "text": "If mornings are a struggle for you, do as much as you can to ready yourself the night before."
+            },
+            {
+              "sentence_id": 184,
+              "start_ms": 1203240,
+              "end_ms": 1207820,
+              "text": "Before you go to bed, lay out your clothes and pack your bag for the next day."
+            },
+            {
+              "sentence_id": 185,
+              "start_ms": 1209100,
+              "end_ms": 1212080,
+              "text": "Learn to leave time in between tasks and meetings."
+            },
+            {
+              "sentence_id": 186,
+              "start_ms": 1213020,
+              "end_ms": 1218800,
+              "text": "It soon becomes unbearable to shift between one meeting and another, without space in between."
+            },
+            {
+              "sentence_id": 187,
+              "start_ms": 1220220,
+              "end_ms": 1224760,
+              "text": "If you over-schedule yourself, however, you'll arrive late as soon as you hit a bump."
+            },
+            {
+              "sentence_id": 188,
+              "start_ms": 1226100,
+              "end_ms": 1238180,
+              "text": "As well as giving you space, this time also acts as a buffer between events, which can be borrowed from, should you be held up in a prior meeting, allowing you to still get to the next one on time."
+            },
+            {
+              "sentence_id": 189,
+              "start_ms": 1239800,
+              "end_ms": 1246240,
+              "text": "Calculate transit time between activities, and then add 10 to 30 minutes for unexpected delays."
+            },
+            {
+              "sentence_id": 190,
+              "start_ms": 1247540,
+              "end_ms": 1252580,
+              "text": "Questions 19 to 21 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 191,
+              "start_ms": 1253520,
+              "end_ms": 1254280,
+              "text": "Question 19."
+            },
+            {
+              "sentence_id": 192,
+              "start_ms": 1254760,
+              "end_ms": 1257940,
+              "text": "What is the speaker's purpose of giving this talk?"
+            },
+            {
+              "sentence_id": 193,
+              "start_ms": 1271320,
+              "end_ms": 1275900,
+              "text": "Question 20. What should you do if mornings are a struggle for you?"
+            },
+            {
+              "sentence_id": 194,
+              "start_ms": 1289020,
+              "end_ms": 1290120,
+              "text": "Question 21."
+            },
+            {
+              "sentence_id": 195,
+              "start_ms": 1290920,
+              "end_ms": 1295600,
+              "text": "According to the speaker, what can we do to combat unexpected delays?"
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1309000,
+          "audio_end_ms": 1558016,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Their lifestyles vary.",
+                "B": "Their traits vary.",
+                "C": "They have different customs.",
+                "D": "They have different feels."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1478000,
+              "audio_end_ms": 1496000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They are not as willing to help strangers.",
+                "B": "They are not as patient with one another.",
+                "C": "They violate traffic rules more frequently.",
+                "D": "They become more easily irritated in public."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1496000,
+              "audio_end_ms": 1517000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "It was practiced by Boston’s founding fathers.",
+                "B": "It is not deemed exotic by Proper Bostonians.",
+                "C": "It was adopted by Boston’s upper class.",
+                "D": "It is not part of Boston’s local culture."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1517000,
+              "audio_end_ms": 1537000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Stick to its own way of showing courtesy to strangers.",
+                "B": "Follow the examples set by Paris and New York City.",
+                "C": "Learn from the world’s major cities in promoting tourism.",
+                "D": "Take pride in its history and adhere to its cultural tradition."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1537000,
+              "audio_end_ms": 1558016
+            }
+          ],
+          "transcript": [
+            {
+              "sentence_id": 196,
+              "start_ms": 1311420,
+              "end_ms": 1314000,
+              "text": "Do you think Bostonians put out the welcome mat?"
+            },
+            {
+              "sentence_id": 197,
+              "start_ms": 1314800,
+              "end_ms": 1317340,
+              "text": "Do you find other cities to be more or less polite?"
+            },
+            {
+              "sentence_id": 198,
+              "start_ms": 1318260,
+              "end_ms": 1321100,
+              "text": "Different cities have different feels for visitors."
+            },
+            {
+              "sentence_id": 199,
+              "start_ms": 1321780,
+              "end_ms": 1323300,
+              "text": "Some are friendly and open."
+            },
+            {
+              "sentence_id": 200,
+              "start_ms": 1323960,
+              "end_ms": 1325820,
+              "text": "Some are formal and distant."
+            },
+            {
+              "sentence_id": 201,
+              "start_ms": 1326880,
+              "end_ms": 1330460,
+              "text": "Boston tends to seem hurried and sometimes a little rude."
+            },
+            {
+              "sentence_id": 202,
+              "start_ms": 1331080,
+              "end_ms": 1332660,
+              "text": "That's what some tourists have said."
+            },
+            {
+              "sentence_id": 203,
+              "start_ms": 1333660,
+              "end_ms": 1341740,
+              "text": "One study found that people here are less willing to volunteer to help strangers than the residents of other U.S. cities."
+            },
+            {
+              "sentence_id": 204,
+              "start_ms": 1342680,
+              "end_ms": 1347780,
+              "text": "Take a closer look next time you're in Boston, and here are some of the things you'll probably see:"
+            },
+            {
+              "sentence_id": 205,
+              "start_ms": 1348680,
+              "end_ms": 1353520,
+              "text": "People smoking in the subway stations despite the frequent reminders not to do so."
+            },
+            {
+              "sentence_id": 206,
+              "start_ms": 1354600,
+              "end_ms": 1359480,
+              "text": "Pedestrians walking when the crosswalk lights say not to do so, ignoring the cars."
+            },
+            {
+              "sentence_id": 207,
+              "start_ms": 1359480,
+              "end_ms": 1359660,
+              "text": "cars."
+            },
+            {
+              "sentence_id": 208,
+              "start_ms": 1360520,
+              "end_ms": 1366200,
+              "text": "Car drivers speeding, making a loud noise with the horn, and occasionally, cursing at each other."
+            },
+            {
+              "sentence_id": 209,
+              "start_ms": 1367240,
+              "end_ms": 1374300,
+              "text": "Drivers who can't be bothered to find a place to park, but instead simply turn on their blinkers and stop in the middle of the street."
+            },
+            {
+              "sentence_id": 210,
+              "start_ms": 1375820,
+              "end_ms": 1379480,
+              "text": "Sometimes, Bostonians seem like they're just too busy to be polite."
+            },
+            {
+              "sentence_id": 211,
+              "start_ms": 1380240,
+              "end_ms": 1381660,
+              "text": "Why is the city like that?"
+            },
+            {
+              "sentence_id": 212,
+              "start_ms": 1382600,
+              "end_ms": 1392420,
+              "text": "Former U.S. Representative Chester Atkins says it's because the Puritan founding fathers were themselves impatient and bad-tempered, and had little time for courtesy."
+            },
+            {
+              "sentence_id": 213,
+              "start_ms": 1393340,
+              "end_ms": 1396220,
+              "text": "That culture has carried down to the present day, he believes."
+            },
+            {
+              "sentence_id": 214,
+              "start_ms": 1397440,
+              "end_ms": 1408800,
+              "text": "Boston College professor Thomas O'Connor thinks a contributing factor is Boston's history as a city where each new group of immigrants was treated with suspicion and exclusion."
+            },
+            {
+              "sentence_id": 215,
+              "start_ms": 1409940,
+              "end_ms": 1414060,
+              "text": "That's given Boston a sense of clannishness and reserve, he thinks."
+            },
+            {
+              "sentence_id": 216,
+              "start_ms": 1414640,
+              "end_ms": 1420360,
+              "text": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says."
+            },
+            {
+              "sentence_id": 217,
+              "start_ms": 1421140,
+              "end_ms": 1425240,
+              "text": "People will begin a conversation with someone they know, but not with a stranger."
+            },
+            {
+              "sentence_id": 218,
+              "start_ms": 1426360,
+              "end_ms": 1436940,
+              "text": "Ralph Whitehead, a professor of journalism at the University of Massachusetts at Amherst, thinks it's because Boston's upper class used manners to make class distinctions."
+            },
+            {
+              "sentence_id": 219,
+              "start_ms": 1437860,
+              "end_ms": 1444260,
+              "text": "By being snobbish about manners, proper Bostonians made other people scornful of courtesy, he says."
+            },
+            {
+              "sentence_id": 220,
+              "start_ms": 1445240,
+              "end_ms": 1449620,
+              "text": "Some say that's just the way Boston is, and that the city will never change."
+            },
+            {
+              "sentence_id": 221,
+              "start_ms": 1450260,
+              "end_ms": 1455680,
+              "text": "Still, other cities with reputations for worse rudeness are trying hard to change their images."
+            },
+            {
+              "sentence_id": 222,
+              "start_ms": 1456500,
+              "end_ms": 1459900,
+              "text": "Paris is one example where people are trying to be friendlier."
+            },
+            {
+              "sentence_id": 223,
+              "start_ms": 1460560,
+              "end_ms": 1462020,
+              "text": "New York City is another."
+            },
+            {
+              "sentence_id": 224,
+              "start_ms": 1462740,
+              "end_ms": 1467240,
+              "text": "There, the city is trying to persuade subway riders to be more considerate."
+            },
+            {
+              "sentence_id": 225,
+              "start_ms": 1471760,
+              "end_ms": 1477440,
+              "text": "Questions 22 to 25 are based on the recording you have just heard."
+            },
+            {
+              "sentence_id": 226,
+              "start_ms": 1478220,
+              "end_ms": 1479480,
+              "text": "Question 22."
+            },
+            {
+              "sentence_id": 227,
+              "start_ms": 1480240,
+              "end_ms": 1483240,
+              "text": "What do visitors find about the cities they've been to?"
+            },
+            {
+              "sentence_id": 228,
+              "start_ms": 1496520,
+              "end_ms": 1497680,
+              "text": "Question 23."
+            },
+            {
+              "sentence_id": 229,
+              "start_ms": 1498460,
+              "end_ms": 1503400,
+              "text": "What did one study find about Bostonians compared with residents of other U.S."
+            },
+            {
+              "sentence_id": 230,
+              "start_ms": 1503580,
+              "end_ms": 1503740,
+              "text": "cities?"
+            },
+            {
+              "sentence_id": 231,
+              "start_ms": 1517340,
+              "end_ms": 1518460,
+              "text": "Question 24."
+            },
+            {
+              "sentence_id": 232,
+              "start_ms": 1519200,
+              "end_ms": 1523660,
+              "text": "What does Thomas O'Connor say about the idea of strangers greeting one another?"
+            },
+            {
+              "sentence_id": 233,
+              "start_ms": 1537140,
+              "end_ms": 1538360,
+              "text": "Question 25."
+            },
+            {
+              "sentence_id": 234,
+              "start_ms": 1539080,
+              "end_ms": 1541480,
+              "text": "What does the speaker think Boston should do?"
+            },
+            {
+              "sentence_id": 235,
+              "start_ms": 1554720,
+              "end_ms": 1557040,
+              "text": "That's the end of listening comprehension."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2025-06_01/meta.json",
+    "pdf_sha256": "e9204d7d82b502a69898862bbcd794be019fe0977f28ab5d1ab4243d730cfc16",
+    "meta_sha256": "c84d4705affc70314d6f9820a6f35ffa2f8ec17444b9a61ace36c2c109c09f4c",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  },
+  "transcript_provenance": {
+    "audio_sha256": "1ce4553954eb33323cda16059bb7710e9c9045c926e4dd97b0fc3e614e16845a",
+    "model_sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9",
+    "config": {
+      "model": "Systran/faster-whisper-base",
+      "device": "cpu",
+      "compute_type": "int8",
+      "language": "en",
+      "beam_size": 5,
+      "word_timestamps": true,
+      "vad_filter": false,
+      "condition_on_previous_text": false,
+      "temperature": 0.0,
+      "silence_split_seconds": 2.5,
+      "silence_rms_threshold": 0.002
+    },
+    "faster_whisper_version": "1.2.1",
+    "source_audio": "/home/ubuntu/cet6-data/papers/cet6_2025-06_01/audio.mp3",
+    "generated_at": "2026-10-09T17:30:49.917756+00:00",
+    "review_status": "llm_refined",
+    "sentence_segmentation": "word punctuation, 1.2s pauses, maximum 90 words/45s",
+    "source_duration_ms": 1558080,
+    "refinement_model": "gemini-3.8-flash-high",
+    "refined_at": "2026-10-09T23:29:14.402268+00:00"
+  }
+}

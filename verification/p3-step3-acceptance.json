@@ -1,0 +1,10 @@
+{
+  "passed": false,
+  "checks": [
+    "390: truthful type statistics and filter linkage; 5-question pending-only fixed queue; blank answers, automatic correct advancement, wrong analysis and source round-trip; 5/3/2 settlement; live counts and double-click protection",
+    "390: 10/all size limits, keyboard focus/Escape and partial exit retain submitted grades; stopped timers stay stopped; refreshed homepage reads persisted pending count",
+    "390: failed atomic save preserves draft/index and retries once; listening/A/B use actual option ranges; zero-pending entry disabled and conquered ratios update"
+  ],
+  "errors": [],
+  "failure": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('✓ 当前错题已全部复盘') to be visible\u001b[22m\n\n    at /home/ubuntu/cet6-app/tests/e2e/test_p3_step3_batch.cjs:192:121"
+}

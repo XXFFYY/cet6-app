@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-12_02",
+  "meta": {
+    "title": "2024年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2024-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1658508
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-12/02/9a725918bebc4026e6a981cbde3929a3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35490,
+      "audio_end_ms": 462620,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35490,
+          "audio_end_ms": 232760,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Changing his major.",
+                "B": "His family situation.",
+                "C": "Revising his graduation thesis.",
+                "D": "His passion for Art History."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 161800,
+              "audio_end_ms": 179750
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He doesn’t think it legitimate to depend on his father.",
+                "B": "He thinks his financial situation has now changed.",
+                "C": "He doesn’t think it will provide him with a living.",
+                "D": "He thinks it nourishes the financially secure only."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 179750,
+              "audio_end_ms": 197360
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Try his best to socialize and build a network in the art industry.",
+                "B": "Seek financially viable employment opportunities after graduation.",
+                "C": "Investigate all possible ways to become a celebrity in the art world.",
+                "D": "Strike a balance between intellectual pursuits and financial security."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 197360,
+              "audio_end_ms": 214800
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Money.",
+                "B": "Time.",
+                "C": "Determination.",
+                "D": "Optimism."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 214800,
+              "audio_end_ms": 232760
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 232760,
+          "audio_end_ms": 462620,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Their decision on investigating beef consumption.",
+                "B": "Their original ideas about the domestic market.",
+                "C": "Their different approaches to a case study.",
+                "D": "Their end-of-semester business projects."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 362740,
+              "audio_end_ms": 380910
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Expanding farmland out west.",
+                "B": "Importing most of the beef.",
+                "C": "Raising cattle domestically.",
+                "D": "Continuing to boost economic growth."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 380910,
+              "audio_end_ms": 398270
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Technical equipment.",
+                "B": "Business consultancy.",
+                "C": "Beef.",
+                "D": "Carwashing."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 398270,
+              "audio_end_ms": 417180
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Car owners of all walks of life.",
+                "B": "High-end customers in big cities.",
+                "C": "Consumers craving for professional service.",
+                "D": "Well-off dealers seeking a profitable markup."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 417180,
+              "audio_end_ms": 462620
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 462620,
+      "audio_end_ms": 906180,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 462620,
+          "audio_end_ms": 663050,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Parents’talking with them during TV time raises their curiosity levels.",
+                "B": "Their daily television exposure cuts parent-child conversation time.",
+                "C": "The more TV they watch the poorer their progress in development.",
+                "D": "Their socioeconomic levels impact their academic achievement."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 605800,
+              "audio_end_ms": 624550
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Kids’enhanced learning.",
+                "B": "Kids’curiosity levels.",
+                "C": "Kids’reading and math.",
+                "D": "Kids’behavioral development."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 624550,
+              "audio_end_ms": 643520
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It can hinder kids from getting on with their peers.",
+                "B": "It can cut into kids’time on exploratory activities.",
+                "C": "It can arouse kids’interest in how people interact in real life.",
+                "D": "It can widen the gap between kids from different economic statuses."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 643520,
+              "audio_end_ms": 663050
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 663050,
+          "audio_end_ms": 906180,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Exerting ourselves too hard in order to attain our life’s goals.",
+                "B": "Being possessed with a single thought of professional success.",
+                "C": "Trying every means to beat others in terms of personal aspirations.",
+                "D": "Being mindlessly driven to possess more and more material things."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 800630,
+              "audio_end_ms": 819520
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "We might isolate ourselves from our fellow beings.",
+                "B": "We might acquire an incorrect sense of well-being.",
+                "C": "We might end up pursuing all the wrong things.",
+                "D": "We might make a mess of our personal lives."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 819520,
+              "audio_end_ms": 838880
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They should be based on solid theoretical concepts.",
+                "B": "They should take personal interests into account.",
+                "C": "They should include goals to help other people.",
+                "D": "They should increase our sense of worthiness."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 838880,
+              "audio_end_ms": 858910
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Drifting through life aimlessly.",
+                "B": "Giving up the chance to fulfill yourself.",
+                "C": "Abandoning all that life has to offer.",
+                "D": "Spoiling your character and integrity."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 858910,
+              "audio_end_ms": 906180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 906180,
+      "audio_end_ms": 1658508,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 906180,
+          "audio_end_ms": 1145000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Grade-raising ways and means.",
+                "B": "Pressure-alleviating exercise.",
+                "C": "Revision-conducting approaches.",
+                "D": "Brain-boosting food and drink."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1088250,
+              "audio_end_ms": 1106170
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Buying it from coffee shops.",
+                "B": "Building up a tolerance of it.",
+                "C": "Drinking it after 2 pm.",
+                "D": "Consuming it with sugar."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1106170,
+              "audio_end_ms": 1126020
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "By taking varied vitamin supplements.",
+                "B": "By consuming a rich variety of foods.",
+                "C": "By eating both oranges and frozen berries.",
+                "D": "By getting components packaged in tablets."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1126020,
+              "audio_end_ms": 1145000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1145000,
+          "audio_end_ms": 1394990,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Many people across advanced economies think the world is going from bad to worse.",
+                "B": "The news focuses on reporting catastrophes that occur across the world.",
+                "C": "A significant part of the world is experiencing another great recession.",
+                "D": "Many people have no idea of those living under miserable conditions."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1338490,
+              "audio_end_ms": 1358260
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It has experienced ups and downs like any other historical trend.",
+                "B": "It is hailed as a miracle by both economists and ordinary people.",
+                "C": "It is the only way for all countries to share economic prosperity.",
+                "D": "It has given more and more countries a rare chance to thrive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1358260,
+              "audio_end_ms": 1376110
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Their fortunes may take a downturn.",
+                "B": "They can be classified as middle class.",
+                "C": "Their living standards have been deteriorating.",
+                "D": "They are experiencing a radical transformation."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1376110,
+              "audio_end_ms": 1394990
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1394990,
+          "audio_end_ms": 1658508,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Why smells can activate emotional memories.",
+                "B": "How powerful the sense of smell can become.",
+                "C": "How scent particles revive memories forgotten.",
+                "D": "Why the scent of bread has a strong mental impact."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1571290,
+              "audio_end_ms": 1590660
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The brain cells’processing of memories experienced as strongly emotional.",
+                "B": "The activation of the brain’s emotion processing area by chemical particles.",
+                "C": "The interaction between chemical particles and the brain cells responsible for smell.",
+                "D": "The sensations of scents going directly to the brain’s emotional and memory centers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1590660,
+              "audio_end_ms": 1612750
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Imagination.",
+                "B": "Association.",
+                "C": "Experience.",
+                "D": "Context."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1612750,
+              "audio_end_ms": 1632990
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Inaccuracy and alterability.",
+                "B": "Susceptibility to polar interpretations.",
+                "C": "Being personal and individualistic.",
+                "D": "Being dependent on relevant scenarios."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1632990,
+              "audio_end_ms": 1658508
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2024-12_02/meta.json",
+    "pdf_sha256": "69e9ef6fe86844241dd608af7009cbc41944811575aa48ba20a22995b78152b0",
+    "meta_sha256": "fb30b86b8b6b57e5a41f8584817e75087388b99b36361e49a4dc698c5ec034ad",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "status": 200,
+  "options": [
+    {
+      "letter": "A",
+      "word": "ascertain",
+      "meaning": "vt. 弄清， 查明； 确定"
+    },
+    {
+      "letter": "B",
+      "word": "buffer",
+      "meaning": "n. 缓冲物，起缓冲作用的人；vt. 缓冲，减少伤害"
+    },
+    {
+      "letter": "C",
+      "word": "correlated",
+      "meaning": "vi. 相关， 关联; vt. 使相互关联"
+    },
+    {
+      "letter": "D",
+      "word": "crave",
+      "meaning": "vt. 渴望，热望；恳求"
+    },
+    {
+      "letter": "E",
+      "word": "demographics",
+      "meaning": "n. 人口统计数据，人口统计特征"
+    },
+    {
+      "letter": "F",
+      "word": "entail",
+      "meaning": "vt. 使承担； 使成为必要， 需要"
+    },
+    {
+      "letter": "G",
+      "word": "legitimately",
+      "meaning": "adv. 合法地，正当地；合理地"
+    },
+    {
+      "letter": "H",
+      "word": "mandated",
+      "meaning": "adj. 法定的，强制的；v. 命令，授权（mandate的过去式和过去分词）"
+    },
+    {
+      "letter": "I",
+      "word": "potential",
+      "meaning": "adj. 潜在的，可能的; n. 潜力， 潜能"
+    },
+    {
+      "letter": "J",
+      "word": "proximity",
+      "meaning": "n. 接近， 邻近"
+    },
+    {
+      "letter": "K",
+      "word": "rigid",
+      "meaning": "adj. 严格的"
+    },
+    {
+      "letter": "L",
+      "word": "statistics",
+      "meaning": "n. 统计学； 统计表"
+    },
+    {
+      "letter": "M",
+      "word": "substantially",
+      "meaning": "adv. 非常，大大地；实质上，大体上"
+    },
+    {
+      "letter": "N",
+      "word": "trait",
+      "meaning": "n. 特征， 特点， 特性"
+    },
+    {
+      "letter": "O",
+      "word": "underlie",
+      "meaning": "vt. 构成……的基础，作为……的原因"
+    }
+  ],
+  "apiRequests": [
+    {
+      "model": "gemini-3.8-flash-high",
+      "words": [
+        "buffer",
+        "crave",
+        "demographics",
+        "legitimately",
+        "mandated",
+        "substantially",
+        "underlie"
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "model": "gemini-3.8-flash-n"
+    }
+  ],
+  "refreshCache": "passed",
+  "fillBlank": "passed",
+  "pageErrors": []
+}

@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "390: hall blind selection hides historical answers and grading hints; C correct collapses/removes pending card; A wrong shows correct answer; B retains its full matching choices; status filters work",
+    "390: hall results/counts/options/timestamps persist after reload; correct-to-wrong reopens pending; second-write failure is atomic and retryable; duplicate click records once; attempts/vocabulary unchanged",
+    "390: C/A/B/listening native controls support blind drafts and explicit submission, prior hints/answers are hidden, wrong answers reveal analysis/clues, repeated challenges start blank, and safe return preserves all original data",
+    "390: all-conquered homepage and counts persist, concurrent record updates retain every count, invalid/mismatched/stale submissions are rejected atomically, and historical attempts/vocabulary remain byte-equivalent",
+    "1280: hall blind selection hides historical answers and grading hints; C correct collapses/removes pending card; A wrong shows correct answer; B retains its full matching choices; status filters work",
+    "1280: hall results/counts/options/timestamps persist after reload; correct-to-wrong reopens pending; second-write failure is atomic and retryable; duplicate click records once; attempts/vocabulary unchanged",
+    "1280: C/A/B/listening native controls support blind drafts and explicit submission, prior hints/answers are hidden, wrong answers reveal analysis/clues, repeated challenges start blank, and safe return preserves all original data",
+    "1280: all-conquered homepage and counts persist, concurrent record updates retain every count, invalid/mismatched/stale submissions are rejected atomically, and historical attempts/vocabulary remain byte-equivalent"
+  ],
+  "errors": [],
+  "storage": "real Chromium IndexedDB, native write failure and reload persistence",
+  "audio": "seekable PCM fixture with native HTMLMediaElement",
+  "sha256": "7245d49ae0b321e45cd8fe0e0f4da7099ae37ddaec3e558ff394f356fc21eb29"
+}

@@ -1,0 +1,235 @@
+{
+  "paper_id": "cet6_2023-12_01",
+  "title": "2023年12月英语六级真题(第1套)",
+  "exam_session": "2023-12",
+  "set_num": 1,
+  "total_passages": 2,
+  "total_questions": 10,
+  "passages": [
+    {
+      "passage_index": 1,
+      "text": "One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts.\n\nThe formula doesn’t work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals.\n\nDemocratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans.\n\nThis is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages.\n\nRaising the wages of American workers ought to be the priority of economic policymakers. We’d all be better off paying less attention to quarterly updates on the growth of the nation’s gross domestic product (GDP) and focusing instead on the growth of workers’ paychecks.\n\nSet aside, for the moment, the familiar argument for higher wages: fairness. The argument here is that higher wages can fuel the engine of economic growth.\n\nPerhaps the most famous illustration of the benefits is the story of Henry Ford’s decision in 1914 to pay $5 a day to workers on his Model T assembly lines. He did it to increase production — he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford’s factory workers became Ford customers, too.\n\nThe same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more.\n\nMainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces.\n\nThe conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none.\n\nIt was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise.\n\nIn the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970. Productivity has more than doubled; wages have lagged far behind.\n\nA focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
+      "paragraphs": [
+        "One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts.",
+        "The formula doesn’t work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals.",
+        "Democratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans.",
+        "This is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages.",
+        "Raising the wages of American workers ought to be the priority of economic policymakers. We’d all be better off paying less attention to quarterly updates on the growth of the nation’s gross domestic product (GDP) and focusing instead on the growth of workers’ paychecks.",
+        "Set aside, for the moment, the familiar argument for higher wages: fairness. The argument here is that higher wages can fuel the engine of economic growth.",
+        "Perhaps the most famous illustration of the benefits is the story of Henry Ford’s decision in 1914 to pay $5 a day to workers on his Model T assembly lines. He did it to increase production — he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford’s factory workers became Ford customers, too.",
+        "The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more.",
+        "Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces.",
+        "The conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none.",
+        "It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise.",
+        "In the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970. Productivity has more than doubled; wages have lagged far behind.",
+        "A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts."
+      ],
+      "questions": [
+        {
+          "number": 46,
+          "stem": "Why does the formula of tax cuts remain popular though ineffective?",
+          "options": {
+            "A": "Its critics’ voice has not been heard throughout the country.",
+            "B": "There seem to be no other options available to replace it.",
+            "C": "The cult of tax cuts has been relentlessly propagated by all policymakers.",
+            "D": "There appears to be a misunderstanding of the formula among the public."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 47,
+          "stem": "What does the author think is a more effective measure for driving economic growth in the U.S.?",
+          "options": {
+            "A": "Aiding people left behind by economic growth.",
+            "B": "Prioritizing the growth of the nation’s GDP.",
+            "C": "Increasing the compensation for labor.",
+            "D": "Introducing even more extensive tax cuts."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 48,
+          "stem": "What is the logic underlying the author’s viewpoint?",
+          "options": {
+            "A": "The growth of workers’ paychecks ultimately boosts the nation’s economy.",
+            "B": "Paying a premium to maintain a reliable workforce attracts more customers.",
+            "C": "Consumption stimulates the desire for higher wages.",
+            "D": "Familiar arguments for higher wages are outdated."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 49,
+          "stem": "What is the basis for higher wages according to the conventional wisdom?",
+          "options": {
+            "A": "Fairness in distribution.",
+            "B": "Increase in productivity.",
+            "C": "The priority of economic policymakers.",
+            "D": "The unerring judgment of market forces."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 50,
+          "stem": "What do we learn about things in the real world in America for the past 50 years or so?",
+          "options": {
+            "A": "People have failed to see a corresponding increase in wages and in productivity.",
+            "B": "People have been disheartened by the widening gap between the haves and have-nots.",
+            "C": "People have witnessed a tug of war between Republicans and Democrats over tax cuts.",
+            "D": "People have seen the link disappearing between productivity and workers’ well-being."
+          },
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "passage_index": 2,
+      "text": "Journal editors decide what gets published and what doesn’t, affecting the careers of other academics and influencing the direction that a field takes. You’d hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities.\n\nUnfortunately a new study in Nature Neuroscience makes for disheartening reading. The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the field and influencing the kind of research that gets published.\n\nMen were found to account for 60% of the editors of psychology journals. There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the journals. Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers.\n\nThe differences were even starker in the neuroscience journals: 70% of editors were male, and men held the majority of editorial positions in 88% of journals. In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience — a finding that reveals enduring gender disparities in the field more broadly.\n\nBased on their results, the team concludes that “the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and neuroscience.”\n\nGender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it’s argued that as time goes on and more women rise to senior roles, the field will become more equal. Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty.\n\nThis implies that a lack of female academics is not the problem. Instead, there are structural reasons that women are disadvantaged in science. Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants — the kinds of things that journals look for when deciding who to appoint. Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers.\n\nA lack of diversity among journal editors also likely contributes to psychology’s WEIRD problem. If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not.",
+      "paragraphs": [
+        "Journal editors decide what gets published and what doesn’t, affecting the careers of other academics and influencing the direction that a field takes. You’d hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities.",
+        "Unfortunately a new study in Nature Neuroscience makes for disheartening reading. The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the field and influencing the kind of research that gets published.",
+        "Men were found to account for 60% of the editors of psychology journals. There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the journals. Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers.",
+        "The differences were even starker in the neuroscience journals: 70% of editors were male, and men held the majority of editorial positions in 88% of journals. In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience — a finding that reveals enduring gender disparities in the field more broadly.",
+        "Based on their results, the team concludes that “the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and neuroscience.”",
+        "Gender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it’s argued that as time goes on and more women rise to senior roles, the field will become more equal. Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty.",
+        "This implies that a lack of female academics is not the problem. Instead, there are structural reasons that women are disadvantaged in science. Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants — the kinds of things that journals look for when deciding who to appoint. Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers.",
+        "A lack of diversity among journal editors also likely contributes to psychology’s WEIRD problem. If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not."
+      ],
+      "questions": [
+        {
+          "number": 51,
+          "stem": "What would we expect an editorial board of an academic journal to exhibit in view of its important responsibilities?",
+          "options": {
+            "A": "Insight.",
+            "B": "Expertise.",
+            "C": "Integrity.",
+            "D": "Diversity."
+          },
+          "answer": "D"
+        },
+        {
+          "number": 52,
+          "stem": "What do we learn from the findings of a new study in Nature Neuroscience?",
+          "options": {
+            "A": "The majority of top psychology and neuroscience journals reflect a variety of voices, experiences and identities.",
+            "B": "The editorial boards of most psychology and neuroscience journals do influence the direction their field takes.",
+            "C": "The editorial boards of the most important journals in psychology and neuroscience are maledominated.",
+            "D": "The majority of editors in top psychology and neuroscience journals have relevant backgrounds."
+          },
+          "answer": "C"
+        },
+        {
+          "number": 53,
+          "stem": "What fact does the author highlight concerning the gender differences in editors of psychology journals?",
+          "options": {
+            "A": "There were quite a few female editors who also distinguished themselves as influential psychology researchers.",
+            "B": "The number of female editors was simply disproportionate to that of women engaged in psychology research.",
+            "C": "The proportion of female editors was increasingly lower at senior levels.",
+            "D": "There were few female editors who could move up to senior positions."
+          },
+          "answer": "B"
+        },
+        {
+          "number": 54,
+          "stem": "What can we infer from the conclusion drawn by the team of the new study on the basis of their findings?",
+          "options": {
+            "A": "Women’s views are underrepresented in the editorial boards of top psychology and neuroscience journals.",
+            "B": "Male editors of top psychology and neuroscience journals tend to be biased against their female colleagues.",
+            "C": "Male researchers have enough representation in the editorial boards to ensure their publications.",
+            "D": "Female editors have to struggle to get women’s research articles published in academic journals."
+          },
+          "answer": "A"
+        },
+        {
+          "number": 55,
+          "stem": "What does the author suggest we do instead of simply blaming the inequality of editorial boards on tradition?",
+          "options": {
+            "A": "Strike a balance between male and female editors.",
+            "B": "Increase women’s employment in senior positions.",
+            "C": "Enlarge the body of female academics.",
+            "D": "Implement overall structural reforms."
+          },
+          "answer": "D"
+        }
+      ]
+    }
+  ],
+  "source_provenance": {
+    "repository": "0609x/CET46-Resources",
+    "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+    "reading_source": {
+      "type": "local_text_verified_github",
+      "local_paper_id": "cet6_2023-12_01",
+      "verification": {
+        "source": {
+          "path": "六级真题/2023.12/真题PDF/2023.12六级真题第1套(1).pdf",
+          "commit": "4a24a1abf752e27de88a5e8bf930595c4ccffcec",
+          "blob_sha": "5903075250273dc09ebeb76fc6c4c7b76bb539b0",
+          "sha256": "7de1670c462ae011f4200ef987e57c51a3b252856722258abb14051c601ad5c5",
+          "url": "https://raw.githubusercontent.com/0609x/CET46-Resources/4a24a1abf752e27de88a5e8bf930595c4ccffcec/%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98/2023.12/%E7%9C%9F%E9%A2%98PDF/2023.12%E5%85%AD%E7%BA%A7%E7%9C%9F%E9%A2%98%E7%AC%AC1%E5%A5%97%281%29.pdf"
+        },
+        "matches": {
+          "A": {
+            "paper_id": "cet6_2023-12_02",
+            "score": 1.0
+          },
+          "B": {
+            "paper_id": "cet6_2023-12_01",
+            "score": 1.0
+          },
+          "C": {
+            "paper_id": "cet6_2023-12_01",
+            "score": 0.9509
+          }
+        },
+        "ocr_used": true
+      },
+      "github_assets": [
+        "六级真题/2023.12/真题PDF/2023.12六级真题第1套(1).pdf"
+      ]
+    },
+    "paragraph_source": null,
+    "answer_evidence": {
+      "26": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "26.   D"
+      },
+      "27": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "27.   A"
+      },
+      "28": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "28.   F"
+      },
+      "29": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "29.    C"
+      },
+      "30": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "30.    B"
+      },
+      "31": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "31.   N"
+      },
+      "32": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "32.   L"
+      },
+      "33": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "33.   H"
+      },
+      "34": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "34.    M"
+      },
+      "35": {
+        "source": "六级真题/2023.12/答案解析/2023.12英语六级解析第1套(1).pdf",
+        "quote": "35.    O"
+      }
+    }
+  }
+}

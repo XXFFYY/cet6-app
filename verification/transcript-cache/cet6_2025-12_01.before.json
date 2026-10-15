@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2025-12_01",
+  "meta": {
+    "title": "2025年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2025-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1543210
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2025-12/01/40d2fe4909bb348fea60cf5084cf88f1.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 36000,
+      "audio_end_ms": 450000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 36000,
+          "audio_end_ms": 235000,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He has distinguished himself in foreign service.",
+                "B": "He is his country’s ambassador to Winopia.",
+                "C": "He is currently an electrical engineer.",
+                "D": "He craves attention from the media."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 161200,
+              "audio_end_ms": 178100
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "A government reshuffle.",
+                "B": "A fundamental reform.",
+                "C": "Some sort of political reorientation.",
+                "D": "Some sort of crisis of legitimacy."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 178100,
+              "audio_end_ms": 198000
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "All diplomats have more or less similar stories to tell.",
+                "B": "It is a prerequisite to get some practice in diplomacy.",
+                "C": "Different people can take different paths.",
+                "D": "It is a must to first obtain a law degree."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 198000,
+              "audio_end_ms": 216000
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Key skills required of a diplomat.",
+                "B": "The making of an expert diplomat.",
+                "C": "Diplomatic discourse and rhetoric.",
+                "D": "Contributions by diplomatic envoys."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 216000,
+              "audio_end_ms": 235000
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 235000,
+          "audio_end_ms": 450000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They have got their work done.",
+                "B": "They both look tired",
+                "C": "They can meet again tomorrow anyway.",
+                "D": "They are both anxious to go home."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 349000,
+              "audio_end_ms": 366000
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "The board members’insufficient support.",
+                "B": "Two months devoted to the same contract.",
+                "C": "Working two months without any progress.",
+                "D": "The man’s long concentration on the project."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 366000,
+              "audio_end_ms": 383000
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Unprofessional.",
+                "B": "Inspirational.",
+                "C": "Exceptional.",
+                "D": "Delusional."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 383000,
+              "audio_end_ms": 402000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Fewer rectifications of the contract.",
+                "B": "More support from the board members.",
+                "C": "The early implementation of the project.",
+                "D": "The alignment of all sections of the contract."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 402000,
+              "audio_end_ms": 450000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 450000,
+      "audio_end_ms": 834000,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 450000,
+          "audio_end_ms": 612000,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "When two employees propose contrary solutions to their dispute.",
+                "B": "When two employees are directed by their respective manager.",
+                "C": "When two people behave in an apparently clashing manner.",
+                "D": "When two people tell different stories of the same event."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 554000,
+              "audio_end_ms": 571000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "How it got resolved.",
+                "B": "How it happened.",
+                "C": "What it was about.",
+                "D": "When it was settled."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 571000,
+              "audio_end_ms": 591000
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They intervened promptly lest their dispute escalate.",
+                "B": "They tried to ascertain the actual facts of the matter.",
+                "C": "They assumed the best about them and moved on.",
+                "D": "They persuaded them to put their conflict aside."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 591000,
+              "audio_end_ms": 612000
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 612000,
+          "audio_end_ms": 834000,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Dine out daily.",
+                "B": "Budget sensibly.",
+                "C": "Enjoy cooking.",
+                "D": "Shop at groceries."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 736000,
+              "audio_end_ms": 754000
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Shopping.",
+                "B": "Sewing.",
+                "C": "Entertaining oneself.",
+                "D": "Fashion designing."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 754000,
+              "audio_end_ms": 772000
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Satisfy their taste.",
+                "B": "Cut down expenses.",
+                "C": "Eat more healthily.",
+                "D": "Cultivate new hobbies."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 772000,
+              "audio_end_ms": 789100
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "People’s intense focus on convenience.",
+                "B": "People’s deteriorating family finances.",
+                "C": "People’s strong aversion to junk foods.",
+                "D": "People’s increasing dislike of cooking."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 789100,
+              "audio_end_ms": 834000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 834000,
+      "audio_end_ms": 1543210,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 834000,
+          "audio_end_ms": 1053800,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Its owner’s flight is delayed because of bad weather.",
+                "B": "Airlines cannot find its owner without an ID tag on it.",
+                "C": "Airline staff have not correctly coded its destination tag.",
+                "D": "Its owner has forgot to pick it up from the baggage claim."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 997000,
+              "audio_end_ms": 1016000
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Its tag may get torn off on the conveyor belt.",
+                "B": "Its tag may get stuck in the sorting machine.",
+                "C": "It may be sent to a wrong destination.",
+                "D": "It may be picked up by someone else."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1016000,
+              "audio_end_ms": 1035000
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Purchase irretrievably lost things at auction.",
+                "B": "Contact the airport staff to find our missing bag.",
+                "C": "Get the airline agent’s phone number before boarding.",
+                "D": "Avoid packing valuable items in our checked baggage."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1035000,
+              "audio_end_ms": 1053800
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1053800,
+          "audio_end_ms": 1296000,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It can be behaviorally hazardous.",
+                "B": "It can be especially disappointing.",
+                "C": "It can be socially harmful.",
+                "D": "It can be really embarrassing."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1235000,
+              "audio_end_ms": 1254200
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They considered it inevitable.",
+                "B": "They held a negative view towards it.",
+                "C": "They were concerned with its effects.",
+                "D": "They saw it as a sign of social evolution."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1254200,
+              "audio_end_ms": 1275000
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Elaborate forms of social contact.",
+                "B": "Ill effects on one’s sense of pride.",
+                "C": "Poor relationships with others.",
+                "D": "Vicious cycles of detachment."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1275000,
+              "audio_end_ms": 1296000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1296000,
+          "audio_end_ms": 1543210,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "The ill treatment they get as tourists.",
+                "B": "The nonprofessional business they see.",
+                "C": "The impersonal accommodations.",
+                "D": "The many adventures on their way."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1464100,
+              "audio_end_ms": 1482000
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They have been the classic way to visit Europe.",
+                "B": "They attract tourists with location and decoration.",
+                "C": "They have long been competing with chain hotels.",
+                "D": "They are in fact a completely new idea in America."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1482000,
+              "audio_end_ms": 1500000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Your financial status.",
+                "B": "Your family’s consent.",
+                "C": "Your property.",
+                "D": "Your personality."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1500000,
+              "audio_end_ms": 1520000
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Costs for starting the business.",
+                "B": "The number of guests to receive.",
+                "C": "The facilities to provide.",
+                "D": "Opportunities for income."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1520000,
+              "audio_end_ms": 1543210
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2025-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2025-12_01/meta.json",
+    "pdf_sha256": "a0855c46e0da9fc29f349b38d17a6cabf26d63be6c2758d169fc1dd031d3c062",
+    "meta_sha256": "5e2ced78d7c0b3a2103c75f195259c91356286edcb30da90461e9a9a3351d2e1",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

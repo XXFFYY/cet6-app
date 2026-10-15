@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    "390: reading tab opens hall, three sections and resume card; tabs remain",
+    "390: A/B/C explicit start hides tabs; back restores reading hall",
+    "390: cold resume restores paper, C Passage 2 Q53 and independent A31/B39 focus",
+    "390: listening hall, explicit start/back and warm/cold real-media timestamp, unit, sentence, rate resume (paused)",
+    "390: unit entry, audio-only 41-paper link, library context return and all five stable tabs",
+    "1280: reading tab opens hall, three sections and resume card; tabs remain",
+    "1280: A/B/C explicit start hides tabs; back restores reading hall",
+    "1280: cold resume restores paper, C Passage 2 Q53 and independent A31/B39 focus",
+    "1280: listening hall, explicit start/back and warm/cold real-media timestamp, unit, sentence, rate resume (paused)",
+    "1280: unit entry, audio-only 41-paper link, library context return and all five stable tabs"
+  ],
+  "errors": [],
+  "audio": "1800s seekable PCM fixture; native HTMLMediaElement",
+  "sha256": "9ce3a00dd190e127d5f532116fe30faa0e05398af9ff0a81e67628a8c1a502dc"
+}

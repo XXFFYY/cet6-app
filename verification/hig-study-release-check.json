@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "ecf0983eff0d76d0812cde435be4d6325dde7085efca0ed14adb7110b1c7850d",
+      "bytes": 4541291
+    },
+    {
+      "url": "http://82.157.95.75:8080/data/shanbay_cet6_core_1854.json",
+      "status": 200,
+      "sha256": "456cd4ee7852194f2695f26a22091c4a3647f3ffe780277a2fa8b66ba994db03",
+      "bytes": 6143773
+    }
+  ]
+}

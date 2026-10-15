@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2016-12_02",
+  "meta": {
+    "title": "2016年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2016-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1675512
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2016-12/02/dcaec27bc3ffe4d87031c35fd3405ffc.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 40740,
+      "audio_end_ms": 476940,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 40740,
+          "audio_end_ms": 238860,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "They were proud of their cuisine.",
+                "B": "They were particular about food.",
+                "C": "They were all good at cooking.",
+                "D": "They were fond of bacon and eggs."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 165240,
+              "audio_end_ms": 182040
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "His parents.",
+                "B": "His friends.",
+                "C": "His parents'friends.",
+                "D": "His schoolmates."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 182040,
+              "audio_end_ms": 201100
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "No one of the group ate it.",
+                "B": "It was a little overcooked.",
+                "C": "No tea was served with the meal.",
+                "D": "It was the real English breakfast."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 201100,
+              "audio_end_ms": 220360
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It was full of excitement.",
+                "B": "It was rather disappointing.",
+                "C": "It was a risky experience.",
+                "D": "It was really extraordinary."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 220360,
+              "audio_end_ms": 238860
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 238860,
+          "audio_end_ms": 476940,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "The woman's earnings over the years.",
+                "B": "The key to running a shop at a low cost.",
+                "C": "The business success of the woman's shop.",
+                "D": "The woman's relationship with other shops."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 369160,
+              "audio_end_ms": 386760
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Keep down its expenses.",
+                "B": "Expand its business scale.",
+                "C": "Improve its customer service.",
+                "D": "Upgrade the goods it sells."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 386760,
+              "audio_end_ms": 404980
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They are in great demand.",
+                "B": "They are delivered free of charge.",
+                "C": "They are very-popular with the local residents.",
+                "D": "They are sold at lower prices than in other shops."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 404980,
+              "audio_end_ms": 423620
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "To maintain friendly relationships with other shops.",
+                "B": "To avoid being put out of business in competition.",
+                "C": "To attract more customers in the neighborhood.",
+                "D": "To follow the custom of the local shopkeepers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 423620,
+              "audio_end_ms": 476940
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 476940,
+      "audio_end_ms": 918160,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 476940,
+          "audio_end_ms": 681100,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "They are on the verge of extinction because of pollution.",
+                "B": "They carry plant seeds and spread them to faraway places.",
+                "C": "They deliver pollutants from the ocean to their nesting sites.",
+                "D": "They can be used to deliver messages in times of emergency."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 602980,
+              "audio_end_ms": 622460
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They originate from Devon Island in the Arctic area.",
+                "B": "They migrate to the Arctic Circle during the summer.",
+                "C": "They have the ability to survive in extreme weathers.",
+                "D": "They travel as far as 400 kilometers in search of food."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 622460,
+              "audio_end_ms": 641760
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "They had become more poisonous.",
+                "B": "They were carried by the wind.",
+                "C": "They poisoned some of the fulmars.",
+                "D": "They were less than on the continent."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 641760,
+              "audio_end_ms": 662200
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "The effects of the changing climate on Arctic seabirds.",
+                "B": "The harm Arctic seabirds may cause to humans.",
+                "C": "The diminishing colonies for Arctic seabirds.",
+                "D": "The threats humans pose to Arctic seabirds."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 662200,
+              "audio_end_ms": 681100
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 681100,
+          "audio_end_ms": 918160,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "It has remained basically the same.",
+                "B": "It has become better understood.",
+                "C": "It has been exaggerated.",
+                "D": "It has decreased."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 824200,
+              "audio_end_ms": 845800
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It is now the second leading cause of death for centenarians.",
+                "B": "It develops more easily in centenarians not actively engaged.",
+                "C": "It calls for more intensive research.",
+                "D": "It has had no effective cure so far."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 845800,
+              "audio_end_ms": 864700
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "They cherish their life more than ever.",
+                "B": "Their minds fall before their bodies do.",
+                "C": "Their quality of life deteriorates rapidly.",
+                "D": "They care more about their physical health."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 864700,
+              "audio_end_ms": 918160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 918160,
+      "audio_end_ms": 1675512,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 918160,
+          "audio_end_ms": 1156420,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "They form the basis on which he builds his theory of love.",
+                "B": "They were carried out over a period of some thirty years.",
+                "C": "They were done by his former colleague at Yale.",
+                "D": "They are focused more on attraction than love."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1097000,
+              "audio_end_ms": 1117060
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "The relationship cannot last long if no passion is involved.",
+                "B": "It is not love if you don't wish to maintain the relationship.",
+                "C": "Romance is just impossible without mutual understanding.",
+                "D": "Intimacy is essential but not absolutely indispensable to love."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1117060,
+              "audio_end_ms": 1134940
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Whether it is true love without commitment.",
+                "B": "Which of them is considered most important.",
+                "C": "How the relationship is to be defined if any one is missing.",
+                "D": "When the absence of any one doesn't affect the relationship."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1134940,
+              "audio_end_ms": 1156420
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1156420,
+          "audio_end_ms": 1422480,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "The history of social work.",
+                "B": "Social work as a profession.",
+                "C": "Academic degrees required of social work applicants.",
+                "D": "The aim of the National Association of Social Workers."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1346840,
+              "audio_end_ms": 1364780
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "They try to change people's social behavior.",
+                "B": "They raise people's awareness of the environment.",
+                "C": "They create a lot of opportunities for the unemployed.",
+                "D": "They help enhance the well-being of the underprivileged."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1364780,
+              "audio_end_ms": 1382820
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They have all made a difference through their work.",
+                "B": "They are all members of the National Association.",
+                "C": "They all have an academic degree in social work.",
+                "D": "They have all received strict clinical training."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1382820,
+              "audio_end_ms": 1403360
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "Social workers'job options and responsibilities.",
+                "B": "Ways for social workers to meet people's needs.",
+                "C": "The importance of training for social workers.",
+                "D": "The promotion of social workers'social status."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1403360,
+              "audio_end_ms": 1422480
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1422480,
+          "audio_end_ms": 1675512,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "To fight childhood obesity.",
+                "B": "To help disadvantaged kids.",
+                "C": "To urge kids to follow their role models.",
+                "D": "To encourage kids to play more sports."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1612120,
+              "audio_end_ms": 1630900
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They are most effective when appearing on TV.",
+                "B": "They best boost product sales when put online.",
+                "C": "They are becoming more and more prevalent.",
+                "D": "They impress kids more than they do adults."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1630900,
+              "audio_end_ms": 1652080
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Do what they advocate in public.",
+                "B": "Always place kids'interest first.",
+                "C": "Pay attention to their image before children.",
+                "D": "Message positive behaviors at all times."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1652080,
+              "audio_end_ms": 1675512
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2016-12_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "1d6cfdbb2d6ba412f9cacb79536e4ee9b343ea8e32b551f34caea6d22c65d17a",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2016-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2016-12_02/meta.json",
+    "pdf_sha256": "3c892b68d86c29bc8755e79b1b2cbca16bbf6391b5693d0ddc5d280ba9a6fe6e",
+    "meta_sha256": "ea4d942aad1e7939f15e04df09f4987c946457df489c70ff1be67c33e76b56ef",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

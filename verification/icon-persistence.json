@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "Inline SVG splash eliminates cold-start flash and network latency",
+    "Practice session persists lastPaperId and readingSectionMode",
+    "Reloading cold starts safely on dashboard homepage while preserving last practice paper",
+    "Clicking resume on dashboard restores Section A and answers persist across sessions"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "url": "http://82.157.95.75:8080/files/cet6-app.html",
+  "sha256": "94ce69d26491911831dbc803f7272f4c51d4bb87e91a71d521417274ace46c53",
+  "metrics": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "builtinCounts": [
+        {
+          "id": "cet6_lianlian",
+          "count": 6731
+        },
+        {
+          "id": "cet6_xdf_luanxu",
+          "count": 4264
+        },
+        {
+          "id": "cet6_shanguo",
+          "count": 5422
+        }
+      ],
+      "learnedId": "cet6_lianlian_00001",
+      "customWord": "word_00001",
+      "isolatedProgress": true,
+      "isolatedDaily": true,
+      "unfinishedSessionRetained": true,
+      "reloadRetainsBook": true,
+      "pasteImport": true,
+      "csvUpload": true,
+      "jsonUpload": true,
+      "invalidImportAtomic": true,
+      "activeDeletionScoped": true,
+      "missingCustomFallback": true,
+      "youdaoRecording": true,
+      "responsiveWidths": [
+        320,
+        390,
+        1280
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "builtinCounts": [
+        {
+          "id": "cet6_lianlian",
+          "count": 6731
+        },
+        {
+          "id": "cet6_xdf_luanxu",
+          "count": 4264
+        },
+        {
+          "id": "cet6_shanguo",
+          "count": 5422
+        }
+      ],
+      "learnedId": "cet6_lianlian_00001",
+      "customWord": "word_00001",
+      "isolatedProgress": true,
+      "isolatedDaily": true,
+      "unfinishedSessionRetained": true,
+      "reloadRetainsBook": true,
+      "pasteImport": true,
+      "csvUpload": true,
+      "jsonUpload": true,
+      "invalidImportAtomic": true,
+      "activeDeletionScoped": true,
+      "missingCustomFallback": true,
+      "youdaoRecording": true,
+      "responsiveWidths": [
+        320,
+        390,
+        1280
+      ]
+    },
+    {
+      "loadFailureRollback": {
+        "ok": false,
+        "before": "dxyqi",
+        "after": "dxyqi",
+        "error": "词书暂时无法读取，请重试。",
+        "stored": null
+      },
+      "latestSwitchWins": {
+        "results": [
+          false,
+          true
+        ],
+        "active": "cet6_xdf_luanxu",
+        "book": "cet6_xdf_luanxu",
+        "stored": "cet6_xdf_luanxu"
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2023-06_01",
+  "meta": {
+    "title": "2023年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2023-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1652076
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2023-06/01/6ac0886c52e6366fa2d6a5373ee718cf.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 34690,
+      "audio_end_ms": 472770,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 34690,
+          "audio_end_ms": 233400,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It was spacious and tranquil.",
+                "B": "It was warm and comfortable.",
+                "C": "It was shabby and solitary.",
+                "D": "It was tiny and noisy."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 158380,
+              "audio_end_ms": 176800
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "She no longer hates people talking loudly in the dorm.",
+                "B": "She misses her roommates she used to complain about.",
+                "C": "She begins to enjoy the movies she once found irritating.",
+                "D": "She finds the crowded dorm as cozy as her new apartment."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 176800,
+              "audio_end_ms": 195110
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "He found the apartment perfectly furnished.",
+                "B": "He had a feeling of despair and frustration.",
+                "C": "He had a similar feeling to the woman’s.",
+                "D": "He felt the new place was like paradise."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 195110,
+              "audio_end_ms": 215400
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Go to see the woman’s apartment.",
+                "B": "Make a phone call to his parents.",
+                "C": "Buy some furniture for the woman.",
+                "D": "Decorate the woman’s apartment."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 215400,
+              "audio_end_ms": 233400
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 233400,
+          "audio_end_ms": 472770,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He works as a literary critic.",
+                "B": "He hosts an educational program.",
+                "C": "He has initiated a university reform.",
+                "D": "He has published a book recently."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 371230,
+              "audio_end_ms": 389370
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It fails to keep up with the radical changes of society.",
+                "B": "It fails to ensure universities get sufficient resources.",
+                "C": "It has not prepared young people for the job market.",
+                "D": "It has not fostered the growth of the arts disciplines."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 389370,
+              "audio_end_ms": 409870
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "More of the budget should go to science and technology.",
+                "B": "The underfunded music discipline should be prioritized.",
+                "C": "Subdisciplines like sculpture should get more funding.",
+                "D": "Literature should get as much funding as engineering."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 409870,
+              "audio_end_ms": 428520
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Build a prosperous nation.",
+                "B": "Make skilled professionals.",
+                "C": "Create ingenious artists.",
+                "D": "Cultivate better citizens."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 428520,
+              "audio_end_ms": 472770
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 472770,
+      "audio_end_ms": 911460,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 472770,
+          "audio_end_ms": 652430,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is quite common.",
+                "B": "It is rarely noticed.",
+                "C": "It seldom annoys people.",
+                "D": "It occurs when one is alone."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 594690,
+              "audio_end_ms": 614500
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Seeing things in black and white.",
+                "B": "Engaging in regular contemplation.",
+                "C": "Having a special understanding of creativity.",
+                "D": "Knowing how to make their mental batteries work."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 614500,
+              "audio_end_ms": 633430
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Engaging in intense activity.",
+                "B": "Fantasizing in one’s down time.",
+                "C": "Working on a particular project.",
+                "D": "Reflecting during one’s relaxation."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 633430,
+              "audio_end_ms": 652430
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 652430,
+          "audio_end_ms": 911460,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "Farmers helped Native Americans grow crops.",
+                "B": "There were expansive university campuses.",
+                "C": "There existed post offices.",
+                "D": "Migrants found gold there."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 804420,
+              "audio_end_ms": 823520
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It helped to boost the economy in the American West.",
+                "B": "It provided job opportunities for many gold seekers.",
+                "C": "It extended the influence of the federal government.",
+                "D": "It kept people in the deserts and plains connected."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 823520,
+              "audio_end_ms": 843430
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It employed Native Americans to work as postmen.",
+                "B": "It commissioned private wagons to carry the mail.",
+                "C": "It subsidized the locals who acted as postmasters.",
+                "D": "It centralized postal services in its remote areas."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 843430,
+              "audio_end_ms": 864710
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "He analyzed interactive maps of mail routes.",
+                "B": "He read a large collection of books on the topic.",
+                "C": "He examined its historical trends with data science.",
+                "D": "He collected data about its impact on local business."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 864710,
+              "audio_end_ms": 911460
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 911460,
+      "audio_end_ms": 1652076,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 911460,
+          "audio_end_ms": 1148450,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Higher levels of anxiety may improve people’s memory.",
+                "B": "Some experiences are easier to remember than others.",
+                "C": "Most people tend to remember things selectively.",
+                "D": "Simple thing may leave a deep impression on one’s memory."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1092560,
+              "audio_end_ms": 1110800
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "They classified the participants’mindset.",
+                "B": "They showed some photos to the participants.",
+                "C": "They measured the participants’anxiety levels.",
+                "D": "They tested the size of the participants’vocabulary."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1110800,
+              "audio_end_ms": 1129450
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Anxiety has become a serious problem for an increasing number of people.",
+                "B": "Extreme levels of anxiety can adversely affect cognitive performance.",
+                "C": "People diagnosed with anxiety disorder may forget things selectively.",
+                "D": "There is no direct correlation between memory and levels of anxiety."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1129450,
+              "audio_end_ms": 1148450
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1148450,
+          "audio_end_ms": 1391970,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They compare products from different companies before making a choice.",
+                "B": "They get information from other consumers’postings and comments.",
+                "C": "They lose patience when their phone call is not promptly answered.",
+                "D": "They expect to get instantaneous responses to their inquiry."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1334780,
+              "audio_end_ms": 1352780
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Giving them rewards on the spot.",
+                "B": "Broadening their scope of interest.",
+                "C": "Speaking directly to their emotions.",
+                "D": "Focusing on the details of the product."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1352780,
+              "audio_end_ms": 1372290
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Change the rules of the game in the market every year.",
+                "B": "Keep up with the latest technological developments.",
+                "C": "Learn from technological innovators to do business.",
+                "D": "Make greater efforts to build up consumers’confidence."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1372290,
+              "audio_end_ms": 1391970
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1391970,
+          "audio_end_ms": 1652076,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "People have only one social engagement per week.",
+                "B": "Working together enhances friendship.",
+                "C": "Few people have devoted friends.",
+                "D": "Friendships benefit work."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1570100,
+              "audio_end_ms": 1588150
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The impact of friends on people’s self-esteem.",
+                "B": "How supportive friends can be in the workplace.",
+                "C": "How to boost one’s sense of value and worthiness.",
+                "D": "The role of family ties in people’s mental well-being."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1588150,
+              "audio_end_ms": 1609000
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "They show little interest in their friends’work.",
+                "B": "They tend to be much more difficult to make.",
+                "C": "They are more trustworthy and reliable.",
+                "D": "They increase people’s job satisfaction."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1609000,
+              "audio_end_ms": 1629380
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Allow employees to have a flexible work schedule.",
+                "B": "Encourage employees to be friends with colleagues.",
+                "C": "Help employees balance work and family responsibilities.",
+                "D": "Organize activities to nourish friendships outside of work."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1629380,
+              "audio_end_ms": 1652076
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2023-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2023-06_01/meta.json",
+    "pdf_sha256": "1fb42ed5a9f077740d7cb5259b3d1c890d3d9810d216b7fd7139592534a1e9b5",
+    "meta_sha256": "a878cea0a43ec57cd5bb938d937a60184f9408eb5a6ac58dfdc8d3e3c904f855",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

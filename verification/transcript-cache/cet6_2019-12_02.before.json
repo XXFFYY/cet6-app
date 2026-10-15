@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2019-12_02",
+  "meta": {
+    "title": "2019年12月英语六级真题(第2套) 听力理解",
+    "exam_session": "2019-12",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1682913
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2019-12/02/1bef6f4ba45ce8a354d3138fcad3aff1.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 37360,
+      "audio_end_ms": 475320,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 37360,
+          "audio_end_ms": 245480,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It focuses exclusively on jazz.",
+                "B": "It sponsors major jazz concerts.",
+                "C": "It has several branches in London.",
+                "D": "It displays albums by new music talents."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 172580,
+              "audio_end_ms": 190020
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It originated with cowboys.",
+                "B": "Its market has now shrunk.",
+                "C": "Its listeners are mostly young people.",
+                "D": "It remains as widespread as hip hop music."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 190020,
+              "audio_end_ms": 207540
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Its definition is varied and complicated.",
+                "B": "It is still going through experimentation.",
+                "C": "It is frequently accompanied by singing.",
+                "D": "Its style has remained largely unchanged."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 207540,
+              "audio_end_ms": 225040
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Learn to play them.",
+                "B": "Take music lessons.",
+                "C": "Listen to them yourself.",
+                "D": "Consult jazz musicians."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 225040,
+              "audio_end_ms": 245480
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 245480,
+          "audio_end_ms": 475320,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "She paid her mortgage.",
+                "B": "She called on the man.",
+                "C": "She made a business plan.",
+                "D": "She went to the bank."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 375460,
+              "audio_end_ms": 392460
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Her previous debt hadn't been cleared yet.",
+                "B": "Her credit history was considered poor.",
+                "C": "She had apparently asked for too much.",
+                "D": "She didn't pay her mortgage in time."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 392460,
+              "audio_end_ms": 410400
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "Pay a debt long overdue.",
+                "B": "Buy a piece of property.",
+                "C": "Start her own business.",
+                "D": "Check her credit history. 第 1/12页"
+              },
+              "official_answer": "C",
+              "audio_start_ms": 410400,
+              "audio_end_ms": 427920
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Seek advice from an expert about fundraising.",
+                "B": "Ask for smaller loans from different lenders.",
+                "C": "Build up her own finances step by step.",
+                "D": "Revise her business proposal carefully."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 427920,
+              "audio_end_ms": 475320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 475320,
+      "audio_end_ms": 897340,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 475320,
+          "audio_end_ms": 667520,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It is profitable and environmentally friendly.",
+                "B": "It is well located and completely automated.",
+                "C": "It is small and unconventional.",
+                "D": "It is fertile and productive."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 609700,
+              "audio_end_ms": 628240
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "Their urge to make farming more enjoyable.",
+                "B": "Their desire to improve farming equipment.",
+                "C": "Their hope to revitalize traditional farming.",
+                "D": "Their wish to set a new farming standard"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 628240,
+              "audio_end_ms": 648440
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It saves a lot of electricity.",
+                "B": "It needs little maintenance.",
+                "C": "It causes hardly any pollution.",
+                "D": "It loosens soil while weeding."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 648440,
+              "audio_end_ms": 667520
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 667520,
+          "audio_end_ms": 897340,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It has turned certain insects into a new food source.",
+                "B": "It has started to expand business outside the UK.",
+                "C": "It has imported some exotic foods from overseas.",
+                "D": "It has joined hands with Sainsbury's to sell pet insects."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 793780,
+              "audio_end_ms": 813340
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It was really unforgettable.",
+                "B": "It was a pleasant surprise.",
+                "C": "It hurt his throat slightly.",
+                "D": "It made him feel strange. 第 2/12页"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 813340,
+              "audio_end_ms": 832900
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "They are more tasty than beef, chicken or pork.",
+                "B": "They are more nutritious than soups and salads.",
+                "C": "They contain more protein than conventional meats.",
+                "D": "They will soon gain popularity throughout the world."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 832900,
+              "audio_end_ms": 851460
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It is environmentally friendly.",
+                "B": "It is a promising industry.",
+                "C": "It requires new technology.",
+                "D": "It saves huge amounts of labour."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 851460,
+              "audio_end_ms": 897340
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 897340,
+      "audio_end_ms": 1682913,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 897340,
+          "audio_end_ms": 1147760,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "To categorize different types of learners.",
+                "B": "To find out what students prefer to learn.",
+                "C": "To understand the mechanism of the human brain.",
+                "D": "To see if they are inherent traits affecting learning."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1086960,
+              "audio_end_ms": 1106680
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "It was defective.",
+                "B": "It was misguided.",
+                "C": "It was original in design.",
+                "D": "It was thought-provoking."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1106680,
+              "audio_end_ms": 1127160
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Auditory aids are as important as visual aids.",
+                "B": "Visual aids are helpful to all types of learners.",
+                "C": "Reading plain texts is more effective than viewing pictures.",
+                "D": "Scientific concepts are hard to understand without visual aids."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1127160,
+              "audio_end_ms": 1147760
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1147760,
+          "audio_end_ms": 1384660,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Not playing a role in a workplace revolution.",
+                "B": "Not benefiting from free-market capitalism.",
+                "C": "Not earning enough money to provide for the family.",
+                "D": "Not spending enough time on family life and leisure. 第 3/12页"
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1326220,
+              "audio_end_ms": 1345380
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "People would be working only fifteen hours a week now.",
+                "B": "The balance of power in the workplace would change.",
+                "C": "Technological advances would create many new jobs.",
+                "D": "Most workers could afford to have house of their own."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1345380,
+              "audio_end_ms": 1364320
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "Loss of workers'personal dignity.",
+                "B": "Deprivation of workers'creativity.",
+                "C": "Deterioration of workers'mental health.",
+                "D": "Unequal distribution of working hours."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1364320,
+              "audio_end_ms": 1384660
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1384660,
+          "audio_end_ms": 1682913,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "It is the worst managed airport in German history.",
+                "B": "It is now the biggest and busiest airport in Europe.",
+                "C": "It has become something of a joke among Germans.",
+                "D": "It has become a typical symbol of German efficiency."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1600660,
+              "audio_end_ms": 1619520
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "The city's airports are outdated.",
+                "B": "The city had just been reunified.",
+                "C": "The city wanted to boost its economy.",
+                "D": "The city wanted to attract more tourists."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1619520,
+              "audio_end_ms": 1638220
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "The municipal government kept changing hands.",
+                "B": "The construction finn breached the contract.",
+                "C": "Shortage of funding delayed its construction.",
+                "D": "Problems of different kinds kept popping up."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1638220,
+              "audio_end_ms": 1658020
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Tourism industry in Berlin suffers.",
+                "B": "All kinds of equipment gets rusted.",
+                "C": "Huge maintenance costs accumulate.",
+                "D": "Complaints by local residents increase."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1658020,
+              "audio_end_ms": 1682913
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2019-12_02.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "7d339b6845e4e7d19f9a96acb8708bfa002bfb1a6503c854f9c13feff8ae92e3",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2019-12_02/exam.pdf",
+    "meta_file": "papers/cet6_2019-12_02/meta.json",
+    "pdf_sha256": "275015d14d74ee1c3ae426d170a92ee1acbdf89ed57b027abed072a4cec6dd84",
+    "meta_sha256": "889926e632dc8f22d423d7b2f3c3c44208bc211ed11ce1e95f46af1b65244900",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

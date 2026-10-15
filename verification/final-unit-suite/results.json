@@ -1,0 +1,118 @@
+[
+  {
+    "suite": "tests/unit/test_ai_followup.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_audio_session.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_checkin_and_resume.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_checkin_storage.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_confusing_words.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_confusing_words_prose.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_dashboard_loading.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_dashboard_recent_practice.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_dashboard_self_heal.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_key_senses_and_hint.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_listening_explanation.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_long_press.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay_interleaved.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay_rollover.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay_strategy.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay_strict_storage.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_shanbay_three_pass.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_study_audio.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_study_p4.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_study_transition.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_tail_checkin.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_three_pass_storage.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_vocabulary_books.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_vocabulary_ia.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_weakness_analysis.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "tests/unit/test_webaudio.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "scripts/test_ebbinghaus.cjs",
+    "exit": 0
+  },
+  {
+    "suite": "scripts/test_speech.cjs",
+    "exit": 0
+  }
+]

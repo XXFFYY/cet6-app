@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2024-06_02",
+  "meta": {
+    "title": "2024年6月英语六级真题(第2套) 听力理解",
+    "exam_session": "2024-06",
+    "set_num": 2,
+    "has_audio": true,
+    "audio_duration_ms": 1621124
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2024-06/02/0cc9aaf50cc68164ec4b6a17145b2198.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 35430,
+      "audio_end_ms": 458000,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 35430,
+          "audio_end_ms": 223270,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "Reply to the man’s last proposal within a short time.",
+                "B": "Sign the agreement if one small change is made to it.",
+                "C": "Make a sponsorship deal for her client at the meeting.",
+                "D": "Give the man some good news regarding the contract."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 151950,
+              "audio_end_ms": 168800
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "They are becoming impatient.",
+                "B": "They are afraid time is running out.",
+                "C": "They are used to making alterations.",
+                "D": "They are concerned about the details."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 168800,
+              "audio_end_ms": 186840
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "To prevent geographical discrimination.",
+                "B": "To tap the food and beverage market.",
+                "C": "To avoid any conflict of interest.",
+                "D": "To reduce unfair competition."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 186840,
+              "audio_end_ms": 206260
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "It is a potential market for food and beverage.",
+                "B": "It is very attractive for real estate developers.",
+                "C": "It is a negligible market for his company.",
+                "D": "It is very different from other markets."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 206260,
+              "audio_end_ms": 223270
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 223270,
+          "audio_end_ms": 458000,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "They are thrilled by a rare astronomic phenomenon.",
+                "B": "They are celebrating a big event on mountain tops.",
+                "C": "They are enthusiastic about big science-related stories.",
+                "D": "They are joined by astronomers all across North America."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 347790,
+              "audio_end_ms": 367400
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It will be the most formidable of its kind in over a century.",
+                "B": "It will come closest to Earth in more than one hundred years.",
+                "C": "It will eclipse many other such events in human history.",
+                "D": "It will be seen most clearly from Denver’s mountain tops."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 367400,
+              "audio_end_ms": 386130
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "A blur.",
+                "B": "Stars.",
+                "C": "The edge of our galaxy.",
+                "D": "An ordinary flying object."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 386130,
+              "audio_end_ms": 405540
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Use professional equipment.",
+                "B": "Climb to the nearby heights.",
+                "C": "Fix their eyes due north.",
+                "D": "Make use of phone apps."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 405540,
+              "audio_end_ms": 458000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 458000,
+      "audio_end_ms": 881090,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 458000,
+          "audio_end_ms": 654510,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Whether consumers should be warned against ultra-processed foods.",
+                "B": "Whether there is sufficient scientific consensus on dietary guidelines.",
+                "C": "Whether guidelines can form the basis for nutrition advice to consumers.",
+                "D": "Whether food scientists will agree on the concept of ultra-processed foods."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 595090,
+              "audio_end_ms": 613250
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "By the labor cost for the final products.",
+                "B": "By the degree of industrial processing.",
+                "C": "By the extent of chemical alteration.",
+                "D": "By the convention of classification."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 613250,
+              "audio_end_ms": 634060
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Increased consumers’expenses.",
+                "B": "Greater risk of chronic diseases.",
+                "C": "People’s misunderstanding of nutrition.",
+                "D": "Children’s dislike for unprocessed foods."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 634060,
+              "audio_end_ms": 654510
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 654510,
+          "audio_end_ms": 881090,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "They begin to think of the benefits of constraints.",
+                "B": "They try to seek solutions from creative people.",
+                "C": "They try hard to maximize their mental energy.",
+                "D": "They begin to see the world in a different way."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 782610,
+              "audio_end_ms": 801940
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "It is characteristic of all creative people.",
+                "B": "It is essential to pushing society forward.",
+                "C": "It is a creative person’s response to limitation.",
+                "D": "It is an impetus to socio-economic development."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 801940,
+              "audio_end_ms": 819220
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "Scarcity or abundance of resources has little impact on people’s creativity.",
+                "B": "Innovative people are not constrained in connecting unrelated concepts.",
+                "C": "People have no incentive to use available resources in new ways.",
+                "D": "Creative people tend to consume more available resources."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 819220,
+              "audio_end_ms": 838710
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It is key to a company’s survival.",
+                "B": "It shapes and focuses problems.",
+                "C": "It is essential to meeting challenges.",
+                "D": "It thrives best when constrained."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 838710,
+              "audio_end_ms": 881090
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 881090,
+      "audio_end_ms": 1621124,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 881090,
+          "audio_end_ms": 1117000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Because they are learned.",
+                "B": "Because they come naturally.",
+                "C": "Because they have to be properly personalized.",
+                "D": "Because there can be more effective strategies."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1058390,
+              "audio_end_ms": 1078400
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "The extent of difference and of similarity between the two sides.",
+                "B": "The knowledge of the specific expectation the other side holds.",
+                "C": "The importance of one’s goals and of the relationship.",
+                "D": "The approaches one adopts to conflict management."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1078400,
+              "audio_end_ms": 1097290
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "The fox.",
+                "B": "The owl.",
+                "C": "The shark.",
+                "D": "The turtle."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1097290,
+              "audio_end_ms": 1117000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1117000,
+          "audio_end_ms": 1358930,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "Help save species from extinction and boost human health.",
+                "B": "Understand how plants and animals perished over the past.",
+                "C": "Help gather information publicly available to researchers.",
+                "D": "Find out the cause of extinction of Britain’s 66,000 species."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1299000,
+              "audio_end_ms": 1319030
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It was once dominated by dinosaurs.",
+                "B": "It has entered the sixth mass extinction.",
+                "C": "Its prospects depend on future human behaviour.",
+                "D": "Its climate change is aggravated by humans."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1319030,
+              "audio_end_ms": 1337040
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It dwarfs all other efforts to conserve, protect and restore biodiversity on earth.",
+                "B": "It is costly to get started and requires the joint efforts of thousands of scientists.",
+                "C": "It can help to bring back the large numbers of plants and animals that have gone extinct.",
+                "D": "It is the most exciting, most relevant, most timely and most internationally inspirational."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1337040,
+              "audio_end_ms": 1358930
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1358930,
+          "audio_end_ms": 1621124,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Cultural identity.",
+                "B": "Social evolution.",
+                "C": "The Copernican revolution.",
+                "D": "Human individuality."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1535720,
+              "audio_end_ms": 1554430
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "It is a delusion to be disposed of.",
+                "B": "It is prevalent even among academics.",
+                "C": "It is a myth spread by John Donne’s poem.",
+                "D": "It is rooted in the mindset of the 17th century."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1554430,
+              "audio_end_ms": 1576520
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "He believes in Copernican philosophical doctrines about the universe.",
+                "B": "He has gained ample scientific evidence at the University of Reading.",
+                "C": "He has found that our inner self and material self are interconnected.",
+                "D": "He contends most of our body cells can only live a few days or weeks."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1576520,
+              "audio_end_ms": 1596490
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "By coming to see how disruptive such problems have got to be.",
+                "B": "By realising that we all can do our own bit in such endeavours.",
+                "C": "By becoming aware that we are part of a bigger world.",
+                "D": "By making joint efforts resolutely and persistently."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1596490,
+              "audio_end_ms": 1621124
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2024-06_02/exam.pdf",
+    "meta_file": "papers/cet6_2024-06_02/meta.json",
+    "pdf_sha256": "6421b2600cfc8ff3556583c6b78fa3a3e1ebd39ac553b55f75735a086e5233c7",
+    "meta_sha256": "065624214262a9f671959390ade846344cd6a648ff12deb39ee026e4ef2ba4bc",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

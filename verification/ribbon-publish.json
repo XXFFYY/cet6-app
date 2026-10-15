@@ -1,0 +1,24 @@
+{
+  "backup": "/tmp/cet6-before-remove-clue-button-20261007-193303.tar.gz",
+  "dist_sha256": "1aa25d009894e5bd19dd1a91fb435a69eb05f35cb5ea671c34b023def8b4da6f",
+  "files": [
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "sha256": "1aa25d009894e5bd19dd1a91fb435a69eb05f35cb5ea671c34b023def8b4da6f"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "1aa25d009894e5bd19dd1a91fb435a69eb05f35cb5ea671c34b023def8b4da6f"
+    },
+    {
+      "file": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "sha256": "1aa25d009894e5bd19dd1a91fb435a69eb05f35cb5ea671c34b023def8b4da6f"
+    }
+  ]
+}

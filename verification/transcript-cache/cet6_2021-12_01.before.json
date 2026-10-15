@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-12_01",
+  "meta": {
+    "title": "2021年12月英语六级真题(第1套) 听力理解",
+    "exam_session": "2021-12",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1574968
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-12/01/9f5e6f4bf03b15030e358df9e52d614a.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 33603,
+      "audio_end_ms": 454200,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 33603,
+          "audio_end_ms": 221600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He was enjoying his holiday.",
+                "B": "He was recovering in hospital.",
+                "C": "He was busy writing his essays.",
+                "D": "He was fighting a throat infection."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 150300,
+              "audio_end_ms": 169020
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "He broke his wrist.",
+                "B": "He lost his antibiotics.",
+                "C": "He slipped on ice and fell.",
+                "D": "He was laughed at by some girls."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 169020,
+              "audio_end_ms": 187250
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "Tum to her father for help.",
+                "B": "Call the repair shop to fix it.",
+                "C": "Ask the manufacturer for repairs.",
+                "D": "Replace it with a brand-new one."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 187250,
+              "audio_end_ms": 205480
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Help David retrieve his essays.",
+                "B": "Introduce David to her parents.",
+                "C": "Offer David some refreshments.",
+                "D": "Accompany David to his home."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 205480,
+              "audio_end_ms": 221600
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 221600,
+          "audio_end_ms": 454200,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "She is a critic of works on military affairs.",
+                "B": "She is an acclaimed hostess of Book Talk.",
+                "C": "She is a researcher of literary genres.",
+                "D": "She is a historian of military history."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 356700,
+              "audio_end_ms": 373770
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "It is about the military history of Europe.",
+                "B": "It is set in the 18th and 19th centuries.",
+                "C": "It is her fifth book of military history.",
+                "D": "It is a war novel set in the future."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 373770,
+              "audio_end_ms": 391300
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "She visited soldiers'wives and mothers.",
+                "B": "She conducted surveys of many soldiers.",
+                "C": "She met a large number of soldiers in person.",
+                "D": "She looked into the personal lives of soldiers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 391300,
+              "audio_end_ms": 408970
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "She doesn't have much freedom for imagination.",
+                "B": "It is not easy to make her readers believe in her.",
+                "C": "It is difficult to attract young readers.",
+                "D": "She has to combine fact with fiction."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 408970,
+              "audio_end_ms": 454200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 454200,
+      "audio_end_ms": 841760,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 454200,
+          "audio_end_ms": 624900,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "Santa Claus.",
+                "B": "A polar bear.",
+                "C": "Cocoa seeds.",
+                "D": "A glass bottle."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 567510,
+              "audio_end_ms": 587070
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "To attract customer attention.",
+                "B": "To keep up with the times.",
+                "C": "To combat counterfeits.",
+                "D": "To promote its sales."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 587070,
+              "audio_end_ms": 605820
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "It resembles a picture in the encyclopedia.",
+                "B": "It appears in the shape of a cocoa seed.",
+                "C": "It has the drink's logo in the middle.",
+                "D": "It displays the image of Santa Claus."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 605820,
+              "audio_end_ms": 624900
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 624900,
+          "audio_end_ms": 841760,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "It often occurs among commuters.",
+                "B": "It promotes mutual understanding.",
+                "C": "It improves their mood considerably.",
+                "D": "It takes a great deal of effort to sustain."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 739290,
+              "audio_end_ms": 757800
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "Social anxiety.",
+                "B": "Excessive caution.",
+                "C": "Lack of social skills.",
+                "D": "Preference for solitude."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 757800,
+              "audio_end_ms": 777340
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "People usually regard it as an unforgettable lesson.",
+                "B": "Human brains tend to dwell on negative events.",
+                "C": "Negative events often hurt people deeply.",
+                "D": "People generally resent being rejected."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 777340,
+              "audio_end_ms": 796740
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Contagious.",
+                "B": "Temporary.",
+                "C": "Unpredictable.",
+                "D": "Measurable."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 796740,
+              "audio_end_ms": 841760
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 841760,
+      "audio_end_ms": 1574968,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 841760,
+          "audio_end_ms": 1088000,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "It depends heavily on tourism.",
+                "B": "It is flourishing in foreign trade.",
+                "C": "It is mainly based on agriculture.",
+                "D": "It relies chiefly on mineral export."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1030589,
+              "audio_end_ms": 1049860
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Tobacco.",
+                "B": "Bananas.",
+                "C": "Coffee.",
+                "D": "Sugar."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1049860,
+              "audio_end_ms": 1068560
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "They toil on farms.",
+                "B": "They live a poor life.",
+                "C": "They live in Spanish-style houses.",
+                "D": "They hire people to do housework."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1068560,
+              "audio_end_ms": 1088000
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1088000,
+          "audio_end_ms": 1321680,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "They will be more demanding of their next generation.",
+                "B": "They will end up lonely, dependent and dissatisfied.",
+                "C": "They will experience more setbacks than successes.",
+                "D": "They will find it difficult to get along with others."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1262070,
+              "audio_end_ms": 1281650
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "Failure to pay due attention to their behavior.",
+                "B": "Unwillingness to allow them to play with toys.",
+                "C": "Unwillingness to satisfy their wishes immediately.",
+                "D": "Failure to spend sufficient quality time with them."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1281650,
+              "audio_end_ms": 1302060
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It will enable them to learn from mistakes.",
+                "B": "It will help them to handle disappointment.",
+                "C": "It will do much good to their mental health.",
+                "D": "It will build their ability to endure hardships"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1302060,
+              "audio_end_ms": 1321680
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1321680,
+          "audio_end_ms": 1574968,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "Failing to make sufficient preparations.",
+                "B": "Looking away from the hiring manager.",
+                "C": "Saying the wrong thing at the wrong time.",
+                "D": "Making a wrong judgment of the interview."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1493110,
+              "audio_end_ms": 1512270
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "Complaining about their previous job.",
+                "B": "Inquiring about their salary to be paid.",
+                "C": "Exaggerating their academic background.",
+                "D": "Understating their previous achievements."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1512270,
+              "audio_end_ms": 1532260
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Those who have both skill and experience.",
+                "B": "Those who get along well with colleagues.",
+                "C": "Those who take initiative in their work.",
+                "D": "Those who are loyal to their managers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1532260,
+              "audio_end_ms": 1551240
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Ability to shoulder new responsibilities.",
+                "B": "Experience of performing multiple roles.",
+                "C": "Readiness to work to flexible schedules.",
+                "D": "Skills to communicate with colleagues."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1551240,
+              "audio_end_ms": 1574968
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-12_01/exam.pdf",
+    "meta_file": "papers/cet6_2021-12_01/meta.json",
+    "pdf_sha256": "6596d24264f19ce8fb45fd0c6aa2ea65809903e3a1f800f3bd9b0809d69d0806",
+    "meta_sha256": "819745e9589ad2ed885e274973612083874d3bcb3cf66988464560d74df45e86",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

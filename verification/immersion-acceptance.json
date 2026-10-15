@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "completedAt": "2026-10-10T01:18:08.586253+00:00",
+  "deployedURL": "http://82.157.95.75:8080/files/cet6-app.html",
+  "features": [
+    "reading/listening immersion",
+    "180ms bottom-navigation transition",
+    "typed navigation history",
+    "dynamic source labels",
+    "library filters and scroll restoration",
+    "late loads do not redirect",
+    "cold-start session preservation"
+  ],
+  "build": {
+    "typescript": "passed",
+    "singleFileHTMLBytes": 4336411,
+    "gzipKB": 1302.56,
+    "viteBuildSeconds": 8.97,
+    "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+  },
+  "acceptance": {
+    "localChecks": 28,
+    "publishedChecks": 28,
+    "localFlows": 33,
+    "publishedFlows": 33,
+    "viewports": [
+      "320x740",
+      "390x844",
+      "1280x850"
+    ],
+    "reclaimedWorkspacePx": 71,
+    "libraryBottomScrollErrorPx": 0,
+    "pageErrors": 0,
+    "consoleErrors": 0,
+    "translationAPI": "fixed test responses; live translation is outside navigation acceptance"
+  },
+  "regression": {
+    "listeningScrubChecks": 9,
+    "persistenceChecks": 4
+  },
+  "http": [
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-app.html",
+      "status": 200,
+      "bytes": 4336411,
+      "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+    },
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "status": 200,
+      "bytes": 4336411,
+      "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+    },
+    {
+      "url": "http://127.0.0.1:8080/files/cet6-master-demo.html",
+      "status": 200,
+      "bytes": 4336411,
+      "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+    },
+    {
+      "url": "http://82.157.95.75:8080/files/cet6-app.html",
+      "status": 200,
+      "bytes": 4336411,
+      "sha256": "00c71c0cf7654f968a88152e20a3fa63e08dad13ffc35fbb23dccda87a7caf0b"
+    }
+  ],
+  "deploymentBackup": "/home/ubuntu/cet6-data/ground_truth/backups/20261010-011713-web",
+  "originalDeploymentBackup": "/home/ubuntu/cet6-data/ground_truth/backups/20261010-011423-web",
+  "gateway": {
+    "before": {
+      "MainPID": "73758",
+      "NRestarts": "13",
+      "ActiveEnterTimestamp": "Fri 2026-10-09 12:59:16 CST"
+    },
+    "after": {
+      "MainPID": "73758",
+      "NRestarts": "13",
+      "ActiveEnterTimestamp": "Fri 2026-10-09 12:59:16 CST"
+    },
+    "restarted": false
+  },
+  "script": "scripts/verify_immersion_flow.cjs",
+  "details": [
+    "verification/immersion-local.json",
+    "verification/immersion-published.json",
+    "verification/immersion-deployment.json",
+    "verification/immersion-http.json",
+    "docs/immersion-navigation.md"
+  ]
+}

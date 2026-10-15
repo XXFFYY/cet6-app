@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cet6_lianlian",
+    "file": "book_cet6_lianlian_6731.json",
+    "source": "https://raw.githubusercontent.com/busiyiworld/maimemo-export/main/exported/translation/%E6%81%8B%E7%BB%83%E6%9C%89%E8%AF%8D%E5%85%AD%E7%BA%A7%E8%AF%8D%E6%B1%87.csv",
+    "sourceSha256": "35a36d0e8d2b2ffb44c71eea25db8e5e419f4dd60e18089abc41224948100d8a",
+    "entries": 6731,
+    "uniqueWords": 6682,
+    "sha256": "f5d4cd2c5967a7f6d6c2321fbe5aa494d10814a9de35806d32162578b7f68326"
+  },
+  {
+    "id": "cet6_xdf_luanxu",
+    "file": "book_cet6_xdf_luanxu_4264.json",
+    "source": "https://raw.githubusercontent.com/busiyiworld/maimemo-export/main/exported/translation/%E5%85%AD%E7%BA%A7%E8%AF%8D%E6%B1%87%E4%B9%B1%E5%BA%8F%E7%89%88.csv",
+    "sourceSha256": "7fcfe62c53bc58d17c7e495d36dd7366ec9fe41ecec2bdcce4a60ceba69fef44",
+    "entries": 4264,
+    "uniqueWords": 4018,
+    "sha256": "8ebd776b233a7632b60a53785970b2f5365881a4553a9f3520fa3797457ebbac"
+  },
+  {
+    "id": "cet6_shanguo",
+    "file": "book_cet6_shanguo_5422.json",
+    "source": "https://raw.githubusercontent.com/busiyiworld/maimemo-export/main/exported/translation/%E5%85%AD%E7%BA%A7%E8%AF%8D%E6%B1%87%E9%97%AA%E8%BF%87.csv",
+    "sourceSha256": "2f232dad9b30f0b6a88843773da388ca0a0b843d4fffc854400e6813c620e84f",
+    "entries": 5422,
+    "uniqueWords": 5356,
+    "sha256": "ba7294d4daa5dcff114c7dba0511ad763030deccbe2c4b53de0e1048eab57f4b"
+  }
+]

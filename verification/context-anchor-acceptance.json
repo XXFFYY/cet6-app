@@ -1,0 +1,167 @@
+{
+  "passed": true,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "sha256": "6e525ca0e14180e6beded98befe907883c648b62ba376774e3c1359996a9dfe7",
+  "checks": [
+    "no-preference: final reading evidence sentence anchors in screen 15–35%, visible area ~22%; full sheet collapses, clue pulse survives",
+    "no-preference: native audio follows at 36%; scroll-away stays free, scroll-back automatically resumes and snaps",
+    "no-preference: held touch blocks reattachment; touch end resumes; paused playback stays free, manual resume still works",
+    "no-preference: first/last sentence clamp to natural 8px/24px padding; sheet layout remains stable",
+    "reduce: final reading evidence sentence anchors in screen 15–35%, visible area ~22%; full sheet collapses, clue pulse survives",
+    "reduce: native audio follows at 36%; scroll-away stays free, scroll-back automatically resumes and snaps",
+    "reduce: held touch blocks reattachment; touch end resumes; paused playback stays free, manual resume still works",
+    "reduce: first/last sentence clamp to natural 8px/24px padding; sheet layout remains stable"
+  ],
+  "metrics": [
+    {
+      "reducedMotion": "no-preference",
+      "reading": "half",
+      "top": 168.53125,
+      "bottom": 250,
+      "screenRatio": 0.1996815758293839,
+      "visibleRatio": 0.22009615384615386,
+      "sheetTop": 422,
+      "scrollTop": 2048,
+      "paddingBottom": "675.5px",
+      "mode": "question-bottom-sheet mode-half"
+    },
+    {
+      "reducedMotion": "no-preference",
+      "reading": "full-to-half",
+      "top": 168.53125,
+      "bottom": 250,
+      "screenRatio": 0.1996815758293839,
+      "visibleRatio": 0.22009615384615386,
+      "sheetTop": 422,
+      "scrollTop": 2048,
+      "paddingBottom": "675.5px",
+      "mode": "question-bottom-sheet mode-half"
+    },
+    {
+      "reducedMotion": "no-preference",
+      "listening": "automatic",
+      "sentenceId": 18,
+      "listHeight": 354,
+      "ratio": 0.3774717514124294,
+      "top": 509,
+      "bottom": 594.5625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 962
+    },
+    {
+      "reducedMotion": "no-preference",
+      "listening": "automatic-recovery",
+      "sentenceId": 18,
+      "listHeight": 354,
+      "ratio": 0.3605225988700565,
+      "top": 503,
+      "bottom": 588.5625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 968
+    },
+    {
+      "reducedMotion": "no-preference",
+      "listening": "edge-sentence",
+      "sentenceId": 1,
+      "listHeight": 354,
+      "ratio": 0.022598870056497175,
+      "top": 383.375,
+      "bottom": 443.375,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 0
+    },
+    {
+      "reducedMotion": "no-preference",
+      "listening": "edge-sentence",
+      "sentenceId": 43,
+      "listHeight": 354,
+      "ratio": 0.7595338983050848,
+      "top": 644.25,
+      "bottom": 706.625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 2542
+    },
+    {
+      "reducedMotion": "reduce",
+      "reading": "half",
+      "top": 168.53125,
+      "bottom": 250,
+      "screenRatio": 0.1996815758293839,
+      "visibleRatio": 0.22009615384615386,
+      "sheetTop": 422,
+      "scrollTop": 2048,
+      "paddingBottom": "675.5px",
+      "mode": "question-bottom-sheet mode-half"
+    },
+    {
+      "reducedMotion": "reduce",
+      "reading": "full-to-half",
+      "top": 168.53125,
+      "bottom": 250,
+      "screenRatio": 0.1996815758293839,
+      "visibleRatio": 0.22009615384615386,
+      "sheetTop": 422,
+      "scrollTop": 2048,
+      "paddingBottom": "675.5px",
+      "mode": "question-bottom-sheet mode-half"
+    },
+    {
+      "reducedMotion": "reduce",
+      "listening": "automatic",
+      "sentenceId": 18,
+      "listHeight": 354,
+      "ratio": 0.3605225988700565,
+      "top": 503,
+      "bottom": 588.5625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 968
+    },
+    {
+      "reducedMotion": "reduce",
+      "listening": "automatic-recovery",
+      "sentenceId": 18,
+      "listHeight": 354,
+      "ratio": 0.3605225988700565,
+      "top": 503,
+      "bottom": 588.5625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 968
+    },
+    {
+      "reducedMotion": "reduce",
+      "listening": "edge-sentence",
+      "sentenceId": 1,
+      "listHeight": 354,
+      "ratio": 0.022598870056497175,
+      "top": 383.375,
+      "bottom": 443.375,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 0
+    },
+    {
+      "reducedMotion": "reduce",
+      "listening": "edge-sentence",
+      "sentenceId": 43,
+      "listHeight": 354,
+      "ratio": 0.7567090395480226,
+      "top": 643.25,
+      "bottom": 705.625,
+      "listTop": 375.375,
+      "listBottom": 729,
+      "scrollTop": 2543
+    }
+  ],
+  "errors": [],
+  "audio": "native HTMLMediaElement with seekable PCM fixture",
+  "ai": "deterministic explanation fixture, real article and transcript DOM"
+}

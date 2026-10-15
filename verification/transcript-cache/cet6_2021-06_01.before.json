@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2021-06_01",
+  "meta": {
+    "title": "2021年6月英语六级真题(第1套) 听力理解",
+    "exam_session": "2021-06",
+    "set_num": 1,
+    "has_audio": true,
+    "audio_duration_ms": 1690135
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2021-06/01/f36f61a93081f71be67fe2e37eab5dc3.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 42300,
+      "audio_end_ms": 476400,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 42300,
+          "audio_end_ms": 239600,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "He is going to leave his present job.",
+                "B": "He is going to attend a job interview.",
+                "C": "He will meet his new manager in two weeks.",
+                "D": "He will tell the management how he really feels."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 164080,
+              "audio_end_ms": 181630
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "It should be carefully analyzed.",
+                "B": "It should be kept private.",
+                "C": "It can be quite useful to senior managers.",
+                "D": "It can improve interviewees'job prospects."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 181630,
+              "audio_end_ms": 200580
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "It may do harm to his fellow employees.",
+                "B": "It may displease his immediate.superiors.",
+                "C": "It may adversely affect his future career prospects.",
+                "D": "It may leave a negative impression on the interviewer."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 200580,
+              "audio_end_ms": 222550
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Pour out his frustrations on a rate-your-employer website.",
+                "B": "Network with his close friends to find a better employer.",
+                "C": "Do some practice for the exit interview.",
+                "D": "Prepare a comprehensive exit report."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 222550,
+              "audio_end_ms": 239600
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 239600,
+          "audio_end_ms": 476400,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "Her career as a botanist.",
+                "B": "Her latest documentary.",
+                "C": "Her month-long expedition.",
+                "D": "Her unsuccessful journey."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 371800,
+              "audio_end_ms": 389580
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "She was caught in a hurricane.",
+                "B": "She had to live like a vegetarian.",
+                "C": "She suffered from water shortage.",
+                "D": "She had to endure many hardships."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 389580,
+              "audio_end_ms": 408970
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They could no longer bear the humidity.",
+                "B": "They had no more food in the canoe.",
+                "C": "A flood was approaching.",
+                "D": "A hurricane was coming."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 408970,
+              "audio_end_ms": 429000
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "It was memorable.",
+                "B": "It was unbearable.",
+                "C": "It was fruitful.",
+                "D": "It was uneventful. '."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 429000,
+              "audio_end_ms": 476400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 476400,
+      "audio_end_ms": 900550,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 476400,
+          "audio_end_ms": 669520,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It ensures the accuracy of their arguments.",
+                "B": "It diminishes laymen's interest in science.",
+                "C": "It hurts laymen's dignity and self-esteem.",
+                "D": "It makes their expressions more explicit."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 608820,
+              "audio_end_ms": 628000
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "They will see the complexity of science.",
+                "B": "They feel great respect towards scientists.",
+                "C": "They tend to disbelieve the actual science.",
+                "D": "They can learn to communicate with scientists."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 628000,
+              "audio_end_ms": 649690
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Explain all the jargon terms.",
+                "B": "Do away with jargon terms.",
+                "C": "Find appropriate topics.",
+                "D": "Stimulate their interest."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 649690,
+              "audio_end_ms": 669520
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 669520,
+          "audio_end_ms": 900550,
+          "questions": [
+            {
+              "number": 12,
+              "options": {
+                "A": "There were oil deposits below a local gassy hill.",
+                "B": "The erupting gas might endanger local children.",
+                "C": "There was oiHeakage-along the Gulf Coast.",
+                "D": "The local gassy hill might start a huge fire."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 795740,
+              "audio_end_ms": 815070
+            },
+            {
+              "number": 13,
+              "options": {
+                "A": "The massive gas underground.",
+                "B": "Their lack of the needed skill.",
+                "C": "Their lack of suitable tools.",
+                "D": "The sand under the hill."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 815070,
+              "audio_end_ms": 834260
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "It was not as effective as he claimed.",
+                "B": "It rendered many oil workers jobless.",
+                "C": "It gave birth to the oil drilling industry.",
+                "D": "It was not popularized until years later."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 834260,
+              "audio_end_ms": 853800
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "It ruined the state's cotton and beef industries.",
+                "B": "It totally destroyed the state's rural landscape.",
+                "C": "It resulted in an oil surplus all over the world.",
+                "D": "It radically transformed the state's economy."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 853800,
+              "audio_end_ms": 900550
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 900550,
+      "audio_end_ms": 1690135,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 900550,
+          "audio_end_ms": 1154980,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "Insufficient motivation.",
+                "B": "Tough regulations.",
+                "C": "Unsuitable jobs.",
+                "D": "Bad managers."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1095270,
+              "audio_end_ms": 1117050
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Ineffective training.",
+                "B": "Toxic company culture.",
+                "C": "Overburdening of managers.",
+                "D": "Lack of regular evaluation."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1117050,
+              "audio_end_ms": 1135820
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "It was based only on the perspective of employees.",
+                "B": "It provided meaningful clues to solving the problem.",
+                "C": "It was conducted from frontline managers'point of view.",
+                "D": "It collected feedback from both employers and employees."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1135820,
+              "audio_end_ms": 1154980
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1154980,
+          "audio_end_ms": 1407600,
+          "questions": [
+            {
+              "number": 19,
+              "options": {
+                "A": "It is expanding at an accelerating speed.",
+                "B": "It is bringing prosperity to the region.",
+                "C": "It is yielding an unprecedented profit.",
+                "D": "It is seeing an automation revolution."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1348510,
+              "audio_end_ms": 1367030
+            },
+            {
+              "number": 20,
+              "options": {
+                "A": "It creates a lot of new jobs.",
+                "B": "It exhausts res<;mrces sooner.",
+                "C": "It causes conflicts between employers and employees.",
+                "D": "It calls for the retraining of unskilled mining workers."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1367030,
+              "audio_end_ms": 1386170
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "They will wait to see its effect.",
+                "B": "They welcome it with open arms.",
+                "C": "They accept it with reservations.",
+                "D": "They are strongly opposed to it."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1386170,
+              "audio_end_ms": 1407600
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1407600,
+          "audio_end_ms": 1690135,
+          "questions": [
+            {
+              "number": 22,
+              "options": {
+                "A": "They have experienced a gradual decline since the year of 2017.",
+                "B": "Their annual death rate is about twice that of the global average.",
+                "C": "They kill more people than any infectious disease.",
+                "D": "Their cost to the nation's economy is incalculable."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1605350,
+              "audio_end_ms": 1623700
+            },
+            {
+              "number": 23,
+              "options": {
+                "A": "They are not as reliable as claimed.",
+                "B": "They rise and fall from year to year.",
+                "C": "They don't reflect the changes in individual countries.",
+                "D": "They show a difference between rich and poor nations."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1623700,
+              "audio_end_ms": 1644590
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "Many of them are investing heavily in infrastructure.",
+                "B": "Many of them have seen a decline in road-death rates.",
+                "C": "Many of them are following the example set by Thailand.",
+                "D": "Many of them have increasing numbers of cars on the road."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1644590,
+              "audio_end_ms": 1662530
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "Foster better driving behavior.",
+                "B": "Abolish all outdated traffic rules.",
+                "C": "Provide better training for drivers.",
+                "D": "Impose heavier penalties on speeding."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1662530,
+              "audio_end_ms": 1690135
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "metadata_splits",
+    "review_status": "source_provided",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "meta.json:listeningSplits"
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2021-06_01/exam.pdf",
+    "meta_file": "papers/cet6_2021-06_01/meta.json",
+    "pdf_sha256": "c4d867b1e666668bca784ee4c19877cbd01435a3883172607cb3fc4f8373849b",
+    "meta_sha256": "c60db7829003766da7bc97a751768f89e45eff8c5d11e1b5c49583b8f9ef988a",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}

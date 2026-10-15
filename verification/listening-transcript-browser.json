@@ -1,0 +1,60 @@
+{
+  "passed": 9,
+  "checks": [
+    "single-file bundle contains the exact pilot transcript without fetching public JSON; transcript starts collapsed",
+    "clicking from paused audio seeks and plays; native timeupdate advances the highlighted sentence",
+    "highlight uses start-inclusive/end-exclusive timestamps and clears in real audio gaps",
+    "following playback smoothly brings an off-screen current sentence into the transcript viewport",
+    "manual wheel scrolling suspends follow without fighting playback; continue-follow restores the current sentence",
+    "keyboard and real touch scrolling also suspend automatic follow",
+    "sentence clicks restore follow, and collapsing the transcript does not interrupt audio playback",
+    "all seven real-audio units render their own transcript and allow seeking and starting playback at a sentence",
+    "papers without transcript data keep the original answering/player flow and show no stale pilot sentences"
+  ],
+  "testedUnits": [
+    {
+      "unit_id": "conversation_1",
+      "sentences": 33,
+      "clicked_sentence_id": 3
+    },
+    {
+      "unit_id": "conversation_2",
+      "sentences": 50,
+      "clicked_sentence_id": 35
+    },
+    {
+      "unit_id": "passage_1",
+      "sentences": 25,
+      "clicked_sentence_id": 85
+    },
+    {
+      "unit_id": "passage_2",
+      "sentences": 29,
+      "clicked_sentence_id": 109
+    },
+    {
+      "unit_id": "recording_1",
+      "sentences": 26,
+      "clicked_sentence_id": 139
+    },
+    {
+      "unit_id": "recording_2",
+      "sentences": 27,
+      "clicked_sentence_id": 165
+    },
+    {
+      "unit_id": "recording_3",
+      "sentences": 26,
+      "clicked_sentence_id": 192
+    }
+  ],
+  "native_audio_duration_ms": 1568809.75,
+  "media": "actual pilot MP3 and native HTMLAudioElement",
+  "pageErrors": [],
+  "transcriptJsonRequests": [],
+  "testUrl": "http://127.0.0.1:8080/files/cet6-app.html",
+  "screenshots": [
+    "/home/ubuntu/cet6-app/verification/listening-transcript-mobile.png",
+    "/home/ubuntu/cet6-app/verification/listening-transcript-desktop.png"
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0.0",
+  "paper_id": "cet6_2016-06_03",
+  "meta": {
+    "title": "2016年6月英语六级真题(第3套) 听力理解",
+    "exam_session": "2016-06",
+    "set_num": 3,
+    "has_audio": true,
+    "audio_duration_ms": 1583778
+  },
+  "audio_file": "audio.mp3",
+  "audio_url": "https://res-zhenti.burningvocabulary.cn/images/read/cet6/2016-06/03/ef8831221ba3c698470b9ee0c7ea9183.mp3",
+  "sections": [
+    {
+      "section_id": "section_a",
+      "title": "Section A Long Conversations",
+      "audio_start_ms": 41440,
+      "audio_end_ms": 434620,
+      "units": [
+        {
+          "unit_id": "conversation_1",
+          "title": "Conversation One",
+          "audio_start_ms": 41440,
+          "audio_end_ms": 216420,
+          "questions": [
+            {
+              "number": 1,
+              "options": {
+                "A": "It is advertising electronic products.",
+                "B": "It is planning to tour East Asia.",
+                "C": "It is sponsoring a TV programme.",
+                "D": "It is giving performances in town."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 138520,
+              "audio_end_ms": 156820
+            },
+            {
+              "number": 2,
+              "options": {
+                "A": "20,000 pounds.",
+                "B": "12,000 pounds.",
+                "C": "Less than 20,000 pounds.",
+                "D": "Less than 12,000 pounds."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 156820,
+              "audio_end_ms": 176560
+            },
+            {
+              "number": 3,
+              "options": {
+                "A": "A lot of good publicity.",
+                "B": "Talented artists to work for it.",
+                "C": "Long-term investments.",
+                "D": "A decrease in production costs."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 176560,
+              "audio_end_ms": 195280
+            },
+            {
+              "number": 4,
+              "options": {
+                "A": "Promise long-term cooperation with the Company.",
+                "B": "Explain frankly their own current financial situation.",
+                "C": "Pay for the printing of the performance programme.",
+                "D": "Bear the cost of publicising the Company's performance."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 195280,
+              "audio_end_ms": 216420
+            }
+          ]
+        },
+        {
+          "unit_id": "conversation_2",
+          "title": "Conversation Two",
+          "audio_start_ms": 216420,
+          "audio_end_ms": 434620,
+          "questions": [
+            {
+              "number": 5,
+              "options": {
+                "A": "He has been seeing doctors and counsellors.",
+                "B": "He has found a new way to train his voice.",
+                "C": "He was caught abusing drugs.",
+                "D": "He might give up concert tours."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 328380,
+              "audio_end_ms": 346520
+            },
+            {
+              "number": 6,
+              "options": {
+                "A": "Singers may become addicted to it.",
+                "B": "It helps singers warm themselves up.",
+                "C": "Singers use it to stay away from colds.",
+                "D": "It can do harm to singers'vocal chords."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 346520,
+              "audio_end_ms": 365860
+            },
+            {
+              "number": 7,
+              "options": {
+                "A": "They are eager to become famous.",
+                "B": "Many lack professional training.",
+                "C": "Few will become successful.",
+                "D": "They live a glamorous life."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 365860,
+              "audio_end_ms": 383600
+            },
+            {
+              "number": 8,
+              "options": {
+                "A": "Harm to singers done by smoky atmospheres.",
+                "B": "Side effects of some common drugs.",
+                "C": "Voice problems among pop singers.",
+                "D": "Hardships experienced by many young singers."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 383600,
+              "audio_end_ms": 434620
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_b",
+      "title": "Section B Listening Passages",
+      "audio_start_ms": 434620,
+      "audio_end_ms": 829680,
+      "units": [
+        {
+          "unit_id": "passage_1",
+          "title": "Passage One",
+          "audio_start_ms": 434620,
+          "audio_end_ms": 621340,
+          "questions": [
+            {
+              "number": 9,
+              "options": {
+                "A": "It has not been very successful.",
+                "B": "It has long become a new trend.",
+                "C": "It has met with strong resistance.",
+                "D": "It has attracted a lot of users."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 543620,
+              "audio_end_ms": 561940
+            },
+            {
+              "number": 10,
+              "options": {
+                "A": "It saves time.",
+                "B": "It increases parking capacity.",
+                "C": "It ensures drivers'safety.",
+                "D": "It reduces car damage."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 561940,
+              "audio_end_ms": 581660
+            },
+            {
+              "number": 11,
+              "options": {
+                "A": "Collect money and help new users.",
+                "B": "Maintain the automated system.",
+                "C": "Stay alert to any emergency.",
+                "D": "Walk around and guard against car theft."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 581660,
+              "audio_end_ms": 601780
+            },
+            {
+              "number": 12,
+              "options": {
+                "A": "They will vary with the size of vehicles.",
+                "B": "They will be discountable to regular customers.",
+                "C": "They will be lower than conventional parking.",
+                "D": "They will be reduced if paid in cash. Passage Two"
+              },
+              "official_answer": "B",
+              "audio_start_ms": 601780,
+              "audio_end_ms": 621340
+            }
+          ]
+        },
+        {
+          "unit_id": "passage_2",
+          "title": "Passage Two",
+          "audio_start_ms": 621340,
+          "audio_end_ms": 829680,
+          "questions": [
+            {
+              "number": 13,
+              "options": {
+                "A": "They do not know any solution.",
+                "B": "They do not give up drunk driving.",
+                "C": "They do not behave in public places.",
+                "D": "They do not admit being alcohol addicts."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 740360,
+              "audio_end_ms": 759460
+            },
+            {
+              "number": 14,
+              "options": {
+                "A": "To stop them from fighting back.",
+                "B": "To thank them for their hospitality.",
+                "C": "To teach them the European lifestyle.",
+                "D": "To relieve their pains and sufferings."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 759460,
+              "audio_end_ms": 780420
+            },
+            {
+              "number": 15,
+              "options": {
+                "A": "Without intervention they will be a headache to the nation.",
+                "B": "With support they can be brought back to a normal life.",
+                "C": "They readily respond to medical treatment.",
+                "D": "They pose a serious threat to social stability."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 780420,
+              "audio_end_ms": 829680
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "section_c",
+      "title": "Section C Lectures and Talks",
+      "audio_start_ms": 829680,
+      "audio_end_ms": 1583778,
+      "units": [
+        {
+          "unit_id": "recording_1",
+          "title": "Recording One",
+          "audio_start_ms": 829680,
+          "audio_end_ms": 1064240,
+          "questions": [
+            {
+              "number": 16,
+              "options": {
+                "A": "To award them for their hard work.",
+                "B": "To build common views.",
+                "C": "To bring in business projects.",
+                "D": "To vote for action."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 987020,
+              "audio_end_ms": 1007580
+            },
+            {
+              "number": 17,
+              "options": {
+                "A": "Recovering from the Great Recession.",
+                "B": "Creating jobs and boosting the economy.",
+                "C": "Rewarding innovative businesses.",
+                "D": "Launching economic campaigns."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1007580,
+              "audio_end_ms": 1025900
+            },
+            {
+              "number": 18,
+              "options": {
+                "A": "Talking over paying off deficit.",
+                "B": "Increasing the number of middle class.",
+                "C": "Controlling the impact on education.",
+                "D": "Planning to reduce energy consumption."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1025900,
+              "audio_end_ms": 1044220
+            },
+            {
+              "number": 19,
+              "options": {
+                "A": "Shorten America's way to prosperity.",
+                "B": "Be cautious about reducing the deficit.",
+                "C": "Increase deficit to cover the revenue.",
+                "D": "Require the richest to pay more taxes."
+              },
+              "official_answer": "D",
+              "audio_start_ms": 1044220,
+              "audio_end_ms": 1064240
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_2",
+          "title": "Recording Two",
+          "audio_start_ms": 1064240,
+          "audio_end_ms": 1338060,
+          "questions": [
+            {
+              "number": 20,
+              "options": {
+                "A": "They can be redeemed for cash.",
+                "B": "They can be used to reduce meal costs.",
+                "C": "They can be used as membership certificate.",
+                "D": "They can be used to make reservations."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1280040,
+              "audio_end_ms": 1299580
+            },
+            {
+              "number": 21,
+              "options": {
+                "A": "It is free for us to download the app.",
+                "B": "It helps you to be a professional cook.",
+                "C": "It provides advice about making recipes.",
+                "D": "It only rates recipes by popularity."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1299580,
+              "audio_end_ms": 1318440
+            },
+            {
+              "number": 22,
+              "options": {
+                "A": "By showing the weight of 200 kinds of food.",
+                "B": "By providing the price of 200 calories of food.",
+                "C": "By picturing the food of 200 calories with weights.",
+                "D": "By telling people 200 kinds of healthy food."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1318440,
+              "audio_end_ms": 1338060
+            }
+          ]
+        },
+        {
+          "unit_id": "recording_3",
+          "title": "Recording Three",
+          "audio_start_ms": 1338060,
+          "audio_end_ms": 1583778,
+          "questions": [
+            {
+              "number": 23,
+              "options": {
+                "A": "About 43 percent of American adults.",
+                "B": "About 18 percent of the whole population.",
+                "C": "About 40 million American adults.",
+                "D": "About a half million people in America."
+              },
+              "official_answer": "C",
+              "audio_start_ms": 1515800,
+              "audio_end_ms": 1535300
+            },
+            {
+              "number": 24,
+              "options": {
+                "A": "To set a series of bans on public smoking.",
+                "B": "To set the price of cigarettes properly.",
+                "C": "To package the cigarettes with tips of warning.",
+                "D": "To reduce the production and supply of cigarettes."
+              },
+              "official_answer": "B",
+              "audio_start_ms": 1535300,
+              "audio_end_ms": 1555800
+            },
+            {
+              "number": 25,
+              "options": {
+                "A": "The office of the Surgeon General.",
+                "B": "The Food and Drug Administration.",
+                "C": "The Center for Tobacco Products.",
+                "D": "The Center for Disease Control and Prevention."
+              },
+              "official_answer": "A",
+              "audio_start_ms": 1555800,
+              "audio_end_ms": 1583778
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "alignment": {
+    "method": "asr_question_markers",
+    "review_status": "automatic",
+    "end_rule": "next_question_or_unit_anchor; final unit ends at audio duration",
+    "source": "alignment_cache/cet6_2016-06_03.json",
+    "model": "Systran/faster-whisper-base",
+    "resolution_ms": 20,
+    "unit_boundary_rule": "first-unit starts at spoken title or speech after Section A instructions; Section B/C start at spoken first-unit title or speech after their instructions; other units start after preceding unit final answer pause",
+    "audio_sha256": "593cef2df83e79f768140e518d472bab0a95f59cebb0fd12cbd681ed250d2d11",
+    "unit_boundary_version": 2
+  },
+  "provenance": {
+    "pdf_file": "papers/cet6_2016-06_03/exam.pdf",
+    "meta_file": "papers/cet6_2016-06_03/meta.json",
+    "pdf_sha256": "79121242303d368e027398fdb461dee48db2e1f940ccc79c43a8547e3b5b85d3",
+    "meta_sha256": "a7bbba1004366cd4acea451454ec019d339f880adb18ffe4b62bfc2d031c4226",
+    "pdf_extraction": {
+      "tool": "pdftotext",
+      "mode": "layout",
+      "extraction_warning": "",
+      "text_corrections": []
+    }
+  }
+}
