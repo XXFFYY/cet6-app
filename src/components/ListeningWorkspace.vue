@@ -1294,7 +1294,7 @@ function handleListeningTextSelection(sentenceText?: string) {
             <div v-if="showListeningStem" :id="`listening-question-stem-${q.number}`" class="q-stem-hint" role="region" aria-label="录音提问">
               <div class="q-stem-content">
                 <span v-if="questionStems.get(q.number)" class="asr-stem">
-                  🎙️ <strong>录音提问</strong>：{{ questionStems.get(q.number) }}
+                  {{ questionStems.get(q.number) }}
                 </span>
                 <span v-else class="asr-empty">
                   🎙️ Question {{ q.number }} · 录音提问在音频中播报，结合下方选项作答
@@ -1584,7 +1584,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 .q-stem-content { min-height: 0; overflow: hidden; }
 .question-stem-enter-active, .question-stem-leave-active { transition: grid-template-rows .2s cubic-bezier(.4,0,.2,1), opacity .2s cubic-bezier(.4,0,.2,1), margin-bottom .2s cubic-bezier(.4,0,.2,1); }
 .question-stem-enter-from, .question-stem-leave-to { grid-template-rows: 0fr; opacity: 0; margin-bottom: 0; }
-.q-stem-hint strong { font-weight: 500; }
+.asr-stem { display: block; font-size: 15.5px; font-weight: 600; color: var(--ink-primary); line-height: 1.55; overflow-wrap: break-word; }
 .asr-empty { font-size: 11px; color: var(--ink-muted); }
 .options-group { display: grid; gap: 10px; }
 .option-row { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 13px 16px; border: 1px solid var(--border-whisper); border-radius: 12px; background: var(--surface-card); cursor: pointer; }
@@ -1596,6 +1596,7 @@ function handleListeningTextSelection(sentenceText?: string) {
 .option-row.wrong .opt-label { color: var(--accent-terracotta); }
 .opt-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.6; overflow-wrap: break-word; }
 .option-translation { margin-top: 5px; font-size: 12.5px; line-height: 1.6; color: #5a7359; }
+.stem-translation { font-size: 13.5px; overflow-wrap: break-word; }
 .opt-mark { flex-shrink: 0; display: flex; }
 .mark-icon.correct { color: var(--accent-olive); }
 .mark-icon.wrong { color: var(--accent-terracotta); }
