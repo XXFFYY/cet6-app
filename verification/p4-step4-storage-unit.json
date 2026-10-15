@@ -19,8 +19,8 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "again",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1792117052897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1792118830596,
         "lastPromotedDate": "2026-10-14",
         "relearningStep": 0,
         "scheduleVersion": 2
@@ -31,8 +31,8 @@
         "status": "mastered",
         "reviewCount": 9,
         "lastRating": "good",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1792635452897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1792637230596,
         "lastPromotedDate": "2026-10-15",
         "scheduleVersion": 2
       },
@@ -42,8 +42,8 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "hard",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1792117052897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1792118830596,
         "lastPromotedDate": "2026-10-14",
         "scheduleVersion": 2
       }
@@ -56,8 +56,8 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "again",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1792117052897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1792118830596,
         "lastPromotedDate": "2026-10-14",
         "relearningStep": 0,
         "scheduleVersion": 2
@@ -68,8 +68,8 @@
         "status": "mastered",
         "reviewCount": 9,
         "lastRating": "good",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1793326652897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1793328430596,
         "lastPromotedDate": "2026-10-15",
         "scheduleVersion": 2
       },
@@ -79,8 +79,8 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "hard",
-        "lastStudiedAt": 1792030652897,
-        "nextReviewAt": 1792117052897,
+        "lastStudiedAt": 1792032430596,
+        "nextReviewAt": 1792118830596,
         "lastPromotedDate": "2026-10-14",
         "scheduleVersion": 2
       }
