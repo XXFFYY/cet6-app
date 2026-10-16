@@ -1,4 +1,5 @@
 import { getDB, getVocabularyList, normalizeWordEntry, type WordEntry } from './storage'
+import { nextStudyReviewAt, isStudyReviewDue } from './studyCalendar'
 
 export const STAGE_INTERVALS_DAYS = [0, 1, 2, 4, 7, 15, 30] as const
 export const DAY_MS = 86_400_000
@@ -28,7 +29,7 @@ export function calcNextReview(currentStage: number, action: ReviewAction, now =
     case 'hard':
       nextStage = stage
       // Stay at the same stage and return halfway through its usual interval.
-      // New words use half of the first interval (12 hours).
+      // Fractional intervals round up to a future calendar day, never back into today.
       intervalDays = STAGE_INTERVALS_DAYS[Math.max(1, stage)]! / 2
       break
     case 'again':
@@ -38,7 +39,7 @@ export function calcNextReview(currentStage: number, action: ReviewAction, now =
     default:
       throw new Error('无效的复习操作')
   }
-  return { nextStage, nextReviewAt: now + intervalDays * DAY_MS, isMastered: nextStage === 6 }
+  return { nextStage, nextReviewAt: nextStudyReviewAt(now, intervalDays), isMastered: nextStage === 6 }
 }
 
 export function applyReviewResult(entry: WordEntry, action: ReviewAction, now = Date.now()): WordEntry {
@@ -73,7 +74,7 @@ export async function saveReviewResult(word: string, action: ReviewAction): Prom
 }
 
 export function isWordDue(entry: WordEntry, now = Date.now()): boolean {
-  return normalizeStage(entry.stage) < 6 && (entry.next_review_at || 0) <= now
+  return normalizeStage(entry.stage) < 6 && isStudyReviewDue(entry.next_review_at || 0, now)
 }
 
 export async function getDueVocabulary(): Promise<WordEntry[]> {

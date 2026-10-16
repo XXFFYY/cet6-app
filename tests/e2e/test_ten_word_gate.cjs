@@ -49,7 +49,30 @@ const wav=Buffer.alloc(44+8000,128);wav.write('RIFF');wav.writeUInt32LE(wav.leng
       assert.equal(after.checkpointAdvanceCount,0);assert.deepEqual(after.checkpointBatchIds,[]);assert.ok(after.checkpointBatchIndex>before.checkpointBatchIndex);
       assert.deepEqual(after.threePassTracker,before.threePassTracker);assert.deepEqual(new Set(after.queueIds),new Set(before.queueIds));return after;
     }
+    async function verifyDock(){
+      const board=dialog.locator('.shanbay-batch-review'),scroll=board.locator('.batch-review-scroll'),dock=board.locator('.batch-review-actions');
+      await page.locator('.shanbay-study-overlay').evaluate(el=>el.style.setProperty('--study-safe-bottom','24px'));
+      const measure=()=>dock.evaluate(el=>{const r=el.getBoundingClientRect(),b=el.querySelector('button').getBoundingClientRect(),d=el.closest('[data-testid="study-dialog"]').getBoundingClientRect(),s=getComputedStyle(el);return {top:r.top,bottom:r.bottom,dialogBottom:d.bottom,buttonWidth:b.width,buttonLeft:b.left,buttonRight:b.right,left:r.left,right:r.right,background:s.backgroundColor,separator:s.boxShadow,paddingBottom:s.paddingBottom}});
+      await scroll.evaluate(el=>el.scrollTop=0);const before=await measure();
+      assert.ok(Math.abs(before.bottom-before.dialogBottom)<2,'The action container stays at the dialog bottom');
+      assert.ok(before.background!=='rgba(0, 0, 0, 0)'&&before.separator.includes('inset'),'Dock needs its own opaque surface and top separator');
+      assert.equal(before.paddingBottom,'36px');assert.ok(before.buttonWidth<=360&&before.buttonLeft>=before.left&&before.buttonRight<=before.right);
+      await scroll.evaluate(el=>el.scrollTop=el.scrollHeight);await page.waitForTimeout(80);
+      const after=await measure();assert.ok(Math.abs(after.top-before.top)<1&&Math.abs(after.bottom-before.bottom)<1,'Scrolling must not move the entire action container');
+      const last=board.locator('.batch-review-row').last();await last.locator('summary').click();
+      await last.locator('.batch-review-detail').waitFor();await scroll.evaluate(el=>el.scrollTop=el.scrollHeight);await page.waitForTimeout(80);
+      const detail=await last.locator('.batch-review-detail').boundingBox(),viewport=await scroll.boundingBox(),expanded=await measure();
+      assert.ok(detail.y+detail.height<=expanded.top-1&&detail.y+detail.height>viewport.y,'The final expanded senses/example remain reachable above the dock');
+      assert.equal(await board.locator('.batch-review-list').evaluate(el=>getComputedStyle(el).paddingBottom),'88px');
+      await page.evaluate(()=>{document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('shanbay').error='保存失败，请重试';});
+      await dock.getByRole('alert').waitFor();assert.equal(await dock.getByRole('alert').innerText(),'保存失败，请重试');
+      assert.ok(Math.abs((await measure()).bottom-before.bottom)<1,'An error message must stay inside the anchored container');
+      await page.evaluate(()=>{document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('shanbay').error='';});
+      await page.locator('.shanbay-study-overlay').evaluate(el=>el.style.removeProperty('--study-safe-bottom'));
+      metrics.push({viewport,dock:before,scrollAndExpandedDetail:true,errorInDock:true});
+    }
     await seed('tail');const first=await ten('good');assert.equal(first.previous.queueIds.length,20);assert.equal(first.previous.completedIds.length,0);
+    await verifyDock();checks.push(`${viewport.width}: dock surface/separator/safe area stay fixed while scrolling; final expanded word and errors remain visible`);
     await page.screenshot({path:path.join(root,`verification/ten-word-gate-tail-${viewport.width}.png`),fullPage:true});
     await close();await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await overview();await open();
     const restored=await state();assert.equal(restored.checkpointReview,true);assert.equal(restored.checkpointAdvanceCount,10);assert.deepEqual(restored.threePassTracker,first.previous.threePassTracker);

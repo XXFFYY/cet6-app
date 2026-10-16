@@ -16,6 +16,12 @@ fixture._compile(source, path.join(root, 'review-test.cjs'));
 const { calcNextReview, applyReviewResult, summarizeVocabulary, normalizeWordEntry, isWordDue, splitReviewContext, clozeMask, STAGE_INTERVALS_DAYS, DAY_MS } = fixture.exports;
 const now = Date.UTC(2026, 9, 9, 4);
 const checks = [];
+function reviewAt(days) {
+  const date = new Date(now);
+  date.setDate(date.getDate() + Math.max(1, Math.ceil(days)));
+  date.setHours(0, 0, 0, 0);
+  return date.getTime();
+}
 const legacy = { word: 'retain', lemma: 'retain', sentence_context: 'We retain these words.', sense_zh: 'vt. 保留', added_at: now - DAY_MS, review_count: 0 };
 
 let item = legacy;
@@ -23,7 +29,7 @@ for (let stage = 1; stage <= 6; stage++) {
   const previous = item;
   item = applyReviewResult(item, 'good', now);
   assert.equal(item.stage, stage);
-  assert.equal(item.next_review_at, now + STAGE_INTERVALS_DAYS[stage] * DAY_MS);
+  assert.equal(item.next_review_at, reviewAt(STAGE_INTERVALS_DAYS[stage]));
   assert.equal(item.review_count, stage);
   assert.equal(item.last_reviewed_at, now);
   assert.equal(item.lapse_count, 0);
@@ -37,17 +43,17 @@ checks.push('good advances from stage 0 through 6, schedules every required inte
 for (let stage = 0; stage <= 6; stage++) {
   const again = applyReviewResult({ ...legacy, stage, review_count: 10, lapse_count: 2 }, 'again', now);
   assert.equal(again.stage, 1);
-  assert.equal(again.next_review_at, now + DAY_MS);
+  assert.equal(again.next_review_at, reviewAt(1));
   assert.equal(again.review_count, 11);
   assert.equal(again.lapse_count, 3);
   assert.equal(calcNextReview(stage, 'again', now).isMastered, false);
   const hard = calcNextReview(stage, 'hard', now);
   assert.equal(hard.nextStage, stage);
-  assert.equal(hard.nextReviewAt, now + STAGE_INTERVALS_DAYS[Math.max(1, stage)] * DAY_MS / 2);
+  assert.equal(hard.nextReviewAt, reviewAt(STAGE_INTERVALS_DAYS[Math.max(1, stage)] / 2));
 }
 assert.equal(applyReviewResult(legacy, 'hard', now).lapse_count, 0);
 assert.throws(() => calcNextReview(0, 'invalid', now), /无效/);
-checks.push('again resets every stage to day 1 and increments lapses; hard retains stage with half an interval, including 12 hours for a new word');
+checks.push('again resets every stage to day 1 and increments lapses; hard retains stage with half an interval, rounded up to at least tomorrow for a new word');
 
 const normalized = normalizeWordEntry(legacy, now);
 assert.equal(normalized.stage, 0);
@@ -64,11 +70,11 @@ assert.ok(isWordDue(corrupt, now));
 checks.push('legacy and missing/invalid scheduling fields default safely to a new, immediately due word');
 
 assert.ok(isWordDue({ ...legacy, stage: 5, next_review_at: now }, now));
-assert.equal(isWordDue({ ...legacy, stage: 1, next_review_at: now + 1 }, now), false);
+assert.equal(isWordDue({ ...legacy, stage: 1, next_review_at: now + 1 }, now), true);
 assert.equal(isWordDue({ ...legacy, stage: 6, next_review_at: 0 }, now), false);
-const entries = Array.from({ length: 7 }, (_, stage) => ({ ...legacy, stage, next_review_at: stage % 2 ? now + 1 : now }));
+const entries = Array.from({ length: 7 }, (_, stage) => ({ ...legacy, stage, next_review_at: stage % 2 ? reviewAt(1) : now }));
 assert.deepEqual(summarizeVocabulary(entries, now), { total: 7, due: 3, learning: 5, mastered: 1, stageDistribution: [1, 1, 1, 1, 1, 1, 1] });
-checks.push('due filtering honors the exact timestamp and excludes mastered words; statistics include all seven stages');
+checks.push('due filtering honors the local due date and excludes mastered words; statistics include all seven stages');
 
 const sentence = 'Retain, retain; retained? We retain the original <b>sentence</b>.';
 const parts = splitReviewContext(sentence, 'retain');

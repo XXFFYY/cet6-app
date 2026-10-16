@@ -1,5 +1,7 @@
 import type { ShanbayBook, ShanbayProgress, ShanbayStudySession, ShanbayWord, ShanbayWordStatus, ShanbayRating, ShanbayDailyState, ShanbayStudyRatio, ShanbayThreePassState } from '../types/shanbay'
 import { splitReviewContext, type ContextPart } from './reviewContext'
+import { localStudyDate, nextStudyReviewAt, startOfLocalStudyDay, isStudyReviewDue } from './studyCalendar'
+export { localStudyDate } from './studyCalendar'
 
 export const SHANBAY_BOOK_ID = 'dxyqi'
 export function loadShanbayBook(bookId = SHANBAY_BOOK_ID): Promise<ShanbayBook> {
@@ -46,11 +48,6 @@ export function calculateBatchSplit(newWordBase: number, ratio: ShanbayStudyRati
 }
 const DAY_MS = 86400_000
 
-export function localStudyDate(now = Date.now()): string {
-  const date = new Date(now)
-  return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`
-}
-
 /** Imported account history becomes real local progress; unlearned words stay absent. */
 export function seedShanbayInitialProgress(book: ShanbayBook, now = Date.now()): Record<string, ShanbayProgress> {
   const progress: Record<string, ShanbayProgress> = {}
@@ -64,7 +61,7 @@ export function seedShanbayInitialProgress(book: ShanbayBook, now = Date.now()):
       reviewCount: mastered ? 4 : 1,
       lastRating: mastered ? 'good' : 'hard',
       lastStudiedAt: mastered ? now : now - DAY_MS,
-      nextReviewAt: mastered ? now + 15 * DAY_MS : now,
+      nextReviewAt: mastered ? nextStudyReviewAt(now, 15) : startOfLocalStudyDay(now),
       scheduleVersion: 2,
       ...(mastered ? { lastPromotedDate: localStudyDate(now) } : {})
     }
@@ -94,13 +91,13 @@ export function settleShanbayProgress(id: string, previous: ShanbayProgress | nu
   const level = baseline?.proficiency || 0, date = localStudyDate(now)
   const recovering = baseline?.relearningStep !== undefined
   // An early drill cannot skip any of the five due intervals after forgetting.
-  const promoted = rating==='good' && baseline?.lastPromotedDate!==date && (!recovering || now>=baseline!.nextReviewAt)
+  const promoted = rating==='good' && baseline?.lastPromotedDate!==date && (!recovering || isStudyReviewDue(baseline!.nextReviewAt, now))
   const proficiency = rating==='good' ? Math.min(4,level+(promoted?1:0)) : rating==='hard' ? Math.max(1,level) : 0
   const relearningStep = rating==='again' ? 0 : recovering ? Math.min(5,baseline!.relearningStep!+(promoted?1:0)) : undefined
   // Reset -> wait 1 day -> 2 -> 4 -> 7 -> 15; only the fifth due success restores mastery.
   const interval = rating!=='good' ? 1 : relearningStep!==undefined ? SHANBAY_INTERVAL_DAYS[Math.min(4,relearningStep)]!
     : level>=4 ? SHANBAY_INTERVAL_DAYS[4] : SHANBAY_INTERVAL_DAYS[Math.max(0,proficiency-1)]!
-  let nextReviewAt = rating==='good' && !promoted && baseline ? baseline.nextReviewAt : now+interval*DAY_MS
+  let nextReviewAt = rating==='good' && !promoted && baseline ? baseline.nextReviewAt : nextStudyReviewAt(now, interval)
   // An uncertain early drill must not shorten the outstanding 2/4/7/15-day recovery interval.
   if(rating==='hard' && recovering && baseline!.relearningStep!<5)nextReviewAt=Math.max(nextReviewAt,baseline!.nextReviewAt)
   const mastered = rating==='good' && proficiency>=4 && (relearningStep===undefined || relearningStep>=5)
@@ -113,7 +110,7 @@ export function settleShanbayProgress(id: string, previous: ShanbayProgress | nu
 export function shanbayDailyPlan(book: ShanbayBook, progress: Record<string,ShanbayProgress>, value?: ShanbayDailyState, now=Date.now()) {
   const daily=normalizeShanbayDaily(value,now), completed=new Set([...daily.reviewedIds,...daily.newLearnedIds])
   const frequency=(a:ShanbayWord,b:ShanbayWord)=>(shanbayFrequency(b)||0)-(shanbayFrequency(a)||0)||a.vocabulary_id.localeCompare(b.vocabulary_id)
-  const due=book.words.filter(word=>validShanbayProgress(word.vocabulary_id,progress[word.vocabulary_id]) && progress[word.vocabulary_id]!.nextReviewAt<=now && !completed.has(word.vocabulary_id))
+  const due=book.words.filter(word=>validShanbayProgress(word.vocabulary_id,progress[word.vocabulary_id]) && isStudyReviewDue(progress[word.vocabulary_id]!.nextReviewAt, now) && !completed.has(word.vocabulary_id))
     .sort((a,b)=>progress[a.vocabulary_id]!.nextReviewAt-progress[b.vocabulary_id]!.nextReviewAt||frequency(a,b))
   const unlearned=book.words.filter(word=>shanbayStatus(word,progress)==='unlearned'&&!completed.has(word.vocabulary_id)).sort(frequency)
   const reviewRemaining=Math.max(0,DAILY_REVIEW_LIMIT-daily.reviewedIds.length),newRemaining=Math.max(0,DAILY_NEW_LIMIT-daily.newLearnedIds.length)
@@ -145,7 +142,7 @@ function selectBatchWords(book: ShanbayBook, progress: Record<string, ShanbayPro
     const completedToday=new Set([...plan.daily.reviewedIds,...plan.daily.newLearnedIds])
     // Automatic daily batches must not refill their review barrier with yesterday's newly
     // completed, not-yet-due words. Early consolidation remains available in explicit extra mode.
-    const extraReviews = book.words.filter(word => kind(word) === 'review' && (plan.extra || (progress[word.vocabulary_id]!.nextReviewAt<=now&&!completedToday.has(word.vocabulary_id))))
+    const extraReviews = book.words.filter(word => kind(word) === 'review' && (plan.extra || (isStudyReviewDue(progress[word.vocabulary_id]!.nextReviewAt, now)&&!completedToday.has(word.vocabulary_id))))
       .sort((a, b) => priority(a, b) || Number(shanbayStatus(a, progress) === 'mastered') - Number(shanbayStatus(b, progress) === 'mastered') || frequency(a, b))
     const extraNew = book.words.filter(word => kind(word) === 'new').sort((a, b) => priority(a, b) || frequency(a, b))
     take(extraReviews, Math.max(0, targets.review - review.length)); take(extraNew, Math.max(0, targets.newWords - newWords.length))

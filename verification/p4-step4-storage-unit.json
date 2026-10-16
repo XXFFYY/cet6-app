@@ -19,9 +19,9 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "again",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1792145207808,
-        "lastPromotedDate": "2026-10-14",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1792166400000,
+        "lastPromotedDate": "2026-10-15",
         "relearningStep": 0,
         "scheduleVersion": 2
       },
@@ -31,9 +31,9 @@
         "status": "mastered",
         "reviewCount": 9,
         "lastRating": "good",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1792663607808,
-        "lastPromotedDate": "2026-10-15",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1792684800000,
+        "lastPromotedDate": "2026-10-16",
         "scheduleVersion": 2
       },
       "hard": {
@@ -42,9 +42,9 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "hard",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1792145207808,
-        "lastPromotedDate": "2026-10-14",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1792166400000,
+        "lastPromotedDate": "2026-10-15",
         "scheduleVersion": 2
       }
     },
@@ -56,9 +56,9 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "again",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1792145207808,
-        "lastPromotedDate": "2026-10-14",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1792166400000,
+        "lastPromotedDate": "2026-10-15",
         "relearningStep": 0,
         "scheduleVersion": 2
       },
@@ -68,9 +68,9 @@
         "status": "mastered",
         "reviewCount": 9,
         "lastRating": "good",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1793354807808,
-        "lastPromotedDate": "2026-10-15",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1793376000000,
+        "lastPromotedDate": "2026-10-16",
         "scheduleVersion": 2
       },
       "hard": {
@@ -79,9 +79,9 @@
         "status": "learning",
         "reviewCount": 9,
         "lastRating": "hard",
-        "lastStudiedAt": 1792058807808,
-        "nextReviewAt": 1792145207808,
-        "lastPromotedDate": "2026-10-14",
+        "lastStudiedAt": 1792112225572,
+        "nextReviewAt": 1792166400000,
+        "lastPromotedDate": "2026-10-15",
         "scheduleVersion": 2
       }
     }

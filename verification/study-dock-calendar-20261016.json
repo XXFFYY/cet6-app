@@ -1,0 +1,229 @@
+{
+  "task": "study-dock-calendar-20261016",
+  "unitSuite": {
+    "passed": 40,
+    "total": 40
+  },
+  "calendarTimezones": [
+    "Asia/Shanghai",
+    "UTC",
+    "America/New_York"
+  ],
+  "tenWordGate": {
+    "passed": true,
+    "sha256": "5df41809ae4a7d69de8d7eece3bcd2406b757402e98951da8c0bc61c99633230",
+    "checks": [
+      "390: dock surface/separator/safe area stay fixed while scrolling; final expanded word and errors remain visible",
+      "390: busy tail pauses exactly at ten, blocks an eleventh advance, restores summary after reload and preserves retries through the next ten",
+      "390: only two words repeated ten times still trigger the checkpoint; next group resets the count and keeps both words",
+      "390: overlapping current-round reservations cannot extend a group beyond ten and no pending word is lost",
+      "390: a queue finishing after three advances immediately shows its final checkpoint",
+      "390: legacy fourteen-advance state is gated immediately on hydration and resets only after continuing",
+      "1280: dock surface/separator/safe area stay fixed while scrolling; final expanded word and errors remain visible",
+      "1280: busy tail pauses exactly at ten, blocks an eleventh advance, restores summary after reload and preserves retries through the next ten",
+      "1280: only two words repeated ten times still trigger the checkpoint; next group resets the count and keeps both words",
+      "1280: overlapping current-round reservations cannot extend a group beyond ten and no pending word is lost",
+      "1280: a queue finishing after three advances immediately shows its final checkpoint",
+      "1280: legacy fourteen-advance state is gated immediately on hydration and resets only after continuing"
+    ],
+    "metrics": [
+      {
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 390,
+          "height": 704
+        },
+        "dock": {
+          "top": 748,
+          "bottom": 844,
+          "dialogBottom": 844,
+          "buttonWidth": 350,
+          "buttonLeft": 20,
+          "buttonRight": 370,
+          "left": 0,
+          "right": 390,
+          "background": "rgb(250, 249, 245)",
+          "separator": "rgba(28, 25, 23, 0.09) 0px 1px 0px 0px inset",
+          "paddingBottom": "36px"
+        },
+        "scrollAndExpandedDetail": true,
+        "errorInDock": true
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "tailAdvanceCount": 10,
+        "repeatedAdvanceCount": 10,
+        "repeatedUniqueWords": 2
+      },
+      {
+        "viewport": {
+          "x": 0,
+          "y": 44,
+          "width": 1280,
+          "height": 760
+        },
+        "dock": {
+          "top": 804,
+          "bottom": 900,
+          "dialogBottom": 900,
+          "buttonWidth": 360,
+          "buttonLeft": 460,
+          "buttonRight": 820,
+          "left": 0,
+          "right": 1280,
+          "background": "rgb(250, 249, 245)",
+          "separator": "rgba(28, 25, 23, 0.09) 0px 1px 0px 0px inset",
+          "paddingBottom": "36px"
+        },
+        "scrollAndExpandedDetail": true,
+        "errorInDock": true
+      },
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "tailAdvanceCount": 10,
+        "repeatedAdvanceCount": 10,
+        "repeatedUniqueWords": 2
+      }
+    ],
+    "errors": [],
+    "fixtures": "real production UI clicks and native IndexedDB; audio and unrelated confusing-word requests mocked"
+  },
+  "interleaved": {
+    "passed": true,
+    "url": "http://127.0.0.1:40943/files/cet6-app.html",
+    "sha256": "5df41809ae4a7d69de8d7eece3bcd2406b757402e98951da8c0bc61c99633230",
+    "metrics": [
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "reviewBarrier": "49/53 held until 53/53",
+        "boards": 10,
+        "summaryReadOnly": true,
+        "coldResume": true,
+        "warmCardMs": 33.69999980926514,
+        "maxConcurrentProxyRequests": 3,
+        "quietPreload": true,
+        "dayArchive": true,
+        "scorePreserved": true,
+        "freshDayTask": true,
+        "noHorizontalOverflow320": true
+      },
+      {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "reviewBarrier": "49/53 held until 53/53",
+        "boards": 10,
+        "summaryReadOnly": true,
+        "coldResume": true,
+        "warmCardMs": 15,
+        "maxConcurrentProxyRequests": 3,
+        "quietPreload": true,
+        "dayArchive": true,
+        "scorePreserved": true,
+        "freshDayTask": true,
+        "noHorizontalOverflow320": true
+      }
+    ],
+    "errors": []
+  },
+  "storage": {
+    "passed": 8,
+    "checks": [
+      "Level 3: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact",
+      "Level 3: a failed undo rolls back the progress/session pair and preserves a retryable context",
+      "Level 3: cold undo -> good 4 -> hard 3 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected",
+      "Level 4: real IndexedDB persists zero/learning/exact tomorrow while the full original snapshot remains intact",
+      "Level 4: a failed undo rolls back the progress/session pair and preserves a retryable context",
+      "Level 4: cold undo -> good 4 -> hard 4 derives from the original snapshot; review count stays 9, attempts 1, stale actions rejected",
+      "A repeated word also resets on again, while its undo restores good 4/hard 3 from the first immutable snapshot without double-counting",
+      "Three booked successes close the queue without prematurely restoring forgotten mastery or trapping the learner"
+    ],
+    "metrics": [
+      {
+        "level": 3,
+        "initial": {
+          "vocabularyId": "strict-3",
+          "proficiency": 0,
+          "status": "learning",
+          "reviewCount": 9,
+          "lastRating": "again",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1792166400000,
+          "lastPromotedDate": "2026-10-15",
+          "relearningStep": 0,
+          "scheduleVersion": 2
+        },
+        "good": {
+          "vocabularyId": "strict-3",
+          "proficiency": 4,
+          "status": "mastered",
+          "reviewCount": 9,
+          "lastRating": "good",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1792684800000,
+          "lastPromotedDate": "2026-10-16",
+          "scheduleVersion": 2
+        },
+        "hard": {
+          "vocabularyId": "strict-3",
+          "proficiency": 3,
+          "status": "learning",
+          "reviewCount": 9,
+          "lastRating": "hard",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1792166400000,
+          "lastPromotedDate": "2026-10-15",
+          "scheduleVersion": 2
+        }
+      },
+      {
+        "level": 4,
+        "initial": {
+          "vocabularyId": "strict-4",
+          "proficiency": 0,
+          "status": "learning",
+          "reviewCount": 9,
+          "lastRating": "again",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1792166400000,
+          "lastPromotedDate": "2026-10-15",
+          "relearningStep": 0,
+          "scheduleVersion": 2
+        },
+        "good": {
+          "vocabularyId": "strict-4",
+          "proficiency": 4,
+          "status": "mastered",
+          "reviewCount": 9,
+          "lastRating": "good",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1793376000000,
+          "lastPromotedDate": "2026-10-16",
+          "scheduleVersion": 2
+        },
+        "hard": {
+          "vocabularyId": "strict-4",
+          "proficiency": 4,
+          "status": "learning",
+          "reviewCount": 9,
+          "lastRating": "hard",
+          "lastStudiedAt": 1792111895096,
+          "nextReviewAt": 1792166400000,
+          "lastPromotedDate": "2026-10-15",
+          "scheduleVersion": 2
+        }
+      }
+    ]
+  }
+}

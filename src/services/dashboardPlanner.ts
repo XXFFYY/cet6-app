@@ -5,6 +5,7 @@ import sections from '../assets/all_sections_ab_bundle.json'
 import { canonicalPaperId, questionMetadata } from './questionMetadata'
 import { createShanbaySession, localStudyDate, SHANBAY_BOOK_ID, expiredShanbaySession, isShanbaySessionComplete } from './shanbay'
 import { isWordDue } from './ebbinghaus'
+import { isStudyReviewDue } from './studyCalendar'
 import type { ListeningPaper, SectionABBundleItem, UserAnswerRecord } from '../types/paper'
 import type { DashboardDailyPlan, DashboardResume, DashboardSources, DashboardTask, TimeBudget } from '../types/dashboard'
 import type { ReadingTaskAnchor, ListeningTaskAnchor } from '../stores/paperStore'
@@ -49,7 +50,7 @@ export function vocabularyTask(sources: DashboardSources, now = Date.now()) {
     const group = createShanbaySession(sources.book, sources.progress, 10, undefined, sources.daily, now)
     const ids = group.wordIds.slice(0,10)
     if (!ids.length) return undefined
-    const dueCount = ids.filter(id => sources.progress[id]?.nextReviewAt && sources.progress[id]!.nextReviewAt <= now).length
+    const dueCount = ids.filter(id => sources.progress[id]?.nextReviewAt && isStudyReviewDue(sources.progress[id]!.nextReviewAt, now)).length
     return task('vocabulary', `core:${sources.book.book_id}:daily:${localStudyDate(now)}`, { track: 'core', bookId:sources.book.book_id, wordIds: ids, title: dueCount === ids.length ? `复习到期核心词 · ${ids.length} 词` : `高频核心词 · ${ids.length} 词`, detail: dueCount ? `含 ${dueCount} 个到期词 · 完成回忆与自评` : '从当前词书开始，完成一组主动回忆。', minutes: 6, target: ids.length }, now)
   }
 export function generateDailyPlan(budget: TimeBudget, sources: DashboardSources, revision = 0, now = Date.now()): DashboardDailyPlan {

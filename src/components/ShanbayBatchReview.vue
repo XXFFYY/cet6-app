@@ -50,6 +50,7 @@ defineExpose({ focusMain })
 
 <template>
   <section class="shanbay-batch-review" tabindex="-1" aria-labelledby="batch-review-title" @keydown="onKey">
+    <div class="batch-review-scroll">
     <header class="batch-review-header">
       <p class="batch-review-eyebrow">阶段回顾</p>
       <h2 id="batch-review-title" tabindex="-1">第 {{ batchIndex }} 组小结 · {{ batchIds.length }} 词已学</h2>
@@ -71,7 +72,8 @@ defineExpose({ focusMain })
         </div>
       </details>
     </div>
-    <footer class="batch-review-actions" :aria-busy="isSubmitting"><p v-if="error" class="study-error" role="alert">{{error}}</p><button class="study-button study-filled shanbay-batch-review-main" type="button" :disabled="busy" @click="submit()"><span class="study-button-visual"><LoaderCircle v-if="isSubmitting" :size="16" aria-hidden="true" />{{isSubmitting?(isFinal?'正在完成…':'正在进入…'):isFinal?(finishLabel || '完成今日单词学习'):'进入下一组'}}</span></button></footer>
+    </div>
+    <footer class="batch-review-actions" :aria-busy="busy"><p v-if="error" class="study-error" role="alert">{{error}}</p><button class="study-button study-filled shanbay-batch-review-main" type="button" :disabled="busy" @click="submit()"><span class="study-button-visual"><LoaderCircle v-if="isSubmitting" :size="16" aria-hidden="true" />{{isSubmitting?(isFinal?'正在完成…':'正在进入…'):isFinal?(finishLabel || '完成今日单词学习'):'进入下一组'}}</span></button></footer>
   </section>
 </template>
 <style scoped>
