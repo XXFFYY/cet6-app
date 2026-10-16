@@ -13,7 +13,7 @@ const avatar = ref(currentUser.value?.avatar || '')
 const customAvatar = ref(avatar.value.startsWith('data:image/') ? avatar.value : '')
 const rawImageForCrop = ref('')
 const uploading = ref(false), fileInput = ref<HTMLInputElement | null>(null)
-const saving = ref(false), error = ref(''), sheet = ref<HTMLElement | null>(null)
+const error = ref(''), sheet = ref<HTMLElement | null>(null)
 const nicknameLength = computed(() => Array.from(nickname.value.trim()).length)
 const valid = computed(() => nicknameLength.value >= 1 && nicknameLength.value <= 20)
 let previousFocus: HTMLElement | null = null, background: HTMLElement | null = null
@@ -23,7 +23,7 @@ let disposed = false
 async function uploadAvatar(event: Event) {
   const input = event.target as HTMLInputElement, file = input.files?.[0]
   input.value = ''
-  if (!file || uploading.value || saving.value || rawImageForCrop.value) return
+  if (!file || uploading.value || rawImageForCrop.value) return
   uploading.value = true; error.value = ''
   try {
     const source = await readAvatarSource(file)
@@ -41,7 +41,7 @@ function confirmCrop(croppedDataUrl: string) {
 watch(rawImageForCrop, async (source, previous) => {
   if (!source && previous) { await nextTick(); if (!disposed) sheet.value?.querySelector<HTMLButtonElement>('.upload-avatar')?.focus() }
 })
-function close() { if (!saving.value && !rawImageForCrop.value) emit('close') }
+function close() { if (!rawImageForCrop.value) emit('close') }
 function keyboard(event: KeyboardEvent) {
   if (rawImageForCrop.value) return
   if (event.key === 'Escape') { event.preventDefault(); close(); return }
@@ -51,13 +51,12 @@ function keyboard(event: KeyboardEvent) {
   if (event.shiftKey && (document.activeElement === first || !sheet.value?.contains(document.activeElement))) { event.preventDefault(); last?.focus() }
   else if (!event.shiftKey && (document.activeElement === last || !sheet.value?.contains(document.activeElement))) { event.preventDefault(); first?.focus() }
 }
-async function save() {
-  if (saving.value || uploading.value || rawImageForCrop.value) return
+function save() {
+  if (uploading.value || rawImageForCrop.value) return
   if (!valid.value) { error.value = '请输入 1–20 个字符的昵称'; return }
-  saving.value = true; error.value = ''
-  try { await updateProfile({ nickname: nickname.value.trim(), avatar: avatar.value }); emit('saved') }
+  error.value = ''
+  try { updateProfile({ nickname: nickname.value.trim(), avatar: avatar.value }); emit('saved') }
   catch (reason) { error.value = reason instanceof Error ? reason.message : '保存失败，请重试' }
-  finally { saving.value = false }
 }
 watch(() => currentUser.value?.id, () => emit('close'))
 onMounted(async () => {
@@ -80,10 +79,10 @@ onBeforeUnmount(() => {
 <template>
   <Teleport to="body">
     <div class="edit-profile-overlay" :aria-hidden="rawImageForCrop ? true : undefined" @click.self="close">
-      <section ref="sheet" class="edit-profile-sheet" :inert="!!rawImageForCrop" role="dialog" :aria-modal="!rawImageForCrop" aria-labelledby="edit-profile-title" tabindex="-1" data-testid="edit-profile-modal" :aria-busy="saving || uploading">
+      <section ref="sheet" class="edit-profile-sheet" :inert="!!rawImageForCrop" role="dialog" :aria-modal="!rawImageForCrop" aria-labelledby="edit-profile-title" tabindex="-1" data-testid="edit-profile-modal" :aria-busy="uploading">
         <h2 id="edit-profile-title">编辑个人信息</h2>
         <form novalidate @submit.prevent="save">
-          <fieldset :disabled="saving || uploading">
+          <fieldset :disabled="uploading">
             <legend>头像</legend>
             <div class="avatar-upload">
               <UserAvatar :avatar="avatar" :name="nickname || currentUser?.email" :size="72" />
@@ -102,9 +101,9 @@ onBeforeUnmount(() => {
             </div>
           </fieldset>
           <div class="nickname-label"><label for="profile-nickname">昵称</label><span id="nickname-limit">{{ nicknameLength }} / 20</span></div>
-          <input id="profile-nickname" v-model="nickname" type="text" autocomplete="nickname" placeholder="给自己起个昵称" maxlength="20" required :disabled="saving" aria-describedby="nickname-limit" :aria-invalid="!!error && !valid" />
+          <input id="profile-nickname" v-model="nickname" type="text" autocomplete="nickname" placeholder="给自己起个昵称" maxlength="20" required aria-describedby="nickname-limit" :aria-invalid="!!error && !valid" />
           <p v-if="error" class="edit-error" role="alert">{{ error }}</p>
-          <div class="edit-actions"><button type="button" :disabled="saving" @click="close">取消</button><button type="submit" class="save-profile" :disabled="saving || uploading || !valid">{{ saving ? '保存中…' : '保存' }}</button></div>
+          <div class="edit-actions"><button type="button" @click="close">取消</button><button type="submit" class="save-profile" :disabled="uploading || !valid">保存</button></div>
         </form>
       </section>
     </div>

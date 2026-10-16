@@ -47,15 +47,18 @@ async function profile(page) {
   assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('aria-label')),'编辑个人信息');
   await view.getByRole('button',{name:'编辑个人信息'}).click();assert.equal(await input.inputValue(),'');
   await input.fill('  '+nickname+'  ');await modal.getByRole('radio',{name:'鼠尾草 · 山丘'}).check();
-  // A failed save preserves both drafts and supports retry.
+  // A failed upload closes the editor and retains the optimistic profile for retry.
   await page.route('**/api/auth/profile',route=>route.fulfill({status:503,json:{ok:false,error:'保存暂时失败，请重试'}}),{times:1});
-  await modal.getByRole('button',{name:'保存',exact:true}).click();await modal.getByRole('alert').waitFor();
-  assert.equal(await input.inputValue(),'  '+nickname+'  ');assert.equal(await modal.getByRole('radio',{name:'鼠尾草 · 山丘'}).isChecked(),true);
-  assert.equal(await view.locator('.identity strong').innerText(),'profile@example.com');
+  const failed=page.waitForResponse(r=>r.url().endsWith('/api/auth/profile')&&r.status()===503);
+  await modal.getByRole('button',{name:'保存',exact:true}).click();await modal.waitFor({state:'detached'});await failed;
+  assert.equal(await view.locator('.identity strong').innerText(),nickname);
+  assert.equal(await page.getByRole('alert').count(),0);
+  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('cet6_pending_profile')).profile.nickname),nickname);
   const saved=page.waitForResponse(r=>r.url().endsWith('/api/auth/profile')&&r.ok());
-  await modal.getByRole('button',{name:'保存',exact:true}).click();const response=await saved;
+  await page.evaluate(()=>window.dispatchEvent(new Event('online')));const response=await saved;
   assert.deepEqual(Object.keys(response.request().postDataJSON()).sort(),['avatar','nickname']);
-  assert.equal((await response.json()).user.nickname,nickname);await modal.waitFor({state:'detached'});
+  assert.equal((await response.json()).user.nickname,nickname);
+  await page.waitForFunction(()=>!localStorage.getItem('cet6_pending_profile'));
   assert.equal(await view.locator('.identity strong').innerText(),nickname);
   assert.equal(await nav.innerText(),'');assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'sage');
   assert.equal(await nav.locator('.user-avatar').evaluate(el=>el.getBoundingClientRect().width),28);
@@ -88,9 +91,12 @@ async function profile(page) {
   await dark.getByRole('button',{name:'编辑个人信息'}).click();
   await dark.getByTestId('edit-profile-modal').waitFor();await dark.screenshot({path:path.join(out,'editor-webkit-dark.png')});
   await dark.getByRole('radio',{name:'鸢尾 · 花瓣'}).check();await dark.getByLabel('昵称',{exact:true}).fill('另一个设备');
+  const deviceSaved=dark.waitForResponse(r=>r.url().endsWith('/api/auth/profile')&&r.ok());
   await dark.getByRole('button',{name:'保存',exact:true}).click();await dark.getByTestId('edit-profile-modal').waitFor({state:'detached'});
   assert.equal(await dark.getByTestId('user-center').locator('.user-avatar').getAttribute('data-avatar'),'iris');
+  await deviceSaved;await dark.waitForFunction(()=>!localStorage.getItem('cet6_pending_profile'));
   await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await profile(page);
+  await page.waitForFunction(()=>document.querySelector('.identity strong')?.textContent==='另一个设备');
   assert.equal(await view.locator('.identity strong').innerText(),'另一个设备');assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'iris');
   record('WebKit dark appearance and independent device update retrieved through the real authenticated API');
   assert.deepEqual(errors,[]);fs.writeFileSync(path.join(out,'result.json'),JSON.stringify({checks,pageErrors:errors,backend:'isolated temporary SQLite, real HTTP API'},null,2)+'\n');

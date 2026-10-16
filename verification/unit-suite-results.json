@@ -92,6 +92,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_profile_modal.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_section_a_context.cjs",
     "passed": true
   },
