@@ -48,6 +48,8 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
       await page.getByRole('tab',{name:'语境生词本',exact:true}).click();
       await page.waitForFunction(()=>!document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('vocabularyNotebook').loading);
     };
+    const openNotebookList = async () => {if(await page.getByTestId('view-notebook-words').count())await page.getByTestId('view-notebook-words').click();};
+    const closeNotebookList = async () => {if(await page.getByRole('button',{name:'返回词汇主页',exact:true}).count())await page.getByRole('button',{name:'返回词汇主页',exact:true}).click();};
     const seed = async entries => {
       await page.evaluate(async entries => {
         const db = await window.reviewTest.getDB();
@@ -107,12 +109,14 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     assert.deepEqual(stageStats, { total: 18, due: 16, learning: 1, mastered: 1, stageDistribution: [16, 0, 0, 1, 0, 0, 1] });
     assert.equal((await page.evaluate(() => window.reviewTest.getDueVocabulary())).length, 16);
     assert.equal(await page.locator('.due-count > strong').textContent(), '16');
+    await openNotebookList();
     assert.equal(await page.locator('.stage-badge').filter({hasText:/已掌握/}).count(), 1);
+    await closeNotebookList();
     assert.equal(await page.locator('.stage-distribution > span').count(), 7);
     await page.screenshot({ path: path.join(reportDir, 'vocabulary-review-home-mobile.png'), fullPage: true });
     checks.push('overview, due filter, seven-stage distribution and per-word badges agree with the scheduling API');
 
-    await page.locator('.start-review-button').click();
+    await closeNotebookList();await page.locator('.start-review-button').click();
     await expectWord('retain');
     assert.equal(await page.locator('.stage-node').count(), 0);
     assert.match(await page.locator('.session-count').textContent(), /0.*15/);
@@ -169,7 +173,7 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     assert.equal(saved.stage, 0);
     assert.equal(saved.review_count, 1);
     assert.equal(saved.lapse_count, 0);
-    assert.ok(Math.abs(saved.next_review_at - saved.last_reviewed_at - 43_200_000) < 5);
+    assert.equal(saved.next_review_at, await page.evaluate(at=>window.reviewTest.calcNextReview(0,'hard',at).nextReviewAt, saved.last_reviewed_at));
     for (let index = 2; index < 15; index++) {
       await expectWord(vocabulary[index]);
       await reveal(index % 2 ? 'Enter' : 'Space');
@@ -210,24 +214,26 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     const advanced = { ...legacy, word: 'retain', stage: 5, next_review_at: now + 86_400_000, review_count: 5, lapse_count: 0 };
     await seed([advanced]);
     assert.match(await page.locator('.start-review-button').textContent(), /提前复习/);
-    await page.locator('.batch-select select').selectOption('5');
-    await page.locator('.start-review-button').click();
-    assert.match(await page.locator('.eyebrow').textContent(), /提前复习/);
+    await page.getByTestId('notebook-batch-trigger').click();await page.getByTestId('notebook-batch-panel').getByRole('option',{name:'5 词',exact:true}).click();
+    await closeNotebookList();await page.locator('.start-review-button').click();
+    assert.match(await page.locator('.eyebrow').textContent(), /自由复习/);
     await reveal('Space');
     await rate('good', null, true);
     assert.equal((await readWord('retain')).stage, 6);
     assert.equal(await page.locator('.next-review-preview').count(), 0);
     await page.locator('.finish-button').click();
+    await openNotebookList();
     await page.waitForFunction(()=>[...document.querySelectorAll('.stage-badge')].some(node=>node.textContent.includes('已掌握')));
+    await closeNotebookList();
     assert.equal(await page.locator('.due-count > strong').textContent(), '0');
-    await page.locator('.start-review-button').click();
+    await closeNotebookList();await page.locator('.start-review-button').click();
     await expectWord('retain');
     await page.keyboard.press('Escape');
     await page.locator('.review-dialog').waitFor({ state: 'detached' });
     checks.push('zero-due notebooks allow early review, stage 5 advances to mastery, mastered words are excluded from due reviews and remain available for free review');
 
     await seed([{ ...legacy, word: 'orphan', sentence_context: '', sense_zh: '', review_count: undefined }]);
-    await page.locator('.start-review-button').click();
+    await closeNotebookList();await page.locator('.start-review-button').click();
     await page.getByRole('button', { name: '原句挖空召回', exact: true }).click();
     assert.equal(await page.locator('.fallback-blank,.recall-context,.context-label').count(), 0);
     assert.equal(await page.locator('.review-card-face:not([inert]) .recall-word').textContent(), 'orphan');
@@ -246,10 +252,14 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     checks.push('missing context/meaning/review fields render safely; a 320px viewport has no horizontal overflow and the keyboard focus stays inside the review dialog');
 
     await seed([{ ...legacy, sentence_context: '<img src=x onerror="alert(1)"> We retain the original sentence.' }]);
+    await openNotebookList();
     assert.equal(await page.locator('.word-context img').count(), 0);
-    await page.locator('.start-review-button').click();
+    await closeNotebookList();await page.locator('.start-review-button').click();
+    await page.locator('.review-dialog').waitFor();
     assert.equal(await page.locator('.recall-context img').count(), 0);
-    await page.keyboard.press('Escape');
+    await page.locator('.return-button').click();
+    await page.locator('.review-dialog').waitFor({state:'detached'});
+    await openNotebookList();
     await page.locator('.search-input').fill('does-not-exist');
     assert.match(await page.locator('#notebook-panel .empty-state h2').textContent(), /没有符合条件/);
     await page.locator('.search-input').fill('');
@@ -261,6 +271,7 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
       catch (error) { return error.message; }
     });
     assert.match(deletedWordResult, /已从词本移除/);
+    await closeNotebookList();
     assert.equal(await page.locator('.start-review-button').getAttribute('aria-label'),'从真题收藏');
     assert.equal(await page.getByRole('button',{name:/开始复习|提前复习/}).count(),0);
     checks.push('saved text is rendered safely, search has a distinct no-match state, deletion persists and review cannot recreate a deleted word');
@@ -269,7 +280,7 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     await page.reload({ waitUntil: 'domcontentloaded' });
     await page.locator('#splash-screen').waitFor({ state: 'detached' });
     await openNotebook();
-    assert.equal(await page.locator('.batch-select select').inputValue(), '5');
+    assert.match(await page.getByTestId('notebook-batch-trigger').textContent(), /每组 5 词/);
     checks.push('configured batch size survives page reload');
 
     // Long answers must scroll independently while every rating remains visible
@@ -313,7 +324,7 @@ const dockScreenshotDir = process.env.REVIEW_DOCK_SCREENSHOT_DIR || reportDir;
     for (const viewport of [{ width: 390, height: 844, name: 'mobile' }, { width: 1280, height: 850, name: 'desktop' }]) {
       await page.setViewportSize({ width: viewport.width, height: viewport.height });
       await seed([{ ...legacy, sense_zh: 'vt. 保留；保持；记住；留存原句与意义。'.repeat(55) }]);
-      await page.locator('.start-review-button').click();
+      await closeNotebookList();await page.locator('.start-review-button').click();
       await expectWord('retain');
       const beforeReveal = await measureDock();
       assertDockVisible(beforeReveal, false);

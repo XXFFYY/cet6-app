@@ -62,15 +62,18 @@ const metrics = [], errors = [];
       const baseline = await measure();
       assert.equal(baseline.scrollTop, 0);
       await notebookTab.click();
+      await page.getByTestId('view-notebook-words').click();
       await scroller.evaluate(el => { el.scrollTop = 200; });
       await page.waitForTimeout(180);
       const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('cet6-vocabulary-hub-v1')).notebook.anchor);
       assert.equal(saved.scrollTop, 200, 'Scrolling the notebook must save the regression fixture');
+      await page.getByRole('button',{name:'返回词汇主页',exact:true}).click();
       await coreTab.click();
       assert.equal(await hub.getAttribute('data-track'), 'core');
       assert.deepEqual(await measure(), baseline);
 
       const assertStableSwitch = async (tab, track) => {
+        const priorAnchor = await page.evaluate(track => document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('vocabularyHub').state[track].anchor, track);
         // Sample every painted frame, including the frame immediately before the click.
         await page.evaluate(() => {
           window.scrollSwitchFrames = [];
@@ -98,7 +101,7 @@ const metrics = [], errors = [];
           assert.ok(Math.abs(frame.switchTop - baseline.switchTop) <= 0.5, JSON.stringify(frame));
         }
         const anchor = await page.evaluate(track => document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('vocabularyHub').state[track].anchor, track);
-        assert.deepEqual(anchor, { offset: 0, scrollTop: 0 });
+        assert.deepEqual(anchor, priorAnchor, 'Overview switching preserves the separate list position');
         return {
           track, frames: frames.length, maxScrollTop: Math.max(...frames.map(frame => frame.scrollTop)),
           maxHeaderDelta: Math.max(...frames.map(frame => Math.abs(frame.headerTop - baseline.headerTop))),
@@ -108,10 +111,13 @@ const metrics = [], errors = [];
       const switches = [await assertStableSwitch(notebookTab, 'notebook')];
 
       // A valid old word anchor also must not be restored by an overview tab switch.
+      await page.getByTestId('view-notebook-words').click();
       await hub.getByTestId('vocabulary-list').locator('[data-word-id]').nth(10).scrollIntoViewIfNeeded();
       await page.waitForTimeout(180);
+      await page.waitForFunction(() => { const anchor=JSON.parse(localStorage.getItem('cet6-vocabulary-hub-v1')).notebook.anchor; return !!anchor.id && anchor.scrollTop>200; });
       const wordAnchor = await page.evaluate(() => JSON.parse(localStorage.getItem('cet6-vocabulary-hub-v1')).notebook.anchor);
       assert.ok(wordAnchor.id && wordAnchor.scrollTop > 200);
+      await page.getByRole('button',{name:'返回词汇主页',exact:true}).click();
       await coreTab.evaluate(el => el.click());
       assert.deepEqual(await measure(), baseline);
       switches.push(await assertStableSwitch(notebookTab, 'notebook'));
@@ -133,7 +139,7 @@ const metrics = [], errors = [];
         const saved = JSON.parse(localStorage.getItem('cet6-vocabulary-hub-v1'));
         saved.activeTrack = 'notebook';
         saved.notebook.anchor = { offset: 0, scrollTop: 150 };
-        saved.core.anchor = { id: document.querySelector('[data-testid="vocabulary-list"] [data-word-id]').dataset.wordId, offset: 20, scrollTop: 900 };
+        saved.core.anchor = { id: document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('shanbay').book.words[0].vocabulary_id, offset: 20, scrollTop: 900 };
         localStorage.setItem('cet6-vocabulary-hub-v1', JSON.stringify(saved));
       });
       await page.reload({ waitUntil: 'domcontentloaded' });

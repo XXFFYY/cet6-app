@@ -77,6 +77,9 @@ try {
     await page.evaluate(() => {Date.now = () => new Date(2026, 9, 16, 0, 30).getTime(); window.fixture.mount();});
     const trigger = page.getByTestId('batch-setting-trigger');
     const panel = page.getByTestId('batch-setting-panel');
+    assert.match(await page.getByTestId('book-completion-estimate').textContent(), /约 6 天.*10月22日完成/);
+    assert.equal(await page.locator('.daily-task small').count(), 0);
+    assert.doesNotMatch(await page.getByTestId('core-action-card').textContent(), /本机/);
     await trigger.click();
     assert.deepEqual(await panel.locator('.batch-estimate').allTextContents(), [
       '约 11 天 (10月27日)', '约 7 天 (10月23日)', '约 6 天 (10月22日)', '约 4 天 (10月20日)', '约 3 天 (10月19日)'
@@ -88,7 +91,7 @@ try {
     await trigger.click();
     assert.equal(await panel.locator('[role="option"][aria-selected="true"] strong').textContent(), '30 词');
     await panel.getByRole('radio', {name: '新学与复习 1:4'}).click();
-    await trigger.click();
+    assert.equal(await trigger.getAttribute('aria-expanded'), 'true', 'Ratio changes keep the popover open');
     assert.match(await panel.getByRole('option').filter({hasText: '20 词'}).textContent(), /新 20 · 复 80.*约 6 天/);
     // Remaining-word fallbacks and live progress updates must reach the child popover.
     for (const remaining of [undefined, -1, NaN]) {

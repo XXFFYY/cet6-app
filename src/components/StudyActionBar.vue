@@ -30,6 +30,8 @@ watch([()=>props.phase,()=>props.context?.sessionId,()=>props.context?.vocabular
 <style scoped>
 .study-actions { padding:12px max(20px,env(safe-area-inset-right,0px)) calc(12px + var(--study-safe-bottom,0px)) max(20px,env(safe-area-inset-left,0px)); background:var(--study-surface); box-shadow:inset 0 1px 0 var(--study-separator); text-align:center; }
 .shanbay-rating-buttons { display:grid; grid-template-columns:repeat(2,minmax(0,160px)); justify-content:center; gap:clamp(16px,4vw,24px); max-width:344px; width:100%; margin:0 auto; }
+.shanbay-rating-buttons .study-button { min-height:56px; padding:12px 16px; font-size:max(1.125rem,var(--study-callout-size,1.125rem)); }
+.shanbay-rating-buttons .study-button-visual { gap:10px; }
 .good { background:var(--study-good-fill); color:var(--study-good); }
 .hard { background:var(--study-hard-fill); color:var(--study-hard-ink); }
 .again { background:var(--study-again-fill); color:var(--study-again-ink); }

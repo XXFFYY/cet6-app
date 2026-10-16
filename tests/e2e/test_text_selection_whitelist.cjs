@@ -66,7 +66,7 @@ try{
     await page.locator('#policy-input').fill('可输入、选择和粘贴');await page.locator('#policy-input').selectText();assert.equal(await page.locator('#policy-input').evaluate(el=>el.selectionEnd-el.selectionStart===el.value.length),true);
     await page.evaluate(()=>document.querySelector('#selection-policy-probe').remove());
 
-    await page.locator('.bottom-tab-bar').getByRole('button',{name:/词汇/}).click();await page.waitForFunction(`${store('shanbay')}.book&&!${store('shanbay')}.loading`);await audit('vocabulary hub');await page.getByTestId('vocabulary-search').fill('');
+    await page.locator('.bottom-tab-bar').getByRole('button',{name:/词汇/}).click();await page.waitForFunction(`${store('shanbay')}.book&&!${store('shanbay')}.loading`);await audit('vocabulary hub');await page.getByTestId('view-core-words').click();await page.getByTestId('vocabulary-search').fill('');await page.getByRole('button',{name:'返回词汇主页',exact:true}).click();
     await page.getByTestId('core-action-card').locator('.book-start').click();const study=page.getByTestId('study-dialog');await study.waitFor();await audit('recall word and rating controls');await dragText(study.getByTestId('study-hero-word'),true);
     await study.getByRole('button',{name:'认识',exact:true}).click();await study.locator('.shanbay-meanings').waitFor();await audit('revealed senses/examples');await dragText(study.locator('.shanbay-meanings p').first(),true);await dragText(study.getByTestId('study-example-english').first(),true);
     await page.evaluate(async()=>{
@@ -78,7 +78,7 @@ try{
       await window.selectionFixture.saveWordToNotebook({word:'copyable',lemma:'copyable',sense_zh:'可复制的生词释义',sentence_context:'This sentence can be copied without activating a button.'});
       await document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('vocabularyNotebook').refresh()
     });
-    await page.getByRole('tab',{name:'语境生词本',exact:true}).click();await audit('notebook word/definition/context');await dragText(page.locator('[data-word-id="copyable"] .word-sense'),true);
+    await page.getByRole('tab',{name:'语境生词本',exact:true}).click();await page.getByTestId('view-notebook-words').click();await audit('notebook word/definition/context');await dragText(page.locator('[data-word-id="copyable"] .word-sense'),true);await page.getByRole('button',{name:'返回词汇主页',exact:true}).click();
     await page.locator('.start-review-button').click();const review=page.locator('.review-dialog');await review.waitFor();await audit('hidden review card stays a control');await review.locator('.recall-card').click();await review.locator('.answer-meaning').waitFor();await audit('revealed review copy body');
     await dragText(review.locator('.answer-meaning'),true);assert.equal(await review.locator('.recall-card').getAttribute('aria-expanded'),'true','Copying must not flip the card');await review.getByRole('button',{name:'翻回单词正面',exact:true}).click();assert.equal(await review.locator('.recall-card').getAttribute('aria-expanded'),'false');await page.keyboard.press('Escape');await review.waitFor({state:'detached'});
 

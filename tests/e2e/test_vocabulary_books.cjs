@@ -48,10 +48,10 @@ try{
     };
     const snapshot=()=>call('shanbay','return JSON.parse(JSON.stringify({bookId:s.activeBookId,progress:s.progress,daily:s.daily,session:s.session,suspended:s.suspendedSession}))');
     const completeFirst=async()=>{
-      await page.getByTestId('vocabulary-list').locator('[data-word-id]').first().click();await study.waitFor();
+      await card.locator('.book-start').click();await study.waitFor();
       const id=await call('shanbay','return s.currentWord.vocabulary_id');
       await study.getByRole('button',{name:'认识',exact:true}).click();await study.getByTestId('study-primary-action').click();
-      await study.getByRole('button',{name:'返回词书',exact:true}).click();await study.waitFor({state:'detached'});return id
+      await page.keyboard.press('Escape');await study.waitFor({state:'detached'});return id
     };
     assert.equal(await call('shanbay','return s.stats.started'),464);
     await card.locator('.book-start').click();await study.waitFor();await page.keyboard.press('Escape');await study.waitFor({state:'detached'});
@@ -72,7 +72,7 @@ try{
     }
     assert.ok(audioRequests.some(url=>url.includes('dict.youdao.com/dictvoice')),'New books play Youdao recordings');
     await select('dxyqi');assert.deepEqual(await snapshot(),initial,'Default progress, daily checklist and unfinished main session survive all switches');
-    await select('cet6_lianlian');assert.deepEqual(await snapshot(),lianlian,'New-book progress and completed preview resume separately');
+    await select('cet6_lianlian');assert.deepEqual(await snapshot(),lianlian,'New-book progress and unfinished study groups resume separately');
     await page.reload({waitUntil:'domcontentloaded'});await page.locator('#splash-screen').waitFor({state:'detached'});await enter();await page.addScriptTag({content:fixture});
     assert.equal(await call('shanbay','return s.activeBookId'),'cet6_lianlian');assert.deepEqual(await snapshot(),lianlian);
     await page.getByRole('tab',{name:'语境生词本',exact:true}).click();assert.match(await page.locator('[data-testid="notebook-panel"] .cross-track-link').innerText(),/1\/6731/);await page.getByRole('tab',{name:'核心词书',exact:true}).click();
@@ -138,6 +138,7 @@ try{
   // Failures and concurrent loads are tested on a new context, without cached assets.
   const context=await browser.newContext();page=await context.newPage();page.setDefaultTimeout(20000);page.on('pageerror',error=>errors.push(error.message));
   await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});await page.locator('#splash-screen').waitFor({state:'detached'});await page.locator('.bottom-tab-bar').getByRole('button',{name:/词汇/}).click();await page.waitForFunction(`${store('shanbay')}.book&&!${store('shanbay')}.loading`);
+  await page.waitForFunction(()=>document.querySelector('[data-testid="vocabulary-hub"]')?.dataset.ready==='true'&&document.querySelector('.workspace-layout').dataset.transitionLocked==='false');
   await page.route('**/data/book_cet6_shanguo_5422.json',route=>route.fulfill({status:500,body:'Temporarily unavailable'}));
   const failed=await page.evaluate(async()=>{const s=document.querySelector('#app').__vue_app__.config.globalProperties.$pinia._s.get('shanbay'),before=s.activeBookId;return {ok:await s.switchBook('cet6_shanguo'),before,after:s.activeBookId,error:s.error,stored:localStorage.getItem('cet6-active-book-id')}});
   assert.equal(failed.ok,false);assert.equal(failed.before,failed.after);assert.match(failed.error,/词书/);assert.notEqual(failed.stored,'cet6_shanguo');

@@ -25,7 +25,7 @@
     "1280x1000",
     "1280x850"
   ],
-  "testUrl": "http://127.0.0.1:44341",
+  "testUrl": "http://127.0.0.1:4173",
   "dockAcceptance": [
     {
       "viewport": {
@@ -35,43 +35,43 @@
       },
       "beforeReveal": {
         "footer": {
-          "top": 663.40625,
+          "top": 768,
           "bottom": 844,
           "left": 18,
           "right": 372,
-          "height": 180.59375
+          "height": 76
         },
         "buttons": [
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 18,
             "right": 130.65625,
-            "height": 90,
+            "height": 49,
             "enabled": false,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 138.65625,
             "right": 251.328125,
-            "height": 90,
+            "height": 49,
             "enabled": false,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 259.328125,
             "right": 371.984375,
-            "height": 90,
+            "height": 49,
             "enabled": false,
             "hit": true
           }
         ],
-        "scrollHeight": 597,
-        "clientHeight": 585,
+        "scrollHeight": 2630,
+        "clientHeight": 690,
         "scrollTop": 0,
         "dialogScrollTop": 0,
         "viewport": {
@@ -83,44 +83,44 @@
       },
       "afterReveal": {
         "footer": {
-          "top": 663.40625,
+          "top": 768,
           "bottom": 844,
           "left": 18,
           "right": 372,
-          "height": 180.59375
+          "height": 76
         },
         "buttons": [
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 18,
             "right": 130.65625,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 138.65625,
             "right": 251.328125,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 259.328125,
             "right": 371.984375,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           }
         ],
-        "scrollHeight": 2760,
-        "clientHeight": 585,
-        "scrollTop": 0,
+        "scrollHeight": 2652,
+        "clientHeight": 690,
+        "scrollTop": 178,
         "dialogScrollTop": 0,
         "viewport": {
           "width": 390,
@@ -131,44 +131,44 @@
       },
       "afterScroll": {
         "footer": {
-          "top": 663.40625,
+          "top": 768,
           "bottom": 844,
           "left": 18,
           "right": 372,
-          "height": 180.59375
+          "height": 76
         },
         "buttons": [
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 18,
             "right": 130.65625,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 138.65625,
             "right": 251.328125,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 705.90625,
-            "bottom": 795.90625,
+            "top": 781,
+            "bottom": 830,
             "left": 259.328125,
             "right": 371.984375,
-            "height": 90,
+            "height": 49,
             "enabled": true,
             "hit": true
           }
         ],
-        "scrollHeight": 2760,
-        "clientHeight": 585,
-        "scrollTop": 2175,
+        "scrollHeight": 2652,
+        "clientHeight": 690,
+        "scrollTop": 1962,
         "dialogScrollTop": 0,
         "viewport": {
           "width": 390,
@@ -189,43 +189,43 @@
       },
       "beforeReveal": {
         "footer": {
-          "top": 649.40625,
+          "top": 736,
           "bottom": 798,
           "left": 312,
           "right": 968,
-          "height": 148.59375
+          "height": 62
         },
         "buttons": [
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 312,
             "right": 525.328125,
-            "height": 72,
+            "height": 49,
             "enabled": false,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 533.328125,
             "right": 746.65625,
-            "height": 72,
+            "height": 49,
             "enabled": false,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 754.65625,
             "right": 967.984375,
-            "height": 72,
+            "height": 49,
             "enabled": false,
             "hit": true
           }
         ],
-        "scrollHeight": 595,
-        "clientHeight": 533,
+        "scrollHeight": 1656,
+        "clientHeight": 620,
         "scrollTop": 0,
         "dialogScrollTop": 0,
         "viewport": {
@@ -237,44 +237,44 @@
       },
       "afterReveal": {
         "footer": {
-          "top": 649.40625,
+          "top": 736,
           "bottom": 798,
           "left": 312,
           "right": 968,
-          "height": 148.59375
+          "height": 62
         },
         "buttons": [
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 312,
             "right": 525.328125,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 533.328125,
             "right": 746.65625,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 754.65625,
             "right": 967.984375,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           }
         ],
-        "scrollHeight": 1787,
-        "clientHeight": 533,
-        "scrollTop": 42,
+        "scrollHeight": 1681,
+        "clientHeight": 620,
+        "scrollTop": 182,
         "dialogScrollTop": 0,
         "viewport": {
           "width": 1280,
@@ -285,44 +285,44 @@
       },
       "afterScroll": {
         "footer": {
-          "top": 649.40625,
+          "top": 736,
           "bottom": 798,
           "left": 312,
           "right": 968,
-          "height": 148.59375
+          "height": 62
         },
         "buttons": [
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 312,
             "right": 525.328125,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 533.328125,
             "right": 746.65625,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           },
           {
-            "top": 691.90625,
-            "bottom": 763.90625,
+            "top": 749,
+            "bottom": 798,
             "left": 754.65625,
             "right": 967.984375,
-            "height": 72,
+            "height": 49,
             "enabled": true,
             "hit": true
           }
         ],
-        "scrollHeight": 1787,
-        "clientHeight": 533,
-        "scrollTop": 1254,
+        "scrollHeight": 1717,
+        "clientHeight": 620,
+        "scrollTop": 1097,
         "dialogScrollTop": 0,
         "viewport": {
           "width": 1280,

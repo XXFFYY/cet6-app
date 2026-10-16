@@ -20,7 +20,7 @@ function move(event: KeyboardEvent) {
   <div ref="root" class="vocabulary-track-switch" data-testid="vocabulary-track-switch" role="tablist" aria-label="词汇学习轨道" @keydown="move">
     <button id="core-tab" role="tab" value="core" aria-label="核心词书" aria-controls="core-panel" :aria-selected="modelValue === 'core'" aria-describedby="core-track-summary" :tabindex="modelValue === 'core' ? 0 : -1" @click="emit('update:modelValue', 'core')">核心词书</button>
     <button id="notebook-tab" role="tab" value="notebook" aria-label="语境生词本" aria-controls="notebook-panel" :aria-selected="modelValue === 'notebook'" aria-describedby="notebook-track-summary" :tabindex="modelValue === 'notebook' ? 0 : -1" @click="emit('update:modelValue', 'notebook')">语境生词本</button>
-    <span id="core-track-summary" class="study-sr-only">本机已学 {{ coreLearned }} 词</span>
+    <span id="core-track-summary" class="study-sr-only">已学 {{ coreLearned }} 词</span>
     <span id="notebook-track-summary" class="study-sr-only">当前到期 {{ notebookDue }} 词</span>
   </div>
 </template>

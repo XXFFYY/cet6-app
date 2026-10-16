@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "320px: clean overviews, visible completion, open ratio switch, list/filter navigation, read-only progress isolation, custom notebook batch and 56px ratings",
+    "390px: clean overviews, visible completion, open ratio switch, list/filter navigation, read-only progress isolation, custom notebook batch and 56px ratings",
+    "1280px: clean overviews, visible completion, open ratio switch, list/filter navigation, read-only progress isolation, custom notebook batch and 56px ratings"
+  ],
+  "errors": []
+}

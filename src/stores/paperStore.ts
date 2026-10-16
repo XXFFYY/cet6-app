@@ -89,6 +89,7 @@ export interface ReviewResumeState {
   modalOpen: boolean
 }
 export interface VocabularyReturnState {
+  listOpen?: boolean
   hub?: VocabularyHubState
   triggerId?: string
   searchQuery: string

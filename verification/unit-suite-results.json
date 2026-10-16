@@ -152,6 +152,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_vocabulary_ui_revamp.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_weakness_analysis.cjs",
     "passed": true
   },

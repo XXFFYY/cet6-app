@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import ShanbayBatchSelectPopover from './ShanbayBatchSelectPopover.vue'
 import { ArrowRight, ArrowUpRight, BarChart3, BookOpen, CalendarDays, CheckCircle2, ChevronDown, Clock3, Download, FileJson, FileText, FilterX, NotebookPen, Quote, RotateCcw, Settings2, SlidersHorizontal, Trash2, Volume2 } from 'lucide-vue-next'
 import { isSpeakableText, playWordAudio } from '../services/speech'
 import { hasReviewContext } from '../services/reviewContext'
@@ -8,8 +9,8 @@ import { vocabularyContextLabel, vocabularyContexts } from '../services/vocabula
 import type { WordEntry } from '../services/storage'
 import type { VocabularyHubState } from '../types/vocabularyHub'
 import type { VocabularySourceContext } from '../types/paper'
-const props=defineProps<{ state:VocabularyHubState['notebook']; words:WordEntry[]; stats:StageStats; loading:boolean; error:string; mutating:boolean; now:number; coreLearned:number; coreTotal:number; contextLoading:boolean }>()
-const emit=defineEmits<{ query:[value:string]; filter:[value:VocabularyHubState['notebook']['filter']]; stage:[value:number|null]; batch:[value:number]; review:[early:boolean]; retry:[]; core:[]; reading:[]; context:[source:VocabularySourceContext,word:string]; 'book-context':[entry:WordEntry]; delete:[word:string]; clear:[]; anki:[]; backup:[] }>()
+const props=defineProps<{ browsing?:boolean; state:VocabularyHubState['notebook']; words:WordEntry[]; stats:StageStats; loading:boolean; error:string; mutating:boolean; now:number; coreLearned:number; coreTotal:number; contextLoading:boolean }>()
+const emit=defineEmits<{ query:[value:string]; filter:[value:VocabularyHubState['notebook']['filter']]; stage:[value:number|null]; batch:[value:number]; review:[early:boolean]; retry:[]; core:[]; reading:[]; context:[source:VocabularySourceContext,word:string]; 'book-context':[entry:WordEntry]; delete:[word:string]; clear:[]; anki:[]; backup:[]; browse:[] }>()
 const filters=computed(()=>[{key:'all' as const,label:'全部',count:props.stats.total},{key:'due' as const,label:'待复习',count:props.stats.due},{key:'learning' as const,label:'学习中',count:props.stats.learning},{key:'mastered' as const,label:'已掌握',count:props.stats.mastered}])
 const filtered=computed(()=>props.words.filter(item=>(props.state.filter!=='due'||isWordDue(item,props.now))&&(props.state.filter!=='learning'||(item.stage!>0&&item.stage!<6))&&(props.state.filter!=='mastered'||item.stage===6)&&(props.state.stage===null||item.stage===props.state.stage)&&(!props.state.query.trim()||`${item.word} ${item.sense_zh}`.toLowerCase().includes(props.state.query.trim().toLowerCase()))).sort((a,b)=>b.added_at-a.added_at))
 const stages=['新词','1 天','2 天','4 天','7 天','15 天','已掌握']
@@ -26,11 +27,11 @@ const stageSegments = computed(() => [
 const stageDescription = computed(() => stageSegments.value.map(segment => `${segment.label} ${segment.count} 词`).join('，'))
 </script>
 <template>
-  <section id="notebook-panel" role="tabpanel" aria-labelledby="notebook-tab" data-testid="notebook-panel">
-    <section class="review-overview" data-testid="notebook-action-card" aria-label="生词复习总览">
+  <section id="notebook-panel" role="tabpanel" :aria-labelledby="browsing?'vocabulary-list-title':'notebook-tab'" data-testid="notebook-panel">
+    <section v-if="!browsing" class="review-overview" data-testid="notebook-action-card" aria-label="生词复习总览">
       <header class="notebook-heading">
         <span class="notebook-cover" data-testid="notebook-cover" aria-hidden="true"><NotebookPen :size="26" /><small>NOTES</small></span>
-        <div><h2>语境生词手札</h2><p class="notebook-subtitle">{{ stats.total }} 个生词 · {{ contextCount }} 条可回源真题语境</p></div>
+        <div><div class="vocabulary-title-row"><h2>语境生词手札</h2><button type="button" class="vocabulary-browse-button" data-testid="view-notebook-words" @click="emit('browse')">查看生词<ArrowRight :size="16" aria-hidden="true" /></button></div><p class="notebook-subtitle">{{ stats.total }} 个生词 · {{ contextCount }} 条可回源真题语境</p></div>
       </header>
       <div class="overview-main"><div class="due-count"><strong>{{ loading ? '—' : stats.due }}</strong><span>当前待复习</span></div><span class="mastery-note">已掌握 {{ stats.total ? Math.round(stats.mastered / stats.total * 100) : 0 }}%</span></div>
       <div class="notebook-progress-track" data-testid="notebook-stage-track" role="img" :aria-label="`阶段分布：${stageDescription}`"><span v-for="segment in stageSegments" :key="segment.key" :class="segment.key" :data-stage="segment.key" :style="{ width: `${segment.percent}%` }"></span></div>
@@ -39,15 +40,17 @@ const stageDescription = computed(() => stageSegments.value.map(segment => `${se
         <button v-if="stats.due" class="start-review-button study-button study-filled" :disabled="loading || !!error || mutating" @click="emit('review', false)"><span class="study-button-visual"><BookOpen :size="18" aria-hidden="true" /><span class="action-label">开始复习 {{ Math.min(stats.due, state.batchSize) }} 词</span><ArrowRight :size="18" aria-hidden="true" /></span></button>
         <button v-else-if="words.length" class="start-review-button review-early-button study-button study-filled" aria-label="提前复习" :disabled="loading || !!error || mutating" @click="emit('review', true)"><span class="study-button-visual"><RotateCcw :size="18" aria-hidden="true" /><span class="action-label">提前复习</span><ArrowRight :size="18" aria-hidden="true" /></span></button>
         <button v-else class="start-review-button study-button study-filled" aria-label="从真题收藏" :disabled="loading || !!error" @click="emit('reading')"><span class="study-button-visual"><BookOpen :size="18" aria-hidden="true" /><span class="action-label">从真题收藏</span><ArrowRight :size="18" aria-hidden="true" /></span></button>
-        <label class="batch-select">每组<select :value="state.batchSize" aria-label="每组复习词数" @change="emit('batch', Number(($event.target as HTMLSelectElement).value))"><option v-for="size in [5,10,15,20,30,40]" :key="size" :value="size">{{ size }} 词</option></select></label>
+        <ShanbayBatchSelectPopover mode="notebook" :batch-size="state.batchSize" :disabled="loading || mutating" @batch="emit('batch',$event)" />
       </div>
       <p class="notebook-action-note"><Clock3 v-if="stats.due" :size="14" aria-hidden="true" /><CheckCircle2 v-else-if="words.length" :size="14" aria-hidden="true" /><NotebookPen v-else :size="14" aria-hidden="true" /><span>{{ stats.due ? '先回忆真题词义，再安排下一次复习。' : words.length ? '当前到期任务已清零 · 可随时开启提前巩固' : '从真题收藏，开启语境复习。' }}</span></p>
+      <p v-if="error" class="study-error" role="alert">{{ error }}<button type="button" class="vocabulary-pill-action" @click="emit('retry')">重试</button></p>
       <details class="stage-summary">
         <summary class="vocabulary-tool-trigger"><span class="tool-mark"><BarChart3 :size="18" aria-hidden="true" /></span><span class="action-label">生词记忆进度</span><ChevronDown class="tool-chevron" :size="18" aria-hidden="true" /></summary>
         <div class="vocabulary-detail-body"><div class="stage-distribution" aria-label="各复习阶段词数"><span v-for="(count,index) in stats.stageDistribution" :key="index"><span>{{ stages[index] }}</span><b>{{ count }}</b></span></div></div>
       </details>
     </section>
-    <button class="cross-track-link" :aria-label="`核心词书 · 本机已学 ${coreLearned}/${coreTotal} →`" @click="emit('core')"><span class="banner-main"><span class="tool-mark"><BookOpen :size="18" aria-hidden="true" /></span><span class="action-label">核心词书</span></span><span class="banner-tail"><span class="banner-badge">本机已学 {{ coreLearned }}/{{ coreTotal }}</span><ArrowRight :size="18" aria-hidden="true" /></span></button>
+    <button v-if="!browsing" class="cross-track-link" :aria-label="`核心词书 · 已学 ${coreLearned}/${coreTotal} →`" @click="emit('core')"><span class="banner-main"><span class="tool-mark"><BookOpen :size="18" aria-hidden="true" /></span><span class="action-label">核心词书</span></span><span class="banner-tail"><span class="banner-badge">已学 {{ coreLearned }}/{{ coreTotal }}</span><ArrowRight :size="18" aria-hidden="true" /></span></button>
+    <template v-if="browsing">
     <div class="search-bar vocabulary-search"><label class="study-sr-only" for="vocabulary-search">搜索生词或中文释义</label><input id="vocabulary-search" data-testid="vocabulary-search" :value="state.query" type="search" class="search-input" placeholder="搜索生词或中文释义" @input="emit('query',($event.target as HTMLInputElement).value)" /></div>
     <div class="word-filters" aria-label="筛选生词"><button v-for="filter in filters" :key="filter.key" :aria-pressed="state.filter===filter.key" @click="emit('filter',filter.key)">{{ filter.label }} <span>{{ filter.count }}</span></button></div>
     <details class="stage-filter">
@@ -75,12 +78,13 @@ const stageDescription = computed(() => stageSegments.value.map(segment => `${se
       </template>
     </div>
     <details class="notebook-management"><summary class="vocabulary-tool-trigger"><span class="tool-mark"><Settings2 :size="18" aria-hidden="true" /></span><span class="action-label">管理生词本</span><ChevronDown class="tool-chevron" :size="18" aria-hidden="true" /></summary><div class="vocabulary-detail-body"><div class="export-actions"><button class="vocabulary-pill-action" :disabled="!words.length||loading" @click="emit('anki')"><Download :size="16" aria-hidden="true" /><span class="action-label">导出 Anki</span></button><button class="vocabulary-pill-action" :disabled="!words.length||loading" @click="emit('backup')"><FileJson :size="16" aria-hidden="true" /><span class="action-label">备份 JSON</span></button><button class="vocabulary-pill-action clear-notebook-action" :disabled="!words.length||mutating" @click="emit('clear')"><Trash2 :size="16" aria-hidden="true" /><span class="action-label">清空个人生词</span></button></div><p class="study-notice">仅管理个人生词与复习记录，核心词书学习进度独立保留。</p></div></details>
+    </template>
   </section>
 </template>
 <style scoped>
 .review-overview { background:var(--study-card);border:1px solid var(--study-border);border-radius:20px;padding:24px; }
 .notebook-heading { display:flex;align-items:center;gap:16px; }
-.notebook-heading>div { min-width:0; }
+.notebook-heading>div { min-width:0;flex:1; }
 .notebook-cover { width:48px;height:64px;flex-shrink:0;display:grid;place-content:center;gap:8px;justify-items:center;border:1px solid var(--study-border);border-left:4px solid var(--study-brand);border-radius:4px 10px 10px 4px;background:var(--study-surface-2);color:var(--study-link); }
 .notebook-cover small { font-size:.75rem;line-height:1; }
 .notebook-heading h2 { font-size:1.0625rem;line-height:1.3;font-weight:600; }
@@ -99,8 +103,8 @@ const stageDescription = computed(() => stageSegments.value.map(segment => `${se
 .review-start-row { display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px; }
 .review-start-row .start-review-button {flex:1 1 140px;min-width:0;min-height:50px;}
 .notebook-action-note {display:flex;align-items:flex-start;gap:6px;margin-top:12px;font-size:.8125rem;line-height:1.5;color:var(--study-secondary-label);}.notebook-action-note svg {flex-shrink:0;margin-top:3px;}
-.batch-select {display:flex;align-items:center;gap:4px;min-width:0;max-width:100%;min-height:50px;padding:3px 8px;border:1px solid var(--study-border);border-radius:14px;background:var(--study-surface-2);font-size:.8125rem;color:var(--study-secondary-label);}
-.batch-select select {min-width:0;max-width:100%;min-height:44px;padding:4px 2px;border:0;border-radius:8px;background:transparent;color:var(--study-label);font:600 .75rem/1.4 var(--study-font-sans);}.stage-select-control {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-width:0;font-size:.8125rem;color:var(--study-secondary-label);}.stage-filter select {min-width:0;max-width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--study-control-border);border-radius:12px;background:var(--study-card);color:var(--study-label);font:inherit;}
+
+.stage-select-control {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-width:0;font-size:.8125rem;color:var(--study-secondary-label);}.stage-filter select {min-width:0;max-width:100%;min-height:44px;padding:8px 12px;border:1px solid var(--study-control-border);border-radius:12px;background:var(--study-card);color:var(--study-label);font:inherit;}
 .stage-summary { margin-top:12px; }
 .stage-filter {margin-top:12px;}
 .stage-distribution {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,100px),1fr));gap:8px;}.stage-distribution>span {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--study-border);border-radius:10px;background:var(--study-card);color:var(--study-secondary-label);font-size:.8125rem;line-height:1.5;}.stage-distribution b {font:600 1.125rem/1.2 var(--study-font-serif);color:var(--study-label);}
