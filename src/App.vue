@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import UserAuthModal from './components/UserAuthModal.vue'
+import ProfileView from './components/ProfileView.vue'
+import { authModalVisible, initializeAuth, isLoggedIn } from './services/auth'
 import { computed, ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import { usePaperStore } from './stores/paperStore'
 import { useDashboardStore } from './stores/dashboardStore'
@@ -161,6 +163,7 @@ onBeforeUnmount(() => {
 })
 
 onMounted(async () => {
+  void initializeAuth().then(() => { if (!isLoggedIn.value) authModalVisible.value = true })
   disconnectAudioSession=installAudioSession()
   window.addEventListener(ATTEMPTS_CHANGED_EVENT, refreshWrongQuestions)
   window.addEventListener('pagehide', saveCheckpoint)
@@ -268,6 +271,8 @@ onMounted(async () => {
         <ListeningWorkspace v-else />
       </template>
 
+      <ProfileView v-else-if="store.activeNav === 'profile'" />
+
       <!-- 4. 生词本模块 -->
       <template v-else-if="store.activeNav === 'vocabulary'">
         <VocabularyView />
@@ -276,7 +281,7 @@ onMounted(async () => {
       </Transition>
     </div>
 
-    <!-- Tier 3: 底部标准移动端主 Tab 栏 (首页/精读/听力/真题/生词) -->
+    <!-- Tier 3: 底部标准移动端主 Tab 栏 (首页/阅读/听力/词汇/我的) -->
     <Transition name="bottom-navigation" :css="store.activeNav !== 'vocabulary'">
       <div v-if="!store.isWorkspaceActive" class="bottom-navigation-slot">
         <BottomTabBar />
@@ -313,9 +318,9 @@ onMounted(async () => {
 
 .workspace-layout.is-dashboard {
   max-width: 1280px;
-  --canvas-bg: #fbfaf7;
-  --accent-terracotta: #b55235;
-  --border-whisper: #deddd5;
+  --canvas-bg: var(--canvas-dashboard);
+  --accent-terracotta: var(--accent-strong);
+  --border-whisper: var(--border-subtle);
 }
 
 .workspace-body {
@@ -393,15 +398,15 @@ onMounted(async () => {
   transition: none !important;
   animation: none !important;
 }
-.wrong-review-toolbar { flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 14px; background: #edf1e9; color: #435941; font-size: 12px; }
+.wrong-review-toolbar { flex-shrink: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 14px; background: var(--accent-olive-bg); color: var(--accent-olive); font-size: 12px; }
 .wrong-review-toolbar p { font-size: 10px; margin-top: 4px; }
-.wrong-review-toolbar button { flex-shrink: 0; padding: 9px; min-height: 36px; border: 1px solid #5a7359; border-radius: 7px; font-size: 11px; }
-.wrong-review-highlight { outline: 2px solid #c25e40; outline-offset: -2px; scroll-margin: 12px; }
+.wrong-review-toolbar button { flex-shrink: 0; padding: 9px; min-height: 36px; border: 1px solid var(--accent-olive); border-radius: 7px; font-size: 11px; }
+.wrong-review-highlight { outline: 2px solid var(--accent-terracotta); outline-offset: -2px; scroll-margin: 12px; }
 .wrong-review-clue { background: rgba(234, 179, 8, .2); border-radius: 4px; }
-.context-visit-note { flex-shrink: 0; padding: 7px 14px; background: #eeede6; color: #5a7359; font-size: 11px; max-height: 22vh; overflow-y: auto; }
+.context-visit-note { flex-shrink: 0; padding: 7px 14px; background: var(--surface-muted); color: var(--accent-olive); font-size: 11px; max-height: 22vh; overflow-y: auto; }
 .context-visit-note p { margin-top: 5px; line-height: 1.6; }
 .context-source-highlight { background: rgba(234, 179, 8, .16); border-radius: 4px; scroll-margin: 20px; }
-.context-target-word { background: #f4d36c; color: #403317; border-radius: 3px; }
+.context-target-word { background: var(--accent-amber-bg); color: var(--highlight-ink); border-radius: 3px; }
 /* 全局题眼脉冲高亮动画 */
 .clue-highlight-pulse {
   animation: cluePulse 1.8s ease-in-out !important;

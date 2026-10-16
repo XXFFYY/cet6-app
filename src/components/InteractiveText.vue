@@ -383,7 +383,7 @@ onBeforeUnmount(() => {
   width: 10px;
   height: 10px;
   background-color: var(--accent-terracotta, #c25e40);
-  border: 2px solid #ffffff;
+  border: 2px solid var(--surface-card);
   border-radius: 50%;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.35);
   pointer-events: none;
@@ -399,8 +399,8 @@ onBeforeUnmount(() => {
 
 /* 自定义选词高亮效果：温暖柔和的暖黄麦田高亮 */
 .word-token.is-selected {
-  background-color: #fef08a !important;
-  color: #1c1917 !important;
+  background-color: var(--accent-amber-bg) !important;
+  color: var(--ink-primary) !important;
   font-weight: 600;
   box-shadow: 0 1px 2px rgba(234, 179, 8, 0.25);
 }

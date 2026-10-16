@@ -18,13 +18,13 @@ const store = usePaperStore()
 </template>
 
 <style scoped>
-.workspace-retest-controls { flex-shrink: 0; display: flex; align-items: center; flex-wrap: wrap; gap: 7px; padding: 8px 12px; background: #faf9f5; border-bottom: 1px solid #deddd5; }
-.retest-control-message { flex: 1; min-width: 130px; font-size: 11px; line-height: 1.5; color: #78716c; }
-button { min-height: 36px; padding: 8px; border-radius: 6px; font-size: 11px; color: #5a7359; }
-.submit-workspace-retest { color: white; background: #5a7359; }
+.workspace-retest-controls { flex-shrink: 0; display: flex; align-items: center; flex-wrap: wrap; gap: 7px; padding: 8px 12px; background: var(--surface-subtle); border-bottom: 1px solid var(--border-subtle); }
+.retest-control-message { flex: 1; min-width: 130px; font-size: 11px; line-height: 1.5; color: var(--ink-muted); }
+button { min-height: 36px; padding: 8px; border-radius: 6px; font-size: 11px; color: var(--accent-olive); }
+.submit-workspace-retest { color: var(--ink-inverse); background: var(--accent-olive); }
 button:disabled { opacity: .5; }
-.workspace-retest-feedback, .retest-error { color: #a44d35; }
-.workspace-retest-feedback.passed { color: #435941; animation: conquered .5s ease-out; }
+.workspace-retest-feedback, .retest-error { color: var(--status-danger); }
+.workspace-retest-feedback.passed { color: var(--accent-olive); animation: conquered .5s ease-out; }
 @keyframes conquered { from { opacity: .5; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .workspace-retest-feedback.passed { animation: none; } }
 </style>

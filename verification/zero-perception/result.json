@@ -1,0 +1,37 @@
+{
+  "verified_at": "2026-10-16T11:44:18.551742+00:00",
+  "unit_tests": {
+    "passed": 48,
+    "total": 48
+  },
+  "build": "passed",
+  "sync_engine_unchanged": true,
+  "ui_files_without_sync_text": [
+    "src/components/ProfileView.vue",
+    "src/components/GlobalNav.vue",
+    "src/components/UserAuthModal.vue"
+  ],
+  "browser_acceptance": {
+    "url": "http://127.0.0.1:8080/files/cet6-app.html",
+    "checks": [
+      "Guest startup interception, close/overlay/Escape warnings, focus restoration and live/submit password validation",
+      "Five Dock tabs, guest placeholders, real profile navigation, persisted pronunciation/goal and credential-free JSON download",
+      "Authenticated profile, cloud import/stats, silent goal auto-save, invisible failure/retry and pending visibility reconciliation, restored-session startup, direct authenticated close, confirmed logout preserving local records",
+      "WebKit mobile warm Dark Mode login and profile"
+    ],
+    "pageErrors": []
+  },
+  "guest_modal_acceptance": "Chromium and WebKit passed on production preview",
+  "real_smtp_test": "Updated selectors and network wait; not executed in this task",
+  "production": {
+    "service": "briefing-site",
+    "status": "active",
+    "health": 200,
+    "urls": [
+      "http://127.0.0.1:8080/files/cet6-app.html",
+      "http://127.0.0.1:8080/files/cet6-master-workspace.html",
+      "http://127.0.0.1:8080/files/cet6-master-demo.html"
+    ],
+    "sha256": "1a17bedefb7521565cdfec04fcb4d3902e6288b21ec3c4bd66c3781d57a6802b"
+  }
+}

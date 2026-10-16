@@ -18,6 +18,15 @@ EMAIL = re.compile(r'[^\s@]{1,64}@[^\s@.]+(?:\.[^\s@.]+)+\Z')
 MAX_BODY = 16 * 1024 * 1024
 
 
+PASSWORD_RULE_MESSAGE = '密码长度需为 8–24 位，且至少包含数字、大写字母、小写字母、特殊符号中的 2 种'
+
+
+def validate_password_strength(password):
+    return (isinstance(password, str) and 8 <= len(password) <= 24
+            and sum(bool(re.search(pattern, password)) for pattern in
+                    (r'[0-9]', r'[a-z]', r'[A-Z]', r'[^a-zA-Z0-9]')) >= 2)
+
+
 def database():
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(DB_PATH, timeout=20)
@@ -203,8 +212,8 @@ def dispatch(method, path, payload, token, ip, device):
                 user = db.execute('SELECT * FROM users WHERE email=?', (email,)).fetchone()
                 register = path.endswith('/register')
                 password = payload.get('password', '')
-                if register and (not isinstance(password, str) or not 8 <= len(password) <= 128):
-                    return error(400, '密码长度需为 8–128 位')
+                if register and not validate_password_strength(password):
+                    return error(400, PASSWORD_RULE_MESSAGE)
                 if register or 'code' in payload:
                     code = payload.get('code', '')
                     saved = db.execute('SELECT * FROM verification_codes WHERE email=?', (email,)).fetchone()

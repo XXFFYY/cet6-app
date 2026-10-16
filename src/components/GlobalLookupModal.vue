@@ -187,7 +187,7 @@ async function confirmAddWord() {
 
 .source-tag.error-tag {
   background: rgba(220, 38, 38, 0.1);
-  color: #dc2626;
+  color: var(--status-danger);
 }
 
 .close-x-btn {
@@ -280,7 +280,7 @@ async function confirmAddWord() {
 
 .retry-btn {
   background: var(--accent-terracotta);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border: none;
   border-radius: 4px;
   padding: 4px 10px;
@@ -316,7 +316,7 @@ async function confirmAddWord() {
 
 .trans-textarea:focus {
   border-color: var(--accent-terracotta);
-  background: #ffffff;
+  background: var(--surface-card);
 }
 
 .context-container {
@@ -365,7 +365,7 @@ async function confirmAddWord() {
 
 .footer-btn.primary {
   background: var(--accent-terracotta);
-  color: #ffffff;
+  color: var(--ink-inverse);
 }
 
 .footer-btn:disabled {

@@ -203,10 +203,10 @@ onUnmounted(() => {
 
 <style scoped>
 .custom-selection-popover {
-  background: rgba(255, 255, 255, 0.98);
+  background: var(--surface-material);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-whisper);
   border-radius: 12px;
   box-shadow: 
     0 10px 25px -5px rgba(0, 0, 0, 0.15),
@@ -226,7 +226,7 @@ onUnmounted(() => {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid var(--border-whisper);
   padding-bottom: 6px;
 }
 
@@ -241,7 +241,7 @@ onUnmounted(() => {
   font-family: var(--font-serif, "Charter", "Source Serif", serif);
   font-size: 0.95rem;
   font-weight: 700;
-  color: var(--text-base, #1c1917);
+  color: var(--ink-primary, #1c1917);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -253,7 +253,7 @@ onUnmounted(() => {
   padding: 1px 6px;
   border-radius: 999px;
   background: rgba(194, 94, 64, 0.1);
-  color: #c25e40;
+  color: var(--accent-terracotta);
   font-weight: 600;
   flex-shrink: 0;
 }
@@ -263,7 +263,7 @@ onUnmounted(() => {
   border: none;
   font-size: 1.15rem;
   line-height: 1;
-  color: var(--text-muted, #78716c);
+  color: var(--ink-muted, #78716c);
   cursor: pointer;
   padding: 2px 6px;
   border-radius: 4px;
@@ -271,7 +271,7 @@ onUnmounted(() => {
 
 .popover-close-btn:hover {
   background: rgba(0, 0, 0, 0.06);
-  color: #1c1917;
+  color: var(--ink-primary);
 }
 
 /* 译文内容 */
@@ -287,11 +287,11 @@ onUnmounted(() => {
   align-items: center;
   gap: 6px;
   font-size: 0.82rem;
-  color: var(--text-muted, #78716c);
+  color: var(--ink-muted, #78716c);
 }
 
 .body-error {
-  color: #dc2626;
+  color: var(--status-danger);
   display: flex;
   align-items: center;
   gap: 6px;
@@ -299,7 +299,7 @@ onUnmounted(() => {
 
 .retry-inline-btn {
   background: var(--accent-terracotta, #c25e40);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border: none;
   border-radius: 4px;
   font-size: 11px;
@@ -316,7 +316,7 @@ onUnmounted(() => {
 .body-translation {
   font-size: 0.88rem;
   line-height: 1.45;
-  color: #2e2b27;
+  color: var(--ink-primary);
   font-weight: 500;
 }
 
@@ -327,7 +327,7 @@ onUnmounted(() => {
   justify-content: space-between;
   gap: 6px;
   padding-top: 4px;
-  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-top: 1px solid var(--border-whisper);
 }
 
 .range-controls {
@@ -338,12 +338,12 @@ onUnmounted(() => {
 
 .range-btn {
   background: var(--surface-muted, #f4f3ee);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--border-whisper);
   border-radius: 6px;
   padding: 3px 6px;
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--text-base, #2e2b27);
+  color: var(--ink-primary, #2e2b27);
   cursor: pointer;
   touch-action: manipulation;
 }
@@ -355,7 +355,7 @@ onUnmounted(() => {
 
 .range-btn.shrink-btn {
   background: rgba(220, 38, 38, 0.06);
-  color: #991b1b;
+  color: var(--status-danger);
 }
 
 .action-buttons {
@@ -378,23 +378,23 @@ onUnmounted(() => {
 .action-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
 .save-btn {
-  background: #fef08a;
-  color: #854d0e;
+  background: var(--accent-amber-bg);
+  color: var(--accent-amber);
 }
 
 .save-btn.is-saved {
-  background: #dcfce7;
-  color: #166534;
+  background: var(--accent-olive-bg);
+  color: var(--accent-olive);
 }
 
 .detail-btn {
   background: var(--surface-muted, #f4f3ee);
-  color: var(--text-base, #2e2b27);
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  color: var(--ink-primary, #2e2b27);
+  border: 1px solid var(--border-whisper);
 }
 
 .detail-btn:hover {
-  background: #e7e5e4;
+  background: var(--surface-muted);
 }
 
 /* 动画效果 */

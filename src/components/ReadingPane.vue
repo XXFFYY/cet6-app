@@ -358,7 +358,7 @@ watch(selectedSentence, (s) => {
   right: 0;
   max-width: 600px;
   margin: 0 auto;
-  background: #ffffff;
+  background: var(--surface-card);
   border-top: 1px solid var(--border-whisper);
   box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.12);
   z-index: 100;
@@ -384,13 +384,13 @@ watch(selectedSentence, (s) => {
 .drag-handle {
   width: 38px;
   height: 4px;
-  background-color: #cbd5e1;
+  background-color: var(--control-track);
   border-radius: 2px;
   transition: background-color 0.15s ease;
 }
 
 .dock-drag-bar:active .drag-handle {
-  background-color: #94a3b8;
+  background-color: var(--ink-muted);
 }
 
 .dock-header {
@@ -404,8 +404,8 @@ watch(selectedSentence, (s) => {
 .dock-badge {
   font-size: 11px;
   font-weight: 700;
-  color: #1e3a8a;
-  background: #dbeafe;
+  color: var(--accent-blue);
+  background: var(--accent-blue-bg);
   padding: 2px 8px;
   border-radius: 4px;
 }
@@ -440,7 +440,7 @@ watch(selectedSentence, (s) => {
   font-size: 14px;
   line-height: 1.6;
   color: var(--ink-secondary);
-  background: #f8fafc;
+  background: var(--surface-subtle);
   padding: 8px 12px;
   border-radius: 6px;
   border-left: 3px solid var(--accent-blue);
@@ -451,8 +451,8 @@ watch(selectedSentence, (s) => {
   display: inline-block;
   font-size: 10px;
   font-weight: 700;
-  color: #1d4ed8;
-  background: #dbeafe;
+  color: var(--accent-blue);
+  background: var(--accent-blue-bg);
   padding: 1px 6px;
   border-radius: 4px;
   margin-bottom: 4px;
@@ -484,7 +484,7 @@ watch(selectedSentence, (s) => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: #b91c1c;
+  color: var(--status-danger);
   font-size: 13px;
   cursor: pointer;
 }

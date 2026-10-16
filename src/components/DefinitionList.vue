@@ -40,12 +40,12 @@ const groupedList = computed(() => {
 <style scoped>
 .definition-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; width: 100%; }
 .definition-item { padding: 6px 8px; border-left: 3px solid transparent; border-radius: 5px; font-size: 12px; line-height: 1.55; color: var(--ink-secondary, #57534e); overflow-wrap: anywhere; }
-.definition-item.is-current { background: #fef3c7; border-left-color: #d97706; color: #78350f; font-size: 13px; }
+.definition-item.is-current { background: var(--accent-amber-bg); border-left-color: var(--accent-amber); color: var(--accent-amber); font-size: 13px; }
 .definition-text { display: block; }
 .definition-pos { margin-right: 5px; font-weight: 600; }
 .is-current .definition-pos { font-weight: 700; }
 .definition-senses { display: inline; }
-.current-meaning { font-weight: 700; color: #92400e; text-decoration: underline; text-decoration-color: #f59e0b; }
+.current-meaning { font-weight: 700; color: var(--accent-amber); text-decoration: underline; text-decoration-color: var(--accent-amber); }
 .sense-sep { color: var(--ink-muted, #a8a29e); margin: 0 1px; }
-.current-sense-badge { display: inline-block; margin-bottom: 3px; font-size: 10px; font-weight: 600; color: #92400e; }
+.current-sense-badge { display: inline-block; margin-bottom: 3px; font-size: 10px; font-weight: 600; color: var(--accent-amber); }
 </style>

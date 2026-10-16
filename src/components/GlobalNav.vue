@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { Cloud, LoaderCircle } from 'lucide-vue-next'
+import { UserRound } from 'lucide-vue-next'
 import { authModalVisible, currentUser } from '../services/auth'
-import { syncState } from '../services/sync'
 import { usePaperStore } from '../stores/paperStore'
 
 const store = usePaperStore()
@@ -48,15 +47,14 @@ const userLabel = computed(() => { const name = currentUser.value?.email.split('
       <span class="module-title-pill" v-else-if="store.activeNav === 'vocabulary'">
         词汇中心
       </span>
+      <span class="module-title-pill" v-else-if="store.activeNav === 'profile'">个人中心</span>
     </div>
 
     <!-- 右侧：轻量情境信息 -->
     <div class="nav-right">
-      <button class="user-center-pill" type="button" data-testid="user-center" :data-state="currentUser ? syncState : 'guest'" :aria-label="currentUser ? '用户中心，' + currentUser.email : '登录/同步'" @click="authModalVisible = true">
-        <LoaderCircle v-if="currentUser && syncState === 'syncing'" :size="13" class="user-sync-spin" />
-        <span v-else-if="currentUser" class="user-sync-dot" aria-hidden="true" />
-        <Cloud v-else :size="14" :stroke-width="1.7" />
-        <span>{{ currentUser ? userLabel : '登录/同步' }}</span>
+      <button class="user-center-pill" type="button" data-testid="user-center" :aria-label="currentUser ? '用户中心，' + currentUser.email : '登录'" @click="authModalVisible = true">
+        <UserRound :size="14" :stroke-width="1.7" />
+        <span>{{ currentUser ? userLabel : '登录' }}</span>
       </button>
       <span class="paper-session-tag" v-if="store.activeNav === 'reading' || store.activeNav === 'listening'">
         {{ store.activeNav === 'listening' ? store.currentListeningPaper?.meta.exam_session || '听力' : store.currentPaper?.meta?.exam_session || '阅读' }}
@@ -139,7 +137,7 @@ const userLabel = computed(() => { const name = currentUser.value?.email.split('
 .brand-badge {
   flex-shrink: 0;
   background: var(--ink-primary);
-  color: #fff;
+  color: var(--ink-inverse);
   font-size: 9px;
   font-weight: 700;
   padding: 2px 4px;
@@ -195,7 +193,7 @@ const userLabel = computed(() => { const name = currentUser.value?.email.split('
 </style>
 
 <style scoped>
-.nav-right{gap:6px}.user-center-pill{display:flex;align-items:center;gap:5px;justify-content:center;min-height:30px;padding:4px 9px;border:1px solid var(--border-whisper);border-radius:20px;background:var(--surface-card);color:var(--ink-secondary);font-size:10px;white-space:nowrap;cursor:pointer}.user-center-pill:focus-visible{outline:2px solid #b16b50;outline-offset:2px}.user-sync-dot{height:6px;width:6px;border-radius:50%;background:#b9ada0}.user-center-pill[data-state=synced] .user-sync-dot{background:#7b9f7f}.user-center-pill[data-state=error] .user-sync-dot{background:#c99551}.user-sync-spin{animation:user-sync-spin 1s linear infinite}@keyframes user-sync-spin{to{transform:rotate(360deg)}}
+.nav-right{gap:6px}.user-center-pill{display:flex;align-items:center;gap:5px;justify-content:center;min-height:30px;padding:4px 9px;border:1px solid var(--border-whisper);border-radius:20px;background:var(--surface-card);color:var(--ink-secondary);font-size:10px;white-space:nowrap;cursor:pointer}.user-center-pill:focus-visible{outline:2px solid var(--accent-terracotta);outline-offset:2px}
 @media(max-width:600px){.nav-right .paper-session-tag{display:none}.brand-title{font-size:12px}.nav-center .module-title-pill{font-size:10px;padding:2px 6px}}
-@media(prefers-color-scheme:dark){.user-center-pill{background:#27282c;color:#ddd;border-color:#444}}
+
 </style>

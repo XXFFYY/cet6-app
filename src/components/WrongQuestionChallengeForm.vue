@@ -28,19 +28,19 @@ const challenge = computed(() => store.hallWrongChallenge)
 
 <style scoped>
 .hall-retest-form { margin-top: 12px; }
-.retest-prompt { font-size: 12px; color: #5a7359; line-height: 1.6; margin-bottom: 10px; }
+.retest-prompt { font-size: 12px; color: var(--accent-olive); line-height: 1.6; margin-bottom: 10px; }
 .retest-options { border: 0; padding: 0; display: grid; gap: 7px; max-height: 40vh; overflow-y: auto; }
-.retest-option { display: flex; align-items: flex-start; gap: 8px; padding: 10px; border: 1px solid #deddd5; border-radius: 7px; cursor: pointer; font-size: 13px; line-height: 1.6; }
-.retest-option input { flex-shrink: 0; margin-top: 4px; accent-color: #5a7359; }
+.retest-option { display: flex; align-items: flex-start; gap: 8px; padding: 10px; border: 1px solid var(--border-subtle); border-radius: 7px; cursor: pointer; font-size: 13px; line-height: 1.6; }
+.retest-option input { flex-shrink: 0; margin-top: 4px; accent-color: var(--accent-olive); }
 .retest-option-label { font-weight: 600; }
 .retest-option-text { overflow-wrap: anywhere; }
-.retest-option.selected { border-color: #8a8579; background: #efeee8; }
-.retest-option.correct { border-color: #5a7359; background: #edf1e9; }
-.retest-option.wrong { border-color: #c25e40; background: #f8e9e4; }
+.retest-option.selected { border-color: var(--ink-muted); background: var(--surface-muted); }
+.retest-option.correct { border-color: var(--accent-olive); background: var(--accent-olive-bg); }
+.retest-option.wrong { border-color: var(--accent-terracotta); background: var(--accent-terracotta-bg); }
 .retest-form-actions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
-button { min-height: 38px; padding: 8px 10px; border-radius: 6px; color: #5a7359; font-size: 12px; }
-.submit-hall-retest, .retry-hall-retest { color: white; background: #5a7359; }
+button { min-height: 38px; padding: 8px 10px; border-radius: 6px; color: var(--accent-olive); font-size: 12px; }
+.submit-hall-retest, .retry-hall-retest { color: var(--ink-inverse); background: var(--accent-olive); }
 button:disabled { opacity: .5; }
-.retest-feedback, .retest-error { font-size: 12px; line-height: 1.7; margin-top: 10px; color: #a44d35; }
+.retest-feedback, .retest-error { font-size: 12px; line-height: 1.7; margin-top: 10px; color: var(--status-danger); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); }
 </style>

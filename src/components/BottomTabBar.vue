@@ -39,20 +39,15 @@ function switchNav(nav: NavigationView) {
 
     <button
       class="tab-item"
-      :class="{ active: store.activeNav === 'library' }"
-      @click="switchNav('library')"
-    >
-      <span class="tab-icon">📚</span>
-      <span class="tab-label">真题</span>
-    </button>
-
-    <button
-      class="tab-item"
       :class="{ active: store.activeNav === 'vocabulary' }"
       @click="switchNav('vocabulary')"
     >
       <span class="tab-icon">📝</span>
       <span class="tab-label">词汇</span>
+    </button>
+    <button class="tab-item" :class="{ active: store.activeNav === 'profile' }" :aria-current="store.activeNav === 'profile' ? 'page' : undefined" @click="switchNav('profile')">
+      <span class="tab-icon" aria-hidden="true">👤</span>
+      <span class="tab-label">我的</span>
     </button>
   </nav>
 </template>

@@ -1,0 +1,10 @@
+{
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "checks": [
+    "Guest startup interception, close/overlay/Escape warnings, focus restoration and live/submit password validation",
+    "Five Dock tabs, guest placeholders, real profile navigation, persisted pronunciation/goal and credential-free JSON download",
+    "Authenticated profile, cloud import/stats, silent goal auto-save, invisible failure/retry and pending visibility reconciliation, restored-session startup, direct authenticated close, confirmed logout preserving local records",
+    "WebKit mobile warm Dark Mode login and profile"
+  ],
+  "pageErrors": []
+}

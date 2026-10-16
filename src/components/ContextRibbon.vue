@@ -209,7 +209,7 @@ onUnmounted(() => {
 }
 
 .mode-pill.active {
-  background: #ffffff;
+  background: var(--surface-card);
   color: var(--ink-primary);
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 }
@@ -237,7 +237,7 @@ onUnmounted(() => {
 
 .passage-pill.active {
   background: var(--accent-terracotta);
-  color: #ffffff;
+  color: var(--ink-inverse);
 }
 
 .question-jump-pills {
@@ -270,19 +270,19 @@ onUnmounted(() => {
 
 .jump-pill.current {
   background-color: var(--ink-primary);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
 }
 
 .jump-pill.correct {
   background-color: var(--accent-olive);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--accent-olive);
 }
 
 .jump-pill.wrong {
   background-color: var(--accent-terracotta);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--accent-terracotta);
 }
 
@@ -318,13 +318,13 @@ onUnmounted(() => {
 }
 
 .action-pill-btn:hover {
-  background-color: #f1f5f9;
+  background-color: var(--surface-muted);
 }
 
 .action-pill-btn.active {
-  background-color: #ecfdf5;
-  color: #059669;
-  border-color: #a7f3d0;
+  background-color: var(--accent-olive-bg);
+  color: var(--status-success);
+  border-color: var(--accent-olive-border);
 }
 
 .btn-icon {
@@ -362,7 +362,7 @@ onUnmounted(() => {
   position: absolute;
   top: 34px;
   right: 0;
-  background: #ffffff;
+  background: var(--surface-card);
   border-radius: 8px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   border: 1px solid var(--border-whisper);
@@ -400,7 +400,7 @@ onUnmounted(() => {
 }
 
 .menu-item:hover:not(:disabled) {
-  background: #f8fafc;
+  background: var(--surface-subtle);
 }
 
 .menu-item.danger {
@@ -408,7 +408,7 @@ onUnmounted(() => {
 }
 
 .menu-item.danger:hover:not(:disabled) {
-  background: #fef2f2;
+  background: var(--status-danger-bg);
 }
 
 .menu-item:disabled {

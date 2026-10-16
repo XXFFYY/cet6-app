@@ -1,4 +1,5 @@
 import { computed, readonly, ref } from 'vue'
+import { validatePasswordStrength } from './passwordStrength'
 export interface AuthUser { id: string; email: string; created_at: number }
 const user = ref<AuthUser | null>(null)
 export const currentUser = readonly(user)
@@ -37,7 +38,7 @@ async function acceptSession(result: any) {
   return result.user as AuthUser
 }
 export const sendCode = (email: string) => apiRequest('/api/auth/send-code', {email}, '')
-export async function register(email: string, code: string, password: string) { return acceptSession(await apiRequest('/api/auth/register', {email, code, password}, '')) }
+export async function register(email: string, code: string, password: string) { const strength = validatePasswordStrength(password); if (!strength.valid) throw new Error(strength.message); return acceptSession(await apiRequest('/api/auth/register', {email, code, password}, '')) }
 export async function login(email: string, password: string, code?: string) { return acceptSession(await apiRequest('/api/auth/login', code === undefined ? {email, password} : {email, code}, '')) }
 export async function logout() {
   const token = getAuthToken()
@@ -54,8 +55,10 @@ export async function fetchMe() {
   void import('./sync').then(module => module.syncNow()).catch(() => {})
   return result.user as AuthUser
 }
+let initialization: Promise<unknown> | undefined
 export function initializeAuth() {
-  void fetchMe().catch(() => {})
+  if (initialization) return initialization
+  initialization = fetchMe().catch(() => null)
   window.addEventListener('storage', event => {
     if (event.key === TOKEN_KEY || event.key === null) {
       user.value = null
@@ -64,4 +67,5 @@ export function initializeAuth() {
     }
   })
   window.addEventListener('online', () => { if (!user.value) void fetchMe().catch(() => {}) })
+  return initialization
 }

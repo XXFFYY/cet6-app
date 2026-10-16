@@ -231,7 +231,7 @@ watch(
 
 <style scoped>
 .dock-paragraph-reference { opacity: .65; font-size: 11px; }
-.dock-sentence-nav{display:flex;gap:4px;margin-left:auto}.dock-sentence-nav button{min-height:44px;padding:4px 6px;border:0;background:transparent;color:var(--terracotta);font:inherit;font-size:12px;white-space:nowrap}.dock-sentence-nav button:disabled{opacity:.35;cursor:default}.dock-close-btn{min-width:44px;min-height:44px}.dock-badge{max-width:40%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dock-sentence-nav{display:flex;gap:4px;margin-left:auto}.dock-sentence-nav button{min-height:44px;padding:4px 6px;border:0;background:transparent;color:var(--accent-terracotta);font:inherit;font-size:12px;white-space:nowrap}.dock-sentence-nav button:disabled{opacity:.35;cursor:default}.dock-close-btn{min-width:44px;min-height:44px}.dock-badge{max-width:40%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* 点句聚焦底部抽屉 */
 .sentence-focus-dock {
   position: fixed;
@@ -240,7 +240,7 @@ watch(
   right: 0;
   max-width: 600px;
   margin: 0 auto;
-  background: #ffffff;
+  background: var(--surface-card);
   border-radius: 18px 18px 0 0;
   box-shadow: 0 -4px 24px rgba(0, 0, 0, 0.16);
   z-index: 999;
@@ -270,13 +270,13 @@ watch(
 .drag-handle {
   width: 44px;
   height: 5px;
-  background: #cbd5e1;
+  background: var(--control-track);
   border-radius: 3px;
   transition: background 0.15s ease;
 }
 
 .dock-drag-bar:hover .drag-handle {
-  background: #94a3b8;
+  background: var(--ink-muted);
 }
 
 .dock-header {
@@ -290,8 +290,8 @@ watch(
 .dock-badge {
   font-size: 11px;
   font-weight: 700;
-  color: #3b82f6;
-  background: #eff6ff;
+  color: var(--accent-blue);
+  background: var(--accent-blue-bg);
   padding: 2px 8px;
   border-radius: 6px;
 }
@@ -300,7 +300,7 @@ watch(
   border: none;
   background: none;
   font-size: 20px;
-  color: #94a3b8;
+  color: var(--ink-muted);
   cursor: pointer;
   padding: 0 4px;
   line-height: 1;
@@ -320,31 +320,31 @@ watch(
 .dock-en {
   font-size: 15px;
   line-height: 1.6;
-  color: #1e293b;
+  color: var(--ink-primary);
   font-family: Georgia, serif;
 }
 
 .dock-zh {
-  border-top: 1px dashed #e2e8f0;
+  border-top: 1px dashed var(--surface-muted);
   padding-top: 8px;
 }
 
 .dock-zh-text {
   font-size: 13.5px;
   line-height: 1.6;
-  color: #334155;
-  background: #f8fafc;
+  color: var(--ink-secondary);
+  background: var(--surface-subtle);
   padding: 10px 12px;
   border-radius: 8px;
-  border-left: 3px solid #3b82f6;
+  border-left: 3px solid var(--accent-blue);
 }
 
 .dock-zh-badge {
   display: inline-block;
   font-size: 10px;
   font-weight: 600;
-  color: #2563eb;
-  background: #dbeafe;
+  color: var(--accent-blue);
+  background: var(--accent-blue-bg);
   padding: 2px 6px;
   border-radius: 4px;
   margin-bottom: 6px;
@@ -352,9 +352,9 @@ watch(
 
 .dock-zh-loading {
   font-size: 13px;
-  color: #64748b;
+  color: var(--ink-muted);
   padding: 10px 12px;
-  background: #f8fafc;
+  background: var(--surface-subtle);
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -373,9 +373,9 @@ watch(
 
 .dock-zh-error {
   font-size: 13px;
-  color: #ef4444;
+  color: var(--status-danger);
   padding: 10px 12px;
-  background: #fef2f2;
+  background: var(--status-danger-bg);
   border-radius: 8px;
   cursor: pointer;
   display: flex;
@@ -385,15 +385,15 @@ watch(
 
 .retry-action {
   font-size: 11px;
-  color: #2563eb;
+  color: var(--accent-blue);
   text-decoration: underline;
 }
 
 .dock-zh-placeholder {
   font-size: 13px;
-  color: #94a3b8;
+  color: var(--ink-muted);
   padding: 10px 12px;
-  background: #f8fafc;
+  background: var(--surface-subtle);
   border-radius: 8px;
   cursor: pointer;
   text-align: center;

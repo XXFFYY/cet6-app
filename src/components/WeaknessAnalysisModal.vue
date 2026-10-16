@@ -68,39 +68,39 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .weakness-analysis-overlay { position: fixed; inset: 0; z-index: 3200; display: flex; align-items: center; justify-content: center; padding: 22px; background: rgba(36,32,28,.4); }
-.weakness-analysis-dialog { display: flex; flex-direction: column; width: min(600px,100%); height: min(780px,92dvh); max-height: 92dvh; border-radius: 16px; overflow: hidden; background: #f5f4ed; color: #2e2b27; }
-.weakness-header { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px; border-bottom: 1px solid #deddd5; }
+.weakness-analysis-dialog { display: flex; flex-direction: column; width: min(600px,100%); height: min(780px,92dvh); max-height: 92dvh; border-radius: 16px; overflow: hidden; background: var(--canvas-bg); color: var(--ink-primary); }
+.weakness-header { flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px; border-bottom: 1px solid var(--border-subtle); }
 h2 { font-family: var(--font-serif); font-size: 19px; }
-.weakness-total { margin-top: 8px; font-size: 11px; color: #78716c; }
-button { padding: 9px 12px; min-height: 40px; border-radius: 7px; color: #5a7359; font-size: 12px; }
+.weakness-total { margin-top: 8px; font-size: 11px; color: var(--ink-muted); }
+button { padding: 9px 12px; min-height: 40px; border-radius: 7px; color: var(--accent-olive); font-size: 12px; }
 button:disabled { opacity: .5; }
-button:focus-visible { outline: 2px solid #5a7359; outline-offset: -2px; }
+button:focus-visible { outline: 2px solid var(--accent-olive); outline-offset: -2px; }
 .close-weakness-report { flex-shrink: 0; border: 1px solid rgba(90,115,89,.3); }
 .weakness-scroll-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px 18px max(20px,env(safe-area-inset-bottom)); }
-.weakness-primary { padding: 14px; border: 1px solid rgba(194,94,64,.3); border-radius: 10px; background: #faf7f0; }
-.weakness-primary h3 { color: #9c472f; font-size: 16px; }
+.weakness-primary { padding: 14px; border: 1px solid rgba(194,94,64,.3); border-radius: 10px; background: var(--surface-subtle); }
+.weakness-primary h3 { color: var(--accent-hover); font-size: 16px; }
 .weakness-primary p { line-height: 1.7; margin-top: 8px; font-size: 12px; }
-.relative-strength { color: #5a7359; }
+.relative-strength { color: var(--accent-olive); }
 .weakness-comparison { display: grid; gap: 10px; margin: 16px 0; }
-.weakness-metric-card { border: 1px solid #deddd5; border-radius: 10px; padding: 12px; background: #faf9f5; }
+.weakness-metric-card { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 12px; background: var(--surface-subtle); }
 .metric-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .metric-heading h3 { font-size: 13px; }
-.weakness-level { font-size: 10px; color: #78716c; }
-.weakness-level.urgent { color: #a44d35; }
-.weakness-level.good { color: #5a7359; }
+.weakness-level { font-size: 10px; color: var(--ink-muted); }
+.weakness-level.urgent { color: var(--status-danger); }
+.weakness-level.good { color: var(--accent-olive); }
 .metric-accuracy { display: flex; align-items: center; gap: 14px; margin: 10px 0; }
-.metric-accuracy strong { font-family: var(--font-serif); font-size: 25px; color: #5a7359; font-weight: 500; }
-.metric-accuracy span, .metric-wrong-counts { font-size: 11px; color: #78716c; }
-.accuracy-bar { height: 5px; border-radius: 5px; background: #e4e5dd; overflow: hidden; }
-.accuracy-bar span { display: block; height: 100%; background: #7b8c69; }
+.metric-accuracy strong { font-family: var(--font-serif); font-size: 25px; color: var(--accent-olive); font-weight: 500; }
+.metric-accuracy span, .metric-wrong-counts { font-size: 11px; color: var(--ink-muted); }
+.accuracy-bar { height: 5px; border-radius: 5px; background: var(--surface-muted); overflow: hidden; }
+.accuracy-bar span { display: block; height: 100%; background: var(--accent-olive); }
 .metric-wrong-counts { margin-top: 10px; }
 .weakness-advice > h3 { margin: 16px 0 10px; font-size: 16px; }
-.weakness-advice-card { padding: 14px; border: 1px solid #deddd5; border-radius: 10px; background: #faf9f5; margin-bottom: 10px; }
+.weakness-advice-card { padding: 14px; border: 1px solid var(--border-subtle); border-radius: 10px; background: var(--surface-subtle); margin-bottom: 10px; }
 .weakness-advice-card h4 { font-size: 13px; }
 .weakness-advice-card p { margin: 8px 0; font-size: 12px; line-height: 1.7; }
-.weakness-advice-card button { color: white; background: #5a7359; min-height: 44px; }
-.weakness-advice-card .advice-material, .analysis-method-note { font-size: 10px; color: #78716c; line-height: 1.7; }
+.weakness-advice-card button { color: var(--ink-inverse); background: var(--accent-olive); min-height: 44px; }
+.weakness-advice-card .advice-material, .analysis-method-note { font-size: 10px; color: var(--ink-muted); line-height: 1.7; }
 .analysis-method-note { margin-top: 10px; }
-.weakness-advice-error { color: #a44d35; font-size: 12px; line-height: 1.7; }
+.weakness-advice-error { color: var(--status-danger); font-size: 12px; line-height: 1.7; }
 @media (max-width: 640px) { .weakness-analysis-overlay { padding: 0; } .weakness-analysis-dialog { height: 100dvh; max-height: 100dvh; border-radius: 0; } }
 </style>

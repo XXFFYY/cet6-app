@@ -115,6 +115,28 @@ class AuthSyncTest(unittest.TestCase):
         self.assertEqual(self.request('/api/auth/me', token=logged['token'])[0], 401)
         self.assertEqual(self.request('/api/sync/pull')[0], 401)
 
+    def test_password_strength_boundaries(self):
+        valid = ('abcdefg1', 'ABCDEFG1', 'abcdefgA', 'abcdefg!', '1234567!', 'ABCDEFG!', 'a' * 23 + '1', '😀' * 7 + 'a')
+        invalid = ('', 'abcde1!', 'a' * 25, 'a' * 24 + '1', '12345678', 'abcdefgh', 'ABCDEFGH', '!!!!!!!!', None, 12345678)
+        for password in valid:
+            with self.subTest(password=password):
+                self.assertTrue(auth.validate_password_strength(password))
+        for password in invalid:
+            with self.subTest(password=password):
+                self.assertFalse(auth.validate_password_strength(password))
+                status, result = self.request('/api/auth/register', {'email': 'strength@example.com', 'password': password, 'code': '123456'})
+                self.assertEqual(status, 400)
+                self.assertEqual(result['error'], auth.PASSWORD_RULE_MESSAGE)
+
+    def test_password_rejection_preserves_code_and_boundary_passwords_login(self):
+        for index, password in enumerate(('abcdefg1', 'a' * 23 + '1')):
+            email = f'boundary{index}@example.com'
+            self.assertEqual(self.request('/api/auth/send-code', {'email': email})[0], 200)
+            code = self.codes[email]
+            self.assertEqual(self.request('/api/auth/register', {'email': email, 'password': 'weakweak', 'code': code})[0], 400)
+            self.assertEqual(self.request('/api/auth/register', {'email': email, 'password': password, 'code': code})[0], 200)
+            self.assertEqual(self.request('/api/auth/login', {'email': email, 'password': password})[0], 200)
+
     def test_code_attempt_limit_expiry_and_single_use(self):
         self.request('/api/auth/send-code', {'email': 'a@example.com'})
         code = self.codes['a@example.com']

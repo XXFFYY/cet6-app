@@ -297,14 +297,14 @@ async function selectReadingPaper(paper: any, e: Event) {
 
 .year-pill.active {
   background: var(--ink-primary);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
 }
 
 .audio-filter-pill.active {
-  background: #1e3a8a;
-  border-color: #1e3a8a;
-  color: #fff;
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: var(--ink-inverse);
 }
 
 .papers-list {
@@ -354,7 +354,7 @@ async function selectReadingPaper(paper: any, e: Event) {
 .featured-tag {
   font-size: 11px;
   font-weight: 600;
-  color: #fff;
+  color: var(--ink-inverse);
   background: var(--accent-olive);
   padding: 1px 6px;
   border-radius: 4px;
@@ -397,7 +397,7 @@ async function selectReadingPaper(paper: any, e: Event) {
 
 .badge.ab-badge {
   background: rgba(194, 94, 64, 0.1);
-  color: var(--terracotta);
+  color: var(--accent-terracotta);
 }
 
 .action-buttons-group {

@@ -537,7 +537,7 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
   padding: 2px 6px;
   border-radius: 4px;
   background: var(--accent-terracotta, #c25e40);
-  color: #fff;
+  color: var(--ink-inverse);
 }
 
 .banner-title h3 {
@@ -595,7 +595,7 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
 
 .check-btn.active {
   background: var(--accent-terracotta, #c25e40);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--accent-terracotta, #c25e40);
 }
 
@@ -745,7 +745,7 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
   font-size: 10px;
   font-weight: 600;
   background: var(--accent-terracotta, #c25e40);
-  color: #fff;
+  color: var(--ink-inverse);
   padding: 1px 5px;
   border-radius: 3px;
 }
@@ -913,17 +913,17 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
 
 .letter-choice-btn.active {
   background: var(--ink-primary);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
 }
 
 .letter-choice-btn.correct_ans {
   background: var(--accent-olive, #5a7359);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--accent-olive, #5a7359);
 }
 
-.letter-choice-btn.wrong_ans { background: var(--accent-terracotta, #c25e40); color: #fff; border-color: var(--accent-terracotta, #c25e40); }
+.letter-choice-btn.wrong_ans { background: var(--accent-terracotta, #c25e40); color: var(--ink-inverse); border-color: var(--accent-terracotta, #c25e40); }
 .letter-choice-btn[aria-disabled="true"] { cursor: default; }
 
 .view-para-btn {
@@ -957,7 +957,7 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
   padding: 1px 5px;
   border-radius: 3px;
   background: var(--accent-terracotta, #c25e40);
-  color: #fff;
+  color: var(--ink-inverse);
   border: none;
   margin-left: 6px;
   cursor: pointer;

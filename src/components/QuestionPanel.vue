@@ -752,7 +752,7 @@ const sheetStyle = computed(() => {
 .drag-handle-pill {
   width: 38px;
   height: 4px;
-  background-color: #cbd5e1;
+  background-color: var(--control-track);
   border-radius: 2px;
   margin: 0 auto;
 }
@@ -776,7 +776,7 @@ const sheetStyle = computed(() => {
   font-size: 11px;
   font-weight: 700;
   background: var(--ink-primary);
-  color: #ffffff;
+  color: var(--ink-inverse);
   padding: 2px 7px;
   border-radius: 6px;
   flex-shrink: 0;
@@ -806,13 +806,13 @@ const sheetStyle = computed(() => {
 }
 
 .status-pill.correct {
-  background: #ecfdf5;
-  color: #059669;
+  background: var(--accent-olive-bg);
+  color: var(--status-success);
 }
 
 .status-pill.wrong {
-  background: #fef2f2;
-  color: #dc2626;
+  background: var(--status-danger-bg);
+  color: var(--status-danger);
 }
 
 .status-pill.uncompleted {
@@ -833,7 +833,7 @@ const sheetStyle = computed(() => {
 }
 
 .mode-toggle-btn:hover {
-  background: #e2e8f0;
+  background: var(--surface-muted);
 }
 
 /* 内部内容滚动区域 */
@@ -873,7 +873,7 @@ const sheetStyle = computed(() => {
   border-left: 3px solid var(--accent-olive);
   font-size: 13.5px;
   line-height: 1.55;
-  color: #2e4a32;
+  color: var(--accent-olive);
   font-family: var(--font-serif);
 }
 
@@ -911,15 +911,15 @@ const sheetStyle = computed(() => {
 }
 
 .option-item:hover {
-  border-color: #cbd5e1;
-  background: #f8fafc;
+  border-color: var(--control-track);
+  background: var(--surface-subtle);
 }
 
 .option-label {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #ffffff;
+  background: var(--surface-card);
   border: 1px solid var(--border-whisper);
   display: flex;
   align-items: center;
@@ -948,7 +948,7 @@ const sheetStyle = computed(() => {
   font-size: 12.5px;
   color: var(--ink-muted);
   line-height: 1.4;
-  border-top: 1px dashed rgba(0, 0, 0, 0.06);
+  border-top: 1px dashed var(--border-whisper);
   padding-top: 3px;
   font-family: var(--font-serif);
 }
@@ -956,12 +956,12 @@ const sheetStyle = computed(() => {
 /* 选项状态 */
 .option-item.is-selected {
   border-color: var(--ink-primary);
-  background: #f8fafc;
+  background: var(--surface-subtle);
 }
 
 .option-item.is-selected .option-label {
   background: var(--ink-primary);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
 }
 
@@ -972,7 +972,7 @@ const sheetStyle = computed(() => {
 
 .option-item.is-correct .option-label {
   background: var(--accent-olive);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border-color: var(--accent-olive);
 }
 
@@ -983,7 +983,7 @@ const sheetStyle = computed(() => {
 
 .option-item.is-wrong .option-label {
   background: var(--accent-terracotta);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border-color: var(--accent-terracotta);
 }
 
@@ -992,7 +992,7 @@ const sheetStyle = computed(() => {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  background: #f8fafc;
+  background: var(--surface-subtle);
   border-radius: 10px;
   padding: 12px;
   border: 1px solid var(--border-whisper);
@@ -1014,13 +1014,13 @@ const sheetStyle = computed(() => {
 }
 
 .result-badge.pass {
-  background: #ecfdf5;
-  color: #059669;
+  background: var(--accent-olive-bg);
+  color: var(--status-success);
 }
 
 .result-badge.fail {
-  background: #fef2f2;
-  color: #dc2626;
+  background: var(--status-danger-bg);
+  color: var(--status-danger);
 }
 
 .standard-answer {
@@ -1033,19 +1033,19 @@ const sheetStyle = computed(() => {
   font-weight: 600;
   padding: 3px 8px;
   border-radius: 5px;
-  background: #ffffff;
+  background: var(--surface-card);
   border: 1px solid var(--border-whisper);
   color: var(--accent-terracotta);
   cursor: pointer;
 }
 
 .jump-clue-pill-btn:hover {
-  background: #fef2f2;
+  background: var(--status-danger-bg);
 }
 
 /* 题眼卡片 */
 .clue-location-card {
-  background: #ffffff;
+  background: var(--surface-card);
   border-radius: 8px;
   padding: 10px 12px;
   border: 1px solid rgba(194, 94, 64, 0.2);
@@ -1055,7 +1055,7 @@ const sheetStyle = computed(() => {
 
 .clue-location-card:hover {
   border-color: var(--accent-terracotta);
-  background: #fffbf9;
+  background: var(--surface-warm);
 }
 
 .clue-header {
@@ -1142,7 +1142,7 @@ const sheetStyle = computed(() => {
   align-items: center;
   gap: 6px;
   padding: 10px;
-  background: #ffffff;
+  background: var(--surface-card);
   border-radius: 6px;
   font-size: 12px;
   color: var(--ink-muted);
@@ -1150,7 +1150,7 @@ const sheetStyle = computed(() => {
 
 .exp-error-box {
   font-size: 12px;
-  color: #dc2626;
+  color: var(--status-danger);
 }
 
 .exp-content-box {
@@ -1160,7 +1160,7 @@ const sheetStyle = computed(() => {
 }
 
 .exp-block {
-  background: #ffffff;
+  background: var(--surface-card);
   padding: 10px 12px;
   border-radius: 6px;
   border: 1px solid var(--border-whisper);
@@ -1235,7 +1235,7 @@ const sheetStyle = computed(() => {
 .quick-prompt-chip {
   font-size: 11px;
   padding: 4px 8px;
-  background: #ffffff;
+  background: var(--surface-card);
   border: 1px solid var(--border-whisper);
   border-radius: 12px;
   color: var(--ink-secondary);
@@ -1243,7 +1243,7 @@ const sheetStyle = computed(() => {
 }
 
 .quick-prompt-chip:hover {
-  background: #f1f5f9;
+  background: var(--surface-muted);
 }
 
 .qa-messages-list {
@@ -1281,20 +1281,20 @@ const sheetStyle = computed(() => {
 .md-rendered :deep(ul) { list-style-type: disc; }
 .md-rendered :deep(ol) { list-style-type: decimal; }
 .md-rendered :deep(li) { margin-bottom: 5px; }
-.md-rendered :deep(.md-code) { background: var(--highlight-bg, #f4edda); border-radius: 4px; padding: 1px 4px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 12px; color: var(--ink-primary); }
+.md-rendered :deep(.md-code) { background: var(--accent-amber-bg, #f4edda); border-radius: 4px; padding: 1px 4px; font-family: ui-monospace, SFMono-Regular, monospace; font-size: 12px; color: var(--ink-primary); }
 .md-rendered :deep(.md-quote) { margin: 10px 0; padding: 8px 10px; border-left: 3px solid var(--accent-terracotta); background: var(--surface-subtle); color: var(--ink-secondary); border-radius: 0 6px 6px 0; }
 .md-rendered :deep(.md-code-block) { margin: 10px 0; padding: 8px 10px; background: var(--surface-subtle); border-radius: 6px; white-space: pre-wrap; }
 .md-rendered :deep(> :last-child) { margin-bottom: 0; }
 
 .qa-msg-row.is-ai .msg-bubble {
-  background: #ffffff;
+  background: var(--surface-card);
   border: 1px solid var(--border-whisper);
   color: var(--ink-primary);
 }
 
 .qa-msg-row.is-user .msg-bubble {
   background: var(--ink-primary);
-  color: #ffffff;
+  color: var(--ink-inverse);
 }
 
 .qa-input-bar {
@@ -1316,7 +1316,7 @@ const sheetStyle = computed(() => {
   height: 34px;
   padding: 0 12px;
   background: var(--ink-primary);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border: none;
   border-radius: 6px;
   font-size: 12px;
@@ -1363,7 +1363,7 @@ const sheetStyle = computed(() => {
 
 .nav-step-btn.primary-action {
   background: var(--ink-primary);
-  color: #ffffff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
   padding: 8px 16px;
 }
@@ -1396,5 +1396,5 @@ const sheetStyle = computed(() => {
 </style>
 
 <style scoped>
-.official-review-explanation { padding: 10px; background: #f4f0e6; font-size: 12px; line-height: 1.7; margin-bottom: 12px; }
+.official-review-explanation { padding: 10px; background: var(--surface-warm); font-size: 12px; line-height: 1.7; margin-bottom: 12px; }
 </style>

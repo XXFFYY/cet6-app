@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:40651/files/cet6-app.html",
+  "checks": [
+    "home-dark: no large light surfaces",
+    "reading-home-dark: no large light surfaces",
+    "reading-workspace-dark: no large light surfaces",
+    "reading-cloze-dark: no large light surfaces",
+    "reading-long-dark: no large light surfaces",
+    "listening-home-dark: no large light surfaces",
+    "listening-workspace-dark: no large light surfaces",
+    "listening-transcript-dark: no large light surfaces",
+    "vocabulary-dark: no large light surfaces",
+    "profile-dark: no large light surfaces",
+    "Manual light on a dark OS includes auth; dual persistence, reload, live system changes and cross-tab changes",
+    "profile-mobile-dark: no large light surfaces",
+    "Before Vue mounts, dark root and splash have the correct computed background",
+    "webkit-home-dark: no large light surfaces",
+    "WebKit mobile follows system dark and honors explicit light"
+  ],
+  "pageErrors": []
+}

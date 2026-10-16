@@ -80,6 +80,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_profile_auth.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_section_a_context.cjs",
     "passed": true
   },
@@ -141,6 +145,10 @@
   },
   {
     "test": "tests/unit/test_ten_word_gate.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_theme.cjs",
     "passed": true
   },
   {

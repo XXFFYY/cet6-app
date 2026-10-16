@@ -1,0 +1,20 @@
+{
+  "cet6-app.html": {
+    "status": 200,
+    "sha256": "5d8b3479ad4f9b52ce575cb7efe3253f32d6d60fe0b5b40b4d36b36ab43163a7"
+  },
+  "cet6-master-workspace.html": {
+    "status": 200,
+    "sha256": "5d8b3479ad4f9b52ce575cb7efe3253f32d6d60fe0b5b40b4d36b36ab43163a7"
+  },
+  "cet6-master-demo.html": {
+    "status": 200,
+    "sha256": "5d8b3479ad4f9b52ce575cb7efe3253f32d6d60fe0b5b40b4d36b36ab43163a7"
+  },
+  "register_weak_password": {
+    "status": 400,
+    "message": "密码长度需为 8–24 位，且至少包含数字、大写字母、小写字母、特殊符号中的 2 种"
+  },
+  "service": "active",
+  "backend_module_matches": true
+}

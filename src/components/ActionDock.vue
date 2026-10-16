@@ -67,7 +67,7 @@ function switchUnit(idx: number) {
 
 .unit-tab-btn.active {
   background: var(--ink-primary);
-  color: #fff;
+  color: var(--ink-inverse);
   border-color: var(--ink-primary);
   font-weight: 600;
 }

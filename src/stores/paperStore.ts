@@ -28,7 +28,7 @@ let globalLookupQueryId = 0
 let wrongQuestionsLoadVersion = 0
 let weaknessAnalysisLoadVersion = 0
 
-export type NavigationView = 'dashboard' | 'library' | 'reading' | 'listening' | 'vocabulary'
+export type NavigationView = 'dashboard' | 'library' | 'reading' | 'listening' | 'vocabulary' | 'profile'
 export type ReadingSectionMode = 'sectionA' | 'sectionB' | 'sectionC'
 export type WrongQuestionCategory = ReadingSectionMode | 'listening'
 export type WrongQuestionsStats = Record<WrongQuestionCategory, { pending: number; total: number; ratio: number }>
@@ -98,7 +98,7 @@ export interface VocabularyReturnState {
   scrollTop: number
 }
 const navigationLabels: Record<NavigationView, string> = {
-  dashboard: '首页', library: '真题库', reading: '阅读专区', listening: '听力专区', vocabulary: '词汇中心'
+  dashboard: '首页', library: '真题库', reading: '阅读专区', listening: '听力专区', vocabulary: '词汇中心', profile: '个人中心'
 }
 
 export const usePaperStore = defineStore('paper', {

@@ -153,14 +153,14 @@ useStudySheet(dialog, event => {
 
 <style scoped>
 .listening-coach-overlay { position: fixed; inset: 0; z-index: 1600; display: flex; align-items: flex-end; justify-content: center; background: rgba(25,29,25,.32); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); padding: 20px 20px 0; }
-.listening-coach-sheet { width: min(680px,100%); max-height: min(90dvh,960px); display: flex; flex-direction: column; overflow: hidden; border: 1px solid rgba(255,255,255,.55); border-bottom: 0; border-radius: 24px 24px 0 0; background: var(--surface-subtle,#faf9f6); color: var(--ink-primary,#292d27); box-shadow: 0 -12px 70px rgba(20,30,20,.2); transition: transform .22s ease; }
+.listening-coach-sheet { width: min(680px,100%); max-height: min(90dvh,960px); display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--border-subtle); border-bottom: 0; border-radius: 24px 24px 0 0; background: var(--surface-subtle,#faf9f6); color: var(--ink-primary,#292d27); box-shadow: 0 -12px 70px rgba(20,30,20,.2); transition: transform .22s ease; }
 .listening-coach-sheet.dragging { transition: none; }
 .coach-sheet-enter-active, .coach-sheet-leave-active { transition: opacity .22s ease; }
 .coach-sheet-enter-active .listening-coach-sheet, .coach-sheet-leave-active .listening-coach-sheet { transition: transform .22s ease; }
 .coach-sheet-enter-from, .coach-sheet-leave-to { opacity: 0; }
 .coach-sheet-enter-from .listening-coach-sheet, .coach-sheet-leave-to .listening-coach-sheet { transform: translateY(100%); }
 .coach-drag-area { display: grid; place-items: center; height: 24px; flex-shrink: 0; touch-action: none; cursor: grab; }
-.coach-drag-area span { width: 38px; height: 4px; border-radius: 8px; background: #c5c8bf; }
+.coach-drag-area span { width: 38px; height: 4px; border-radius: 8px; background: var(--control-track); }
 .coach-header { display: flex; align-items: center; justify-content: space-between; padding: 0 20px 10px; flex-shrink: 0; }
 .coach-header h2 { display: flex; align-items: center; gap: 8px; font-size: 17px; font-weight: 650; color: var(--accent-olive,#5a7359); }
 .coach-icon-button { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: rgba(90,115,89,.07); }
@@ -182,22 +182,22 @@ useStudySheet(dialog, event => {
 .coach-phenomenon summary > svg { margin-left: auto; }
 .coach-phenomenon[open] summary > svg { transform: rotate(180deg); }
 .coach-phenomenon > p { padding: 0 13px 13px; font-size: 13px; line-height: 1.8; color: var(--ink-secondary,#666); white-space: pre-wrap; }
-.coach-phonetic-badge { padding: 3px 8px; border-radius: 20px; background: #e3eddf; color: #3f6439; font-size: 11px; }
-.phenomenon-weak .coach-phonetic-badge { background: #f6ead5; color: #865c1a; }
-.phenomenon-loss_of_plosion .coach-phonetic-badge, .phenomenon-elision .coach-phonetic-badge { background: #f3e3e0; color: #985146; }
-.phenomenon-assimilation .coach-phonetic-badge { background: #e5e3f4; color: #625096; }
-.phenomenon-stress .coach-phonetic-badge { background: #dfeaf3; color: #386482; }
+.coach-phonetic-badge { padding: 3px 8px; border-radius: 20px; background: var(--accent-olive-bg); color: var(--accent-olive); font-size: 11px; }
+.phenomenon-weak .coach-phonetic-badge { background: var(--accent-amber-bg); color: var(--accent-amber); }
+.phenomenon-loss_of_plosion .coach-phonetic-badge, .phenomenon-elision .coach-phonetic-badge { background: var(--accent-terracotta-bg); color: var(--status-danger); }
+.phenomenon-assimilation .coach-phonetic-badge { background: var(--accent-purple-bg); color: var(--accent-purple); }
+.phenomenon-stress .coach-phonetic-badge { background: var(--accent-blue-bg); color: var(--accent-blue); }
 .coach-ipa { font-family: 'Arial',sans-serif; color: var(--ink-secondary,#666); overflow-wrap: anywhere; }
 .coach-tip-card { padding: 15px; border-radius: 14px; background: rgba(214,179,92,.1); }
 .coach-tip-card > p { font-size: 14px; line-height: 1.8; white-space: pre-wrap; }
 .coach-chunks { display: grid; gap: 9px; list-style: none; padding: 0; }
-.coach-chunks li { border-left: 2px solid #b4c1a6; padding-left: 12px; font-size: 14px; line-height: 1.65; }
+.coach-chunks li { border-left: 2px solid var(--accent-olive-border); padding-left: 12px; font-size: 14px; line-height: 1.65; }
 .coach-chunks li p { font-family: var(--font-serif,Georgia,serif); }
 .coach-chunks li span { color: var(--ink-secondary,#666); font-size: 12px; }
 .coach-question-chips { display: flex; flex-wrap: wrap; gap: 7px; }
 .coach-question-chips button { min-height: 44px; padding: 8px 11px; border-radius: 12px; background: rgba(90,115,89,.07); color: var(--accent-olive,#5a7359); text-align: left; font-size: 12px; }
 .coach-messages { display: grid; gap: 12px; margin-top: 15px; }
-.coach-message { border-radius: 13px; padding: 13px; background: #fff; font-size: 14px; overflow-wrap: anywhere; }
+.coach-message { border-radius: 13px; padding: 13px; background: var(--surface-card); font-size: 14px; overflow-wrap: anywhere; }
 .coach-message.user { background: rgba(90,115,89,.07); }
 .coach-message > strong { display: block; color: var(--accent-olive,#5a7359); font-size: 11px; margin-bottom: 7px; }
 .coach-markdown { line-height: 1.8; white-space: pre-wrap; }
@@ -210,8 +210,8 @@ useStudySheet(dialog, event => {
 .coach-composer { border-top: 1px solid var(--border-whisper,#e3e5dc); padding: 12px 22px max(16px,env(safe-area-inset-bottom)); flex-shrink: 0; background: var(--surface-subtle,#faf9f6); }
 .coach-input-label { font-size: 11px; color: var(--ink-secondary,#666); }
 .coach-composer > div { display: flex; gap: 9px; align-items: flex-end; margin-top: 7px; }
-.coach-composer textarea { width: 100%; min-width: 0; min-height: 60px; max-height: 120px; resize: vertical; border-radius: 12px; padding: 10px 12px; border: 1px solid var(--border-whisper,#e3e5dc); background: #fff; font: inherit; font-size: 16px; line-height: 1.5; color: inherit; }
-.coach-composer button { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; background: var(--accent-olive,#5a7359); color: #fff; }
+.coach-composer textarea { width: 100%; min-width: 0; min-height: 60px; max-height: 120px; resize: vertical; border-radius: 12px; padding: 10px 12px; border: 1px solid var(--border-whisper,#e3e5dc); background: var(--surface-card); font: inherit; font-size: 16px; line-height: 1.5; color: inherit; }
+.coach-composer button { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; background: var(--accent-olive,#5a7359); color: var(--ink-inverse); }
 .coach-composer button:disabled, .coach-question-chips button:disabled { opacity: .4; }
 .coach-icon-button:focus-visible, .coach-replay:focus-visible, .coach-phenomenon summary:focus-visible, .coach-question-chips button:focus-visible, .coach-composer textarea:focus-visible { outline: 2px solid var(--accent-olive,#5a7359); outline-offset: 3px; }
 @media (max-width: 600px) { .listening-coach-overlay { padding: 0; } .listening-coach-sheet { max-height: 92dvh; } .coach-header { padding-inline: 16px; } .coach-scroll { padding-inline: 16px; } .coach-composer { padding-inline: 16px; } }
