@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "chromium: PNG/JPEG/WebP local uploads become centered 160×160 JPEG previews",
+    "chromium: invalid files preserve drafts; cancellation, preset switching, save, reload, nickname edit, login and minimalist logout work",
+    "webkit-dark: PNG/JPEG/WebP local uploads become centered 160×160 JPEG previews",
+    "webkit-dark: invalid files preserve drafts; cancellation, preset switching, save, reload, nickname edit, login and minimalist logout work"
+  ],
+  "pageErrors": [],
+  "backend": "isolated temporary SQLite, real HTTP API"
+}

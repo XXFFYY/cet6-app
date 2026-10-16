@@ -23,7 +23,7 @@
 
 ## 验证
 
-- `npm test`：全量 49 个测试文件（含隔离、认证合并、同步引擎）；认证组同时执行 5 项 Python HTTP 测试。
+- `npm test`：全量 50 个测试文件（含隔离、认证合并、同步引擎）；认证组同时执行 14 项 Python 测试。
 - `node tests/e2e/test_auth_sync.cjs`：访问发布页面，真实 SMTP 发信并通过 IMAP 读取本次验证码；验证注册、静默 push、SQLite 内容、断网续学、删除 IndexedDB 后恢复、Token 恢复、第二设备合并、暗色界面及 Escape 关闭。
 - 端到端测试使用受控的主邮箱临时账号，拒绝覆盖已存在的同名真实账号，结束后移除本次测试账号和云端学习数据。不会记录验证码、密码、授权码或 Token。
 - `verification/auth-sync/` 保存结果和截图。Chromium 与 WebKit 均为移动端浏览器模拟，不能代替物理 iPhone / Safari Web Clip 的人工验收。
@@ -40,11 +40,15 @@
 
 ## 昵称与头像
 
-个人中心以账号卡片开头，登录后点击卡片打开“编辑个人信息”，只提供昵称与头像两项。昵称在界面限制为 1–20 个字符，保存时去除前后空白；头像提供 8 个本地几何预设，未选择时使用昵称或邮箱首字母。顶栏的登录态入口只显示 28px 圆形头像，游客入口显示“登录”。
+个人中心以账号卡片开头，登录后点击卡片打开“编辑个人信息”，只提供昵称与头像两项。昵称在界面限制为 1–20 个字符，保存时去除前后空白；头像提供 8 个本地几何预设，也支持上传不超过 10 MB 的 PNG、JPEG、WebP。图片经 FileReader 读取后，在 Canvas 中居中裁成正方形并压缩为 160×160、质量 0.85 的 JPEG Data URL，即选即预览，保存时提交。取消或图片处理失败不会更改已保存头像；重新打开编辑器可继续使用已上传的头像。未选择头像时使用昵称或邮箱首字母。
 
-`POST /api/auth/profile` 使用现有 Bearer 会话，仅接受可选的 `nickname`、`avatar` 字段。接口限制昵称为 1–30 个字符，头像只接受预设 key（`clay`、`sage`、`ocean`、`sand`、`iris`、`rose`、`slate`、`citrus`）或空字符串；省略字段保留原值。更新 `users.nickname`、`avatar`、`updated_at`，返回公开用户信息。注册、登录及 `/api/auth/me` 均返回昵称与头像，旧账号对应空字符串。数据库初始化幂等增加两个字段，注册显式指定原有列名以兼容迁移。
+顶栏的登录态入口只显示 28px 圆形头像，游客入口显示“登录”。点击头像后的账号弹窗仅展示 72px 头像、昵称、邮箱与退出登录按钮，并保留关闭按钮；未设置昵称时显示邮箱前缀。登录与注册表单继续提供原有功能。
+
+`POST /api/auth/profile` 使用现有 Bearer 会话，仅接受可选的 `nickname`、`avatar` 字段。接口限制昵称为 1–30 个字符，头像接受预设 key（`clay`、`sage`、`ocean`、`sand`、`iris`、`rose`、`slate`、`citrus`）、空字符串，或总长不超过 200,000 字符的 PNG/JPEG/WebP Base64 Data URL。后端校验 MIME、Base64 及图片签名，拒绝 SVG、脚本、格式错误及超长数据。个人资料接口请求体上限为 204,096 字节，为图片及 JSON 字段预留空间；其他认证接口保持 4 KB 上限。省略字段保留原值。更新 `users.nickname`、`avatar`、`updated_at`，返回公开用户信息。注册、登录及 `/api/auth/me` 均返回昵称与头像，旧账号对应空字符串。数据库初始化幂等增加两个字段，注册显式指定原有列名以兼容迁移。
 
 `tests/unit/test_profile_edit.cjs` 验证认证服务更新、广播、失败保留与切换账号时的旧响应保护。`backend/test_auth_sync.py` 覆盖旧表迁移、HTTP 持久化、输入验证与账号隔离。构建后运行 `node tests/e2e/test_profile_edit.cjs`，使用一次性 SQLite 和真实 HTTP 接口验证 Chromium/WebKit 编辑、取消、失败重试、刷新、重新登录、不同设备恢复、焦点与移动端布局，不发送邮件、不写入生产账号。
+
+`node tests/e2e/test_custom_avatar.cjs` 使用同样的隔离后端，验证三种图片格式、横竖图居中裁剪、压缩尺寸、无效/超大文件、预设切换、自定义头像保存与恢复，以及极简弹窗、退出和登录/注册入口。Chromium 与 WebKit 深色模式的结果及截图保存在 `verification/custom-avatar/`。
 
 ## 无感后台运行
 

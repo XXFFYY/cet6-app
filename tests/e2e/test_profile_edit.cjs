@@ -34,7 +34,8 @@ async function profile(page) {
   await view.getByRole('button',{name:'编辑个人信息'}).click();
   const modal=page.getByTestId('edit-profile-modal'),input=modal.getByLabel('昵称',{exact:true});
   await modal.waitFor();
-  assert.equal(await modal.locator('input:not([type=radio])').count(),1);
+  assert.equal(await modal.locator('input[type=text]').count(),1);
+  assert.equal(await modal.locator('input[type=file]').getAttribute('accept'),'image/png,image/jpeg,image/webp');
   assert.equal(await modal.getByRole('radio').count(),8);
   assert.equal(await page.locator('#app').evaluate(el=>el.inert),true);
   assert.equal(await modal.getByRole('button',{name:'保存',exact:true}).isDisabled(),true);
@@ -60,7 +61,7 @@ async function profile(page) {
   assert.equal(await nav.locator('.user-avatar').evaluate(el=>el.getBoundingClientRect().width),28);
   assert.equal(await view.locator('.identity .user-avatar').getAttribute('data-avatar'),'sage');
   assert.equal(await page.locator('#app').evaluate(el=>el.inert),false);
-  record('Identity starts the page; editor has only eight avatars and nickname; length/blank validation, cancellation, failure/retry and immediate avatar-only nav refresh');
+  record('Identity starts the page; editor offers eight presets, custom upload and nickname; length/blank validation, cancellation, failure/retry and immediate avatar-only nav refresh');
   await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await profile(page);
   assert.equal(await view.locator('.identity strong').innerText(),nickname);assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'sage');
   const persisted=await page.evaluate(async()=>{const response=await fetch('/api/auth/me',{headers:{Authorization:`Bearer ${localStorage.getItem('cet6_auth_token')}`}});return(await response.json()).user});
@@ -73,7 +74,7 @@ async function profile(page) {
   await page.setViewportSize({width:320,height:740});await view.getByRole('button',{name:'编辑个人信息'}).click();
   assert.ok(await modal.evaluate(el=>el.scrollWidth<=el.clientWidth));
   await modal.getByRole('button',{name:'保存',exact:true}).focus();await page.keyboard.press('Tab');
-  assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('aria-label')),'鼠尾草 · 山丘');
+  assert.equal(await page.evaluate(()=>document.activeElement?.textContent),'自定义上传');
   await page.keyboard.press('Shift+Tab');assert.equal(await page.evaluate(()=>document.activeElement?.textContent),'保存');
   await page.keyboard.press('Escape');await modal.waitFor({state:'detached'});
   await view.getByRole('button',{name:'退出登录',exact:true}).click();

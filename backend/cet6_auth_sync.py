@@ -1,4 +1,6 @@
 """CET-6 authentication and lossless snapshot storage (stdlib only)."""
+import base64
+import binascii
 import hashlib
 import hmac
 import json
@@ -18,8 +20,30 @@ MAIL_CONFIG = Path('/home/ubuntu/.hermes-personal/mail-watcher/config.json')
 EMAIL = re.compile(r'[^\s@]{1,64}@[^\s@.]+(?:\.[^\s@.]+)+\Z')
 MAX_BODY = 16 * 1024 * 1024
 AVATAR_KEYS = frozenset(('', 'clay', 'sage', 'ocean', 'sand', 'iris', 'rose', 'slate', 'citrus'))
+MAX_AVATAR_LENGTH = 200_000
+AVATAR_DATA_URL = re.compile(r'data:image/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})\Z')
 USER_FIELDS = ('id', 'email', 'nickname', 'avatar', 'created_at')
 _DATABASE_LOCK = threading.Lock()
+
+
+def is_valid_avatar(avatar: str) -> bool:
+    if not isinstance(avatar, str) or len(avatar) > MAX_AVATAR_LENGTH:
+        return False
+    if avatar in AVATAR_KEYS:
+        return True
+    match = AVATAR_DATA_URL.fullmatch(avatar)
+    if not match:
+        return False
+    try:
+        image = base64.b64decode(match[2], validate=True)
+    except (ValueError, binascii.Error):
+        return False
+    # Only raster formats: reject SVG/HTML disguised as an allowed MIME type.
+    if b'<svg' in image.lower() or b'javascript:' in image.lower():
+        return False
+    return {'png': image.startswith(b'\x89PNG\r\n\x1a\n'),
+            'jpeg': image.startswith(b'\xff\xd8\xff'),
+            'webp': image.startswith(b'RIFF') and image[8:12] == b'WEBP'}.get(match[1], False)
 
 
 def public_user(user):
@@ -277,8 +301,8 @@ def dispatch(method, path, payload, token, ip, device):
                 avatar = payload.get('avatar', user['avatar'] or '')
                 if not isinstance(nickname, str) or ('nickname' in payload and not 1 <= len(nickname.strip()) <= 30):
                     return error(400, '昵称需为 1–30 个字符')
-                if not isinstance(avatar, str) or avatar not in AVATAR_KEYS:
-                    return error(400, '请选择有效的预设头像')
+                if not is_valid_avatar(avatar):
+                    return error(400, '请选择有效头像或上传 PNG、JPEG、WebP 图片（不超过 200,000 字符）')
                 db.execute('UPDATE users SET nickname=?,avatar=?,updated_at=? WHERE id=?', (nickname.strip(), avatar, now, user['id']))
                 updated = db.execute('SELECT * FROM users WHERE id=?', (user['id'],)).fetchone()
                 return 200, {'ok': True, 'user': public_user(updated)}
@@ -316,7 +340,8 @@ def handle(handler, method):
                 handler._send_json(400, {'ok': False, 'error': '请求正文格式不正确'})
                 return True
             size = int(lengths[0])
-            if size > (MAX_BODY if path == '/api/sync/push' else 4096):
+            body_limit = MAX_BODY if path == '/api/sync/push' else MAX_AVATAR_LENGTH + 4096 if path == '/api/auth/profile' else 4096
+            if size > body_limit:
                 handler.close_connection = True
                 handler._send_json(413, {'ok': False, 'error': '请求数据过大'})
                 return True

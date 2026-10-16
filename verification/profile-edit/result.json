@@ -1,6 +1,6 @@
 {
   "checks": [
-    "Identity starts the page; editor has only eight avatars and nickname; length/blank validation, cancellation, failure/retry and immediate avatar-only nav refresh",
+    "Identity starts the page; editor offers eight presets, custom upload and nickname; length/blank validation, cancellation, failure/retry and immediate avatar-only nav refresh",
     "Real SQLite persistence across reload and password re-login; focus trapping/restoration, Escape, 320px layout and guest login entry",
     "WebKit dark appearance and independent device update retrieved through the real authenticated API"
   ],

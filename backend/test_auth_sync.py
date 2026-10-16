@@ -1,5 +1,6 @@
 """Isolated HTTP tests; email is captured in memory, production data is never touched."""
 import concurrent.futures
+import base64
 import hashlib
 import http.client
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -16,6 +17,41 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).parent))
 import cet6_auth_sync as auth
+
+PNG = base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a1ZkAAAAASUVORK5CYII=')
+
+
+def avatar_url(image=PNG, subtype='png'):
+    return f'data:image/{subtype};base64,' + base64.b64encode(image).decode('ascii')
+
+
+class AvatarValidationTest(unittest.TestCase):
+    def test_presets_and_raster_data_urls(self):
+        for avatar in (*auth.AVATAR_KEYS, avatar_url(), avatar_url(b'\xff\xd8\xff\xe0image', 'jpeg'),
+                       avatar_url(b'RIFF\x04\x00\x00\x00WEBPimage', 'webp')):
+            with self.subTest(avatar=avatar[:60]):
+                self.assertTrue(auth.is_valid_avatar(avatar))
+
+    def test_size_boundary(self):
+        near_limit = avatar_url(PNG + bytes((auth.MAX_AVATAR_LENGTH - 22) // 4 * 3 - len(PNG)))
+        self.assertLessEqual(len(near_limit), 200_000)
+        self.assertGreater(len(near_limit), 199_990)
+        self.assertTrue(auth.is_valid_avatar(near_limit))
+        self.assertFalse(auth.is_valid_avatar(near_limit + 'AAAA'))
+
+    def test_invalid_and_malicious_data_urls(self):
+        invalid = (None, 123, [], {}, 'unknown', 'javascript:alert(1)', '<svg onload=alert(1)>',
+                   'https://example.com/a.png', 'data:image/png;base64,', 'data:image/png;base64,!!!!',
+                   'data:image/png;base64,AAAAA', 'data:image/png;base64,' + base64.b64encode(PNG).decode().rstrip('='),
+                   'data:image/png;base64,' + 'a' * 200_000, avatar_url(b'<svg onload=alert(1)>'),
+                   avatar_url(b'javascript:alert(1)'), avatar_url(PNG + b'<svg onload=alert(1)>'),
+                   avatar_url(PNG + b'JAVASCRIPT:alert(1)'), avatar_url(PNG, 'svg+xml'), avatar_url(PNG, 'gif'),
+                   avatar_url(PNG, 'jpeg'), avatar_url(PNG) + '\n',
+                   'data:image/png;charset=utf-8;base64,' + base64.b64encode(PNG).decode(),
+                   'data:image/svg+xml,%3Csvg%20onload=alert(1)%3E')
+        for avatar in invalid:
+            with self.subTest(avatar=str(avatar)[:80]):
+                self.assertFalse(auth.is_valid_avatar(avatar))
 
 
 class AuthSyncTest(unittest.TestCase):
@@ -174,6 +210,29 @@ class AuthSyncTest(unittest.TestCase):
         with auth.database() as db:
             db.execute('UPDATE sessions SET expires_at=0 WHERE token=?', (token,))
         self.assertEqual(self.request('/api/auth/profile', {'nickname': 'Valid'}, token)[0], 401)
+
+    def test_custom_avatar_persists_and_invalid_updates_are_atomic(self):
+        a = self.register()
+        b = self.register('b@example.com')
+        custom = avatar_url()
+        expected = {**a['user'], 'avatar': custom, 'nickname': '自定义头像'}
+        status, result = self.request('/api/auth/profile', {'nickname': expected['nickname'], 'avatar': custom}, a['token'])
+        self.assertEqual((status, result), (200, {'ok': True, 'user': expected}))
+        self.assertEqual(self.request('/api/auth/me', token=a['token'])[1]['user'], expected)
+        self.assertEqual(self.request('/api/auth/me', token=b['token'])[1]['user'], b['user'])
+        with auth.database() as db:
+            self.assertEqual(db.execute('SELECT avatar FROM users WHERE id=?', (a['user']['id'],)).fetchone()['avatar'], custom)
+        self.assertEqual(self.request('/api/auth/login', {'email': a['user']['email'], 'password': 'test-password'})[1]['user'], expected)
+        for invalid in (custom + 'a' * 200_000, avatar_url(b'<svg onload=alert(1)>'), 'data:image/png;base64,broken'):
+            self.assertEqual(self.request('/api/auth/profile', {'nickname': '不能保存', 'avatar': invalid}, a['token'])[0], 400)
+            self.assertEqual(self.request('/api/auth/me', token=a['token'])[1]['user'], expected)
+        self.assertEqual(self.request('/api/auth/profile', {'nickname': '仅修改昵称'}, a['token'])[1]['user']['avatar'], custom)
+        near_limit = avatar_url(PNG + bytes((auth.MAX_AVATAR_LENGTH - 22) // 4 * 3 - len(PNG)))
+        self.assertEqual(self.request('/api/auth/profile', {'avatar': near_limit}, a['token'])[1]['user']['avatar'], near_limit)
+        self.assertEqual(self.request('/api/auth/profile', {'avatar': custom + 'a' * 210_000}, a['token'])[0], 413)
+        self.assertEqual(self.request('/api/auth/me', token=a['token'])[1]['user']['avatar'], near_limit)
+        self.assertEqual(self.request('/api/auth/login', {'email': a['user']['email'], 'password': 'a' * 5000})[0], 413)
+        self.assertEqual(self.request('/api/auth/profile', {'avatar': ''}, a['token'])[1]['user']['avatar'], '')
 
     def test_profile_migration_preserves_legacy_users_and_is_repeatable(self):
         auth.DB_PATH.parent.mkdir(parents=True, exist_ok=True)

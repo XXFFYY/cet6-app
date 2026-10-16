@@ -1,0 +1,18 @@
+{
+  "health": {
+    "status": "ok"
+  },
+  "sha256": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307",
+  "published_files": {
+    "cet6-app.html": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307",
+    "cet6-master-workspace.html": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307",
+    "cet6-master-demo.html": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307"
+  },
+  "http_files": {
+    "http://127.0.0.1:8080/files/cet6-app.html": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307",
+    "http://82.157.95.75:8080/files/cet6-app.html": "07116a63257ea03017ed7ab72b721663f747b8866a86143d31eafdec814c6307"
+  },
+  "backend_sha256": "919620d8cd0ef40e9ffea129429efe125b607f59c25062f2e75d9b3df30075f6",
+  "large_profile_request_bytes": 186716,
+  "unauthenticated_status": 401
+}
