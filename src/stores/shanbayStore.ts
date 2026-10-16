@@ -107,6 +107,9 @@ export const useShanbayStore = defineStore('shanbay', () => {
     return result
   })
 
+  const onCloudImport = () => { if (!showStudy.value && !saving.value && book.value) void hydrate().catch(() => {}) }
+  window.addEventListener('cet6:study-data-imported', onCloudImport)
+  onScopeDispose(() => window.removeEventListener('cet6:study-data-imported', onCloudImport))
   async function readBookState(bookId:string) {
     const asset=await loadVocabularyBook(bookId),local=await getShanbayStudyData(bookId,asset)
     if(!local.seeded)local.progress=await syncShanbayInitialProgress(asset)

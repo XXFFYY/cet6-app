@@ -16,6 +16,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_auth_sync.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_batch_completion.cjs",
     "passed": true
   },
@@ -125,6 +129,10 @@
   },
   {
     "test": "tests/unit/test_study_transition.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_sync_engine.cjs",
     "passed": true
   },
   {

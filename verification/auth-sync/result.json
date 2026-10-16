@@ -1,0 +1,27 @@
+{
+  "passed": 8,
+  "checks": [
+    "QQ SMTP sent a real 6-digit code; the primary mailbox received the matching code",
+    "UI registration immediately merges pre-login IndexedDB progress and pushes it to SQLite",
+    "Study events debounce for 3 seconds and silently persist new records in SQLite",
+    "Offline learning writes immediately and automatically catches up when online returns",
+    "After deleting IndexedDB, password login fully restores vocabulary, attempts, check-ins, duration and book progress",
+    "Reload silently validates the stored token, restores the account and reconciles cloud data",
+    "A separate Safari/WebKit mobile context logs in and restores the same cloud archive, with Dark Mode screenshots",
+    "Two-device reconciliation retains the highest stage and unions new attempts"
+  ],
+  "browsers": [
+    "Chromium mobile emulation",
+    "Safari/WebKit mobile emulation"
+  ],
+  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "screenshots": [
+    "account-desktop.png",
+    "account-safari-dark.png",
+    "account-synced-mobile.png",
+    "global-nav-synced-mobile.png",
+    "login-safari-dark.png",
+    "registration-mobile.png"
+  ],
+  "pageErrors": []
+}

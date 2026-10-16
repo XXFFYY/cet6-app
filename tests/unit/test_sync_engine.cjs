@@ -1,0 +1,29 @@
+const assert=require('node:assert/strict'),path=require('node:path'),http=require('node:http'),{buildSync}=require('esbuild');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'/tmp/hermes-center-browser/node_modules/playwright'),root=path.resolve(__dirname,'../..');
+const fixture=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"import * as storage from './src/services/storage';import * as sync from './src/services/sync';import * as auth from './src/services/auth';window.fixture={...storage,...sync,...auth};"},bundle:true,write:false,platform:'browser',format:'iife'}).outputFiles[0].text;
+let browser,server,held=null,holdA=false;const requests=[],pushed=[];
+(async()=>{try{
+ server=http.createServer(async(req,res)=>{
+  if(!req.url.startsWith('/api/'))return res.end('<!doctype html><title>Sync engine unit fixture</title>');
+  requests.push(req.url);let raw='';for await(const chunk of req)raw+=chunk;const payload=raw?JSON.parse(raw):{};res.setHeader('Content-Type','application/json');
+  if(req.url==='/api/auth/login'){const id=payload.email.startsWith('b')?'b':'a';return res.end(JSON.stringify({ok:true,token:id,user:{id,email:payload.email,created_at:1}}))}
+  if(req.url==='/api/auth/logout')return res.end('{"ok":true}');
+  const id=(req.headers.authorization||'').slice(7);
+  if(req.url==='/api/sync/pull'){
+   if(id==='a'&&holdA)await new Promise(resolve=>held=resolve);
+   return res.end(JSON.stringify({ok:true,data:{vocabulary:[{word:id==='a'?'cloud-a':'cloud-b',stage:3,review_count:4,added_at:100}],attempts:[],settings:{'dashboard:checkedInDates':['2026-10-15']},settings_updated_at:{}},server_time:1}));
+  }
+  if(req.url==='/api/sync/push'){pushed.push({id,data:payload.data});return res.end('{"ok":true,"server_time":1}')}
+  res.statusCode=401;res.end('{"ok":false,"error":"expired"}');
+ });await new Promise(r=>server.listen(0,'127.0.0.1',r));browser=await chromium.launch({headless:true,args:['--no-sandbox']});const context=await browser.newContext();const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(`http://127.0.0.1:${server.address().port}`);await page.addScriptTag({content:fixture});
+ const local=await page.evaluate(async()=>{const f=window.fixture;f.initializeSync();f.initializeAuth();const db=await f.getDB();await Promise.all([db.put('settings',20,'dashboard:goal'),db.put('settings',30,'dashboard:other-goal')]);await db.put('settings','excluded','apiKey');await db.put('vocabulary',{word:'offline',stage:5,review_count:8});return f.exportLocalStudyData()});
+ assert.equal(local.settings['dashboard:goal'],20);assert.ok(local.settings_updated_at['dashboard:goal']>0);assert.ok(local.settings_updated_at['dashboard:other-goal']>0);assert.equal(local.settings.apiKey,undefined);assert.equal(requests.length,0,'Guest writes and initialization never call the network');
+ await page.evaluate(async()=>{const f=window.fixture;const original=IDBObjectStore.prototype.put;IDBObjectStore.prototype.put=function(value,key){if(key==='dashboard:rollback')throw new DOMException('test','QuotaExceededError');return original.call(this,value,key)};const tx=(await f.getDB()).transaction('settings','readwrite');try{await tx.store.put(40,'dashboard:rollback')}catch{tx.abort();await tx.done.catch(()=>{})}finally{IDBObjectStore.prototype.put=original}});
+ assert.equal(await page.evaluate(async()=> (await window.fixture.exportLocalStudyData()).settings_updated_at['dashboard:rollback']),undefined,'Metadata rolls back with the actual write');
+ await page.evaluate(async()=>{await window.fixture.login('a@example.com','password');await window.fixture.syncNow()});assert.ok(pushed.length);assert.ok(pushed.at(-1).data.vocabulary.some(v=>v.word==='offline'));assert.ok(pushed.at(-1).data.vocabulary.some(v=>v.word==='cloud-a'));
+ const pushes=pushed.length;await page.evaluate(async()=>{await window.fixture.addStudyDuration('practice','2026-10-16',20);await window.fixture.addStudyDuration('practice','2026-10-16',10)});await page.waitForTimeout(3300);await page.waitForFunction(()=>window.fixture.syncState.value==='synced');assert.equal(pushed.length,pushes+1,'Burst writes debounce to exactly one reconciliation');assert.equal(pushed.at(-1).data.settings['study-duration:practice:2026-10-16'],30);
+ await page.evaluate(()=>window.fixture.logout());await page.evaluate(async()=>{const db=await window.fixture.getDB(false);await db.clear('vocabulary')});holdA=true;await page.evaluate(()=>window.fixture.login('a@example.com','password'));await new Promise(async(resolve,reject)=>{const until=Date.now()+5000;while(!held&&Date.now()<until)await new Promise(r=>setTimeout(r,10));held?resolve():reject(new Error('pull never started'))});
+ await page.evaluate(async()=>{await window.fixture.logout();await window.fixture.login('b@example.com','password')});holdA=false;held();await page.waitForFunction(()=>window.fixture.syncState.value==='synced');const switched=await page.evaluate(()=>window.fixture.exportLocalStudyData());assert.ok(switched.vocabulary.some(v=>v.word==='cloud-b'));assert.ok(!switched.vocabulary.some(v=>v.word==='cloud-a'),'A pending old-account pull cannot import after an account switch');
+ await context.setOffline(true);await page.evaluate(async()=>{await window.fixture.addStudyDuration('practice','2026-10-16',60);await window.fixture.syncNow()});assert.equal(await page.evaluate(()=>window.fixture.syncState.value),'error');await context.setOffline(false);await page.waitForFunction(()=>window.fixture.syncState.value==='synced');assert.equal(pushed.at(-1).data.settings['study-duration:practice:2026-10-16'],90);assert.deepEqual(errors,[]);
+ console.log('PASS: real IndexedDB timestamps/rollback, guest isolation, debouncing, account-switch race, offline recovery');
+}finally{held?.();await browser?.close();await new Promise(r=>server?server.close(r):r())}})().catch(e=>{console.error(e);process.exitCode=1});

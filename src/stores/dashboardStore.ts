@@ -1,3 +1,4 @@
+import { authModalVisible } from '../services/auth'
 import { computed, ref, watch, nextTick } from 'vue'
 import { defineStore } from 'pinia'
 import { usePaperStore } from './paperStore'
@@ -179,13 +180,13 @@ export const useDashboardStore = defineStore('dashboard', () => {
       now.value=Date.now(); checkInDates.value=checkInStats(state.dates,now.value).dates;practiceSeconds.value=state.practiceSeconds;vocabularySeconds.value=state.vocabularySeconds;studiedWords.value=state.words
       checkInEligible.value=state.eligible;vocabularyQualified.value=state.vocabularyQualified
       const source=checkInSource(state.vocabularyQualified,state.practiceSeconds,paper.activeNav)
-      if(checkInCanOpen(state.eligible,todayCheckedIn.value,core.showStudy,core.saving&&core.mutation==='closing',vocabularyHandoffPending.value,paper.isWorkspaceActive) && dismissedCheckInDate.value!==state.date && !document.hidden && !(source==='vocab'&&awaitingVocabularyFinish.value) && !checkInOpen.value){checkInTriggerSource.value=source;checkInReturnHome.value=false;checkInOpen.value=true;void completeOnOpen()}
+      if(!authModalVisible.value && checkInCanOpen(state.eligible,todayCheckedIn.value,core.showStudy,core.saving&&core.mutation==='closing',vocabularyHandoffPending.value,paper.isWorkspaceActive) && dismissedCheckInDate.value!==state.date && !document.hidden && !(source==='vocab'&&awaitingVocabularyFinish.value) && !checkInOpen.value){checkInTriggerSource.value=source;checkInReturnHome.value=false;checkInOpen.value=true;void completeOnOpen()}
       if(!state.eligible || checkInQuiet.value && !checkInOpen.value)checkInOpen.value=false
     } catch { checkInError.value='本机打卡记录暂时无法读取，请稍后重试。' }
   }
   function requestCheckIn(source?:CheckInTriggerSource,returnHome=false){
     const handoff=source==='vocab' && vocabularyHandoffPending.value
-    if(!checkInCanOpen(checkInEligible.value,todayCheckedIn.value,handoff?false:core.showStudy,core.saving&&core.mutation==='closing',false,paper.isWorkspaceActive))return
+    if(authModalVisible.value || !checkInCanOpen(checkInEligible.value,todayCheckedIn.value,handoff?false:core.showStudy,core.saving&&core.mutation==='closing',false,paper.isWorkspaceActive))return
     checkInTriggerSource.value=source || checkInSource(vocabularyQualified.value,practiceSeconds.value,paper.activeNav);checkInReturnHome.value=returnHome;checkInError.value='';checkInOpen.value=true
     void completeOnOpen()
   }
@@ -287,12 +288,13 @@ export const useDashboardStore = defineStore('dashboard', () => {
     let wasWorkspaceActive=paper.isWorkspaceActive
     const stopWorkspace=watch(()=>paper.isWorkspaceActive,active=>{if(wasWorkspaceActive&&!active){void refreshCheckIn().then(()=>{if(!checkInOpen.value)requestCheckIn()})}wasWorkspaceActive=active})
     const stopQuiet=watch(checkInQuiet,quiet=>{if(quiet)checkInOpen.value=false})
+    const stopAuth=watch(authModalVisible,visible=>{if(visible)checkInOpen.value=false;else void refreshCheckIn()})
     const timer=setInterval(()=>{if(plan.value?.date!==localStudyDate()){update();activity()}now.value=Date.now()},30_000)
     channel=typeof BroadcastChannel!=='undefined'?new BroadcastChannel('cet6-dashboard'):null
     if(channel)channel.onmessage=()=>{update();activity()}
     const changed=()=>{update();channel?.postMessage('results-saved')}
     window.addEventListener(STUDY_ACTIVITY_CHANGED_EVENT,activity);window.addEventListener(ATTEMPTS_CHANGED_EVENT,changed);window.addEventListener(VOCABULARY_CHANGED_EVENT,changed);window.addEventListener('focus',update);document.addEventListener('visibilitychange',visible)
-    return ()=>{stopReady();stopSession();stopWorkspace();stopQuiet();clearInterval(timer);channel?.close();window.removeEventListener(STUDY_ACTIVITY_CHANGED_EVENT,activity);window.removeEventListener(ATTEMPTS_CHANGED_EVENT,changed);window.removeEventListener(VOCABULARY_CHANGED_EVENT,changed);window.removeEventListener('focus',update);document.removeEventListener('visibilitychange',visible)}
+    return ()=>{stopReady();stopSession();stopWorkspace();stopQuiet();stopAuth();clearInterval(timer);channel?.close();window.removeEventListener(STUDY_ACTIVITY_CHANGED_EVENT,activity);window.removeEventListener(ATTEMPTS_CHANGED_EVENT,changed);window.removeEventListener(VOCABULARY_CHANGED_EVENT,changed);window.removeEventListener('focus',update);document.removeEventListener('visibilitychange',visible)}
   }
   return {checkInTriggerSource,checkInReturnHome,vocabularyHandoffPending,beginVocabularyFinish,endVocabularyFinish,checkInDates,practiceSeconds,vocabularySeconds,studiedWords,checkInEligible,checkInOpen,checkInBusy,checkInError,todayCheckedIn,totalCheckInDays,refreshCheckIn,requestCheckIn,dismissCheckIn,confirmCheckIn,heroSelection,activeModule,heroTask,heroResume,heroComplete,heroVocabularyComplete,learnAnotherVocabulary,moduleCards,plan,resume,ready,busy,error,notice,budget,mainTask,completedCount,allComplete,week,weekDays,streak,hideStreak,targetDate,examDate,countdown,learningDays,completions,initialize,refresh,setBudget,replaceTask,launch,setTargetDate,toggleStreak:()=>preferences({hideStreak:!hideStreak.value}),connect}
 })

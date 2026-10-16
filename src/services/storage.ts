@@ -1,3 +1,4 @@
+import { trackStudyDatabase } from './storageTracking'
 import { prepareShanbayAdvance, applyShanbayThreePassRating, isShanbaySessionComplete, normalizeShanbayDaily, normalizeShanbayProgress, settleShanbayProgress, validShanbayProgress, seedShanbayInitialProgress, localStudyDate, shanbaySessionDate, expiredShanbaySession, normalizeShanbaySession, shanbaySessionWordKind } from './shanbay'
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { UserAnswerRecord, VocabularyItem, VocabularySourceContext, WrongQuestionItem, WrongQuestionRetestRecord } from '../types/paper'
@@ -252,7 +253,8 @@ function notifyVocabularyChanged() {
   if (typeof window !== 'undefined') window.dispatchEvent(new Event(VOCABULARY_CHANGED_EVENT))
 }
 
-export function getDB() {
+let trackedDB: Promise<IDBPDatabase<CET6DB>> | null = null
+export function getDB(tracked = true) {
   if (!dbPromise) {
     dbPromise = openDB<CET6DB>('cet6_master_db', 2, {
       upgrade(db, oldVersion) {
@@ -274,7 +276,9 @@ export function getDB() {
       throw error
     })
   }
-  return dbPromise
+  if (!tracked) return dbPromise
+  if (!trackedDB) trackedDB = dbPromise.then(trackStudyDatabase).catch(error => { trackedDB = null; throw error })
+  return trackedDB
 }
 
 export async function clearAttempt(attemptId: string) {

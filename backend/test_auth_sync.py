@@ -1,0 +1,186 @@
+"""Isolated HTTP tests; email is captured in memory, production data is never touched."""
+import concurrent.futures
+import hashlib
+import http.client
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import importlib.util
+import json
+from pathlib import Path
+import sys
+import tempfile
+import threading
+import time
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).parent))
+import cet6_auth_sync as auth
+
+
+class AuthSyncTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path = Path('/home/ubuntu/.hermes-personal/briefing-site/server.py')
+        if path.is_file():
+            sys.path.insert(0, str(path.parent))
+            spec = importlib.util.spec_from_file_location('cet6_test_site', path)
+            module = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(module)
+            # On the host, also exercise the actual deployed route integration.
+            module._cet6_handle = auth.handle
+            cls.server = module.make_server(path.parent / 'public', host='127.0.0.1', port=0)
+        else:
+            class Handler(BaseHTTPRequestHandler):
+                def _send_json(self, status, payload):
+                    body = json.dumps(payload).encode()
+                    self.send_response(status)
+                    self.send_header('Content-Type', 'application/json')
+                    self.send_header('Content-Length', str(len(body)))
+                    self.end_headers()
+                    self.wfile.write(body)
+
+                def do_GET(self):
+                    auth.handle(self, 'GET')
+
+                def do_POST(self):
+                    auth.handle(self, 'POST')
+
+                def log_message(self, *_):
+                    pass
+            cls.server = ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.server.shutdown()
+        cls.server.server_close()
+        cls.thread.join()
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.old_path = auth.DB_PATH
+        auth.DB_PATH = Path(self.temp.name)/'data/users.db'
+        self.codes = {}
+        self.mail = patch.object(auth, '_send_verification_email', side_effect=self.capture)
+        self.mail.start()
+
+    def tearDown(self):
+        self.mail.stop()
+        auth.DB_PATH = self.old_path
+        self.temp.cleanup()
+
+    def capture(self, email, code):
+        self.codes[email] = code
+        return True, ''
+
+    def request(self, path, data=None, token='', raw=None):
+        conn = http.client.HTTPConnection('127.0.0.1', self.server.server_port, timeout=15)
+        headers = {'Content-Type': 'application/json'}
+        if token:
+            headers['Authorization'] = 'Bearer '+token
+        body = raw if raw is not None else (json.dumps(data) if data is not None else None)
+        conn.request('POST' if body is not None else 'GET', path, body, headers)
+        response = conn.getresponse()
+        result = response.status, json.loads(response.read())
+        conn.close()
+        return result
+
+    def register(self, email='a@example.com'):
+        self.assertEqual(self.request('/api/auth/send-code', {'email': email})[0], 200)
+        code = self.codes[email]
+        self.assertRegex(code, r'^\d{6}$')
+        status, result = self.request('/api/auth/register', {'email': email, 'code': code, 'password': 'test-password'})
+        self.assertEqual(status, 200, result)
+        self.assertEqual(len(result['token']), 64)
+        return result
+
+    def test_register_password_login_logout_and_isolation(self):
+        a = self.register()
+        self.assertEqual(self.request('/api/auth/me', token=a['token'])[1]['user']['email'], 'a@example.com')
+        db = auth.database()
+        row = db.execute('SELECT * FROM users').fetchone()
+        self.assertEqual(row['password_hash'], hashlib.pbkdf2_hmac('sha256', b'test-password', bytes.fromhex(row['salt']), 100000).hex())
+        self.assertNotEqual(row['password_hash'], 'test-password')
+        self.assertEqual(db.execute('PRAGMA journal_mode').fetchone()[0], 'wal')
+        db.close()
+        self.assertEqual(self.request('/api/auth/login', {'email': 'a@example.com', 'password': 'bad-password'})[0], 401)
+        b = self.register('b@example.com')
+        data = {'vocabulary': [{'word': 'persist', 'stage': 3}], 'attempts': [], 'settings': {}}
+        self.assertEqual(self.request('/api/sync/push', {'data': data}, a['token'])[0], 200)
+        self.assertEqual(self.request('/api/sync/pull', token=b['token'])[1]['data']['vocabulary'], [])
+        status, logged = self.request('/api/auth/login', {'email': 'A@example.com', 'password': 'test-password'})
+        self.assertEqual(status, 200)
+        self.assertEqual(self.request('/api/auth/logout', {}, logged['token'])[0], 200)
+        self.assertEqual(self.request('/api/auth/me', token=logged['token'])[0], 401)
+        self.assertEqual(self.request('/api/sync/pull')[0], 401)
+
+    def test_code_attempt_limit_expiry_and_single_use(self):
+        self.request('/api/auth/send-code', {'email': 'a@example.com'})
+        code = self.codes['a@example.com']
+        wrong = '000001' if code != '000001' else '000002'
+        for _ in range(5):
+            self.assertEqual(self.request('/api/auth/register', {'email':'a@example.com','code':wrong,'password':'test-password'})[0], 400)
+        self.assertIn('失效', self.request('/api/auth/register', {'email':'a@example.com','code':code,'password':'test-password'})[1]['error'])
+        db = auth.database()
+        with db:
+            db.execute('UPDATE verification_codes SET attempts=0,expire_at=?', (time.time()-1,))
+        db.close()
+        self.assertEqual(self.request('/api/auth/register', {'email':'a@example.com','code':code,'password':'test-password'})[0], 400)
+        b = self.register('b@example.com')
+        self.assertEqual(self.request('/api/auth/login', {'email':'b@example.com','code':self.codes['b@example.com']})[0], 400)
+        db = auth.database()
+        with db:
+            db.execute('DELETE FROM auth_rate_limits')
+        db.close()
+        self.request('/api/auth/send-code', {'email':'b@example.com'})
+        self.assertEqual(self.request('/api/auth/login', {'email':'b@example.com','code':self.codes['b@example.com']})[0], 200)
+        db = auth.database()
+        with db:
+            db.execute('UPDATE sessions SET expires_at=0 WHERE token=?', (b['token'],))
+        db.close()
+        self.assertEqual(self.request('/api/auth/me', token=b['token'])[0], 401)
+
+    def test_send_limits_validation_and_mail_failure(self):
+        self.assertEqual(self.request('/api/auth/send-code', {'email':'bad\nBcc:x@y.com'})[0], 400)
+        self.assertEqual(self.request('/api/auth/send-code', {'email':33})[0], 400)
+        for email in ('a@example.com','b@example.com','c@example.com'):
+            self.assertEqual(self.request('/api/auth/send-code', {'email':email})[0], 200)
+        self.assertEqual(self.request('/api/auth/send-code', {'email':'d@example.com'})[0], 429)
+        self.assertEqual(self.request('/api/auth/send-code', {'email':'a@example.com'})[0], 429)
+        db = auth.database()
+        with db:
+            db.execute('DELETE FROM auth_rate_limits')
+        db.close()
+        with patch.object(auth, '_send_verification_email', return_value=(False, 'SMTP 测试失败')):
+            self.assertEqual(self.request('/api/auth/send-code', {'email':'d@example.com'})[0], 500)
+        db = auth.database()
+        self.assertIsNone(db.execute('SELECT * FROM verification_codes WHERE email=?', ('d@example.com',)).fetchone())
+        db.close()
+
+    def test_concurrent_send_reservation(self):
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as executor:
+            statuses = list(executor.map(lambda _: self.request('/api/auth/send-code', {'email':'a@example.com'})[0], range(2)))
+        self.assertEqual(sorted(statuses), [200, 429])
+        self.assertEqual(len(self.codes), 1)
+
+    def test_sync_merges_empty_and_stale_snapshots(self):
+        token = self.register()['token']
+        a = {'vocabulary':[{'word':'merge','stage':5,'review_count':8,'updated_at':100,'sense_zh':'old'}], 'attempts':[{'attempt_id':'same','answers':{'a':{'timestamp':100,'selected_option_id':'A'}}}], 'settings':{'dashboard:checkedInDates':['2026-10-15'],'study-duration:practice:2026-10-16':1200,'shanbay:x:progress:1':{'status':'mastered','proficiency':5,'reviewCount':8,'lastStudiedAt':100}}}
+        b = {'vocabulary':[{'word':'merge','stage':1,'review_count':2,'updated_at':200,'sense_zh':'new'}], 'attempts':[{'attempt_id':'same','answers':{'b':{'timestamp':200,'selected_option_id':'B'}}}], 'settings':{'dashboard:checkedInDates':['2026-10-16'],'study-duration:practice:2026-10-16':300}}
+        self.assertEqual(self.request('/api/sync/push', {'data':a}, token)[0], 200)
+        self.assertEqual(self.request('/api/sync/push', {'data':b}, token)[0], 200)
+        self.request('/api/sync/push', {'data':{}}, token)
+        data = self.request('/api/sync/pull', token=token)[1]['data']
+        self.assertEqual(data['vocabulary'][0]['stage'], 5)
+        self.assertEqual(data['vocabulary'][0]['sense_zh'], 'new')
+        self.assertEqual(set(data['attempts'][0]['answers']), {'a','b'})
+        self.assertEqual(data['settings']['dashboard:checkedInDates'], ['2026-10-15','2026-10-16'])
+        self.assertEqual(data['settings']['study-duration:practice:2026-10-16'], 1200)
+        for invalid in ({'vocabulary':'bad'}, {'vocabulary':[{'word':'x','stage':'oops'}]}, {'settings':{'dashboard:checkedInDates':{}}}, {'settings':{'apiKey':'secret'}}, {'settings_updated_at':{'x':1e20}}):
+            self.assertEqual(self.request('/api/sync/push', {'data':invalid}, token)[0], 400)
+        self.assertEqual(self.request('/api/sync/push', token=token, raw='{"data":NaN}')[0], 400)
+        self.assertEqual(self.request('/api/sync/pull', token=token)[1]['data'], data)
+
+if __name__ == '__main__':
+    unittest.main()

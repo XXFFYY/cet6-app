@@ -1,0 +1,67 @@
+import { computed, readonly, ref } from 'vue'
+export interface AuthUser { id: string; email: string; created_at: number }
+const user = ref<AuthUser | null>(null)
+export const currentUser = readonly(user)
+export const isLoggedIn = computed(() => !!user.value)
+export const authModalVisible = ref(false)
+const TOKEN_KEY = 'cet6_auth_token'
+export const AUTH_CHANGED_EVENT = 'cet6:auth-changed'
+export function getAuthToken() { try { return localStorage.getItem(TOKEN_KEY) || '' } catch { return '' } }
+export class ApiError extends Error { constructor(message: string, public status: number) { super(message) } }
+export async function apiRequest(path: string, payload?: unknown, token = getAuthToken()) {
+  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 30000)
+  try {
+    const response = await fetch(path, {method: payload === undefined ? 'GET' : 'POST', headers: {...(payload === undefined ? {} : {'Content-Type':'application/json'}), ...(token ? {Authorization: `Bearer ${token}`} : {})}, ...(payload === undefined ? {} : {body: JSON.stringify(payload)}), signal: controller.signal, cache: 'no-store'})
+    const data = await response.json()
+    if (!response.ok || !data.ok) {
+      if (response.status === 401 && token && token === getAuthToken()) clearLocalAuth()
+      throw new ApiError(data.error || '请求失败，请稍后重试', response.status)
+    }
+    return data
+  } catch (error) {
+    if (error instanceof ApiError) throw error
+    throw new Error(navigator.onLine ? '网络连接失败，请稍后重试' : '当前离线，学习记录已保存在本机')
+  } finally { clearTimeout(timer) }
+}
+function clearLocalAuth() {
+  try { localStorage.removeItem(TOKEN_KEY) } catch {}
+  user.value = null
+  window.dispatchEvent(new Event(AUTH_CHANGED_EVENT))
+}
+async function acceptSession(result: any) {
+  localStorage.setItem(TOKEN_KEY, result.token)
+  user.value = result.user
+  window.dispatchEvent(new Event(AUTH_CHANGED_EVENT))
+  // A slow/offline sync must never hold the login form open.
+  void import('./sync').then(module => module.syncNow()).catch(() => {})
+  return result.user as AuthUser
+}
+export const sendCode = (email: string) => apiRequest('/api/auth/send-code', {email}, '')
+export async function register(email: string, code: string, password: string) { return acceptSession(await apiRequest('/api/auth/register', {email, code, password}, '')) }
+export async function login(email: string, password: string, code?: string) { return acceptSession(await apiRequest('/api/auth/login', code === undefined ? {email, password} : {email, code}, '')) }
+export async function logout() {
+  const token = getAuthToken()
+  clearLocalAuth()
+  if (token) await apiRequest('/api/auth/logout', {}, token).catch(() => {})
+}
+export async function fetchMe() {
+  const token = getAuthToken()
+  if (!token) return null
+  const result = await apiRequest('/api/auth/me', undefined, token)
+  if (token !== getAuthToken()) return null
+  user.value = result.user
+  window.dispatchEvent(new Event(AUTH_CHANGED_EVENT))
+  void import('./sync').then(module => module.syncNow()).catch(() => {})
+  return result.user as AuthUser
+}
+export function initializeAuth() {
+  void fetchMe().catch(() => {})
+  window.addEventListener('storage', event => {
+    if (event.key === TOKEN_KEY || event.key === null) {
+      user.value = null
+      window.dispatchEvent(new Event(AUTH_CHANGED_EVENT))
+      void fetchMe().catch(() => {})
+    }
+  })
+  window.addEventListener('online', () => { if (!user.value) void fetchMe().catch(() => {}) })
+}

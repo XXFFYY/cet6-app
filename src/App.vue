@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import UserAuthModal from './components/UserAuthModal.vue'
 import { computed, ref, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import { usePaperStore } from './stores/paperStore'
 import { useDashboardStore } from './stores/dashboardStore'
@@ -284,6 +285,7 @@ onMounted(async () => {
 
     <!-- 全局划词/选词即时翻译弹窗与气泡 -->
     <GlobalLookupModal />
+    <UserAuthModal />
     <CustomSelectionPopover />
     <WrongQuestionsModal v-if="store.showWrongQuestions && !store.isWorkspaceActive && !store.showWrongBatchModal" />
     <WrongQuestionBatchModal v-if="store.showWrongBatchModal && !store.isWorkspaceActive" />

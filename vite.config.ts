@@ -62,6 +62,7 @@ export default defineConfig({
     }
   },
   server: {
+    proxy: { '/api/auth': 'http://127.0.0.1:8080', '/api/sync': 'http://127.0.0.1:8080' },
     port: 5173,
     host: '0.0.0.0'
   }

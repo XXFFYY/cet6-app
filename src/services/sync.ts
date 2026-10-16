@@ -1,0 +1,99 @@
+import { readonly, ref } from 'vue'
+import { getDB, STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT } from './storage'
+import { apiRequest, AUTH_CHANGED_EVENT, currentUser, getAuthToken } from './auth'
+import { emptyStudyData, isStudySetting, mergeStudyData, type StudyData } from './studyMerge'
+export { mergeStudyData } from './studyMerge'
+export type { StudyData } from './studyMerge'
+const state = ref<'idle' | 'syncing' | 'synced' | 'error'>('idle'), syncedAt = ref<number | null>(null), error = ref('')
+export const syncState = readonly(state), lastSyncedAt = readonly(syncedAt), syncError = readonly(error)
+export const STUDY_DATA_IMPORTED_EVENT = 'cet6:study-data-imported'
+function readSnapshot(tx: any): Promise<StudyData> {
+  return Promise.all([tx.objectStore('vocabulary').getAll(), tx.objectStore('attempts').getAll(), tx.objectStore('settings').getAllKeys(), tx.objectStore('settings').getAll()]).then(([vocabulary, attempts, keys, values]) => {
+    const data = {...emptyStudyData(), vocabulary, attempts}
+    keys.forEach((key: string, i: number) => {
+      if (isStudySetting(key)) data.settings[key] = values[i]
+      if (key.startsWith('_sync:timestamp:')) data.settings_updated_at[key.slice(16)] = values[i]
+    })
+    return data
+  })
+}
+export async function exportLocalStudyData(): Promise<StudyData> {
+  const tx = (await getDB(false)).transaction(['vocabulary','attempts','settings'], 'readonly')
+  const data = await readSnapshot(tx)
+  await tx.done
+  return data
+}
+let broadcastingImport = false
+export async function importAndMergeStudyData(remoteData: Partial<StudyData>, stillCurrent = () => true) {
+  const tx = (await getDB(false)).transaction(['vocabulary','attempts','settings'], 'readwrite')
+  try {
+    const local = await readSnapshot(tx)
+    if (!stillCurrent()) { tx.abort(); await tx.done.catch(() => {}); return }
+    const merged = mergeStudyData(local, remoteData)
+    const writes: Promise<unknown>[] = []
+    for (const [store, key] of [['vocabulary','word'], ['attempts','attempt_id']] as const) {
+      const previous = new Map(local[store].map(value => [value[key], JSON.stringify(value)]))
+      for (const value of merged[store]) if (previous.get(value[key]) !== JSON.stringify(value)) writes.push(tx.objectStore(store).put(value as any))
+    }
+    for (const [key, value] of Object.entries(merged.settings)) {
+      if (JSON.stringify(local.settings[key]) !== JSON.stringify(value)) writes.push(tx.objectStore('settings').put(value, key))
+      if ((local.settings_updated_at[key] || 0) !== (merged.settings_updated_at[key] || 0)) writes.push(tx.objectStore('settings').put(merged.settings_updated_at[key] || 0, `_sync:timestamp:${key}`))
+    }
+    await Promise.all(writes)
+    if (!stillCurrent()) { tx.abort(); await tx.done.catch(() => {}); return }
+    await tx.done
+    if (!writes.length) return
+    broadcastingImport = true
+    try { for (const event of [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, STUDY_DATA_IMPORTED_EVENT]) window.dispatchEvent(new Event(event)) }
+    finally { broadcastingImport = false }
+  } catch (error) { try { tx.abort() } catch {}; await tx.done.catch(() => {}); throw error }
+}
+let running: Promise<void> | null = null, requested = false, generation = 0, timer: ReturnType<typeof setTimeout> | undefined, retry: ReturnType<typeof setTimeout> | undefined, retryDelay = 5000
+export function syncNow(): Promise<void> {
+  if (!getAuthToken() || !currentUser.value) return Promise.resolve()
+  requested = true
+  if (running) return running
+  clearTimeout(timer); clearTimeout(retry)
+  running = (async () => {
+    while (requested && getAuthToken() && currentUser.value) {
+      requested = false
+      const token = getAuthToken(), version = generation
+      const current = () => token === getAuthToken() && generation === version
+      state.value = 'syncing'; error.value = ''
+      try {
+        const pulled = await apiRequest('/api/sync/pull', undefined, token)
+        if (!current()) continue
+        await importAndMergeStudyData(pulled.data, current)
+        if (!current()) continue
+        const data = await exportLocalStudyData()
+        if (!current()) continue
+        await apiRequest('/api/sync/push', {data, client_time: Date.now()/1000}, token)
+        if (!current()) continue
+        syncedAt.value = Date.now(); state.value = 'synced'; retryDelay = 5000
+      } catch (reason) {
+        if (!current()) continue
+        state.value = 'error'; error.value = reason instanceof Error ? reason.message : '同步失败，学习记录仍在本机'
+        // Bounded exponential retries also recover from a temporary server failure while online.
+        if (navigator.onLine) { retry = setTimeout(() => { void syncNow() }, retryDelay); retryDelay = Math.min(60000, retryDelay * 2) }
+        break
+      }
+    }
+  })().finally(() => { running = null; if (requested && state.value !== 'error') void syncNow() })
+  return running
+}
+// Every push first reconciles cloud state; stale devices can never replace it with an empty snapshot.
+export const syncPull = syncNow, syncPush = syncNow
+let initialized = false
+export function initializeSync() {
+  if (initialized) return
+  initialized = true
+  const changed = () => {
+    if (broadcastingImport || !getAuthToken() || !currentUser.value) return
+    if (state.value !== 'syncing') state.value = 'idle'
+    clearTimeout(timer); timer = setTimeout(() => { void syncNow() }, 3000)
+  }
+  for (const event of [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT]) window.addEventListener(event, changed)
+  window.addEventListener('online', () => { void syncNow() })
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) void syncNow() })
+  window.addEventListener(AUTH_CHANGED_EVENT, () => { generation++; requested = false; clearTimeout(timer); clearTimeout(retry); state.value = 'idle'; syncedAt.value = null; error.value = '' })
+}

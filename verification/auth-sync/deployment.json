@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-10-16T10:09:52.971286+00:00",
+  "service": "active",
+  "health_status": 200,
+  "port": 8080,
+  "unauthenticated_me_status": 401,
+  "sqlite_journal_mode": "wal",
+  "temporary_test_account_removed": true,
+  "files": [
+    {
+      "file": "cet6-app.html",
+      "status": 200,
+      "sha256": "18c723d1ed9a1be45ce54ade96422140c3b77077cb0f1169703de48eb7296e76"
+    },
+    {
+      "file": "cet6-master-workspace.html",
+      "status": 200,
+      "sha256": "18c723d1ed9a1be45ce54ade96422140c3b77077cb0f1169703de48eb7296e76"
+    },
+    {
+      "file": "cet6-master-demo.html",
+      "status": 200,
+      "sha256": "18c723d1ed9a1be45ce54ade96422140c3b77077cb0f1169703de48eb7296e76"
+    }
+  ]
+}
