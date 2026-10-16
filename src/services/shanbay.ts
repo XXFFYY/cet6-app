@@ -154,7 +154,7 @@ export function createShanbaySession(book: ShanbayBook, progress: Record<string,
   const plan = shanbayDailyPlan(book, progress, daily, now)
   const size = [10, 15, 20, 30, 40].includes(count) ? count : SHANBAY_DEFAULT_BATCH
   const ids = wordId ? [wordId] : selectBatchWords(book, progress, calculateBatchSplit(size, ratio), daily, now).map(word => word.vocabulary_id)
-  return { id: `shanbay_${now}_${Math.random().toString(36).slice(2)}`, date:localStudyDate(now), bookId: book.book_id, wordIds: ids, queueIds: [...ids], completedIds: [], repeatedIds: [], revealed: false, rating: null, attempts: 0, revision: 0, checkpointBatchIndex: 1, checkpointReview:false,
+  return { id: `shanbay_${now}_${Math.random().toString(36).slice(2)}`, date:localStudyDate(now), bookId: book.book_id, wordIds: ids, queueIds: [...ids], completedIds: [], repeatedIds: [], revealed: !!wordId, rating: wordId ? 'good' : null, attempts: 0, revision: 0, checkpointBatchIndex: 1, checkpointReview:false,
     recallVersion:2,threePassTracker:{},studyStage:ids.some(id=>validShanbayProgress(id,progress[id]))?'review':'new',introducedIds:[],firstPassComplete:false,checkpointAdvanceCount:0,
     strategyVersion: 2, studyRatio: ratio, newWordBase: size, batchSemantics: 'new-base-v1', planMode: wordId ? 'preview' : plan.extra ? 'extra' : 'daily', hintShown: false, firstRounds: {},
     wordKinds: Object.fromEntries(ids.map(id => [id, validShanbayProgress(id, progress[id]) ? 'review' : 'new'])) }

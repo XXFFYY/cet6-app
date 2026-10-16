@@ -26,10 +26,11 @@ else hub.state.activeTrack='core'
 if(resumeState.value?.modalOpen)hub.state.activeTrack='notebook'
 const viewReady=ref(false)
 const listOpen=ref(!!returning?.listOpen || !!returning?.triggerId || !!intent?.focusWordId)
-const overviewScrollTop=ref(0),definitionWord=ref<ShanbayWord|null>(null)
+const overviewScrollTop=ref(0)
+let previewWordId:string|undefined
 const container=ref<HTMLElement|null>(null),mutating=ref(false),actionError=ref(''),preview=ref<WordEntry|null>(null)
 const reviewWords=ref<WordEntry[]|null>(resumeState.value?.modalOpen?resumeState.value.queue:null),isEarlyReview=ref(resumeState.value?.isEarly||false)
-const taskOpen=computed(()=>!!reviewWords.value||core.showStudy||!!preview.value||!!definitionWord.value||store.contextJumpLoading)
+const taskOpen=computed(()=>!!reviewWords.value||core.showStudy||!!preview.value||store.contextJumpLoading)
 let disconnect: (()=>void)|undefined,scrollTimer:ReturnType<typeof setTimeout>|undefined,disposed=false,restoring=false,restoreVersion=0
 let pendingRestore:{track:VocabularyTrack;focusWord?:string;preservePosition:boolean}|undefined
 function captureAnchor(){
@@ -73,7 +74,12 @@ async function closeList(){
   if(container.value)container.value.scrollTop=overviewScrollTop.value
   container.value?.querySelector<HTMLElement>(`[data-testid="view-${hub.state.activeTrack==='core'?'core':'notebook'}-words"]`)?.focus({preventScroll:true})
 }
-function openDefinition(word:ShanbayWord){if(!taskOpen.value){captureAnchor();definitionWord.value=word}}
+async function openWordPreview(word:ShanbayWord){
+  if(taskOpen.value)return
+  clearTimeout(scrollTimer);captureAnchor();previewWordId=word.vocabulary_id
+  await core.start(1,word.vocabulary_id)
+  if(!core.showStudy)previewWordId=undefined
+}
 function query(track:VocabularyTrack,value:string){hub.state[track].query=value;if(track==='core')hub.state.core.page=0;hub.state[track].anchor={offset:0,scrollTop:0};void nextTick(()=>{if(container.value)container.value.scrollTop=0})}
 async function filter(track:VocabularyTrack,value:string){
   const scrollTop=container.value?.scrollTop||0
@@ -108,7 +114,15 @@ async function clear(){if(!notebook.words.length||mutating.value||!confirm(`确�
 function download(content:string,type:string,filename:string){const url=URL.createObjectURL(new Blob([content],{type}));const anchor=document.createElement('a');anchor.href=url;anchor.download=filename;anchor.click();URL.revokeObjectURL(url)}
 function exportJSON(){if(notebook.words.length)download(JSON.stringify(notebook.words,null,2),'application/json',`CET6_Vocabulary_Backup_${new Date().toISOString().slice(0,10)}.json`)}
 function exportAnki(){const escape=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/[\t\r\n]+/g,' ');if(notebook.words.length)download(notebook.words.map(item=>`${escape(item.word)}\t${escape(item.sense_zh)}<br><br><i>例句语境：</i>${escape(item.sentence_context)}\tCET6_Master`).join('\n'),'text/tab-separated-values;charset=utf-8',`CET6_Vocabulary_${new Date().toISOString().slice(0,10)}.tsv`)}
-watch(()=>!!reviewWords.value||core.showStudy||!!preview.value||!!definitionWord.value,async(open,old)=>{if(old&&!open&&listOpen.value){await restoreAnchor(undefined,true);if(document.activeElement===document.body)container.value?.querySelector<HTMLElement>('[data-testid="vocabulary-search"]')?.focus({preventScroll:true})}})
+watch(()=>!!reviewWords.value||core.showStudy||!!preview.value,async(open,old)=>{
+  if(!old||open||!listOpen.value)return
+  await restoreAnchor(undefined,true)
+  if(previewWordId){
+    container.value?.querySelector<HTMLElement>(`[data-word-id="${CSS.escape(previewWordId)}"]`)?.focus({preventScroll:true})
+    previewWordId=undefined
+  }
+  if(document.activeElement===document.body)container.value?.querySelector<HTMLElement>('[data-testid="vocabulary-search"]')?.focus({preventScroll:true})
+})
 watch(()=>core.loading,loading=>{if(!loading)restorePendingAnchor()})
 watch(()=>notebook.loading,loading=>{if(!loading)restorePendingAnchor()})
 onMounted(async()=>{
@@ -136,10 +150,10 @@ onBeforeUnmount(()=>{captureAnchor();disposed=true;clearTimeout(scrollTimer);dis
       <header v-if="listOpen" class="vocabulary-browse-header"><button type="button" class="vocabulary-browse-back" @click="closeList"><ArrowLeft :size="18" aria-hidden="true" />返回词汇主页</button><h1 id="vocabulary-list-title" tabindex="-1">{{ hub.state.activeTrack==='core' ? (core.book?.book_name||'核心词书') : '我的生词' }}</h1></header>
       <VocabularyTrackSwitch v-if="!listOpen" :model-value="hub.state.activeTrack" :notebook-due="notebook.stats.due" :core-learned="core.stats.started" @update:model-value="switchTrack" />
       <VocabularyNotebookPane v-if="hub.state.activeTrack==='notebook'" :browsing="listOpen" @browse="openList" :state="hub.state.notebook" :words="notebook.words" :stats="notebook.stats" :loading="notebook.loading" :error="notebook.error||actionError" :mutating="mutating" :now="notebook.now" :core-learned="core.stats.started" :core-total="core.book?.words.length||core.activeBookMeta.wordCount" :context-loading="store.contextJumpLoading" @query="query('notebook',$event)" @filter="filter('notebook',$event)" @stage="stage" @batch="hub.state.notebook.batchSize=$event" @review="startReview" @retry="notebook.refresh" @core="switchTrack('core')" @reading="store.pushNav('reading')" @context="viewContext" @book-context="captureAnchor();preview=$event" @delete="handleDelete" @clear="clear" @anki="exportAnki" @backup="exportJSON" />
-      <CoreVocabularyPane v-else :browsing="listOpen" @browse="openList" @preview="openDefinition" :state="hub.state.core" :study-ratio="core.studyRatio" :book="core.book" :progress="core.progress" :stats="core.stats" :loading="core.loading" :saving="core.saving" :error="core.error" :resize-notice="core.resizeNotice" :session="core.session" :daily="core.todayDaily" :daily-due="core.dailyPlan.dueCount" :extra="core.dailyPlan.extra" :due-count="notebook.stats.due" :membership="word=>notebook.membership(word,core.activeBookId)" @book-changed="restoreAnchor()" @query="query('core',$event)" @filter="filter('core',$event)" @page="page" @batch="resizeStudyBatch" @ratio="core.setStudyRatio" @study="startStudy" @retry="core.hydrate" @notebook="switchTrack('notebook')" />
+      <CoreVocabularyPane v-else :browsing="listOpen" @browse="openList" @preview="openWordPreview" :state="hub.state.core" :study-ratio="core.studyRatio" :book="core.book" :progress="core.progress" :stats="core.stats" :loading="core.loading" :saving="core.saving" :error="core.error" :resize-notice="core.resizeNotice" :session="core.session" :daily="core.todayDaily" :daily-due="core.dailyPlan.dueCount" :extra="core.dailyPlan.extra" :due-count="notebook.stats.due" :membership="word=>notebook.membership(word,core.activeBookId)" @book-changed="restoreAnchor()" @query="query('core',$event)" @filter="filter('core',$event)" @page="page" @batch="resizeStudyBatch" @ratio="core.setStudyRatio" @study="startStudy" @retry="core.hydrate" @notebook="switchTrack('notebook')" />
     </div>
   </div>
-  <VocabularyTaskHost :review-words="reviewWords" :early="isEarlyReview" :resume="resumeState" :core-open="core.showStudy" :preview="preview" :definition-word="definitionWord" @close-definition="definitionWord=null" @close-review="closeReview" @reviewed="notebook.apply" @context="rememberVocabularyView" @notebook="notebook.refresh" @close-preview="preview=null" />
+  <VocabularyTaskHost :review-words="reviewWords" :early="isEarlyReview" :resume="resumeState" :core-open="core.showStudy" :preview="preview" @close-review="closeReview" @reviewed="notebook.apply" @context="rememberVocabularyView" @notebook="notebook.refresh" @close-preview="preview=null" />
 </template>
 <style scoped>
 .vocab-container{flex:1;min-height:0;overflow-y:auto;overflow-anchor:none;padding:24px 20px 32px;background:var(--study-canvas);color:var(--study-label);}.vocab-content{max-width:600px;min-height:100%;margin:0 auto;background:var(--study-canvas);color:var(--study-label);}.vocab-header h1{font:600 1.75rem/1.214 var(--study-font-serif);}.vocab-header p{font-size:.9375rem;line-height:1.467;color:var(--study-secondary-label);margin-top:8px;}

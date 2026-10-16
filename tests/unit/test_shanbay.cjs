@@ -17,7 +17,9 @@ checks.push('All 464 official records map exactly to mastered 144 / learning 320
 
 const known=book.words.find(w=>w.category==='simple'),due={[known.vocabulary_id]:{vocabularyId:known.vocabulary_id,status:'mastered',nextReviewAt:0,lastStudiedAt:1,reviewCount:1,proficiency:1,lastRating:'good'}};assert.equal(api.createShanbaySession(book,due,10).wordIds[0],known.vocabulary_id);assert.equal(api.shanbayFrequency(book.words[0]),33);
 checks.push('Due local reviews take priority over new words; frequency comes from real exam records');
-let session=api.createShanbaySession(book,{},1,book.words[0].vocabulary_id);const original=JSON.stringify(session);
+const preview=api.createShanbaySession(book,{},1,book.words[0].vocabulary_id);assert.equal(preview.revealed,true);assert.equal(preview.rating,'good');assert.equal(preview.attempts,0);assert.equal(preview.planMode,'preview');
+checks.push('Word previews immediately reveal the complete definition without recording a self-rating');
+let session=api.createShanbaySession({...book,words:[book.words[0]]},{},10);const original=JSON.stringify(session);
 session=api.advanceShanbaySession({...session,revealed:true,rating:'again',attempts:1});assert.equal(session.completedIds.length,0);assert.equal(session.checkpointReview,false);session=api.continueShanbayBatch(session);
 for(let pass=1;pass<=3;pass++){session=api.advanceShanbaySession({...session,revealed:true,rating:'good',attempts:session.attempts+1});assert.equal(session.threePassTracker[book.words[0].vocabulary_id].passCount,pass);if(pass<3){assert.equal(session.queueIds.length,1);session=api.continueShanbayBatch(session)}}assert.equal(session.queueIds.length,0);assert.equal(session.completedIds.length,1);assert.equal(JSON.parse(original).revealed,false);
 checks.push('Single-word again extends future groups until three consecutive good recalls; the source queue remains immutable');

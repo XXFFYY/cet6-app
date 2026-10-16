@@ -23,7 +23,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
   const todayDaily = computed(() => normalizeShanbayDaily(daily.value,clock.value))
   const dailyPlan = computed(() => book.value ? shanbayDailyPlan(book.value,progress.value,todayDaily.value,clock.value) : {dueCount:0,extra:false,reviewRemaining:120,newRemaining:40})
   async function refreshDaily() {
-    if(saving.value||loading.value)return
+    if(saving.value||loading.value||previewReturnState)return
     if(needsNewDay()){
       const bookId=activeBookId.value
       saving.value=true;mutation.value='closing';error.value=''
@@ -45,6 +45,8 @@ export const useShanbayStore = defineStore('shanbay', () => {
   const progress = shallowRef<Record<string, ShanbayProgress>>({})
   const session = shallowRef<ShanbayStudySession | null>(null)
   const suspendedSession = shallowRef<ShanbayStudySession | null>(null)
+  // A book preview borrows the study UI without writing either saved queue.
+  let previewReturnState:{session:ShanbayStudySession|null;suspended:ShanbayStudySession|null}|null=null
   function needsNewDay(){const now=Date.now();return localStudyDate(clock.value)!==localStudyDate(now)||expiredShanbaySession(session.value,now)||expiredShanbaySession(suspendedSession.value,now)}
   const newDayResult=():StudyResult=>({ok:false,kind:'stale',message:error.value||'已跨入新的一天，请开始今日学习。'})
   const loading = ref(false), saving = ref(false), error = ref(''), showStudy = ref(false)
@@ -204,6 +206,14 @@ export const useShanbayStore = defineStore('shanbay', () => {
 
   async function start(count: number, wordId?: string, plannedWordIds?: string[]) {
     if (!book.value || loading.value || saving.value || showStudy.value || (wordId && !wordsById.value.has(wordId))) return
+    const previewId=wordId || (session.value?.planMode==='preview' ? session.value.queueIds[0] : undefined)
+    if(previewId){
+      previewReturnState={session:session.value,suspended:suspendedSession.value}
+      error.value='';resizeNotice.value=''
+      session.value=createShanbaySession(book.value,progress.value,1,previewId,todayDaily.value,Date.now(),studyRatio.value)
+      showStudy.value=true
+      return
+    }
     saving.value = true; error.value = ''; resizeNotice.value = ''
     try {
       // Reopening observes another tab's committed revision instead of restoring stale memory.
@@ -211,7 +221,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
       if (error.value) throw new Error(error.value)
       if (!book.value) throw new Error('词书尚未就绪。')
       const todayPlan=shanbayDailyPlan(book.value,progress.value,todayDaily.value,clock.value)
-      // Freeze the actual daily pool, not this preview/group; a one-word preview cannot qualify.
+      // Freeze the actual daily pool before opening a study group.
       const pendingGood=[session.value,suspendedSession.value].filter(s=>s?.rating==='good'&&s.planMode==='daily'&&s.queueIds[0]).map(s=>s!.queueIds[0]!)
       await ensureVocabularyDayTargets(book.value.book_id,[...todayPlan.candidates.map(word=>word.vocabulary_id),...todayDaily.value.reviewedIds,...todayDaily.value.newLearnedIds,...pendingGood],clock.value)
       if (plannedWordIds && (!plannedWordIds.length || !plannedWordIds.every(id=>wordsById.value.has(id)))) throw new Error('词组已失效。')
@@ -241,6 +251,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
     return { ok: false, kind, message: error.value }
   }
   async function resizeSession(count: number, ratio = studyRatio.value): Promise<StudyResult> {
+    if(session.value?.planMode==='preview')return {ok:false,kind:'stale',message:'预览不修改学习批次。'}
     if(needsNewDay()){await refreshDaily();return newDayResult()}
     if (![10, 15, 20, 30, 40].includes(count) || !validStudyRatio(ratio) || loading.value || saving.value) return { ok: false, kind: 'stale', message: '请等待当前操作保存后再调整新学词数。' }
     if (!session.value?.queueIds.length) { resizeNotice.value = ''; return { ok: true, revision: session.value?.revision || 0 } }
@@ -272,6 +283,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
     return { ok: true, revision: session.value?.revision || 0 }
   }
   async function grade(rating: ShanbayRating, context: StudyActionContext, correcting: boolean): Promise<StudyResult> {
+    if(session.value?.planMode==='preview')return {ok:false,kind:'stale',message:'预览无需自评。'}
     if(needsNewDay()){await refreshDaily();return newDayResult()}
     if (!valid(context) || saving.value || !session.value || session.value.checkpointReview || session.value.revealed !== correcting) return { ok: false, kind: 'stale', message: '此操作已过期。' }
     saving.value = true; mutation.value = correcting ? 'correcting' : 'rating'; error.value = ''; controller = new AbortController()
@@ -289,6 +301,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
     return context ? grade(rating, context, true) : { ok: false, kind: 'stale', message: '没有当前单词。' }
   }
   async function advance(context = actionContext.value): Promise<StudyResult> {
+    if(session.value?.planMode==='preview')return {ok:false,kind:'stale',message:'请返回词书。'}
     if(needsNewDay()){await refreshDaily();return newDayResult()}
     if (!context || !valid(context) || !session.value?.revealed || saving.value) return { ok: false, kind: 'stale', message: '此操作已过期。' }
     const previous=session.value,previousDaily=daily.value
@@ -334,6 +347,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
   function abortPending() { controller?.abort() }
   async function savePresentation(presentation: NonNullable<ShanbayStudySession['presentation']>) {
     const current = session.value, context = actionContext.value
+    if(current?.planMode==='preview')return
     if (!current || !context || saving.value || context.vocabularyId !== presentation.vocabularyId) return
     await saveShanbayPresentation(current.bookId, context, presentation)
     if (valid(context)) session.value = { ...session.value!, presentation }
@@ -352,6 +366,11 @@ export const useShanbayStore = defineStore('shanbay', () => {
     finally{saving.value=false;mutation.value='idle';controller=null}
   }
   async function close(): Promise<StudyResult> {
+    if(previewReturnState){
+      session.value=previewReturnState.session;suspendedSession.value=previewReturnState.suspended
+      previewReturnState=null;error.value='';showStudy.value=false
+      return {ok:true,revision:session.value?.revision||0}
+    }
     if(needsNewDay()){await refreshDaily();return newDayResult()}
     if (saving.value) return { ok: false, kind: 'stale', message: '正在保存。' }
     if (!suspendedSession.value) { error.value = ''; showStudy.value = false; return { ok: true, revision: session.value?.revision || 0 } }

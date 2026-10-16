@@ -31,12 +31,15 @@ const closeRequested = ref(false), slowSave = ref(false), actionsInFlow = ref(fa
 const largeText = computed(() => textSize.value !== 'L' || rootTextLarge.value)
 const extremeText = computed(() => ['AX3','AX5'].includes(textSize.value) || rootTextExtreme.value)
 const player = createStudyAudioPlayer(state => { audio.value = state })
+const isPreview=computed(()=>store.session?.planMode==='preview')
+// Keep previews excluded while close restores the previous session before unmount.
+const openedAsPreview=isPreview.value
 const elapsedSeconds=ref(0)
 const formattedTime=computed(()=>formatStudyTime(elapsedSeconds.value))
 const classifiedProgress=computed(()=>studySessionProgress(store.session,store.todayDaily,store.progress))
 let disposed=false
 const dashboard=useDashboardStore()
-const duration=createStudyDurationTracker({kind:'vocabulary',active:()=>!disposed && store.showStudy && !closeRequested.value && !document.hidden && !dashboard.checkInOpen,display:seconds=>{if(!disposed)elapsedSeconds.value=seconds}})
+const duration=createStudyDurationTracker({kind:'vocabulary',active:()=>!openedAsPreview && !disposed && store.showStudy && !closeRequested.value && !document.hidden && !dashboard.checkInOpen,display:seconds=>{if(!disposed)elapsedSeconds.value=seconds}})
 function syncDuration(){duration.sync();if(document.hidden)void duration.flush()}
 function flushDuration(){void duration.stop()}
 watch(()=>[store.showStudy,closeRequested.value,dashboard.checkInOpen],syncDuration)
@@ -57,7 +60,6 @@ function guardTransition(event:Event){
 }
 const checkpointWords = computed(() => (store.session?.checkpointBatchIds || []).map(id => store.book?.words.find(word => word.vocabulary_id === id)).filter((word): word is NonNullable<typeof word> => !!word))
 const finalCheckpoint=computed(()=>isShanbaySessionComplete(store.session))
-const isPreview=computed(()=>store.session?.planMode==='preview')
 const checkpointIndex = computed(() => store.session?.checkpointBatchIndex || 1)
 const frequency = computed(() => store.currentWord ? shanbayFrequency(store.currentWord) : null)
 const selectedAccent = computed(() => audio.value.key === `word:${store.currentWord?.vocabulary_id}` && audio.value.actualAccent && audio.value.actualAccent !== 'unknown' ? audio.value.actualAccent : accent.value)
@@ -70,13 +72,13 @@ const breakdown = computed<WordBreakdownVM>(() => ({ senses: store.currentWord?s
 const locked = computed(() => store.saving || notebookSaving.value || closeRequested.value || transitionCooldown.value)
 const membership = computed(() => store.currentWord ? notebook.membership(store.currentWord,store.activeBookId) : { saved:false, associated:false, entry:undefined })
 const notebookStatus = computed(() => membership.value.saved ? 'saved' : notebookSaving.value ? 'saving' : notebookError.value ? 'error' : 'idle')
-const actionProps = computed(() => ({ phase: phase.value, context: store.actionContext, mutation: store.mutation, pendingRating: pendingRating.value, error: store.error || null, isFinalCandidate: store.session?.queueIds.length === 1 && store.session.rating === 'good' && (!store.session.threePassTracker?.[store.currentWord?.vocabulary_id || ''] || store.session.threePassTracker[store.currentWord?.vocabulary_id || '']!.passCount===3), locked: locked.value, hintShown:!!store.session?.hintShown }))
+const actionProps = computed(() => ({ isPreview:isPreview.value, phase: phase.value, context: store.actionContext, mutation: store.mutation, pendingRating: pendingRating.value, error: store.error || null, isFinalCandidate: store.session?.queueIds.length === 1 && store.session.rating === 'good' && (!store.session.threePassTracker?.[store.currentWord?.vocabulary_id || ''] || store.session.threePassTracker[store.currentWord?.vocabulary_id || '']!.passCount===3), locked: locked.value, hintShown:!!store.session?.hintShown }))
 let saveTimer: ReturnType<typeof setTimeout> | undefined, slowTimer: ReturnType<typeof setTimeout> | undefined, resizeObserver: ResizeObserver | undefined, optionsScroll = 0
 function valid(context: StudyActionContext) { const current = store.actionContext; return !!current && current.sessionId === context.sessionId && current.vocabularyId === context.vocabularyId && current.revision === context.revision }
 function focus(selector: string) { dialog.value?.querySelector<HTMLElement>(selector)?.focus({ preventScroll: true }) }
 function currentFocus() { focus(phase.value === 'complete' ? '.study-completion-title' : phase.value === 'review' ? '.shanbay-batch-review' : '.shanbay-study-word') }
 async function grade(context: StudyActionContext, rating: ShanbayRating, correcting = false) {
-  if (!valid(context) || locked.value) return false
+  if (isPreview.value || !valid(context) || locked.value) return false
   if(!correcting)player.stop()
   pendingRating.value = rating
   const result = await (correcting ? store.correctRating(rating, context) : store.rate(rating, context))
@@ -98,6 +100,7 @@ async function requestHint(context:StudyActionContext) {
   if(result.ok){announcement.value='英文例句已展开，请根据语境回忆词义。';await nextTick();focus('.study-hint-title');const current=store.actionContext;if(current && current.vocabularyId===context.vocabularyId && phase.value==='hidden')playExample(current,examples.value[0]!.id)}
 }
 async function advance(context: StudyActionContext) {
+  if(isPreview.value){await requestClose();return}
   if (!valid(context) || locked.value) return
   player.stop(); clearTimeout(saveTimer)
   const pending=store.advance(context)
@@ -209,7 +212,7 @@ async function toggleExamples(value: boolean) {
   scheduleView()
 }
 function key(event: KeyboardEvent) {
-  if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); optionsOpen.value ? void toggleOptions() : void requestClose(); return }
+  if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); optionsOpen.value && !isPreview.value ? void toggleOptions() : void requestClose(); return }
   if (event.repeat || event.isComposing || event.ctrlKey || event.altKey || event.metaKey || locked.value || optionsOpen.value || !dialog.value?.contains(document.activeElement) || window.getSelection()?.toString()) return
   const target = event.target as HTMLElement | null
   if (target?.closest('input,textarea,select,[contenteditable="true"]')) return
@@ -261,10 +264,10 @@ onBeforeUnmount(() => { disposed=true;transitionVersion++;void duration.stop();d
       <section ref="dialog" data-testid="study-dialog" class="shanbay-study-dialog" role="dialog" aria-modal="true" aria-labelledby="shanbay-study-title" :data-session-id="store.session?.id" :data-phase="phase" :data-elapsed-seconds="elapsedSeconds" :data-transition-cooldown="transitionCooldown" :aria-busy="store.saving" @pointerdown.capture="guardTransition" @click.capture="guardTransition">
         <StudyNavBar :title="store.book?.book_name || '核心词汇学习'" :completed="store.session?.completedIds.length || 0" :total="store.session?.wordIds.length || 0" :study-stage="store.session?.studyStage || 'new'" :close-pending="closeRequested" :options-open="optionsOpen" :phase="phase" :review-index="checkpointIndex" v-bind="classifiedProgress" :formatted-time="formattedTime" @request-close="requestClose" @open-options="toggleOptions" />
         <div ref="scrollBody" class="shanbay-study-scroll" :class="{ 'is-recall': phase === 'hidden' && !optionsOpen, 'is-batch-review': phase === 'review' && !optionsOpen }" @scroll.passive="scheduleView">
-          <section v-if="optionsOpen" class="study-options" aria-labelledby="study-options-title"><h2 id="study-options-title" class="study-options-title" tabindex="-1">学习选项</h2><fieldset><legend>首选发音</legend><label><input v-model="accent" type="radio" value="us" />美音</label><label><input v-model="accent" type="radio" value="uk" />英音</label></fieldset><label class="study-text-option">文字大小<select v-model="textSize" aria-label="学习文字大小"><option v-for="size in studyTextSizes" :key="size" :value="size">{{ size === 'L' ? '标准' : size === 'xxxL' ? '较大' : size }}</option></select></label><p class="study-notice">1：不认识，2：认识（看例句后为想起来了）。词义标题聚焦时，Space / Enter 进入下一词。点击喇叭可从头重播。</p><p class="study-notice">沿用词汇中心的暖纸显示。</p><button class="study-button study-filled" @click="toggleOptions"><span class="study-button-visual">返回学习</span></button></section>
+          <section v-if="optionsOpen" class="study-options" aria-labelledby="study-options-title"><h2 id="study-options-title" class="study-options-title" tabindex="-1">学习选项</h2><fieldset><legend>首选发音</legend><label><input v-model="accent" type="radio" value="us" />美音</label><label><input v-model="accent" type="radio" value="uk" />英音</label></fieldset><label class="study-text-option">文字大小<select v-model="textSize" aria-label="学习文字大小"><option v-for="size in studyTextSizes" :key="size" :value="size">{{ size === 'L' ? '标准' : size === 'xxxL' ? '较大' : size }}</option></select></label><p v-if="isPreview" class="study-notice">查看完整释义后，点击“返回词书”或按 ESC 返回词表。点击喇叭可从头重播。</p><p v-else class="study-notice">1：不认识，2：认识（看例句后为想起来了）。词义标题聚焦时，Space / Enter 进入下一词。点击喇叭可从头重播。</p><p class="study-notice">沿用词汇中心的暖纸显示。</p><button class="study-button study-filled" @click="toggleOptions"><span class="study-button-visual">返回学习</span></button></section>
           <div v-show="!optionsOpen" class="study-content" :class="{ 'is-recall-content': phase === 'hidden' }">
             <ShanbayBatchReview v-if="phase === 'review'" :is-final="finalCheckpoint" :finish-label="isPreview?'返回词书':'完成今日单词学习'" :batch-index="checkpointIndex" :batch-ids="store.session?.checkpointBatchIds || []" :completed-ids="store.session?.completedIds || []" :words="checkpointWords" :audio="audio" :locked="locked" :error="store.error" @play="playCheckpointWord" @continue="continueCheckpoint" @finish="finishTodayVocabulary" />
-            <WordFlashcard v-else-if="store.currentWord && store.actionContext" :key="store.currentWord.vocabulary_id" :context="store.actionContext" :phase="phase === 'hidden' ? 'hidden' : 'revealed'" :word="store.currentWord.word" :ipa="ipa" :accent="selectedAccent" :frequency="frequency" :proficiency="store.currentProficiency" :hint-shown="!!store.session?.hintShown" :hint-disabled="locked" :rating="store.session?.rating || null" :undo-rating="undoRating" :correction-disabled="locked || !store.session?.ratingEvent" :audio="audio" @request-word-audio="playWord" @request-stop-audio="player.stop" @request-hint="requestHint" @request-correct-rating="correctRating">
+            <WordFlashcard v-else-if="store.currentWord && store.actionContext" :key="store.currentWord.vocabulary_id" :is-preview="isPreview" :context="store.actionContext" :phase="phase === 'hidden' ? 'hidden' : 'revealed'" :word="store.currentWord.word" :ipa="ipa" :accent="selectedAccent" :frequency="frequency" :proficiency="store.currentProficiency" :hint-shown="!!store.session?.hintShown" :hint-disabled="locked" :rating="store.session?.rating || null" :undo-rating="undoRating" :correction-disabled="locked || !store.session?.ratingEvent" :audio="audio" @request-word-audio="playWord" @request-stop-audio="player.stop" @request-hint="requestHint" @request-correct-rating="correctRating">
               <template #hint><section v-if="examples[0]" class="study-hint-example" data-testid="study-hint"><h3 class="study-hint-title" tabindex="-1">根据{{ examples[0].example.type==='exam'?'真题例句':'例句' }}回忆词义</h3><div class="hint-source" :class="{'is-standard':examples[0].example.type==='general'}"><span v-if="examples[0].example.type==='exam'">{{ examples[0].example.source_name }}</span><StudyAudioButton :audio="audio" :audio-key="examples[0].id" :available="!!(examples[0].example.audio_us||examples[0].example.audio_uk)" :label="examples[0].example.type==='exam'?`播放真题例句原声 · ${examples[0].example.source_name}`:'播放例句原声'" @play="playExample(store.actionContext!,examples[0].id)" @stop="player.stop" /></div><p class="study-hint-english selectable-text" lang="en"><template v-for="(part,index) in shanbayExampleParts(examples[0].example.content_en,store.currentWord!.word)" :key="index"><mark v-if="part.isTarget">{{ part.text }}</mark><span v-else>{{ part.text }}</span></template></p></section></template>
               <template #breakdown><WordBreakdownView :word="store.currentWord!.word" :confusing="store.confusingAnalysis" :context="store.actionContext" :data="breakdown" :three-pass-count="store.session?.threePassTracker?.[store.currentWord!.vocabulary_id]?.passCount" :repeated="store.session!.repeatedIds.includes(store.currentWord!.vocabulary_id)" :correcting="store.saving" :examples-expanded="expanded" :audio="audio" :notebook-status="notebookStatus" :notebook-has-book-context="membership.associated" :notebook-message="notebookMessage || null" @update:examples-expanded="toggleExamples" @request-confusing-audio="playConfusingWord" @request-example-audio="playExample" @request-stop-audio="player.stop" @request-add-notebook="addNotebook" /></template>
             </WordFlashcard>
