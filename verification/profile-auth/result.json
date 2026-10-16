@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:8080/files/cet6-app.html",
+  "url": "http://127.0.0.1:4173",
   "checks": [
     "Guest startup interception, close/overlay/Escape warnings, focus restoration and live/submit password validation",
     "Five Dock tabs, guest placeholders, real profile navigation, persisted pronunciation/goal and credential-free JSON download",

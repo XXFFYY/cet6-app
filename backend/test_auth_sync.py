@@ -5,6 +5,7 @@ import http.client
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import importlib.util
 import json
+import sqlite3
 from pathlib import Path
 import sys
 import tempfile
@@ -127,6 +128,72 @@ class AuthSyncTest(unittest.TestCase):
                 status, result = self.request('/api/auth/register', {'email': 'strength@example.com', 'password': password, 'code': '123456'})
                 self.assertEqual(status, 400)
                 self.assertEqual(result['error'], auth.PASSWORD_RULE_MESSAGE)
+
+    def test_profile_persistence_partial_updates_and_isolation(self):
+        a = self.register()
+        self.assertEqual(a['user']['nickname'], '')
+        self.assertEqual(a['user']['avatar'], '')
+        b = self.register('b@example.com')
+        token = a['token']
+        status, result = self.request('/api/auth/profile', {'nickname': '  学习者 😀  ', 'avatar': 'sage'}, token)
+        self.assertEqual(status, 200)
+        expected = {**a['user'], 'nickname': '学习者 😀', 'avatar': 'sage'}
+        self.assertEqual(result, {'ok': True, 'user': expected})
+        self.assertEqual(self.request('/api/auth/me', token=token)[1]['user'], expected)
+        self.assertEqual(self.request('/api/auth/me', token=b['token'])[1]['user'], b['user'])
+        with auth.database() as db:
+            row = db.execute('SELECT * FROM users WHERE id=?', (a['user']['id'],)).fetchone()
+            self.assertEqual((row['nickname'], row['avatar']), ('学习者 😀', 'sage'))
+            self.assertGreater(row['updated_at'], row['created_at'])
+        status, login = self.request('/api/auth/login', {'email': 'a@example.com', 'password': 'test-password'})
+        self.assertEqual(status, 200)
+        self.assertEqual(login['user'], expected)
+        for avatar in auth.AVATAR_KEYS:
+            status, result = self.request('/api/auth/profile', {'avatar': avatar}, token)
+            self.assertEqual(status, 200)
+            self.assertEqual(result['user']['nickname'], expected['nickname'])
+            self.assertEqual(result['user']['avatar'], avatar)
+        for nickname in ('字' * 30, '😀' * 30):
+            status, result = self.request('/api/auth/profile', {'nickname': nickname}, token)
+            self.assertEqual(status, 200)
+            self.assertEqual(result['user']['nickname'], nickname)
+
+    def test_profile_validation_is_atomic_and_requires_valid_session(self):
+        a = self.register()
+        token = a['token']
+        before = self.request('/api/auth/me', token=token)[1]['user']
+        for payload in ({'nickname': ''}, {'nickname': '   '}, {'nickname': '字' * 31}, {'nickname': None}, {'nickname': 123},
+                        {'nickname': 'Valid', 'avatar': '../image.svg'}, {'avatar': 'javascript:alert(1)'},
+                        {'avatar': 'https://example.com/image.png'}, {'avatar': '<svg onload=alert(1)>'},
+                        {'avatar': None}, {'avatar': []}, {'avatar': 'unknown'}, {'email': 'other@example.com'}, {'id': 'other'}):
+            with self.subTest(payload=payload):
+                self.assertEqual(self.request('/api/auth/profile', payload, token)[0], 400)
+                self.assertEqual(self.request('/api/auth/me', token=token)[1]['user'], before)
+        for invalid_token in ('', 'invalid-session'):
+            self.assertEqual(self.request('/api/auth/profile', {'nickname': 'Valid'}, invalid_token)[0], 401)
+        with auth.database() as db:
+            db.execute('UPDATE sessions SET expires_at=0 WHERE token=?', (token,))
+        self.assertEqual(self.request('/api/auth/profile', {'nickname': 'Valid'}, token)[0], 401)
+
+    def test_profile_migration_preserves_legacy_users_and_is_repeatable(self):
+        auth.DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+        with sqlite3.connect(auth.DB_PATH) as db:
+            db.execute('CREATE TABLE users(id TEXT PRIMARY KEY,email TEXT UNIQUE,password_hash TEXT,salt TEXT,created_at REAL,updated_at REAL)')
+            salt = bytes(16)
+            digest = hashlib.pbkdf2_hmac('sha256', b'test-password', salt, 100000).hex()
+            db.execute('INSERT INTO users VALUES(?,?,?,?,?,?)', ('legacy', 'legacy@example.com', digest, salt.hex(), 1, 1))
+        for _ in range(3):
+            db = auth.database()
+            columns = [row['name'] for row in db.execute('PRAGMA table_info(users)')]
+            self.assertEqual(columns.count('nickname'), 1)
+            self.assertEqual(columns.count('avatar'), 1)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM users').fetchone()[0], 1)
+            db.close()
+        status, login = self.request('/api/auth/login', {'email': 'legacy@example.com', 'password': 'test-password'})
+        self.assertEqual(status, 200)
+        self.assertEqual(login['user'], {'id': 'legacy', 'email': 'legacy@example.com', 'nickname': '', 'avatar': '', 'created_at': 1})
+        self.assertEqual(self.request('/api/auth/profile', {'nickname': '迁移成功', 'avatar': 'clay'}, login['token'])[0], 200)
+        self.register()
 
     def test_password_rejection_preserves_code_and_boundary_passwords_login(self):
         for index, password in enumerate(('abcdefg1', 'a' * 23 + '1')):

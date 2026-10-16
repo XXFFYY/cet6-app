@@ -1,0 +1,97 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {spawn}=require('node:child_process'),{once}=require('node:events');
+const {chromium,webkit}=require(process.env.PLAYWRIGHT_MODULE||'/tmp/hermes-center-browser/node_modules/playwright');
+const root=path.resolve(__dirname,'../..'),out=path.join(root,'verification/profile-edit');
+fs.mkdirSync(out,{recursive:true});
+const checks=[],errors=[];
+const record=message=>{checks.push(message);console.log('PASS: '+message)};
+const nickname='每天进步一点点';
+async function login(page) {
+ const auth=page.getByTestId('user-auth-modal');await auth.waitFor();
+ await page.getByLabel('邮箱地址',{exact:true}).fill('profile@example.com');
+ await page.getByLabel('密码',{exact:true}).fill('ProfileTest1!');
+ await auth.getByRole('button',{name:'登录',exact:true}).click();await auth.waitFor({state:'detached'});
+}
+async function profile(page) {
+ await page.getByRole('navigation',{name:'底部主导航'}).getByRole('button',{name:'我的',exact:true}).click();
+ await page.getByTestId('profile-view').waitFor();
+}
+(async()=>{
+ const server=spawn('python3',['-u','tests/helpers/profile_server.py'],{cwd:root,stdio:['ignore','pipe','pipe']});
+ let browser,safari;
+ try {
+  const port=await Promise.race([once(server.stdout,'data').then(([data])=>Number(data.toString().trim())),once(server,'exit').then(()=>{throw new Error('Profile fixture server exited')})]);
+  assert.ok(port>0);const url=`http://127.0.0.1:${port}`;
+  browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+  const page=await browser.newPage({viewport:{width:390,height:844},reducedMotion:'reduce',serviceWorkers:'block'});
+  page.on('pageerror',e=>errors.push(e.message));await page.goto(url);await page.locator('#splash-screen').waitFor({state:'detached'});
+  await login(page);await profile(page);
+  const view=page.getByTestId('profile-view'),nav=page.getByTestId('user-center');
+  assert.equal(await view.locator(':scope > :first-child').getAttribute('class'),'profile-card identity');
+  assert.equal(await page.locator('.profile-heading').count(),0);
+  assert.equal(await view.locator('.identity strong').innerText(),'profile@example.com');
+  assert.equal(await nav.innerText(),'P');assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'initial');
+  await view.getByRole('button',{name:'编辑个人信息'}).click();
+  const modal=page.getByTestId('edit-profile-modal'),input=modal.getByLabel('昵称',{exact:true});
+  await modal.waitFor();
+  assert.equal(await modal.locator('input:not([type=radio])').count(),1);
+  assert.equal(await modal.getByRole('radio').count(),8);
+  assert.equal(await page.locator('#app').evaluate(el=>el.inert),true);
+  assert.equal(await modal.getByRole('button',{name:'保存',exact:true}).isDisabled(),true);
+  await input.fill('   ');assert.equal(await modal.getByRole('button',{name:'保存',exact:true}).isDisabled(),true);
+  await input.fill('123456789012345678901');assert.equal(await input.inputValue(),'12345678901234567890');
+  await input.fill('取消后的草稿');await modal.getByRole('radio',{name:'海蓝 · 波纹'}).check();
+  await modal.getByRole('button',{name:'取消',exact:true}).click();await modal.waitFor({state:'detached'});
+  assert.equal(await view.locator('.identity strong').innerText(),'profile@example.com');
+  assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('aria-label')),'编辑个人信息');
+  await view.getByRole('button',{name:'编辑个人信息'}).click();assert.equal(await input.inputValue(),'');
+  await input.fill('  '+nickname+'  ');await modal.getByRole('radio',{name:'鼠尾草 · 山丘'}).check();
+  // A failed save preserves both drafts and supports retry.
+  await page.route('**/api/auth/profile',route=>route.fulfill({status:503,json:{ok:false,error:'保存暂时失败，请重试'}}),{times:1});
+  await modal.getByRole('button',{name:'保存',exact:true}).click();await modal.getByRole('alert').waitFor();
+  assert.equal(await input.inputValue(),'  '+nickname+'  ');assert.equal(await modal.getByRole('radio',{name:'鼠尾草 · 山丘'}).isChecked(),true);
+  assert.equal(await view.locator('.identity strong').innerText(),'profile@example.com');
+  const saved=page.waitForResponse(r=>r.url().endsWith('/api/auth/profile')&&r.ok());
+  await modal.getByRole('button',{name:'保存',exact:true}).click();const response=await saved;
+  assert.deepEqual(Object.keys(response.request().postDataJSON()).sort(),['avatar','nickname']);
+  assert.equal((await response.json()).user.nickname,nickname);await modal.waitFor({state:'detached'});
+  assert.equal(await view.locator('.identity strong').innerText(),nickname);
+  assert.equal(await nav.innerText(),'');assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'sage');
+  assert.equal(await nav.locator('.user-avatar').evaluate(el=>el.getBoundingClientRect().width),28);
+  assert.equal(await view.locator('.identity .user-avatar').getAttribute('data-avatar'),'sage');
+  assert.equal(await page.locator('#app').evaluate(el=>el.inert),false);
+  record('Identity starts the page; editor has only eight avatars and nickname; length/blank validation, cancellation, failure/retry and immediate avatar-only nav refresh');
+  await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await profile(page);
+  assert.equal(await view.locator('.identity strong').innerText(),nickname);assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'sage');
+  const persisted=await page.evaluate(async()=>{const response=await fetch('/api/auth/me',{headers:{Authorization:`Bearer ${localStorage.getItem('cet6_auth_token')}`}});return(await response.json()).user});
+  assert.equal(persisted.nickname,nickname);assert.equal(persisted.avatar,'sage');
+  await page.screenshot({path:path.join(out,'profile-mobile.png')});
+  await view.getByRole('button',{name:'编辑个人信息'}).click();assert.equal(await input.inputValue(),nickname);
+  assert.equal(await modal.getByRole('radio',{name:'鼠尾草 · 山丘'}).isChecked(),true);
+  await page.screenshot({path:path.join(out,'editor-mobile.png')});
+  await page.keyboard.press('Escape');await modal.waitFor({state:'detached'});
+  await page.setViewportSize({width:320,height:740});await view.getByRole('button',{name:'编辑个人信息'}).click();
+  assert.ok(await modal.evaluate(el=>el.scrollWidth<=el.clientWidth));
+  await modal.getByRole('button',{name:'保存',exact:true}).focus();await page.keyboard.press('Tab');
+  assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('aria-label')),'鼠尾草 · 山丘');
+  await page.keyboard.press('Shift+Tab');assert.equal(await page.evaluate(()=>document.activeElement?.textContent),'保存');
+  await page.keyboard.press('Escape');await modal.waitFor({state:'detached'});
+  await view.getByRole('button',{name:'退出登录',exact:true}).click();
+  assert.equal(await nav.innerText(),'登录');assert.equal(await modal.count(),0);
+  await nav.click();await login(page);await profile(page);
+  assert.equal(await view.locator('.identity strong').innerText(),nickname);
+  record('Real SQLite persistence across reload and password re-login; focus trapping/restoration, Escape, 320px layout and guest login entry');
+  safari=await webkit.launch({headless:true});const dark=await safari.newPage({viewport:{width:390,height:844},colorScheme:'dark',reducedMotion:'reduce',serviceWorkers:'block'});
+  dark.on('pageerror',e=>errors.push(e.message));await dark.goto(url);await dark.locator('#splash-screen').waitFor({state:'detached'});await login(dark);await profile(dark);
+  assert.equal(await dark.locator('.identity strong').innerText(),nickname);
+  await dark.getByRole('button',{name:'编辑个人信息'}).click();
+  await dark.getByTestId('edit-profile-modal').waitFor();await dark.screenshot({path:path.join(out,'editor-webkit-dark.png')});
+  await dark.getByRole('radio',{name:'鸢尾 · 花瓣'}).check();await dark.getByLabel('昵称',{exact:true}).fill('另一个设备');
+  await dark.getByRole('button',{name:'保存',exact:true}).click();await dark.getByTestId('edit-profile-modal').waitFor({state:'detached'});
+  assert.equal(await dark.getByTestId('user-center').locator('.user-avatar').getAttribute('data-avatar'),'iris');
+  await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await profile(page);
+  assert.equal(await view.locator('.identity strong').innerText(),'另一个设备');assert.equal(await nav.locator('.user-avatar').getAttribute('data-avatar'),'iris');
+  record('WebKit dark appearance and independent device update retrieved through the real authenticated API');
+  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(out,'result.json'),JSON.stringify({checks,pageErrors:errors,backend:'isolated temporary SQLite, real HTTP API'},null,2)+'\n');
+ } finally {await safari?.close();await browser?.close();if(server.exitCode===null&&server.signalCode===null){server.kill();await once(server,'exit').catch(()=>{})}}
+})().catch(error=>{console.error(error);process.exitCode=1});

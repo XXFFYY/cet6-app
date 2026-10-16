@@ -90,7 +90,7 @@ async function dismissGuest(page) { await page.getByRole('button',{name:'关闭�
   await page.keyboard.press('Escape');await auth.waitFor({state:'detached'});
   await open(page);await page.keyboard.press('Escape');await auth.waitFor({state:'detached'});assert.equal(await page.getByText('确定暂不登录吗？').count(),0);
   const reloadPush=page.waitForResponse(r=>r.url().endsWith('/api/sync/push') && r.ok());
-  await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await page.getByTestId('user-center').filter({hasText:'learner'}).waitFor();assert.equal(await auth.count(),0);
+  await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await page.getByTestId('user-center').getByText('L',{exact:true}).waitFor();assert.equal(await auth.count(),0);
   await page.getByRole('navigation',{name:'底部主导航'}).getByRole('button',{name:'我的'}).click();await profile.waitFor();await reloadPush;await cleanUI(page);
   assert.equal(await page.locator('.logout-dialog').count(),0);assert.equal(await page.evaluate(()=>localStorage.getItem('cet6_auth_token')),'profile-browser-token');
   await page.addScriptTag({content:fixture});

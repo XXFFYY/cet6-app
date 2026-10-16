@@ -7,6 +7,7 @@ import secrets
 import smtplib
 import sqlite3
 import ssl
+import threading
 import time
 from email.message import EmailMessage
 from email.utils import formatdate, make_msgid
@@ -16,6 +17,13 @@ DB_PATH = Path('/home/ubuntu/.hermes-personal/briefing-site/data/cet6_user_stora
 MAIL_CONFIG = Path('/home/ubuntu/.hermes-personal/mail-watcher/config.json')
 EMAIL = re.compile(r'[^\s@]{1,64}@[^\s@.]+(?:\.[^\s@.]+)+\Z')
 MAX_BODY = 16 * 1024 * 1024
+AVATAR_KEYS = frozenset(('', 'clay', 'sage', 'ocean', 'sand', 'iris', 'rose', 'slate', 'citrus'))
+USER_FIELDS = ('id', 'email', 'nickname', 'avatar', 'created_at')
+_DATABASE_LOCK = threading.Lock()
+
+
+def public_user(user):
+    return {key: (user[key] or '') if key in ('nickname', 'avatar') else user[key] for key in USER_FIELDS}
 
 
 PASSWORD_RULE_MESSAGE = '密码长度需为 8–24 位，且至少包含数字、大写字母、小写字母、特殊符号中的 2 种'
@@ -28,6 +36,12 @@ def validate_password_strength(password):
 
 
 def database():
+    # Serialize first-open WAL/schema setup across HTTP worker threads.
+    with _DATABASE_LOCK:
+        return _open_database()
+
+
+def _open_database():
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     db = sqlite3.connect(DB_PATH, timeout=20)
     DB_PATH.chmod(0o600)
@@ -42,6 +56,14 @@ def database():
     CREATE TABLE IF NOT EXISTS auth_rate_limits(scope TEXT,key TEXT,created_at REAL);
     CREATE INDEX IF NOT EXISTS auth_rate_key ON auth_rate_limits(scope,key,created_at);
     ''')
+    for column in ('nickname', 'avatar'):
+        try:
+            db.execute(f'ALTER TABLE users ADD COLUMN {column} TEXT')
+        except sqlite3.OperationalError as exc:
+            if 'duplicate column name' not in str(exc).lower():
+                db.close()
+                raise
+    db.commit()
     return db
 
 
@@ -238,16 +260,28 @@ def dispatch(method, path, payload, token, ip, device):
                     salt = secrets.token_bytes(16)
                     uid = secrets.token_hex(16)
                     digest = hashlib.pbkdf2_hmac('sha256', password.encode(), salt, 100000).hex()
-                    db.execute('INSERT INTO users VALUES(?,?,?,?,?,?)', (uid, email, digest, salt.hex(), now, now))
+                    db.execute('INSERT INTO users(id,email,password_hash,salt,created_at,updated_at) VALUES(?,?,?,?,?,?)', (uid, email, digest, salt.hex(), now, now))
                     user = db.execute('SELECT * FROM users WHERE id=?', (uid,)).fetchone()
                 token = secrets.token_hex(32)
                 db.execute('INSERT INTO sessions VALUES(?,?,?,?,?)', (token, user['id'], device[:300], now, now+30*86400))
-                return 200, {'ok': True, 'token': token, 'user': {k: user[k] for k in ('id', 'email', 'created_at')}}
+                return 200, {'ok': True, 'token': token, 'user': public_user(user)}
             user = db.execute('SELECT u.* FROM users u JOIN sessions s ON s.user_id=u.id WHERE s.token=? AND s.expires_at>?', (token, now)).fetchone()
             if not user:
                 return error(401, '登录已失效，请重新登录')
             if method == 'GET' and path == '/api/auth/me':
-                return 200, {'ok': True, 'user': {k: user[k] for k in ('id', 'email', 'created_at')}}
+                return 200, {'ok': True, 'user': public_user(user)}
+            if method == 'POST' and path == '/api/auth/profile':
+                if set(payload) - {'nickname', 'avatar'}:
+                    return error(400, '仅支持修改昵称和头像')
+                nickname = payload.get('nickname', user['nickname'] or '')
+                avatar = payload.get('avatar', user['avatar'] or '')
+                if not isinstance(nickname, str) or ('nickname' in payload and not 1 <= len(nickname.strip()) <= 30):
+                    return error(400, '昵称需为 1–30 个字符')
+                if not isinstance(avatar, str) or avatar not in AVATAR_KEYS:
+                    return error(400, '请选择有效的预设头像')
+                db.execute('UPDATE users SET nickname=?,avatar=?,updated_at=? WHERE id=?', (nickname.strip(), avatar, now, user['id']))
+                updated = db.execute('SELECT * FROM users WHERE id=?', (user['id'],)).fetchone()
+                return 200, {'ok': True, 'user': public_user(updated)}
             if method == 'POST' and path == '/api/auth/logout':
                 db.execute('DELETE FROM sessions WHERE token=?', (token,))
                 return 200, {'ok': True}

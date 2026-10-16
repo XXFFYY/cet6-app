@@ -1,7 +1,7 @@
 import { computed, readonly, ref } from 'vue'
 import { switchStorageUser } from './storage'
 import { validatePasswordStrength } from './passwordStrength'
-export interface AuthUser { id: string; email: string; created_at: number }
+export interface AuthUser { id: string; email: string; nickname?: string; avatar?: string; created_at: number }
 const user = ref<AuthUser | null>(null)
 export const currentUser = readonly(user)
 export const isLoggedIn = computed(() => !!user.value)
@@ -46,6 +46,14 @@ async function acceptSession(result: any) {
 export const sendCode = (email: string) => apiRequest('/api/auth/send-code', {email}, '')
 export async function register(email: string, code: string, password: string) { const strength = validatePasswordStrength(password); if (!strength.valid) throw new Error(strength.message); return acceptSession(await apiRequest('/api/auth/register', {email, code, password}, '')) }
 export async function login(email: string, password: string, code?: string) { return acceptSession(await apiRequest('/api/auth/login', code === undefined ? {email, password} : {email, code}, '')) }
+export async function updateProfile(profile: { nickname?: string; avatar?: string }) {
+  const token = getAuthToken(), id = user.value?.id
+  const result = await apiRequest('/api/auth/profile', profile)
+  if (token !== getAuthToken() || !id || id !== user.value?.id) throw new Error('登录状态已变更，请重新打开编辑')
+  user.value = result.user
+  window.dispatchEvent(new Event(AUTH_CHANGED_EVENT))
+  return result.user as AuthUser
+}
 export async function logout() {
   const token = getAuthToken()
   await clearLocalAuth()

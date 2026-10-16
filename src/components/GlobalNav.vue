@@ -1,11 +1,10 @@
 <script setup lang="ts">
-import { computed } from 'vue'
 import { UserRound } from 'lucide-vue-next'
 import { authModalVisible, currentUser } from '../services/auth'
 import { usePaperStore } from '../stores/paperStore'
+import UserAvatar from './UserAvatar.vue'
 
 const store = usePaperStore()
-const userLabel = computed(() => { const name = currentUser.value?.email.split('@')[0] || ''; return name.length > 7 ? name.slice(0, 6) + '…' : name })
 
 </script>
 
@@ -52,9 +51,9 @@ const userLabel = computed(() => { const name = currentUser.value?.email.split('
 
     <!-- 右侧：轻量情境信息 -->
     <div class="nav-right">
-      <button class="user-center-pill" type="button" data-testid="user-center" :aria-label="currentUser ? '用户中心，' + currentUser.email : '登录'" @click="authModalVisible = true">
-        <UserRound :size="14" :stroke-width="1.7" />
-        <span>{{ currentUser ? userLabel : '登录' }}</span>
+      <button class="user-center-pill" :class="{ 'avatar-only': currentUser }" type="button" data-testid="user-center" :aria-label="currentUser ? '用户中心' : '登录'" @click="authModalVisible = true">
+        <UserAvatar v-if="currentUser" :avatar="currentUser.avatar" :name="currentUser.nickname || currentUser.email" :size="28" />
+        <template v-else><UserRound :size="14" :stroke-width="1.7" /><span>登录</span></template>
       </button>
       <span class="paper-session-tag" v-if="store.activeNav === 'reading' || store.activeNav === 'listening'">
         {{ store.activeNav === 'listening' ? store.currentListeningPaper?.meta.exam_session || '听力' : store.currentPaper?.meta?.exam_session || '阅读' }}
@@ -194,6 +193,7 @@ const userLabel = computed(() => { const name = currentUser.value?.email.split('
 
 <style scoped>
 .nav-right{gap:6px}.user-center-pill{display:flex;align-items:center;gap:5px;justify-content:center;min-height:30px;padding:4px 9px;border:1px solid var(--border-whisper);border-radius:20px;background:var(--surface-card);color:var(--ink-secondary);font-size:10px;white-space:nowrap;cursor:pointer}.user-center-pill:focus-visible{outline:2px solid var(--accent-terracotta);outline-offset:2px}
+.user-center-pill.avatar-only{width:36px;min-height:36px;padding:3px;border-radius:50%;color:var(--ink-primary)}
 @media(max-width:600px){.nav-right .paper-session-tag{display:none}.brand-title{font-size:12px}.nav-center .module-title-pill{font-size:10px;padding:2px 6px}}
 
 </style>
