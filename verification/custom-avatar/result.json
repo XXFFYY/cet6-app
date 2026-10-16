@@ -1,8 +1,8 @@
 {
   "checks": [
-    "chromium: PNG/JPEG/WebP local uploads become centered 160×160 JPEG previews",
+    "chromium: PNG/JPEG/WebP uploads open the cropper and export centered 160×160 transparent circular PNGs in 30–80 KiB",
     "chromium: invalid files preserve drafts; cancellation, preset switching, save, reload, nickname edit, login and minimalist logout work",
-    "webkit-dark: PNG/JPEG/WebP local uploads become centered 160×160 JPEG previews",
+    "webkit-dark: PNG/JPEG/WebP uploads open the cropper and export centered 160×160 transparent circular PNGs in 30–80 KiB",
     "webkit-dark: invalid files preserve drafts; cancellation, preset switching, save, reload, nickname edit, login and minimalist logout work"
   ],
   "pageErrors": [],

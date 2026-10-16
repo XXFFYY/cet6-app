@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "chromium-light: circular mask, nested inert/focus and Escape/button cancellation preserve the preset; the same file can be selected again",
+    "chromium-light: real touch events support two-finger pinch, midpoint motion and subsequent single-finger panning",
+    "chromium-light: slider/buttons/keyboard/wheel, extreme drag boundary, 320px/desktop/landscape resize, pixel-correct transparent export, focus trap and saved crop after reload",
+    "chromium-light: Blob source and high-entropy image export decode correctly within 30–80 KiB (79126 bytes)",
+    "webkit-dark: circular mask, nested inert/focus and Escape/button cancellation preserve the preset; the same file can be selected again",
+    "webkit-dark: slider/buttons/keyboard/wheel, extreme drag boundary, 320px/desktop/landscape resize, pixel-correct transparent export, focus trap and saved crop after reload",
+    "webkit-dark: Blob source and high-entropy image export decode correctly within 30–80 KiB (81326 bytes)"
+  ],
+  "pageErrors": [],
+  "backend": "isolated SQLite and real authenticated HTTP API"
+}

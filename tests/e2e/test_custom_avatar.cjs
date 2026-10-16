@@ -47,6 +47,7 @@ async function inspectPreview(page) {
     context.drawImage(img, 0, 0);
     return { width: img.naturalWidth, height: img.naturalHeight,
       corner: Array.from(context.getImageData(4, 4, 1, 1).data), source: img.src,
+      center: Array.from(context.getImageData(80, 80, 1, 1).data),
       fit: getComputedStyle(img).objectFit };
   });
 }
@@ -90,21 +91,29 @@ async function inspectPreview(page) {
       }));
       const files = fixtures.map(({ data, ...file }) => ({ ...file, buffer: Buffer.from(data, 'base64') }));
       const upload = editor.locator('input[type=file]');
+      const cropper = page.getByTestId('avatar-cropper-modal');
+      const confirmCrop = async () => {
+        await cropper.getByRole('button', { name: '确认裁剪', exact: true }).waitFor();
+        await cropper.getByRole('button', { name: '确认裁剪', exact: true }).click();
+        await cropper.waitFor({ state: 'detached' });
+      };
       await editor.getByLabel('昵称', { exact: true }).fill('图片学习者');
       for (const file of files) {
         const chooser = page.waitForEvent('filechooser');
         await editor.getByRole('button', { name: '自定义上传', exact: true }).click();
         await (await chooser).setFiles(file);
+        await confirmCrop();
         await editor.getByRole('radio', { name: '自定义头像', exact: true }).waitFor();
         await editor.getByRole('button', { name: '自定义上传', exact: true }).waitFor();
         const result = await inspectPreview(page);
         assert.equal(result.width, 160); assert.equal(result.height, 160);
         assert.equal(result.fit, 'cover');
-        assert.match(result.source, /^data:image\/jpeg;base64,/);
-        assert.ok(result.source.length < 200_000);
-        assert.ok(result.corner[1] > 240 && result.corner[0] < 15 && result.corner[2] < 15, 'crop must be centered');
+        assert.match(result.source, /^data:image\/png;base64,/);
+        assert.ok(result.source.length >= 30 * 1024 && result.source.length <= 80 * 1024);
+        assert.equal(result.corner[3], 0, 'outside the circle must be transparent');
+        assert.ok(result.center[1] > 240 && result.center[0] < 15 && result.center[2] < 15, 'crop must be centered');
       }
-      record(`${name}: PNG/JPEG/WebP local uploads become centered 160×160 JPEG previews`);
+      record(`${name}: PNG/JPEG/WebP uploads open the cropper and export centered 160×160 transparent circular PNGs in 30–80 KiB`);
       const selected = (await inspectPreview(page)).source;
       for (const invalid of [
         { name: 'attack.svg', mimeType: 'image/svg+xml', buffer: Buffer.from('<svg onload="alert(1)"/>') },
@@ -122,6 +131,7 @@ async function inspectPreview(page) {
       await edit();
       await editor.getByLabel('昵称', { exact: true }).fill('图片学习者');
       await upload.setInputFiles(files[0]);
+      await confirmCrop();
       await editor.getByRole('radio', { name: '自定义头像', exact: true }).waitFor();
       await editor.getByRole('button', { name: '自定义上传', exact: true }).waitFor();
       await editor.getByRole('radio', { name: '鼠尾草 · 山丘' }).check();

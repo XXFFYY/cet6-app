@@ -3,13 +3,15 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { currentUser, updateProfile } from '../services/auth'
 import { ImagePlus } from 'lucide-vue-next'
 import { AVATAR_PRESETS } from '../services/avatars'
-import { prepareAvatar } from '../services/avatarUpload'
+import { readAvatarSource } from '../services/avatarUpload'
 import UserAvatar from './UserAvatar.vue'
+import AvatarCropperModal from './AvatarCropperModal.vue'
 
 const emit = defineEmits<{ close: []; saved: [] }>()
 const nickname = ref(currentUser.value?.nickname || '')
 const avatar = ref(currentUser.value?.avatar || '')
 const customAvatar = ref(avatar.value.startsWith('data:image/') ? avatar.value : '')
+const rawImageForCrop = ref('')
 const uploading = ref(false), fileInput = ref<HTMLInputElement | null>(null)
 const saving = ref(false), error = ref(''), sheet = ref<HTMLElement | null>(null)
 const nicknameLength = computed(() => Array.from(nickname.value.trim()).length)
@@ -21,18 +23,27 @@ let disposed = false
 async function uploadAvatar(event: Event) {
   const input = event.target as HTMLInputElement, file = input.files?.[0]
   input.value = ''
-  if (!file || uploading.value || saving.value) return
+  if (!file || uploading.value || saving.value || rawImageForCrop.value) return
   uploading.value = true; error.value = ''
   try {
-    const result = await prepareAvatar(file)
-    if (!disposed) { customAvatar.value = result; avatar.value = result }
+    const source = await readAvatarSource(file)
+    if (!disposed) rawImageForCrop.value = source
   } catch (reason) {
     if (!disposed) error.value = reason instanceof Error ? reason.message : '图片处理失败，请重试'
   } finally { uploading.value = false }
 }
 
-function close() { if (!saving.value) emit('close') }
+function cancelCrop() { rawImageForCrop.value = '' }
+function confirmCrop(croppedDataUrl: string) {
+  customAvatar.value = croppedDataUrl; avatar.value = croppedDataUrl
+  rawImageForCrop.value = ''; error.value = ''
+}
+watch(rawImageForCrop, async (source, previous) => {
+  if (!source && previous) { await nextTick(); if (!disposed) sheet.value?.querySelector<HTMLButtonElement>('.upload-avatar')?.focus() }
+})
+function close() { if (!saving.value && !rawImageForCrop.value) emit('close') }
 function keyboard(event: KeyboardEvent) {
+  if (rawImageForCrop.value) return
   if (event.key === 'Escape') { event.preventDefault(); close(); return }
   if (event.key !== 'Tab') return
   const elements = [...(sheet.value?.querySelectorAll<HTMLElement>('button:not(:disabled),input:not(:disabled)') || [])].filter(el => el.getClientRects().length && (el.getAttribute('type') !== 'radio' || (el as HTMLInputElement).checked || !avatar.value))
@@ -41,7 +52,7 @@ function keyboard(event: KeyboardEvent) {
   else if (!event.shiftKey && (document.activeElement === last || !sheet.value?.contains(document.activeElement))) { event.preventDefault(); first?.focus() }
 }
 async function save() {
-  if (saving.value || uploading.value) return
+  if (saving.value || uploading.value || rawImageForCrop.value) return
   if (!valid.value) { error.value = '请输入 1–20 个字符的昵称'; return }
   saving.value = true; error.value = ''
   try { await updateProfile({ nickname: nickname.value.trim(), avatar: avatar.value }); emit('saved') }
@@ -68,8 +79,8 @@ onBeforeUnmount(() => {
 
 <template>
   <Teleport to="body">
-    <div class="edit-profile-overlay" @click.self="close">
-      <section ref="sheet" class="edit-profile-sheet" role="dialog" aria-modal="true" aria-labelledby="edit-profile-title" tabindex="-1" data-testid="edit-profile-modal" :aria-busy="saving || uploading">
+    <div class="edit-profile-overlay" :aria-hidden="rawImageForCrop ? true : undefined" @click.self="close">
+      <section ref="sheet" class="edit-profile-sheet" :inert="!!rawImageForCrop" role="dialog" :aria-modal="!rawImageForCrop" aria-labelledby="edit-profile-title" tabindex="-1" data-testid="edit-profile-modal" :aria-busy="saving || uploading">
         <h2 id="edit-profile-title">编辑个人信息</h2>
         <form novalidate @submit.prevent="save">
           <fieldset :disabled="saving || uploading">
@@ -98,6 +109,7 @@ onBeforeUnmount(() => {
       </section>
     </div>
   </Teleport>
+  <AvatarCropperModal v-if="rawImageForCrop" :image-src="rawImageForCrop" @cancel="cancelCrop" @confirm="confirmCrop" />
 </template>
 
 <style scoped>

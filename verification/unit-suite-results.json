@@ -20,6 +20,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_avatar_cropper.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_batch_completion.cjs",
     "passed": true
   },
