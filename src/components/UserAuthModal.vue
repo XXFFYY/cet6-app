@@ -72,7 +72,7 @@ async function submit() {
   } catch (reason) { error.value = reason instanceof Error ? reason.message : '登录失败，请重试' }
   finally { busy.value = false }
 }
-async function signOut() { if (!window.confirm('确定退出登录吗？已有学习记录仍保存在本机。')) return; busy.value = true; try { await logout() } finally { busy.value = false; password.value = ''; notice.value = '已退出登录，学习记录仍保存在本机。' } }
+async function signOut() { busy.value = true; try { await logout(); authModalVisible.value = false } finally { busy.value = false; password.value = ''; notice.value = '已退出登录，学习记录仍保存在本机。' } }
 </script>
 
 <template>

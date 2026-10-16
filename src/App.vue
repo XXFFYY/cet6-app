@@ -31,6 +31,9 @@ import WeaknessAnalysisModal from './components/WeaknessAnalysisModal.vue'
 import { ATTEMPTS_CHANGED_EVENT } from './services/storage'
 import { installAudioSession } from './services/audioSession'
 
+let disposed = false
+onBeforeUnmount(() => { disposed = true })
+const props = withDefaults(defineProps<{ promptOnStart?: boolean; initialNav?: string }>(), { promptOnStart: true, initialNav: 'dashboard' })
 const store = usePaperStore()
 // Safari gesture events represent multi-touch gestures; single-touch scrolling stays native.
 const zoomGestureEvents = ['gesturestart', 'gesturechange', 'gestureend'] as const
@@ -163,7 +166,7 @@ onBeforeUnmount(() => {
 })
 
 onMounted(async () => {
-  void initializeAuth().then(() => { if (!isLoggedIn.value) authModalVisible.value = true })
+  void initializeAuth().then(() => { if (!disposed && props.promptOnStart && !isLoggedIn.value) authModalVisible.value = true })
   disconnectAudioSession=installAudioSession()
   window.addEventListener(ATTEMPTS_CHANGED_EVENT, refreshWrongQuestions)
   window.addEventListener('pagehide', saveCheckpoint)
@@ -180,7 +183,9 @@ onMounted(async () => {
       await store.setPaper(rawPaperData as any)
     } catch (e) {}
   } finally {
+    if (disposed) return
     store.migrateAnswerAnchors()
+    store.activeNav = props.initialNav as typeof store.activeNav
     store.sessionReady = true
     store.saveSessionState()
     // 页面初始化完成，保证开屏画面展示充分并优雅散开

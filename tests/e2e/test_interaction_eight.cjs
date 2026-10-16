@@ -94,7 +94,7 @@ audio.write('data', 36); audio.writeUInt32LE(audio.length - 44, 40);
         ...s.currentSectionB.paragraphs.map(p=>({sentence_id:'secB_para_'+s.currentPaper.paper_id+'_'+p.letter,text_en:p.text,translation_zh:'长篇阅读段落参考中文。'}))
       ];`);
       await page.evaluate(async records=>{
-        const db=await new Promise((resolve,reject)=>{const r=indexedDB.open('cet6_master_db',2);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
+        const db=await new Promise((resolve,reject)=>{const r=indexedDB.open('cet6_master_db_guest',2);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)});
         await new Promise((resolve,reject)=>{const tx=db.transaction('translations','readwrite');for(const r of records)tx.objectStore('translations').put({...r,updated_at:Date.now()});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)});db.close();
       },records);
       await call("await s.startReading('sectionA',false,'cet6_2023-12_01',0)");

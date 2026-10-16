@@ -1,6 +1,6 @@
 import dictionary from '../assets/cet6_dict_compact.json'
 import { parseDictionaryDefinitions } from './definitions'
-import { getDB, normalizeVocabularyKey } from './storage'
+import { identityStorageKey, getDB, normalizeVocabularyKey } from './storage'
 import type { ShanbayBook, ShanbayWord, ShanbayExample } from '../types/shanbay'
 
 export interface BookMeta {
@@ -24,12 +24,12 @@ const knownWords = new Map<string, ShanbayWord>()
 const customId = (id: string) => /^custom_[a-zA-Z0-9_-]+$/.test(id)
 const validId = (id: string) => BUILTIN_BOOKS.some(book => book.id === id) || customId(id)
 export function getActiveBookId(): string {
-  try { const id = localStorage.getItem(ACTIVE_KEY); if (id && validId(id)) return id } catch {}
+  try { const id = localStorage.getItem(identityStorageKey(ACTIVE_KEY)); if (id && validId(id)) return id } catch {}
   return 'dxyqi'
 }
 export function setActiveBookId(id: string) {
   if (!validId(id)) throw new Error('找不到这本词书。')
-  localStorage.setItem(ACTIVE_KEY, id)
+  localStorage.setItem(identityStorageKey(ACTIVE_KEY), id)
 }
 export function getBuiltinBookMeta(id: string) { return BUILTIN_BOOKS.find(book => book.id === id) }
 const text = (value: unknown) => typeof value === 'string' ? value.trim() : ''

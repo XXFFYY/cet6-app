@@ -74,7 +74,7 @@ async function audit(page,name) {
     assert.equal(await page.locator('.auth-sheet').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(250, 249, 245)');
     await page.getByRole('button',{name:'关闭用户中心'}).click();await page.getByRole('button',{name:'暂不登录',exact:true}).click();
     await page.getByRole('radio',{name:'深色',exact:true}).check();await theme(page,'dark');
-    await page.waitForFunction(async()=>{const db=await new Promise((r,j)=>{const q=indexedDB.open('cet6_master_db',2);q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});try{return await new Promise(r=>{const q=db.transaction('settings').objectStore('settings').get('app:theme-preference');q.onsuccess=()=>r(q.result==='dark')})}finally{db.close()}});
+    await page.waitForFunction(async()=>{const db=await new Promise((r,j)=>{const q=indexedDB.open('cet6_master_db_guest',2);q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});try{return await new Promise(r=>{const q=db.transaction('settings').objectStore('settings').get('app:theme-preference');q.onsuccess=()=>r(q.result==='dark')})}finally{db.close()}});
     await page.emulateMedia({colorScheme:'light'});await theme(page,'dark');
     await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await theme(page,'dark');
     if(await page.getByTestId('user-auth-modal').count()){await page.getByRole('button',{name:'关闭用户中心'}).click();await page.getByRole('button',{name:'暂不登录',exact:true}).click()}

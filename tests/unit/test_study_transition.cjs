@@ -2,8 +2,8 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {build}=require('esbuild');
 const root=path.resolve(__dirname,'../..'),checks=[];
 const fixture={exports:{}};
-const mocks={ensureVocabularyDayTargets:async()=>{},};
-const storageNames=['finishShanbayStudySession','ensureVocabularyDayTargets','getShanbayStudyData','syncShanbayInitialProgress','saveShanbayStudySession','recordShanbayStudyRating','saveShanbayPresentation','commitShanbayAdvance','getShanbayDailyState','saveShanbayHint','getConfusingWords','saveConfusingWordsBatch'];
+const mocks={getStorageGeneration:()=>0,ensureVocabularyDayTargets:async()=>{},};
+const storageNames=['getStorageGeneration','finishShanbayStudySession','ensureVocabularyDayTargets','getShanbayStudyData','syncShanbayInitialProgress','saveShanbayStudySession','recordShanbayStudyRating','saveShanbayPresentation','commitShanbayAdvance','getShanbayDailyState','saveShanbayHint','getConfusingWords','saveConfusingWordsBatch'];
 (async()=>{
 const compiled=(await build({
   stdin:{resolveDir:root,loader:'ts',contents:"export {useShanbayStore} from './src/stores/shanbayStore';export {prepareShanbayAdvance,localStudyDate} from './src/services/shanbay';export {StaleStudyAction} from './src/services/storage';export {createPinia,setActivePinia} from 'pinia';"},

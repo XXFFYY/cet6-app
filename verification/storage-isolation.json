@@ -1,0 +1,46 @@
+{
+  "verified_at": "2026-10-16T11:59:51.130409+00:00",
+  "unit_suite": {
+    "passed": 49,
+    "total": 49
+  },
+  "storage_isolation": [
+    "legacy atomic migration and failure rollback/retry",
+    "400 guest words preserved across A/B logins and logout",
+    "800 A cloud words exclude all guest words",
+    "account-local offline records retained",
+    "401 returns to guest",
+    "cold-start session routing",
+    "stale connection closed",
+    "four data refresh events",
+    "identity-scoped recovery snapshots",
+    "serialized concurrent switches",
+    "existing guest data never reimported"
+  ],
+  "sync_race": "B completes sync while an old A pull is still held; stale response cannot import",
+  "build": {
+    "warnings": 0,
+    "errors": 0,
+    "sha256": "12c534bd8caa398f622cc6ce5c2dbf293c07e14ea5c5b846fcff50178250c289"
+  },
+  "published_ui": {
+    "url": "http://127.0.0.1:8080/files/cet6-app.html",
+    "checks": [
+      "Guest startup interception, close/overlay/Escape warnings, focus restoration and live/submit password validation",
+      "Five Dock tabs, guest placeholders, real profile navigation, persisted pronunciation/goal and credential-free JSON download",
+      "Authenticated profile, cloud import/stats, silent goal auto-save, invisible failure/retry and pending visibility reconciliation, restored-session startup, direct authenticated close, silent logout restoring the independent guest archive",
+      "WebKit mobile warm Dark Mode login and profile"
+    ],
+    "page_errors": [],
+    "browsers": [
+      "Chromium",
+      "WebKit"
+    ]
+  },
+  "service": {
+    "name": "briefing-site",
+    "state": "active",
+    "health": "ok"
+  },
+  "deployment_report": "verification/github-ground-truth-deployment.json"
+}

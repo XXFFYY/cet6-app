@@ -16,7 +16,7 @@ const themeOptions: { value: ThemePreference; label: string }[] = [
 ]
 const stats = ref(summarizeProfileData(emptyStudyData())), goal = ref(40), loading = ref(true)
 const error = ref(''), notice = ref(''), exporting = ref(false), savingGoal = ref(false), signingOut = ref(false)
-const online = ref(navigator.onLine), offlineReady = ref(false), logoutDialog = ref<HTMLDialogElement | null>(null)
+const online = ref(navigator.onLine), offlineReady = ref(false)
 const joined = computed(() => currentUser.value ? new Date(currentUser.value.created_at * 1000).toLocaleDateString('zh-CN') : '')
 const metrics = computed(() => [
   { label: '连续打卡', value: stats.value.streak, unit: '天' }, { label: '累计打卡', value: stats.value.totalDays, unit: '天' },
@@ -59,11 +59,11 @@ async function downloadBackup() {
 async function confirmLogout() {
   if (signingOut.value) return
   signingOut.value = true
-  try { await logout(); logoutDialog.value?.close(); notice.value = '已退出登录，学习记录仍保存在本机。' }
+  try { await logout(); notice.value = '已退出登录，学习记录仍保存在本机。' }
   finally { signingOut.value = false }
 }
 const events = [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, STUDY_DATA_IMPORTED_EVENT]
-watch(isLoggedIn, () => { logoutDialog.value?.close(); void refresh() })
+watch(isLoggedIn, () => { void refresh() })
 onMounted(() => {
   void refresh()
   events.forEach(event => window.addEventListener(event, scheduleRefresh))
@@ -71,7 +71,7 @@ onMounted(() => {
   if ('serviceWorker' in navigator) void navigator.serviceWorker.getRegistration().then(registration => { if (!disposed) offlineReady.value = !!registration?.active }).catch(() => {})
 })
 onBeforeUnmount(() => {
-  disposed = true; clearTimeout(refreshTimer); logoutDialog.value?.close()
+  disposed = true; clearTimeout(refreshTimer)
   events.forEach(event => window.removeEventListener(event, scheduleRefresh))
   window.removeEventListener('online', networkChanged); window.removeEventListener('offline', networkChanged)
 })
@@ -120,9 +120,8 @@ onBeforeUnmount(() => {
       <button type="button" class="export-button" :disabled="exporting" @click="downloadBackup"><span><Download :size="18" />{{ exporting ? '正在导出…' : '导出本地学习数据' }}</span><span class="detail">JSON 备份 <ChevronRight :size="15" /></span></button>
     </section>
     <p v-if="error" class="profile-error" role="alert">{{ error }}<button type="button" @click="refresh">重新读取</button></p><p v-if="notice" class="profile-notice" role="status">{{ notice }}</p>
-    <button v-if="isLoggedIn" type="button" class="logout-button" @click="logoutDialog?.showModal()"><LogOut :size="17" />退出登录</button>
+    <button v-if="isLoggedIn" type="button" class="logout-button" @click="confirmLogout" :disabled="signingOut"><LogOut :size="17" />退出登录</button>
     <p class="profile-footer">CET-6 MASTER · 与进步同行</p>
-    <dialog ref="logoutDialog" class="logout-dialog" aria-labelledby="logout-title" aria-describedby="logout-description" @click.self="logoutDialog?.close()"><h2 id="logout-title">确定退出登录吗？</h2><p id="logout-description">退出后，已有学习记录仍保存在本机。</p><button type="button" class="cancel-logout" autofocus @click="logoutDialog?.close()">继续学习</button><button type="button" class="confirm-logout" :disabled="signingOut" @click="confirmLogout">{{ signingOut ? '正在退出…' : '确认退出' }}</button></dialog>
   </main>
 </template>
 
@@ -134,6 +133,6 @@ onBeforeUnmount(() => {
 .identity{width:100%;display:flex;align-items:center;gap:13px;text-align:left;font:inherit;color:inherit}.guest{cursor:pointer}.avatar{width:52px;height:52px;flex-shrink:0;display:grid;place-items:center;border-radius:18px;background:var(--accent-terracotta-bg);color:var(--profile-accent)}.avatar.personal{font-size:24px;font-family:var(--font-serif);font-weight:700}.identity-copy{flex:1;min-width:0}.identity-copy strong{display:block;font-size:16px;overflow-wrap:anywhere;font-weight:650}.identity-copy span{display:block;font-size:11px;line-height:1.8;margin-top:6px;color:var(--profile-muted)}.identity>svg{flex-shrink:0;color:var(--profile-muted)}.identity .safe-icon{color:var(--accent-olive)}
 .profile-view h2{font-size:15px;font-weight:650}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.section-heading>span{font-size:10px;color:var(--profile-muted)}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 8px;margin-top:24px}.metrics dd{font-size:25px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.2;letter-spacing:-.5px}.metrics small{font-size:10px;font-weight:400;color:var(--profile-muted);margin-left:4px}.metrics dt{font-size:11px;color:var(--profile-muted);margin-top:8px}.stats-note,.setting-note{font-size:11px;line-height:1.8;color:var(--profile-muted);margin-top:18px}.stats-note{padding-top:14px;border-top:1px solid var(--profile-line)}
 .setting-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:61px;border:0;border-bottom:1px solid var(--profile-line);font-size:13px;min-width:0}.setting-label{display:flex;gap:8px;align-items:center;flex-shrink:0}.accent-options{display:flex;background:var(--profile-field);border-radius:10px;padding:3px;gap:3px}.accent-options label{position:relative;cursor:pointer}.accent-options input{position:absolute;opacity:0;width:100%;height:100%;inset:0;cursor:pointer}.accent-options span{display:flex;align-items:center;justify-content:center;min-height:38px;padding:0 9px;font-size:11px;border-radius:8px;color:var(--profile-muted)}.accent-options input:checked+span{color:var(--profile-accent);background:var(--profile-card);box-shadow:0 1px 4px #0001}.accent-options input:focus-visible+span{outline:2px solid var(--profile-accent)}select{font:inherit;font-size:12px;border:1px solid var(--profile-line);border-radius:9px;padding:9px 6px;min-height:44px;background:var(--profile-field);color:var(--profile-ink)}.detail{font-size:11px;color:var(--profile-muted);text-align:right}.export-button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:58px;border:0;background:none;color:var(--profile-ink);font:inherit;font-size:13px;text-align:left;cursor:pointer}.export-button>span{display:flex;align-items:center;gap:8px}.goal-track{height:5px;overflow:hidden;border-radius:4px;background:var(--profile-field);margin-top:12px}.goal-track span{display:block;height:100%;background:var(--profile-accent);border-radius:4px}.logout-button{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;min-height:50px;border:1px solid var(--profile-line);border-radius:16px;background:var(--profile-card);color:var(--profile-accent);font:inherit;font-size:13px;cursor:pointer}.profile-footer{text-align:center;color:var(--profile-muted);font-size:9px;letter-spacing:1.5px;padding:24px 0 8px}.profile-error,.profile-notice{font-size:12px;line-height:1.8;margin:12px 0;color:var(--profile-accent)}.profile-error button{border:0;background:none;color:inherit;text-decoration:underline;padding:8px;cursor:pointer}.profile-notice{color:var(--accent-olive)}
-.logout-dialog{margin:auto;width:calc(100% - 40px);max-width:360px;padding:26px;border:1px solid var(--profile-line);border-radius:22px;box-shadow:0 20px 60px rgba(44,38,30,.12);background:var(--profile-card);color:var(--profile-ink)}.logout-dialog::backdrop{background:rgba(44,38,30,.35);backdrop-filter:blur(6px)}.logout-dialog p{font-size:13px;color:var(--profile-muted);line-height:1.8;margin:15px 0 20px}.logout-dialog button{width:100%;min-height:46px;border:0;border-radius:11px;font:inherit;font-size:13px;cursor:pointer}.cancel-logout{background:var(--profile-field);color:var(--profile-ink)}.confirm-logout{margin-top:10px;background:var(--profile-accent);color: var(--ink-inverse)}.profile-view button:disabled{opacity:.5;cursor:default}.profile-view button:focus-visible,.profile-view select:focus-visible{outline:2px solid var(--profile-accent);outline-offset:3px}
+.profile-view button:disabled{opacity:.5;cursor:default}.profile-view button:focus-visible,.profile-view select:focus-visible{outline:2px solid var(--profile-accent);outline-offset:3px}
 @media(max-width:360px){.profile-view{padding:20px 12px}.profile-card{padding:17px}.setting-row{gap:7px}.accent-options span{padding:0 6px}}
 </style>

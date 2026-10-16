@@ -14,7 +14,7 @@ import type {
   VocabularySourceContext,
   WrongQuestionItem
 } from '../types/paper'
-import { saveAttemptAnswer, getAttempt, getLatestPracticeProgress, saveListeningAnswers, getListeningAnswers, clearAttempt, saveSectionABAnswers, getSectionABAnswers, getWrongQuestionsList, markQuestionReviewed, recordWrongQuestionRetest, type WordEntry } from '../services/storage'
+import { identityStorageKey, saveAttemptAnswer, getAttempt, getLatestPracticeProgress, saveListeningAnswers, getListeningAnswers, clearAttempt, saveSectionABAnswers, getSectionABAnswers, getWrongQuestionsList, markQuestionReviewed, recordWrongQuestionRetest, type WordEntry } from '../services/storage'
 import { canonicalPaperId, optionLabel } from '../services/questionMetadata'
 import { getWeaknessAnalysis, type WeaknessAnalysisReport, type WeaknessAdvice } from '../services/analysisService'
 import libraryManifest from '../assets/library_manifest.json'
@@ -967,7 +967,7 @@ export const usePaperStore = defineStore('paper', {
         await clearAttempt(this.attemptId)
         await clearAttempt(`ab_${this.currentPaper.paper_id}`)
         try {
-          localStorage.removeItem(`cet6_sec_ab_${this.currentPaper.paper_id}`)
+          localStorage.removeItem(identityStorageKey(`cet6_sec_ab_${this.currentPaper.paper_id}`))
         } catch (e) {}
         this.saveSessionState()
       }
@@ -1282,7 +1282,7 @@ export const usePaperStore = defineStore('paper', {
           // 优先从 IndexedDB 加载作答记录
           cachedAnswers = await getListeningAnswers(paperId)
           if (!cachedAnswers || Object.keys(cachedAnswers).length === 0) {
-            const rawCached = localStorage.getItem(`cet6_listen_${paperId}`)
+            const rawCached = localStorage.getItem(identityStorageKey(`cet6_listen_${paperId}`))
             if (rawCached) cachedAnswers = JSON.parse(rawCached)
           }
         } catch (e) {}
@@ -1418,7 +1418,7 @@ export const usePaperStore = defineStore('paper', {
         updatedAt: Date.now()
       }
       try {
-        localStorage.setItem(`cet6_sec_ab_${paperId}`, JSON.stringify(payload))
+        localStorage.setItem(identityStorageKey(`cet6_sec_ab_${paperId}`), JSON.stringify(payload))
       } catch (e) {}
       try { await saveSectionABAnswers(paperId, payload.sectionA, payload.sectionB, payload) } catch (e) {}
       this.saveSessionState()
@@ -1427,7 +1427,7 @@ export const usePaperStore = defineStore('paper', {
     async loadSectionABAnswers(paperId: string) {
       let localState: {sectionA?:Record<number,string>;sectionB?:Record<number,string>;sectionAShowResult?:boolean;sectionBShowResult?:boolean;updatedAt?:number} | null = null
       try {
-        const raw = localStorage.getItem(`cet6_sec_ab_${paperId}`)
+        const raw = localStorage.getItem(identityStorageKey(`cet6_sec_ab_${paperId}`))
         if (raw) localState = JSON.parse(raw)
       } catch (e) {}
       let dbState: Awaited<ReturnType<typeof getSectionABAnswers>> | null = null
@@ -1486,7 +1486,7 @@ export const usePaperStore = defineStore('paper', {
           audioPlaybackRate: this.audioPlaybackRate,
           browsingSnapshots: this.browsingSnapshots
         }
-        localStorage.setItem('cet6_last_session', JSON.stringify(stateData))
+        localStorage.setItem(identityStorageKey('cet6_last_session'), JSON.stringify(stateData))
       } catch (e) {}
     },
 
@@ -1499,7 +1499,7 @@ export const usePaperStore = defineStore('paper', {
       this.isWorkspaceActive = false
       this.workspaceReturn = null
       try {
-        const rawSession = localStorage.getItem('cet6_last_session')
+        const rawSession = localStorage.getItem(identityStorageKey('cet6_last_session'))
         if (rawSession) {
           const sess = JSON.parse(rawSession)
           if (sess && sess.lastPaperId) {
@@ -1594,7 +1594,7 @@ export const usePaperStore = defineStore('paper', {
       this.listeningShowAnswer[qNum] = true
       if (this.currentListeningPaper) {
         try {
-          localStorage.setItem(`cet6_listen_${this.currentListeningPaper.paper_id}`, JSON.stringify(this.listeningAnswers))
+          localStorage.setItem(identityStorageKey(`cet6_listen_${this.currentListeningPaper.paper_id}`), JSON.stringify(this.listeningAnswers))
           await saveListeningAnswers(this.currentListeningPaper.paper_id, this.listeningAnswers)
         } catch (e) {}
       }
@@ -1606,7 +1606,7 @@ export const usePaperStore = defineStore('paper', {
       this.listeningShowAnswer = {}
       if (this.currentListeningPaper) {
         try {
-          localStorage.removeItem(`cet6_listen_${this.currentListeningPaper.paper_id}`)
+          localStorage.removeItem(identityStorageKey(`cet6_listen_${this.currentListeningPaper.paper_id}`))
           await clearAttempt(`listen_${this.currentListeningPaper.paper_id}`)
         } catch (e) {}
       }

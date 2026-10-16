@@ -52,7 +52,7 @@ voice.writeUInt32LE(voice.length - 8, 4); voice.writeUInt32LE(voice.length - 44,
       page.on('console', msg => { if (msg.type() === 'error') errors.push({ viewport, type: 'console', text: msg.text() }); });
       await page.route('https://dict.youdao.com/**', route => route.fulfill({ contentType: 'audio/wav', body: voice }));
       await page.addInitScript(() => {
-        const request = indexedDB.open('cet6_master_db', 1);
+        const request = indexedDB.open('cet6_master_db_guest', 1);
         request.onupgradeneeded = () => {
           const store = request.result.createObjectStore('vocabulary', { keyPath: 'word' });
           store.put({ word: 'legacy', lemma: 'legacy', sentence_context: 'A legacy sentence.', sense_zh: '历史', added_at: 1, review_count: 7 });

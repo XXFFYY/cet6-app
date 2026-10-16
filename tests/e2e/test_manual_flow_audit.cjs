@@ -63,7 +63,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/tmp/hermes-cente
     };
 
     // 写入 IndexedDB cet6_master_db
-    const req = indexedDB.open('cet6_master_db', 2);
+    const req = indexedDB.open('cet6_master_db_guest', 2);
     await new Promise((resolve, reject) => {
       req.onsuccess = () => {
         const db = req.result;

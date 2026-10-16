@@ -1,9 +1,9 @@
 import { authModalVisible } from '../services/auth'
-import { computed, ref, watch, nextTick } from 'vue'
+import { computed, ref, watch, nextTick, onScopeDispose } from 'vue'
 import { defineStore } from 'pinia'
 import { usePaperStore } from './paperStore'
 import { useShanbayStore } from './shanbayStore'
-import { getDB, getWeaknessAnalysisData, ATTEMPTS_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, STUDY_ACTIVITY_CHANGED_EVENT, getCheckInState, completeDailyCheckIn } from '../services/storage'
+import { getStorageGeneration, getDB, getWeaknessAnalysisData, ATTEMPTS_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, STUDY_ACTIVITY_CHANGED_EVENT, getCheckInState, completeDailyCheckIn } from '../services/storage'
 import { checkInStats, checkInCanOpen, checkInSource, type CheckInTriggerSource } from '../services/checkIn'
 import { localStudyDate, normalizeShanbayDaily, isShanbaySessionComplete } from '../services/shanbay'
 import { extractResumeCandidates, healVocabularyPlan, moduleTasks, generateDailyPlan, readingUnits, listeningUnits, savedAnswers, taskEvidence, isTaskExecutable, readingTask } from '../services/dashboardPlanner'
@@ -57,17 +57,22 @@ export const useDashboardStore = defineStore('dashboard', () => {
     const utcDate=(date:string)=>{const [y,m,d]=date.split('-').map(Number);return Date.UTC(y!,m!-1,d!)}
     return Math.max(0,Math.round((utcDate(examDate.value)-utcDate(localStudyDate(now.value)))/86400000))
   })
+  let disposed = false
+  onScopeDispose(() => { disposed = true })
   let chain: Promise<void> = Promise.resolve()
   let sources: DashboardSources | null = null
   let channel: BroadcastChannel | null = null
   let bookHydrationFinished = !!core.book
   function serial(work:()=>Promise<void>):Promise<void> {
-    const next=chain.then(work).catch(cause=>{error.value=cause instanceof Error ? cause.message : '本机记录暂时无法保存，请重试。'})
+    const next=chain.then(() => { if (!disposed) return work() }).catch(cause=>{error.value=cause instanceof Error ? cause.message : '本机记录暂时无法保存，请重试。'})
     chain=next;return next
   }
   async function reconcile(change?: { budget?: TimeBudget; replace?: boolean; start?: DashboardTask; adopt?: boolean }) {
+    if(disposed)return
     now.value=Date.now()
+    const generation=getStorageGeneration()
     const analysis=await getWeaknessAnalysisData()
+    if(generation!==getStorageGeneration())return
     const db=await getDB(),tx=db.transaction(['settings','attempts','vocabulary'],'readwrite'),settings=tx.objectStore('settings')
     try {
       const date=localStudyDate(now.value),key=planKey(date)

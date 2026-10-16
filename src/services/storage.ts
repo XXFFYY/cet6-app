@@ -137,7 +137,76 @@ interface CET6DB extends DBSchema {
   }
 }
 
+const LEGACY_DB_NAME = 'cet6_master_db'
+const GUEST_DB_NAME = 'cet6_master_db_guest'
+export const STUDY_DATA_IMPORTED_EVENT = 'cet6:study-data-imported'
+export const STORAGE_USER_CHANGING_EVENT = 'cet6:storage-user-changing'
+export const STORAGE_USER_CHANGED_EVENT = 'cet6:storage-user-changed'
+let activeStorageUser: string | null = null
+let storageGeneration = 0
+export const getActiveStorageUser = () => activeStorageUser
+export const getStorageGeneration = () => storageGeneration
+export const getActiveStorageName = () => activeStorageUser === null ? GUEST_DB_NAME : `cet6_master_db_user_${activeStorageUser}`
+// Only guests may read the original, unscoped browser recovery snapshots.
+export const identityStorageKey = (key: string) => activeStorageUser === null ? key : `${getActiveStorageName()}:${key}`
 let dbPromise: Promise<IDBPDatabase<CET6DB>> | null = null
+const switchHooks = new Set<() => void | Promise<void>>()
+export function beforeStorageSwitch(hook: () => void | Promise<void>) { switchHooks.add(hook); return () => { switchHooks.delete(hook) } }
+let switchQueue: Promise<void> = Promise.resolve()
+export function switchStorageUser(userId: string | null): Promise<void> {
+  const work = switchQueue.catch(() => {}).then(async () => {
+    if (userId === activeStorageUser) { await getDB(false); return }
+    for (const hook of switchHooks) await hook()
+    if (typeof window !== 'undefined') window.dispatchEvent(new Event(STORAGE_USER_CHANGING_EVENT))
+    const previous = dbPromise
+    activeStorageUser = userId; storageGeneration++
+    dbPromise = null; trackedDB = null
+    // Existing transactions finish in their original database; no handle is reused.
+    await previous?.then(db => db.close()).catch(() => {})
+    try { await getDB(false) }
+    finally { if (typeof window !== 'undefined') window.dispatchEvent(new Event(STORAGE_USER_CHANGED_EVENT)) }
+    if (typeof window !== 'undefined') {
+      for (const event of [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, STUDY_DATA_IMPORTED_EVENT]) window.dispatchEvent(new Event(event))
+    }
+  })
+  switchQueue = work
+  return work
+}
+export const setActiveStorageUser = switchStorageUser
+
+/** Copy legacy data once, atomically. The original database is retained as a backup. */
+async function migrateLegacyGuest(db: IDBPDatabase<CET6DB>) {
+  if (await db.get('settings', '_storage:legacy-migration') !== 'pending') return db
+  const legacy = await openDB<CET6DB>(LEGACY_DB_NAME, undefined, {
+    upgrade(_db, oldVersion, _newVersion, tx) { if (oldVersion === 0) { void tx.done.catch(() => {}); tx.abort() } }
+  }).catch(error => { if (error?.name === 'AbortError') return null; throw error })
+  try {
+    const names = ['attempts', 'vocabulary', 'translations', 'settings'] as const
+    const snapshots = await Promise.all(names.map(async name => {
+      if (!legacy?.objectStoreNames.contains(name)) return { keys: [], values: [] }
+      const tx = legacy.transaction(name, 'readonly')
+      const [keys, values] = await Promise.all([tx.store.getAllKeys(), tx.store.getAll()]); await tx.done
+      return { keys, values }
+    }))
+    const tx = db.transaction([...names], 'readwrite')
+    try {
+      // Another tab may already have completed the copy while we read the backup.
+      if (await tx.objectStore('settings').get('_storage:legacy-migration') === 'pending') {
+        for (const [index, name] of names.entries()) {
+          const { keys, values } = snapshots[index]!
+          for (const [i, value] of values.entries()) {
+            if (name === 'settings') await tx.objectStore(name).put(value, keys[i])
+            else await tx.objectStore(name).put(value as any)
+          }
+        }
+        await tx.objectStore('settings').put('complete', '_storage:legacy-migration')
+      }
+      await tx.done
+    } catch (error) { try { tx.abort() } catch {}; await tx.done.catch(() => {}); throw error }
+    return db
+  } catch (error) { db.close(); throw error }
+  finally { legacy?.close() }
+}
 
 export const VOCABULARY_CHANGED_EVENT = 'cet6:vocabulary-changed'
 export const ATTEMPTS_CHANGED_EVENT = 'cet6:attempts-changed'
@@ -256,7 +325,8 @@ function notifyVocabularyChanged() {
 let trackedDB: Promise<IDBPDatabase<CET6DB>> | null = null
 export function getDB(tracked = true) {
   if (!dbPromise) {
-    dbPromise = openDB<CET6DB>('cet6_master_db', 2, {
+    const name = getActiveStorageName()
+    const opening = openDB<CET6DB>(name, 2, {
       upgrade(db, oldVersion) {
         if (!db.objectStoreNames.contains('attempts')) {
           db.createObjectStore('attempts', { keyPath: 'attempt_id' })
@@ -268,13 +338,13 @@ export function getDB(tracked = true) {
           db.createObjectStore('translations', { keyPath: 'sentence_id' })
         }
         if (!db.objectStoreNames.contains('settings')) {
-          db.createObjectStore('settings')
+          const settings = db.createObjectStore('settings')
+          if (name === GUEST_DB_NAME && oldVersion === 0) settings.put('pending', '_storage:legacy-migration')
         }
       }
-    }).catch(error => {
-      dbPromise = null
-      throw error
-    })
+    }).then(db => name === GUEST_DB_NAME ? migrateLegacyGuest(db) : db)
+    dbPromise = opening
+    void opening.catch(() => { if (dbPromise === opening) { dbPromise = null; trackedDB = null } })
   }
   if (!tracked) return dbPromise
   if (!trackedDB) trackedDB = dbPromise.then(trackStudyDatabase).catch(error => { trackedDB = null; throw error })

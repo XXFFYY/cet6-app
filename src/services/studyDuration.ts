@@ -1,6 +1,6 @@
 import { localStudyDate } from './shanbay'
 import { PRACTICE_CHECK_IN_SECONDS, type StudyDurationKind } from './checkIn'
-import { addStudyDuration, getStudyDuration } from './storage'
+import { beforeStorageSwitch, addStudyDuration, getStudyDuration } from './storage'
 
 interface DurationOptions {
   kind: StudyDurationKind
@@ -15,6 +15,7 @@ export function createStudyDurationTracker(options: DurationOptions) {
   const clock = options.now || Date.now, read = options.read || getStudyDuration, add = options.add || addStudyDuration
   const totals = new Map<string, number>(), pending = new Map<string, number>(), fractions = new Map<string, number>()
   const loads = new Map<string, Promise<void>>()
+  let disconnectSwitch: (() => void) | undefined
   let last = clock(), wasActive = false, timer: ReturnType<typeof setInterval> | undefined, chain = Promise.resolve(), ticks = 0
   function show() { const date = localStudyDate(clock()); options.display?.((totals.get(date) || 0) + (pending.get(date) || 0), date) }
   function load(date: string) {
@@ -48,6 +49,7 @@ export function createStudyDurationTracker(options: DurationOptions) {
     chain = work; return work
   }
   function sync() {
+    if (!disconnectSwitch) disconnectSwitch = beforeStorageSwitch(stop)
     sample()
     if (wasActive && !timer) timer = setInterval(() => {
       sample(); ticks++
@@ -56,6 +58,6 @@ export function createStudyDurationTracker(options: DurationOptions) {
     }, 1000)
     else if (!wasActive && timer) { clearInterval(timer); timer = undefined; void flush() }
   }
-  async function stop() { sample(); wasActive = false; clearInterval(timer); timer = undefined; await flush() }
+  async function stop() { disconnectSwitch?.(); disconnectSwitch = undefined; sample(); wasActive = false; clearInterval(timer); timer = undefined; await flush() }
   return { start: sync, sync, flush, stop }
 }

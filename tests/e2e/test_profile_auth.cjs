@@ -92,7 +92,7 @@ async function dismissGuest(page) { await page.getByRole('button',{name:'关闭�
   const reloadPush=page.waitForResponse(r=>r.url().endsWith('/api/sync/push') && r.ok());
   await page.reload();await page.locator('#splash-screen').waitFor({state:'detached'});await page.getByTestId('user-center').filter({hasText:'learner'}).waitFor();assert.equal(await auth.count(),0);
   await page.getByRole('navigation',{name:'底部主导航'}).getByRole('button',{name:'我的'}).click();await profile.waitFor();await reloadPush;await cleanUI(page);
-  await page.getByRole('button',{name:'退出登录',exact:true}).click();await page.getByRole('dialog',{name:'确定退出登录吗？'}).waitFor();await page.getByRole('button',{name:'继续学习',exact:true}).click();assert.equal(await page.evaluate(()=>localStorage.getItem('cet6_auth_token')),'profile-browser-token');
+  assert.equal(await page.locator('.logout-dialog').count(),0);assert.equal(await page.evaluate(()=>localStorage.getItem('cet6_auth_token')),'profile-browser-token');
   await page.addScriptTag({content:fixture});
   const failedPull=page.waitForResponse(r=>r.url().endsWith('/api/sync/pull') && r.status()===503);
   syncFail=true;await page.getByLabel('每日背词目标',{exact:true}).selectOption('40');await failedPull;
@@ -113,10 +113,12 @@ async function dismissGuest(page) { await page.getByRole('button',{name:'关闭�
   await page.keyboard.press('Escape');await auth.waitFor({state:'detached'});
   await page.screenshot({path:path.join(out,'profile-authenticated-mobile.png')});
   await page.setViewportSize({width:320,height:740});await page.screenshot({path:path.join(out,'profile-small-mobile.png')});assert.ok(await profile.evaluate(el=>el.scrollWidth<=el.clientWidth));
-  await page.getByRole('button',{name:'退出登录',exact:true}).click();await page.getByRole('button',{name:'确认退出',exact:true}).click();await profile.getByRole('button',{name:'点击登录 / 注册'}).waitFor();assert.equal(await page.evaluate(()=>localStorage.getItem('cet6_auth_token')),null);
+  await page.getByRole('button',{name:'退出登录',exact:true}).click();await profile.getByRole('button',{name:'点击登录 / 注册'}).waitFor();assert.equal(await page.evaluate(()=>localStorage.getItem('cet6_auth_token')),null);
   await page.addScriptTag({content:fixture});
-  assert.equal(await page.evaluate(async()=>!!(await (await window.profileFixture.getDB()).get('vocabulary','persist'))),true);
-  record('Authenticated profile, cloud import/stats, silent goal auto-save, invisible failure/retry and pending visibility reconciliation, restored-session startup, direct authenticated close, confirmed logout preserving local records');
+  assert.equal(await page.evaluate(async()=>!!(await (await window.profileFixture.getDB()).get('vocabulary','persist'))),false);
+  assert.equal(await page.getByLabel('每日背词目标',{exact:true}).inputValue(),'60','Guest goal is restored independently');
+  assert.equal(await auth.count(),0,'Logout does not reopen authentication or confirmation dialogs');
+  record('Authenticated profile, cloud import/stats, silent goal auto-save, invisible failure/retry and pending visibility reconciliation, restored-session startup, direct authenticated close, silent logout restoring the independent guest archive');
   safari=await webkit.launch({headless:true});const dark=await safari.newPage({viewport:{width:390,height:844},colorScheme:'dark',reducedMotion:'reduce',serviceWorkers:'block'});dark.on('pageerror',e=>errors.push(e.message));await ready(dark);await dark.getByTestId('user-auth-modal').waitFor();
   assert.equal(await dark.locator('.auth-sheet').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(28, 26, 23)');await dark.screenshot({path:path.join(out,'login-safari-dark.png')});await dismissGuest(dark);await dark.getByRole('navigation',{name:'底部主导航'}).getByRole('button',{name:'我的'}).click();await dark.getByTestId('profile-view').waitFor();await cleanUI(dark);await dark.screenshot({path:path.join(out,'profile-safari-dark.png')});record('WebKit mobile warm Dark Mode login and profile');
   assert.deepEqual(errors,[]);const report={url,checks,pageErrors:errors};fs.writeFileSync(path.join(out,'result.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

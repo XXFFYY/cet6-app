@@ -60,7 +60,7 @@ const normalize=text=>text.replace(/\s+/g,'').trim();
     assert.equal(requests[0].word,'rights');assert.match(requests[0].contextSentence,/artists/);
     await pop.screenshot({path:path.join(root,'verification/context-definitions-published-popover.png')});
     const savedWord=()=>page.evaluate(()=>new Promise((resolve,reject)=>{
-      const open=indexedDB.open('cet6_master_db',2);open.onerror=()=>reject(open.error);
+      const open=indexedDB.open('cet6_master_db_guest',2);open.onerror=()=>reject(open.error);
       open.onsuccess=()=>{const db=open.result,read=db.transaction('vocabulary').objectStore('vocabulary').get('rights');read.onerror=()=>reject(read.error);read.onsuccess=()=>{resolve(read.result);db.close();};};
     }));
     await pop.locator('.save-btn').click();

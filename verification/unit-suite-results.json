@@ -120,6 +120,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_storage_isolation.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_study_audio.cjs",
     "passed": true
   },

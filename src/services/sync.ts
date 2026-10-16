@@ -1,12 +1,13 @@
 import { readonly, ref } from 'vue'
-import { getDB, STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT } from './storage'
+import { getDB, STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, getActiveStorageUser, getStorageGeneration, STORAGE_USER_CHANGING_EVENT, STUDY_DATA_IMPORTED_EVENT } from './storage'
 import { apiRequest, AUTH_CHANGED_EVENT, currentUser, getAuthToken } from './auth'
 import { emptyStudyData, isStudySetting, mergeStudyData, type StudyData } from './studyMerge'
 export { mergeStudyData } from './studyMerge'
 export type { StudyData } from './studyMerge'
 const state = ref<'idle' | 'syncing' | 'synced' | 'error'>('idle'), syncedAt = ref<number | null>(null), error = ref('')
 export const syncState = readonly(state), lastSyncedAt = readonly(syncedAt), syncError = readonly(error)
-export const STUDY_DATA_IMPORTED_EVENT = 'cet6:study-data-imported'
+export { STUDY_DATA_IMPORTED_EVENT } from './storage'
+const canSync = () => !!getAuthToken() && !!currentUser.value && getActiveStorageUser() === currentUser.value.id
 function readSnapshot(tx: any): Promise<StudyData> {
   return Promise.all([tx.objectStore('vocabulary').getAll(), tx.objectStore('attempts').getAll(), tx.objectStore('settings').getAllKeys(), tx.objectStore('settings').getAll()]).then(([vocabulary, attempts, keys, values]) => {
     const data = {...emptyStudyData(), vocabulary, attempts}
@@ -25,10 +26,14 @@ export async function exportLocalStudyData(): Promise<StudyData> {
 }
 let broadcastingImport = false
 export async function importAndMergeStudyData(remoteData: Partial<StudyData>, stillCurrent = () => true) {
-  const tx = (await getDB(false)).transaction(['vocabulary','attempts','settings'], 'readwrite')
+  const storageVersion = getStorageGeneration()
+  const current = () => storageVersion === getStorageGeneration() && stillCurrent()
+  const database = await getDB(false)
+  if (!current()) return
+  const tx = database.transaction(['vocabulary','attempts','settings'], 'readwrite')
   try {
     const local = await readSnapshot(tx)
-    if (!stillCurrent()) { tx.abort(); await tx.done.catch(() => {}); return }
+    if (!current()) { tx.abort(); await tx.done.catch(() => {}); return }
     const merged = mergeStudyData(local, remoteData)
     const writes: Promise<unknown>[] = []
     for (const [store, key] of [['vocabulary','word'], ['attempts','attempt_id']] as const) {
@@ -40,9 +45,9 @@ export async function importAndMergeStudyData(remoteData: Partial<StudyData>, st
       if ((local.settings_updated_at[key] || 0) !== (merged.settings_updated_at[key] || 0)) writes.push(tx.objectStore('settings').put(merged.settings_updated_at[key] || 0, `_sync:timestamp:${key}`))
     }
     await Promise.all(writes)
-    if (!stillCurrent()) { tx.abort(); await tx.done.catch(() => {}); return }
+    if (!current()) { tx.abort(); await tx.done.catch(() => {}); return }
     await tx.done
-    if (!writes.length) return
+    if (!writes.length || !current()) return
     broadcastingImport = true
     try { for (const event of [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, STUDY_DATA_IMPORTED_EVENT]) window.dispatchEvent(new Event(event)) }
     finally { broadcastingImport = false }
@@ -50,15 +55,16 @@ export async function importAndMergeStudyData(remoteData: Partial<StudyData>, st
 }
 let running: Promise<void> | null = null, requested = false, generation = 0, timer: ReturnType<typeof setTimeout> | undefined, retry: ReturnType<typeof setTimeout> | undefined, retryDelay = 5000
 export function syncNow(): Promise<void> {
-  if (!getAuthToken() || !currentUser.value) return Promise.resolve()
+  if (!canSync()) return Promise.resolve()
   requested = true
   if (running) return running
   clearTimeout(timer); clearTimeout(retry)
-  running = (async () => {
-    while (requested && getAuthToken() && currentUser.value) {
+  const runVersion = generation
+  const task = (async () => {
+    while (requested && canSync() && generation === runVersion) {
       requested = false
-      const token = getAuthToken(), version = generation
-      const current = () => token === getAuthToken() && generation === version
+      const token = getAuthToken(), version = generation, storageVersion = getStorageGeneration(), userId = currentUser.value!.id
+      const current = () => canSync() && token === getAuthToken() && generation === version && storageVersion === getStorageGeneration() && currentUser.value?.id === userId
       state.value = 'syncing'; error.value = ''
       try {
         const pulled = await apiRequest('/api/sync/pull', undefined, token)
@@ -78,8 +84,13 @@ export function syncNow(): Promise<void> {
         break
       }
     }
-  })().finally(() => { running = null; if (requested && state.value !== 'error') void syncNow() })
-  return running
+  })().finally(() => {
+    if (running !== task) return
+    running = null
+    if (requested && state.value !== 'error') void syncNow()
+  })
+  running = task
+  return task
 }
 // Every push first reconciles cloud state; stale devices can never replace it with an empty snapshot.
 export const syncPull = syncNow, syncPush = syncNow
@@ -88,12 +99,12 @@ export function initializeSync() {
   if (initialized) return
   initialized = true
   const changed = () => {
-    if (broadcastingImport || !getAuthToken() || !currentUser.value) return
+    if (broadcastingImport || !canSync()) return
     if (state.value !== 'syncing') state.value = 'idle'
     clearTimeout(timer); timer = setTimeout(() => { void syncNow() }, 3000)
   }
   for (const event of [STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT]) window.addEventListener(event, changed)
   window.addEventListener('online', () => { void syncNow() })
   document.addEventListener('visibilitychange', () => { if (!document.hidden) void syncNow() })
-  window.addEventListener(AUTH_CHANGED_EVENT, () => { generation++; requested = false; clearTimeout(timer); clearTimeout(retry); state.value = 'idle'; syncedAt.value = null; error.value = '' })
+  for (const event of [AUTH_CHANGED_EVENT, STORAGE_USER_CHANGING_EVENT]) window.addEventListener(event, () => { generation++; running = null; requested = false; clearTimeout(timer); clearTimeout(retry); state.value = 'idle'; syncedAt.value = null; error.value = '' })
 }

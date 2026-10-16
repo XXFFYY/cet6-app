@@ -9,7 +9,7 @@ import { confusingWords } from '../services/confusingWords'
 import { normalizeConfusingWord } from '../services/confusingWordsValidation'
 import type { ConfusingWordVM } from '../types/confusingWords'
 import { registerConfusingDefinitions } from '../services/confusingWordsValidation'
-import { getShanbayStudyData, syncShanbayInitialProgress, saveShanbayStudySession, recordShanbayStudyRating, saveShanbayPresentation, StaleStudyAction, commitShanbayAdvance, getShanbayDailyState, saveShanbayHint,finishShanbayStudySession,ensureVocabularyDayTargets } from '../services/storage'
+import { getStorageGeneration, getShanbayStudyData, syncShanbayInitialProgress, saveShanbayStudySession, recordShanbayStudyRating, saveShanbayPresentation, StaleStudyAction, commitShanbayAdvance, getShanbayDailyState, saveShanbayHint,finishShanbayStudySession,ensureVocabularyDayTargets } from '../services/storage'
 import type { ShanbayBook, ShanbayProgress, ShanbayRating, ShanbayStudySession, StudyActionContext, StudyMutation, StudyResult, ShanbayDailyState, StudyAccent } from '../types/shanbay'
 
 export const useShanbayStore = defineStore('shanbay', () => {
@@ -110,8 +110,14 @@ export const useShanbayStore = defineStore('shanbay', () => {
   const onCloudImport = () => { if (!showStudy.value && !saving.value && book.value) void hydrate().catch(() => {}) }
   window.addEventListener('cet6:study-data-imported', onCloudImport)
   onScopeDispose(() => window.removeEventListener('cet6:study-data-imported', onCloudImport))
+  onScopeDispose(() => { hydrationVersion++; controller?.abort(); preloadController?.abort() })
   async function readBookState(bookId:string) {
-    const asset=await loadVocabularyBook(bookId),local=await getShanbayStudyData(bookId,asset)
+    const generation = getStorageGeneration()
+    const assertCurrent = () => { if (generation !== getStorageGeneration()) throw new Error('学习身份已切换') }
+    const asset=await loadVocabularyBook(bookId)
+    assertCurrent()
+    const local=await getShanbayStudyData(bookId,asset)
+    assertCurrent()
     if(!local.seeded)local.progress=await syncShanbayInitialProgress(asset)
     const ids=new Set(asset.words.map(word=>word.vocabulary_id))
     const validSession=(saved:ShanbayStudySession|null)=>saved&&saved.bookId===bookId&&Array.isArray(saved.wordIds)&&Array.isArray(saved.queueIds)

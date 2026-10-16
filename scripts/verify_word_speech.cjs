@@ -92,7 +92,7 @@ const screenshotDir = process.env.SPEECH_SCREENSHOT_DIR || path.join(root, 'veri
     checks.push('full lookup exposes pronunciation for both single words and phrases');
     const seed = async entries => {
       await page.evaluate(entries => new Promise((resolve, reject) => {
-        const request = indexedDB.open('cet6_master_db', 2);
+        const request = indexedDB.open('cet6_master_db_guest', 2);
         request.onerror = () => reject(request.error);
         request.onsuccess = () => {
           const db = request.result, tx = db.transaction('vocabulary', 'readwrite'), store = tx.objectStore('vocabulary');
