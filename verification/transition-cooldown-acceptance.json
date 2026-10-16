@@ -1,37 +1,37 @@
 {
   "passed": true,
-  "url": "http://127.0.0.1:43743/files/cet6-app.html",
-  "sha256": "840ebe5880118bfbf6946085c241e267e036b1441bdc4eb39612b9b1e2b4af61",
+  "url": "http://127.0.0.1:35719/files/cet6-app.html",
+  "sha256": "1de0907c93b5d4dcf993bbe1be54387265b829f21baf2802dd1a21a0add3d999",
   "metrics": [
     {
       "reducedMotion": "no-preference",
       "action": "main",
-      "optimisticRenderMs": 21.09999942779541,
-      "cooldownMs": 323.30000019073486,
+      "optimisticRenderMs": 20.199999809265137,
+      "cooldownMs": 322,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "no-preference",
       "action": "direct",
-      "optimisticRenderMs": 7.100000381469727,
-      "cooldownMs": 320.80000019073486,
+      "optimisticRenderMs": 23.700000762939453,
+      "cooldownMs": 321.3999996185303,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "no-preference",
       "action": "weak",
-      "optimisticRenderMs": 7.199999809265137,
-      "cooldownMs": 322.8999996185303,
+      "optimisticRenderMs": 9.199999809265137,
+      "cooldownMs": 320.8999996185303,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "no-preference",
       "action": "advance",
-      "optimisticRenderMs": 46.40000057220459,
-      "cooldownMs": 323.5999994277954,
+      "optimisticRenderMs": 17.100000381469727,
+      "cooldownMs": 321.19999980926514,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
@@ -62,32 +62,32 @@
     {
       "reducedMotion": "reduce",
       "action": "main",
-      "optimisticRenderMs": 15.800000190734863,
-      "cooldownMs": 323,
+      "optimisticRenderMs": 9.199999809265137,
+      "cooldownMs": 321.6000003814697,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "reduce",
       "action": "direct",
-      "optimisticRenderMs": 9,
-      "cooldownMs": 321.4000005722046,
+      "optimisticRenderMs": 5.199999809265137,
+      "cooldownMs": 321.0999994277954,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "reduce",
       "action": "weak",
-      "optimisticRenderMs": 7.100000381469727,
-      "cooldownMs": 321,
+      "optimisticRenderMs": 4.800000190734863,
+      "cooldownMs": 321.19999980926514,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },
     {
       "reducedMotion": "reduce",
       "action": "advance",
-      "optimisticRenderMs": 11.800000190734863,
-      "cooldownMs": 321,
+      "optimisticRenderMs": 13.800000190734863,
+      "cooldownMs": 321.30000019073486,
       "ghostClicksIgnored": true,
       "synchronousDoubleRatingIgnored": true
     },

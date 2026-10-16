@@ -9,12 +9,12 @@ const root = path.resolve(__dirname, '../..');
     import { createApp, h, ref, nextTick } from 'vue';
     import Editor from './src/components/EditProfileModal.vue';
     import * as auth from './src/services/auth';
-    const visible = ref(true);
+    const visible = ref(false);
     window.fixture = { ...auth, nextTick, visible, elapsed: 0, started: 0 };
-    createApp({ setup() { return () => visible.value ? h(Editor, {
+    createApp({ setup() { return () => h('div', [h(Editor, { open: visible.value,
       onSaved() { window.fixture.elapsed = performance.now() - window.fixture.started; visible.value = false },
       onClose() { visible.value = false }
-    }) : h('p', { id: 'profile' }, auth.currentUser.value?.nickname) } }).mount('#app');
+    }), h('p', { id: 'profile' }, auth.currentUser.value?.nickname)]) } }).mount('#app');
   ` }, bundle: true, write: false, platform: 'browser', format: 'iife', define: { 'process.env.NODE_ENV': '"production"' }, plugins: [{
     name: 'vue-fixture', setup(build) {
       build.onLoad({ filter: /\.vue$/ }, args => {
@@ -60,9 +60,12 @@ const root = path.resolve(__dirname, '../..');
       const state = { elapsed: f.elapsed, closed: !f.visible.value, user: { ...f.currentUser.value },
         cached: JSON.parse(localStorage.getItem(f.PROFILE_CACHE_KEY)), pending: JSON.parse(localStorage.getItem(f.PENDING_PROFILE_KEY)) };
       await f.nextTick();
-      return { ...state, detached: !document.querySelector('[data-testid=edit-profile-modal]'), inert: document.querySelector('#app').inert };
+      const leaving = document.querySelector('.edit-profile-overlay');
+      return { ...state, detached: !leaving, leavingInert: leaving?.inert, leavingHidden: leaving?.getAttribute('aria-hidden'), inert: document.querySelector('#app').inert };
     });
-    assert.ok(result.closed && result.detached, 'Save closes and unmounts the real editor immediately');
+    assert.ok(result.closed, 'Save updates visibility synchronously');
+    assert.ok(result.detached || (result.leavingInert && result.leavingHidden === 'true'), 'Only an inert visual surface may remain during exit');
+    await modal.waitFor({ state: 'detached' });
     assert.ok(result.elapsed < 10, `Save and saved event took ${result.elapsed}ms`);
     assert.equal(result.inert, false);
     for (const value of [result.user, result.cached, result.pending.profile]) {

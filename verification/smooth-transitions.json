@@ -1,0 +1,385 @@
+{
+  "passed": true,
+  "metrics": [
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".workspace-page[data-page-key=\"profile:home\"]",
+      "frames": 24,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x718"
+      ],
+      "activeEasing": "cubic-bezier(0.2, 0, 0, 1), cubic-bezier(0.2, 0, 0, 1)"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".edit-profile-overlay",
+      "frames": 12,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".avatar-crop-overlay",
+      "frames": 10,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".edit-profile-overlay",
+      "frames": 8,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "900x900"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".wrong-questions-overlay",
+      "frames": 17,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".weakness-analysis-overlay",
+      "frames": 19,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".global-lookup-mask",
+      "frames": 16,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".check-in-dialog",
+      "frames": 15,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "352x398"
+      ],
+      "activeEasing": "ease, cubic-bezier(0.32, 0.72, 0, 1)"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "no-preference",
+      "selector": ".shanbay-study-overlay",
+      "frames": 28,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".workspace-page[data-page-key=\"profile:home\"]",
+      "frames": 34,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x718"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".edit-profile-overlay",
+      "frames": 17,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".avatar-crop-overlay",
+      "frames": 19,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".edit-profile-overlay",
+      "frames": 16,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "900x900"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".wrong-questions-overlay",
+      "frames": 17,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".weakness-analysis-overlay",
+      "frames": 19,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".global-lookup-mask",
+      "frames": 19,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".check-in-dialog",
+      "frames": 18,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "352x398"
+      ]
+    },
+    {
+      "name": "chromium",
+      "reducedMotion": "reduce",
+      "selector": ".shanbay-study-overlay",
+      "frames": 29,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".workspace-page[data-page-key=\"profile:home\"]",
+      "frames": 11,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x718"
+      ],
+      "activeEasing": "cubic-bezier(0.2, 0, 0, 1), cubic-bezier(0.2, 0, 0, 1)"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".edit-profile-overlay",
+      "frames": 6,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".avatar-crop-overlay",
+      "frames": 7,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".edit-profile-overlay",
+      "frames": 3,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "900x900"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".wrong-questions-overlay",
+      "frames": 3,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".weakness-analysis-overlay",
+      "frames": 3,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".global-lookup-mask",
+      "frames": 5,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".check-in-dialog",
+      "frames": 4,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "352x398"
+      ],
+      "activeEasing": "ease, cubic-bezier(0.32, 0.72, 0, 1)"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "no-preference",
+      "selector": ".shanbay-study-overlay",
+      "frames": 3,
+      "intermediateOpacity": true,
+      "layoutSizes": [
+        "390x844"
+      ],
+      "activeEasing": "ease"
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".workspace-page[data-page-key=\"profile:home\"]",
+      "frames": 3,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x718"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".edit-profile-overlay",
+      "frames": 3,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".avatar-crop-overlay",
+      "frames": 3,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".edit-profile-overlay",
+      "frames": 3,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "900x900"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".wrong-questions-overlay",
+      "frames": 10,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".weakness-analysis-overlay",
+      "frames": 13,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".global-lookup-mask",
+      "frames": 13,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".check-in-dialog",
+      "frames": 3,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "352x398"
+      ]
+    },
+    {
+      "name": "webkit",
+      "reducedMotion": "reduce",
+      "selector": ".shanbay-study-overlay",
+      "frames": 4,
+      "intermediateOpacity": false,
+      "layoutSizes": [
+        "390x844"
+      ]
+    }
+  ],
+  "errors": [],
+  "limit": "Desktop Chromium/WebKit rendering; physical 60/120 Hz devices are not measured."
+}

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { activateEnteringModal, deactivateLeavingModal } from '../services/modalMotion'
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
 import { Minus, Plus, RotateCcw } from 'lucide-vue-next'
 import { cropImageSize, gestureCrop, INITIAL_CROP, renderCroppedAvatar, transformCrop, type CropPoint } from '../services/avatarCrop'
 
@@ -19,8 +20,15 @@ let previousFocus: HTMLElement | null = null, disposed = false
 watch(() => props.imageSrc, async source => {
   ready.value = false; error.value = ''; pointers.clear(); dragging.value = false
   crop.value = { ...INITIAL_CROP }
+  if (!source) { releaseControls(); return }
+  previousFocus = document.activeElement as HTMLElement
+  document.addEventListener('keydown', keyboard)
   await nextTick()
-  if (!disposed && image.value) image.value.src = source
+  if (!disposed && props.imageSrc === source && image.value) {
+    image.value.src = source
+    stage.value?.addEventListener('wheel', wheel, { passive: false })
+    sheet.value?.focus({ preventScroll: true })
+  }
 }, { immediate: true })
 
 function loaded() {
@@ -69,6 +77,7 @@ async function confirm() {
   finally { exporting.value = false }
 }
 function keyboard(event: KeyboardEvent) {
+  if (!props.imageSrc) return
   if (event.key === 'Escape') { event.preventDefault(); cancel(); return }
   if (event.key === 'Tab') {
     const controls = [...(sheet.value?.querySelectorAll<HTMLElement>('button:not(:disabled),input:not(:disabled),[tabindex="0"]') || [])].filter(el => el.getClientRects().length)
@@ -83,24 +92,22 @@ function keyboard(event: KeyboardEvent) {
   else if (event.key === '-') { event.preventDefault(); zoom(crop.value.zoom - .1) }
   else if (event.key === 'Home') { event.preventDefault(); reset() }
 }
-onMounted(async () => {
-  previousFocus = document.activeElement as HTMLElement
-  stage.value?.addEventListener('wheel', wheel, { passive: false })
-  document.addEventListener('keydown', keyboard)
-  await nextTick(); sheet.value?.focus()
-})
-onBeforeUnmount(() => {
-  disposed = true; pointers.clear()
+function releaseControls() {
   stage.value?.removeEventListener('wheel', wheel)
   document.removeEventListener('keydown', keyboard)
-  // The parent removes inert in the same render cycle as this modal closes.
-  void nextTick(() => { if (previousFocus?.isConnected && !previousFocus.closest('[inert]')) previousFocus.focus({ preventScroll: true }) })
-})
+  void nextTick(() => {
+    const target = document.querySelector<HTMLElement>('.edit-profile-sheet .upload-avatar') || previousFocus
+    if (target?.isConnected && !target.closest('[inert]')) target.focus({ preventScroll: true })
+  })
+}
+onBeforeUnmount(() => { disposed = true; pointers.clear(); releaseControls() })
+
 </script>
 
 <template>
   <Teleport to="body">
-    <div class="avatar-crop-overlay" @click.self="cancel">
+    <Transition name="crop-modal" @before-enter="activateEnteringModal" @before-leave="deactivateLeavingModal" appear>
+    <div v-if="imageSrc" :inert="!imageSrc" class="avatar-crop-overlay" @click.self="cancel">
       <section ref="sheet" class="avatar-crop-sheet" role="dialog" aria-modal="true" aria-labelledby="avatar-crop-title" aria-describedby="avatar-crop-help" tabindex="-1" data-testid="avatar-cropper-modal" :aria-busy="!ready && !error || exporting">
         <header><h2 id="avatar-crop-title">裁剪头像</h2><button type="button" class="crop-reset" aria-label="重置裁剪" :disabled="!ready || exporting" @click="reset"><RotateCcw :size="17" /></button></header>
         <p id="avatar-crop-help">拖动调整位置，缩放找到合适的画面</p>
@@ -123,18 +130,24 @@ onBeforeUnmount(() => {
         <footer><button type="button" :disabled="exporting" @click="cancel">取消</button><button type="button" class="crop-confirm" :disabled="!ready || exporting" @click="confirm">{{ exporting ? '处理中…' : '确认裁剪' }}</button></footer>
       </section>
     </div>
+    </Transition>
   </Teleport>
 </template>
 
 <style scoped>
 .avatar-crop-overlay{position:fixed;inset:0;z-index:10010;display:flex;align-items:center;justify-content:center;padding:20px 16px max(20px,env(safe-area-inset-bottom));background:#17181c80;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:var(--ink-primary);overscroll-behavior:contain}
-.avatar-crop-sheet{width:100%;max-width:420px;max-height:calc(100dvh - 40px);overflow:auto;padding:24px;border:1px solid var(--border-whisper);border-radius:28px;background:var(--surface-card);box-shadow:0 24px 80px #0003;outline:none;animation:crop-appear .2s ease-out}
+.avatar-crop-sheet{width:100%;max-width:420px;max-height:calc(100dvh - 40px);overflow:auto;padding:24px;border:1px solid var(--border-whisper);border-radius:28px;background:var(--surface-card);box-shadow:0 24px 80px #0003;outline:none}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px}h2{margin:0;font-size:21px;font-weight:650;letter-spacing:-.5px}button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border:0;border-radius:12px;background:var(--surface-muted);color:var(--ink-secondary);font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}.crop-reset{background:transparent;color:var(--ink-muted)}#avatar-crop-help{margin:4px 0 22px;color:var(--ink-muted);font-size:13px;line-height:1.6}
 .crop-stage-shell{overflow:hidden;border-radius:18px;background:#e6e6e8;padding:28px}.crop-stage{position:relative;width:100%;aspect-ratio:1;outline:none;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;isolation:isolate}.crop-stage.is-dragging{cursor:grabbing}.crop-stage img{position:absolute;max-width:none;max-height:none;transform:translate(-50%,-50%);object-fit:fill;pointer-events:none;opacity:0;background:#fff;will-change:left,top,width,height}.crop-stage img.is-ready{opacity:1}.crop-circle{position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 100vmax #0a0b106b,inset 0 0 0 1.5px #ffffffe6,0 0 0 1px #0000001a;pointer-events:none}.crop-stage:focus-visible .crop-circle{outline:3px solid var(--accent-blue);outline-offset:4px}.crop-loading{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:13px;pointer-events:none}
 .crop-zoom-controls{display:flex;align-items:center;gap:8px;margin:18px 0 4px}.crop-zoom-controls button{background:transparent}.crop-zoom-controls input{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--accent-terracotta);cursor:pointer;touch-action:pan-y}.crop-zoom-controls output{min-width:44px;text-align:right;font-size:12px;color:var(--ink-muted);font-variant-numeric:tabular-nums}footer{display:flex;gap:12px;margin-top:20px}footer button{flex:1;min-height:48px;font-size:14px;font-weight:600}.crop-confirm{background:var(--accent-terracotta);color:var(--ink-inverse)}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid var(--accent-terracotta);outline-offset:3px}.crop-error{margin-top:12px;color:var(--status-danger);font-size:13px;line-height:1.6}.crop-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 :root[data-theme="dark"] .crop-stage-shell{background:#161618}
-@keyframes crop-appear{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.crop-modal-enter-active,.crop-modal-leave-active{transition:opacity 200ms ease;will-change:opacity}
+.crop-modal-enter-active .avatar-crop-sheet,.crop-modal-leave-active .avatar-crop-sheet{transition:opacity 200ms ease,transform 200ms cubic-bezier(.32,.72,0,1);will-change:opacity,transform}
+.crop-modal-enter-from,.crop-modal-leave-to{opacity:0}
+.crop-modal-enter-from .avatar-crop-sheet,.crop-modal-leave-to .avatar-crop-sheet{opacity:0;transform:scale(.96) translateY(8px)}
+.crop-modal-leave-active{pointer-events:none}
+@media(max-width:600px){.crop-modal-enter-from .avatar-crop-sheet,.crop-modal-leave-to .avatar-crop-sheet{transform:translateY(24px)}}
 @media(max-width:600px){.avatar-crop-overlay{align-items:flex-end;padding:12px 12px max(12px,env(safe-area-inset-bottom))}.avatar-crop-sheet{padding:22px 20px;border-radius:26px;max-height:calc(100dvh - 24px)}.crop-stage-shell{padding:24px}}
 @media(max-height:600px){.crop-stage-shell{max-width:240px;margin:0 auto;padding:18px}#avatar-crop-help{margin-bottom:12px}.crop-zoom-controls{margin-top:10px}footer{margin-top:12px}}
-@media(prefers-reduced-motion:reduce){.avatar-crop-sheet{animation:none}}
+@media(prefers-reduced-motion:reduce){.crop-modal-enter-active,.crop-modal-leave-active,.crop-modal-enter-active .avatar-crop-sheet,.crop-modal-leave-active .avatar-crop-sheet{transition:none;will-change:auto}.crop-modal-enter-from .avatar-crop-sheet,.crop-modal-leave-to .avatar-crop-sheet{transform:none}}
 </style>

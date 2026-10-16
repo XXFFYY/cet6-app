@@ -259,7 +259,6 @@ onBeforeUnmount(() => { disposed=true;transitionVersion++;void duration.stop();d
 </script>
 
 <template>
-  <Teleport to="body">
     <div class="shanbay-study-overlay study-theme" :data-text-size="textSize" :data-large-text="largeText" :data-extreme-text="extremeText">
       <section ref="dialog" data-testid="study-dialog" class="shanbay-study-dialog" role="dialog" aria-modal="true" aria-labelledby="shanbay-study-title" :data-session-id="store.session?.id" :data-phase="phase" :data-elapsed-seconds="elapsedSeconds" :data-transition-cooldown="transitionCooldown" :aria-busy="store.saving" @pointerdown.capture="guardTransition" @click.capture="guardTransition">
         <StudyNavBar :title="store.book?.book_name || '核心词汇学习'" :completed="store.session?.completedIds.length || 0" :total="store.session?.wordIds.length || 0" :study-stage="store.session?.studyStage || 'new'" :close-pending="closeRequested" :options-open="optionsOpen" :phase="phase" :review-index="checkpointIndex" v-bind="classifiedProgress" :formatted-time="formattedTime" @request-close="requestClose" @open-options="toggleOptions" />
@@ -280,7 +279,6 @@ onBeforeUnmount(() => { disposed=true;transitionVersion++;void duration.stop();d
         <p class="study-sr-only" aria-live="polite" aria-atomic="true">{{ announcement }}</p>
       </section>
     </div>
-  </Teleport>
 </template>
 
 <style scoped>

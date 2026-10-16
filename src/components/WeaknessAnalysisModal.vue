@@ -44,7 +44,6 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <Teleport to="body">
     <div class="weakness-analysis-overlay" @click.self="close">
       <section ref="dialog" class="weakness-analysis-dialog" role="dialog" aria-modal="true" aria-labelledby="weakness-title" :aria-busy="store.weaknessAnalysisLoading || store.weaknessAdviceLoading">
         <header class="weakness-header"><div><h2 id="weakness-title">备考学情与薄弱诊断</h2><p v-if="report" class="weakness-total">总刷题量 {{ report.totalAnswered }} · 总正确率 {{ report.totalAnswered ? formatAccuracy(report.accuracyRate) : '—' }}</p></div><button class="close-weakness-report" :disabled="store.weaknessAdviceLoading" @click="close">关闭</button></header>
@@ -63,7 +62,6 @@ onBeforeUnmount(() => {
         </div>
       </section>
     </div>
-  </Teleport>
 </template>
 
 <style scoped>

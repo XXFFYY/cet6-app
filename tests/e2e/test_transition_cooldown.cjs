@@ -22,7 +22,10 @@ try{
     await require('../helpers/confusing_words_fixture.cjs').mockConfusingWords(context);await context.route('**/api/audio-proxy?**',route=>route.fulfill({contentType:'audio/wav',body:wav}));
     await context.route('https://*.baydn.com/**',route=>route.fulfill({contentType:'audio/wav',body:wav}));
     const response=await page.goto(url,{waitUntil:'domcontentloaded',timeout:60000});assert.ok((await response.body()).equals(html));
-    await page.locator('#splash-screen').waitFor({state:'detached'});await page.locator('.bottom-tab-bar').getByRole('button',{name:/词汇/}).click();
+    await page.locator('#splash-screen').waitFor({state:'detached'});
+    const auth=page.getByTestId('user-auth-modal');await auth.waitFor();await auth.locator('.auth-close').click();
+    await auth.getByRole('button',{name:'暂不登录',exact:true}).click();await auth.waitFor({state:'detached'});
+    await page.locator('.bottom-tab-bar').getByRole('button',{name:/词汇/}).click();
     await page.waitForFunction(`${core}.book && !${core}.loading && document.querySelector('.workspace-layout').dataset.transitionLocked==='false'`);await page.addScriptTag({content:fixture});
     const study=page.getByTestId('study-dialog');
     const seed=async(kind,weak=false)=>{

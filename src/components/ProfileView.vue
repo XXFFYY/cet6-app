@@ -124,7 +124,7 @@ onBeforeUnmount(() => {
     <p v-if="error" class="profile-error" role="alert">{{ error }}<button type="button" @click="refresh">重新读取</button></p><p v-if="notice" class="profile-notice" role="status">{{ notice }}</p>
     <button v-if="isLoggedIn" type="button" class="logout-button" @click="confirmLogout" :disabled="signingOut"><LogOut :size="17" />退出登录</button>
     <p class="profile-footer">CET-6 MASTER · 与进步同行</p>
-    <EditProfileModal v-if="editingProfile && currentUser" @close="editingProfile = false" @saved="profileSaved" />
+    <EditProfileModal v-if="currentUser" :open="editingProfile" @close="editingProfile = false" @saved="profileSaved" />
   </main>
 </template>
 

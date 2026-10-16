@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { activateEnteringModal, deactivateLeavingModal } from '../services/modalMotion'
 import { usePaperStore } from '../stores/paperStore'
 import { saveWordToNotebook } from '../services/storage'
 import DefinitionList from './DefinitionList.vue'
@@ -24,6 +25,7 @@ async function confirmAddWord() {
 </script>
 
 <template>
+  <Transition name="lookup-modal" @before-enter="activateEnteringModal" @before-leave="deactivateLeavingModal">
   <div
     class="global-lookup-mask"
     v-if="store.globalLookupModal"
@@ -106,6 +108,7 @@ async function confirmAddWord() {
       </div>
     </div>
   </div>
+  </Transition>
 </template>
 
 <style scoped>
@@ -132,18 +135,16 @@ async function confirmAddWord() {
   padding: 18px 20px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
   border: 1px solid var(--border-whisper);
-  animation: modalPop 0.18s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-@keyframes modalPop {
-  from {
-    opacity: 0;
-    transform: scale(0.95) translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
+.lookup-modal-enter-active,.lookup-modal-leave-active {transition:opacity 180ms ease;will-change:opacity;}
+.lookup-modal-enter-active .global-lookup-card,.lookup-modal-leave-active .global-lookup-card {transition:transform 180ms cubic-bezier(.32,.72,0,1);will-change:transform;}
+.lookup-modal-enter-from,.lookup-modal-leave-to {opacity:0;}
+.lookup-modal-enter-from .global-lookup-card,.lookup-modal-leave-to .global-lookup-card {transform:scale(.96) translateY(8px);}
+.lookup-modal-leave-active {pointer-events:none;}
+@media(prefers-reduced-motion:reduce) {
+ .lookup-modal-enter-active,.lookup-modal-leave-active,.lookup-modal-enter-active .global-lookup-card,.lookup-modal-leave-active .global-lookup-card {transition:none;will-change:auto;}
+ .lookup-modal-enter-from .global-lookup-card,.lookup-modal-leave-to .global-lookup-card {transform:none;}
 }
 
 .card-header {

@@ -64,7 +64,6 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <Teleport to="body">
     <div class="wrong-batch-overlay">
       <section ref="dialog" class="wrong-batch-dialog" role="dialog" aria-modal="true" aria-labelledby="batch-title" :aria-busy="store.wrongRetestSaving">
         <header class="batch-header"><div><h2 id="batch-title" ref="title" tabindex="-1">{{ labels[store.batchRetestFilter] }} · 专项批刷</h2><p class="batch-location">{{ store.batchRetestFinished ? '本组已完成' : `第 ${store.batchRetestIndex + 1}/${total} 题` }} · 已攻克 {{ store.batchRetestConqueredCount }} 题</p></div><button class="exit-batch" :disabled="store.wrongRetestSaving" @click="close">退出</button></header>
@@ -92,7 +91,6 @@ onBeforeUnmount(() => {
         </footer>
       </section>
     </div>
-  </Teleport>
 </template>
 
 <style scoped>

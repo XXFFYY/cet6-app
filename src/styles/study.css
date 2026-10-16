@@ -216,7 +216,7 @@
 }
 .shanbay-study-dialog {
   width:100%;height:100%;min-width:0;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;
-  border:0;border-radius:0;background:var(--study-surface);color:var(--study-label);animation:study-workspace-enter 180ms ease-out;
+  border:0;border-radius:0;background:var(--study-surface);color:var(--study-label);
 }
 .shanbay-study-overlay .shanbay-study-dialog .study-nav {
   padding-top:var(--study-safe-top);padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px));
@@ -225,7 +225,16 @@
   min-height:44px;min-width:44px;padding:8px 12px;border-radius:12px;font-size:var(--study-callout-size);line-height:1.5;font-weight:500;
 }
 .shanbay-study-dialog .study-actions .study-button-visual {min-width:0;overflow-wrap:anywhere;}
-@keyframes study-workspace-enter {from{opacity:0;}to{opacity:1;}}
+/* The stable host lets conditional study workspaces finish their exit. */
+.study-workspace-enter-active,.study-workspace-leave-active {transition:opacity 200ms ease;will-change:opacity;}
+.study-workspace-enter-active .shanbay-study-dialog,.study-workspace-leave-active .shanbay-study-dialog {transition:transform 200ms cubic-bezier(.32,.72,0,1);will-change:transform;}
+.study-workspace-enter-from,.study-workspace-leave-to {opacity:0;}
+.study-workspace-enter-from .shanbay-study-dialog,.study-workspace-leave-to .shanbay-study-dialog {transform:translateY(12px);}
+.study-workspace-leave-active {pointer-events:none;}
+@media(prefers-reduced-motion:reduce) {
+ .study-workspace-enter-active,.study-workspace-leave-active,.study-workspace-enter-active .shanbay-study-dialog,.study-workspace-leave-active .shanbay-study-dialog {transition:none;will-change:auto;}
+ .study-workspace-enter-from .shanbay-study-dialog,.study-workspace-leave-to .shanbay-study-dialog {transform:none;}
+}
 
 
 .dashboard-hero-actions [data-testid="dashboard-primary-action"] {min-width:166px;}

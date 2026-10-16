@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { activateEnteringModal, deactivateLeavingModal } from '../services/modalMotion'
 import type { WordEntry } from '../services/storage'
 import type { ReviewResumeState } from '../stores/paperStore'
 import VocabularyReviewModal from './VocabularyReviewModal.vue'
@@ -9,6 +10,10 @@ const emit=defineEmits<{ 'close-review':[]; reviewed:[entry:WordEntry]; context:
 </script>
 <template>
   <VocabularyReviewModal v-if="reviewWords" :words="reviewWords" :is-early="early" :resume-state="resume" @close="emit('close-review')" @reviewed="emit('reviewed',$event)" @context="emit('context')" />
-  <ShanbayStudyModal v-else-if="coreOpen" @notebook="emit('notebook')" />
-  <BookContextPreview v-else-if="preview?.bookContext" :word="preview.word" :context="preview.bookContext" @close="emit('close-preview')" />
+  <Teleport to="body">
+    <Transition name="study-workspace" appear @before-enter="activateEnteringModal" @before-leave="deactivateLeavingModal">
+      <ShanbayStudyModal v-if="!reviewWords && coreOpen" @notebook="emit('notebook')" />
+    </Transition>
+  </Teleport>
+  <BookContextPreview v-if="!reviewWords && !coreOpen && preview?.bookContext" :word="preview.word" :context="preview.bookContext" @close="emit('close-preview')" />
 </template>

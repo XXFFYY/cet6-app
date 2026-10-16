@@ -71,7 +71,6 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <Teleport to="body">
     <div class="wrong-questions-overlay" @click.self="close">
       <section ref="dialog" class="wrong-questions-dialog" role="dialog" aria-modal="true" aria-labelledby="wrong-questions-title">
         <header><div><h2 id="wrong-questions-title">错题大厅</h2><p>待攻克 {{ store.pendingReviewCount }} 道 · 共 {{ store.wrongQuestions.length }} 道错题</p></div><button class="wrong-list-close" :disabled="store.wrongReviewLoading || store.wrongReviewSaving || store.wrongRetestSaving" @click="close">返回首页</button></header>
@@ -97,7 +96,6 @@ onBeforeUnmount(() => {
         </div>
       </section>
     </div>
-  </Teleport>
 </template>
 
 <style scoped>

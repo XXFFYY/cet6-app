@@ -30,6 +30,7 @@ import WrongQuestionRetestControls from './components/WrongQuestionRetestControl
 import WeaknessAnalysisModal from './components/WeaknessAnalysisModal.vue'
 import { ATTEMPTS_CHANGED_EVENT } from './services/storage'
 import { installAudioSession } from './services/audioSession'
+import { activateEnteringModal, deactivateLeavingModal } from './services/modalMotion'
 
 let disposed = false
 onBeforeUnmount(() => { disposed = true })
@@ -209,7 +210,7 @@ onMounted(async () => {
 </script>
 
 <template>
-  <CheckInModal v-if="dashboardStore.checkInOpen" :source="dashboardStore.checkInTriggerSource" :date="localStudyDate()" :words="dashboardStore.studiedWords" :practice-seconds="dashboardStore.practiceSeconds" :vocabulary-seconds="dashboardStore.vocabularySeconds" :total="dashboardStore.totalCheckInDays" :streak="dashboardStore.streak" :busy="dashboardStore.checkInBusy" :error="dashboardStore.checkInError" @confirm="dashboardStore.confirmCheckIn"/>
+  <CheckInModal :open="dashboardStore.checkInOpen" :source="dashboardStore.checkInTriggerSource" :date="localStudyDate()" :words="dashboardStore.studiedWords" :practice-seconds="dashboardStore.practiceSeconds" :vocabulary-seconds="dashboardStore.vocabularySeconds" :total="dashboardStore.totalCheckInDays" :streak="dashboardStore.streak" :busy="dashboardStore.checkInBusy" :error="dashboardStore.checkInError" @confirm="dashboardStore.confirmCheckIn"/>
   <div class="workspace-layout" :class="{ 'is-blind-retest': store.isWrongChallengeAnswering, 'is-dashboard': displayedPage.startsWith('dashboard:') }" :data-transition-locked="pageInputLocked" @pointerdown.capture="guardPageInput" @click.capture="guardPageInput" @keydown.capture="guardPageInput">
     <!-- Tier 1: 全局精简情境顶栏 (带返回键与当前页面状态) -->
     <GlobalNav v-if="!(store.activeNav === 'listening' && store.isWorkspaceActive && store.currentListeningPaper)" />
@@ -297,13 +298,32 @@ onMounted(async () => {
     <GlobalLookupModal />
     <UserAuthModal />
     <CustomSelectionPopover />
-    <WrongQuestionsModal v-if="store.showWrongQuestions && !store.isWorkspaceActive && !store.showWrongBatchModal" />
-    <WrongQuestionBatchModal v-if="store.showWrongBatchModal && !store.isWorkspaceActive" />
-    <WeaknessAnalysisModal v-if="store.showWeaknessAnalysisModal && !store.isWorkspaceActive && !store.showWrongQuestions && !store.showWrongBatchModal" />
+    <Teleport to="body">
+      <Transition name="panel-modal" mode="out-in" appear @before-enter="activateEnteringModal" @before-leave="deactivateLeavingModal">
+        <WrongQuestionBatchModal v-if="store.showWrongBatchModal && !store.isWorkspaceActive" />
+        <WrongQuestionsModal v-else-if="store.showWrongQuestions && !store.isWorkspaceActive" />
+        <WeaknessAnalysisModal v-else-if="store.showWeaknessAnalysisModal && !store.isWorkspaceActive" />
+      </Transition>
+    </Teleport>
   </div>
 </template>
 
 <style scoped>
+.page-fade-enter-active,
+.page-fade-leave-active {
+  transition: opacity 180ms cubic-bezier(0.2, 0, 0, 1), transform 180ms cubic-bezier(0.2, 0, 0, 1);
+  will-change: opacity, transform;
+  pointer-events: none;
+}
+.page-fade-enter-from { opacity: 0; transform: translateY(4px); }
+.page-fade-leave-to { opacity: 0; transform: translateY(0); }
+.page-fade-enter-to,
+.page-fade-leave-from { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .page-fade-enter-active, .page-fade-leave-active { transition: none; will-change: auto; }
+  .page-fade-enter-from, .page-fade-leave-to, .page-fade-enter-to, .page-fade-leave-from { opacity: 1; transform: none; }
+}
+
 .workspace-layout {
   display: flex;
   flex-direction: column;
@@ -345,17 +365,20 @@ onMounted(async () => {
 
 .bottom-navigation-enter-active,
 .bottom-navigation-leave-active {
-  transition: height 180ms ease, opacity 180ms ease;
+  transition: opacity 180ms ease, transform 180ms cubic-bezier(0.2, 0, 0, 1);
+  will-change: opacity, transform;
 }
 
 .bottom-navigation-enter-from,
 .bottom-navigation-leave-to {
-  height: 0;
   opacity: 0;
+  transform: translateY(8px);
   pointer-events: none;
 }
 
 .bottom-navigation-leave-active {
+  position: absolute;
+  inset: auto 0 0;
   pointer-events: none;
 }
 
@@ -363,7 +386,9 @@ onMounted(async () => {
   .bottom-navigation-enter-active,
   .bottom-navigation-leave-active {
     transition: none;
+    will-change: auto;
   }
+  .bottom-navigation-enter-from, .bottom-navigation-leave-to { transform: none; }
 }
 
 .main-split-viewport {
