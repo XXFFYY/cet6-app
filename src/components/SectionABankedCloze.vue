@@ -413,14 +413,21 @@ function onWordClick(letter:string){
   if(store.selectedBlankId!==null){store.fillBlank(store.selectedBlankId,letter);if(bankSheetMode.value==='peek')setBankSheetMode('half')}
 }
 const bankLookupId='word-bank-'+Math.random().toString(36).slice(2)
+function wordBankContext(item: { letter: string; word: string }) {
+  const correctBlank = sectionA.value?.blanks.find(blank => blank.answer === item.letter || blank.correct_word === item.word)
+  const sentence = correctBlank ? clozeParagraphs.value.flatMap(p => p.sentences)
+    .find(s => s.tokens.some(t => t.blankId === correctBlank.id)) : undefined
+  const contextSentence = sentence ? completeContextSentence(sentence.text) : ''
+  return {
+    contextSentence,
+    contextSource: contextSentence ? store.vocabularySourceContext(contextSentence, sentence?.sentenceId) : undefined
+  }
+}
 const wordPress=createLongPress((_event,target)=>{
   const item=sectionA.value?.word_bank.find(w=>w.letter===target.dataset.letter)
   if(!item)return
-  const correctBlank=sectionA.value?.blanks.find(blank=>blank.answer===item.letter || blank.correct_word===item.word)
-  const contextBlankId=correctBlank?.id
-  const r=target.getBoundingClientRect(),sentence=contextBlankId===undefined ? undefined : clozeParagraphs.value.flatMap(p=>p.sentences).find(s=>s.tokens.some(t=>t.blankId===contextBlankId))
-  const contextSentence=sentence ? completeContextSentence(sentence.text) : ''
-  triggerCustomSelection({instanceId:bankLookupId,text:item.word,contextSentence,contextSource:contextSentence ? store.vocabularySourceContext(contextSentence,sentence?.sentenceId) : undefined,rect:{top:r.top,bottom:r.bottom,left:r.left,right:r.right,width:r.width,height:r.height},canExpandLeft:false,canExpandRight:false,canShrinkLeft:false,canShrinkRight:false,onExpandLeft:()=>{},onExpandRight:()=>{},onShrinkLeft:()=>{},onShrinkRight:()=>{},onClear:()=>{}})
+  const r=target.getBoundingClientRect()
+  triggerCustomSelection({instanceId:bankLookupId,text:item.word,...wordBankContext(item),rect:{top:r.top,bottom:r.bottom,left:r.left,right:r.right,width:r.width,height:r.height},canExpandLeft:false,canExpandRight:false,canShrinkLeft:false,canShrinkRight:false,onExpandLeft:()=>{},onExpandRight:()=>{},onShrinkLeft:()=>{},onShrinkRight:()=>{},onClear:()=>{}})
 })
 onBeforeUnmount(()=>{wordPress.cancel();bankDragCleanup();clearTimeout(highlightTimer);if(customSelectionState.activeInstanceId===bankLookupId)dismissCustomSelection()})
 

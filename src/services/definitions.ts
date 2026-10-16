@@ -118,5 +118,7 @@ export function parseAIDefinitions(raw: string, hasContext: boolean) {
   if (!definitions.length) throw new Error('AI 未返回有效中文义项')
   const selectionSource: MeaningSelectionSource = hasContext && currentIndex >= 0 ? 'context' : 'default'
   if (currentIndex < 0) currentIndex = 0
-  return { definitions: definitions.map((item, index) => ({ ...item, isCurrent: index === currentIndex })), currentIndex, selectionSource }
+  const lemma = typeof parsed.lemma === 'string' && /^[a-z]+(?:[ '-][a-z]+)*$/i.test(parsed.lemma.trim())
+    ? parsed.lemma.trim().toLowerCase() : undefined
+  return { definitions: definitions.map((item, index) => ({ ...item, isCurrent: index === currentIndex })), currentIndex, selectionSource, ...(lemma ? { lemma } : {}) }
 }

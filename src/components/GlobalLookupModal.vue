@@ -13,6 +13,7 @@ async function confirmAddWord() {
   const context = store.globalLookupContext
   await saveWordToNotebook({
     word: word.toLowerCase(),
+    lemma: store.globalLookupLemma,
     sentence_context: store.globalLookupContext,
     contextSource: store.globalLookupContextSource,
     sense_zh: store.globalLookupSense || '划词收藏'

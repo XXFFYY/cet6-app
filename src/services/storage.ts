@@ -3,6 +3,7 @@ import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { UserAnswerRecord, VocabularyItem, VocabularySourceContext, WrongQuestionItem, WrongQuestionRetestRecord } from '../types/paper'
 import { questionMetadata, wrongQuestionId, optionLabel } from './questionMetadata'
 import { completeSectionAContext } from './sectionAContext'
+import { resolveWordLemma } from './wordLemma'
 import type { ShanbayBook, ShanbayProgress, ShanbayRating, ShanbayStudySession, ShanbayDailyState, StudyActionContext, VocabularyBookContext } from '../types/shanbay'
 import type { ConfusingWordResult } from '../types/confusingWords'
 import { normalizeConfusingWord, normalizeConfusingResult } from './confusingWordsValidation'
@@ -88,7 +89,7 @@ export function normalizeWordEntry(entry: WordEntry, now = Date.now()): WordEntr
   const addedAt = Number.isFinite(entry.added_at) ? entry.added_at : now
   return {
     ...entry,
-    lemma: entry.lemma || entry.word,
+    lemma: entry.lemma && entry.lemma.toLowerCase() !== entry.word.toLowerCase() ? entry.lemma : resolveWordLemma(entry.word),
     sentence_context: entry.sentence_context || '',
     sense_zh: entry.sense_zh || '',
     added_at: addedAt,

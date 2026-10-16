@@ -200,6 +200,7 @@ export const usePaperStore = defineStore('paper', {
     // 全局查词/划词弹窗状态
     globalLookupModal: false,
     globalLookupWord: '',
+    globalLookupLemma: undefined as string | undefined,
     globalLookupSense: '',
     globalLookupDefinitions: [] as DefinitionItem[],
     globalLookupSelectionSource: 'default' as MeaningSelectionSource,
@@ -1097,6 +1098,7 @@ export const usePaperStore = defineStore('paper', {
 
       // 本地大纲词典同步首屏展示，消除等待；后台异步请求 AI 语境
       const fastLocal = getFastLocalLookup(clean)
+      this.globalLookupLemma = fastLocal?.lemma
       if (fastLocal) {
         this.globalLookupLoading = false
         this.globalLookupDefinitions = fastLocal.definitions
@@ -1124,6 +1126,7 @@ export const usePaperStore = defineStore('paper', {
           this.globalLookupSense = ''
         } else {
           this.globalLookupError = false
+          this.globalLookupLemma = res.lemma || this.globalLookupLemma
           this.globalLookupDefinitions = res.definitions
           this.globalLookupSelectionSource = res.selectionSource
           this.globalLookupSense = currentDefinitionText(res.definitions, res.translation)

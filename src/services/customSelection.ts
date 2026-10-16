@@ -17,6 +17,7 @@ export interface PopoverRect {
 export interface CustomSelectionState {
   active: boolean
   text: string
+  lemma?: string
   contextSentence: string
   contextSource?: VocabularySourceContext
   rect: PopoverRect | null
@@ -49,6 +50,7 @@ export interface CustomSelectionState {
 export const customSelectionState = reactive<CustomSelectionState>({
   active: false,
   text: '',
+  lemma: undefined,
   contextSentence: '',
   rect: null,
 
@@ -126,6 +128,7 @@ export async function triggerCustomSelection(params: {
 
   // 若本地词库能立即命中，同步直出首屏释义，完全免除 3-5 秒等待感；后台继续并发 AI 语境匹配进行校准
   const fastLocal = getFastLocalLookup(clean)
+  customSelectionState.lemma = fastLocal?.lemma
   if (fastLocal) {
     customSelectionState.loading = false
     customSelectionState.translation = fastLocal.translation
@@ -160,6 +163,7 @@ async function queryCurrentSelection() {
     } else {
       customSelectionState.error = false
       customSelectionState.translation = res.translation
+      customSelectionState.lemma = res.lemma || customSelectionState.lemma
       customSelectionState.definitions = res.definitions
       customSelectionState.selectionSource = res.selectionSource
       customSelectionState.source = res.source === 'local' 
@@ -231,6 +235,7 @@ export function dismissCustomSelection() {
   customSelectionState.activeInstanceId = null
   customSelectionState.rect = null
   customSelectionState.text = ''
+  customSelectionState.lemma = undefined
   customSelectionState.contextSentence = ''
   customSelectionState.contextSource = undefined
   customSelectionState.definitions = []
@@ -267,6 +272,7 @@ export async function saveCurrentSelectionToNotebook() {
   try {
     await saveWordToNotebook({
       word: customSelectionState.text.toLowerCase(),
+      lemma: customSelectionState.lemma,
       sentence_context: customSelectionState.contextSentence,
       contextSource: customSelectionState.contextSource,
       sense_zh: currentDefinitionText(customSelectionState.definitions, customSelectionState.translation) || '自定义划词收藏'

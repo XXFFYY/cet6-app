@@ -225,8 +225,7 @@ onBeforeUnmount(() => {
                 <div v-for="faceRevealed in [false, true]" :key="String(faceRevealed)" class="review-card-face card-content" :class="{ 'review-card-back': faceRevealed }" :inert="revealed !== faceRevealed" :aria-hidden="revealed !== faceRevealed">
                   <p class="card-kicker">{{ mode === 'cloze' ? 'CONTEXT RECALL · 原句召回' : faceRevealed ? 'MEANING · 语境释义' : 'WORD IN CONTEXT · 真题语境' }}</p>
                   <div v-if="mode === 'flashcard' || faceRevealed || !hasTarget" class="recall-word-heading"><h3 class="recall-word" :class="{'selectable-text':faceRevealed}">{{ current.word }}</h3><button v-if="isSpeakableText(current.word)" class="word-audio-button" :aria-label="`播放 ${current.word} 发音`" title="单词发音" @click.stop="playCurrentWord"><Volume2 :size="21" /></button></div>
-                  <div v-if="mode === 'cloze' && hasTarget && !faceRevealed" class="meaning-hint"><span>词义提示</span><p>{{ current.sense_zh || '暂无释义，请根据原句回忆' }}</p></div>
-                  <div v-if="faceRevealed || !hasTarget" class="answer-panel">
+                  <div v-if="faceRevealed" class="answer-panel">
                     <p v-if="current.sense_zh" class="answer-meaning selectable-text">{{ current.sense_zh }}</p>
                     <p v-else class="answer-meaning selectable-text">暂无释义，可先结合原句记忆</p>
                     <dl class="word-details">
@@ -309,9 +308,6 @@ onBeforeUnmount(() => {
 .recall-context { font-family: var(--font-serif); font-size: 1.1875rem; line-height: 1.72; color: var(--study-label); white-space: pre-wrap; }
 .target-word { color: var(--study-link); font-weight: 700; background: var(--study-highlight); border-radius: 3px; }
 .cloze-blank { color: var(--study-link); font-weight: 700; letter-spacing: 1px; background: var(--study-highlight); padding: 0 4px; border-bottom: 1px solid rgba(194, 94, 64, .3); }
-.meaning-hint { margin-bottom: 22px; padding: 12px 14px; border-left: 2px solid var(--study-link); background: rgba(194, 94, 64, .04); }
-.meaning-hint span { font-size: 0.8125rem; color: var(--study-secondary-label); }
-.meaning-hint p { font-size: 1.0rem; line-height: 1.6; margin-top: 4px; }
 .answer-panel { border-bottom: 1px solid rgba(0, 0, 0, .06); margin-bottom: 20px; padding-bottom: 18px; }
 .answer-meaning { font-size: 1.1875rem; line-height: 1.65; font-weight: 600; }
 .word-details { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 14px; }

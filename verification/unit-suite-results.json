@@ -136,6 +136,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_vocab_card_and_bank.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_vocabulary_books.cjs",
     "passed": true
   },
@@ -149,6 +153,10 @@
   },
   {
     "test": "tests/unit/test_webaudio.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_word_lemma.cjs",
     "passed": true
   },
   {
