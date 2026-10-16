@@ -1,6 +1,18 @@
 import { localStudyDate, shanbayFrequency } from './shanbay'
 import type { ShanbayWord, ShanbayStudySession, ShanbayDailyState, ShanbayProgress, WordBreakdownVM, StudyExampleVM } from '../types/shanbay'
 
+export function estimateBookCompletion(unlearnedWords: number, dailyNewWords: number, now = Date.now()) {
+  if (!Number.isFinite(unlearnedWords) || unlearnedWords <= 0) return { days: 0, dateLabel: '', label: '已学完' }
+  if (!Number.isInteger(dailyNewWords) || dailyNewWords <= 0) throw new RangeError('每日新学词数必须是正整数')
+  const days = Math.ceil(unlearnedWords / dailyNewWords)
+  const today = new Date(now)
+  // Add local calendar days, rather than 24-hour intervals that drift across DST.
+  const target = new Date(today.getFullYear(), today.getMonth(), today.getDate() + days)
+  const month = target.getMonth() + 1, day = target.getDate()
+  const dateLabel = target.getFullYear() === today.getFullYear() ? `${month}月${day}日` : `${target.getFullYear()}/${month}/${day}`
+  return { days, dateLabel, label: `约 ${days} 天 (${dateLabel})` }
+}
+
 export function studySenses(word: ShanbayWord): WordBreakdownVM['senses'] {
   const hasExamFrequency=(shanbayFrequency(word) || 0)>0
   return word.senses.map(sense=>({pos:sense.pos.trim(),definition:sense.definition_cn,examFrequency:sense.ext_example_ids.length,isExamFrequent:hasExamFrequency ? sense.ext_example_ids.length>0 : Boolean(sense.is_key_sense)}))

@@ -2,14 +2,20 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue'
 import { Check, ChevronDown } from 'lucide-vue-next'
 import { calculateBatchSplit, type ShanbayStudyRatio } from '../services/shanbay'
+import { estimateBookCompletion } from '../services/shanbayStudyPresentation'
 
-const props = defineProps<{ batchSize: number; ratio: ShanbayStudyRatio; disabled: boolean }>()
+const props = withDefaults(defineProps<{ batchSize: number; ratio: ShanbayStudyRatio; disabled: boolean; unlearnedWords?: number }>(), { unlearnedWords: 0 })
 const emit = defineEmits<{ batch: [size: number]; ratio: [ratio: ShanbayStudyRatio] }>()
 const open = ref(false), trigger = ref<HTMLButtonElement | null>(null), panel = ref<HTMLElement | null>(null)
 const id = useId(), panelId = `batch-panel-${id}`, descriptionId = `batch-description-${id}`
 const placement = ref({ top: '12px', left: '12px', width: '250px' })
 const ratios: ShanbayStudyRatio[] = ['1:2', '1:3', '1:4'], sizes = [10, 15, 20, 30, 40]
 const split = computed(() => calculateBatchSplit(props.batchSize, props.ratio))
+const today = ref(Date.now())
+const options = computed(() => sizes.map(size => ({
+  size, review: calculateBatchSplit(size, props.ratio).review,
+  completion: estimateBookCompletion(props.unlearnedWords, size, today.value)
+})))
 let observer: ResizeObserver | undefined
 watch(panel, node => { observer?.disconnect(); if (node) { observer = new ResizeObserver(position); observer.observe(node) } })
 
@@ -24,6 +30,7 @@ function position() {
 async function toggle() {
   if (props.disabled) return
   if (open.value) { close(true); return }
+  today.value = Date.now()
   open.value = true; await nextTick(); position(); await nextTick()
   panel.value?.querySelector<HTMLButtonElement>('[role="radio"][aria-checked="true"]')?.focus({ preventScroll: true })
 }
@@ -69,7 +76,8 @@ onBeforeUnmount(() => {
     <Teleport to="body">
       <section v-if="open" :id="panelId" ref="panel" class="shanbay-batch-popover study-theme" data-testid="batch-setting-panel" role="dialog" aria-label="学习批次设置" :aria-busy="disabled" :style="placement">
         <div role="radiogroup" aria-label="新学 : 复习 比例" class="ratio-section"><div class="ratio-chips"><button type="button" v-for="(value, index) in ratios" :key="value" role="radio" :aria-label="`新学与复习 ${value}${value==='1:3'?' 推荐':''}`" :aria-checked="ratio===value" :aria-disabled="disabled" :tabindex="ratio===value?0:-1" @click="chooseRatio(value)" @keydown="navigate($event,'ratio',index)"><strong>{{ value }}</strong><small v-if="value==='1:3'">推荐</small></button></div></div>
-        <div role="listbox" aria-label="每组词数" class="batch-options"><button type="button" v-for="(size,index) in sizes" :key="size" role="option" :aria-selected="batchSize===size" :aria-disabled="disabled" :tabindex="batchSize===size?0:-1" @click="chooseBatch(size)" @keydown="navigate($event,'batch',index)"><strong>{{ size }} 词</strong><span>新 {{ size }} · 复 {{ calculateBatchSplit(size,ratio).review }}</span><Check :size="14" aria-hidden="true" :class="{ 'check-hidden': batchSize!==size }" /></button></div>
+        <div role="listbox" aria-label="每组词数" class="batch-options"><button type="button" v-for="({size,review,completion},index) in options" :key="size" role="option" :aria-selected="batchSize===size" :aria-disabled="disabled" :tabindex="batchSize===size?0:-1" @click="chooseBatch(size)" @keydown="navigate($event,'batch',index)"><strong>{{ size }} 词</strong><span class="batch-option-details"><span>新 {{ size }} · 复 {{ review }}</span><span class="batch-estimate">{{ completion.label }}</span></span><Check :size="14" aria-hidden="true" :class="{ 'check-hidden': batchSize!==size }" /></button></div>
+        <p v-if="unlearnedWords > 0" class="completion-note">剩余 {{ unlearnedWords }} 词 · 按每天新学估算</p>
       </section>
     </Teleport>
   </div>
@@ -82,7 +90,7 @@ onBeforeUnmount(() => {
 .shanbay-batch-popover{position:fixed;z-index:180;padding:8px;border:1px solid var(--study-border);border-radius:12px;background:var(--study-surface);box-shadow:0 4px 16px rgba(0,0,0,.08);max-height:calc(100dvh - 24px - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;}
 .ratio-section{margin-bottom:6px;}.ratio-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:2px;border-radius:8px;background:var(--study-surface-2);}.ratio-chips button{min-height:28px;min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px;padding:3px 4px;border:1px solid transparent;border-radius:6px;background:transparent;color:var(--study-secondary-label);font-size:.75rem;line-height:1.5;}.ratio-chips strong{font-weight:600;}.ratio-chips small{font-size:.5625rem;line-height:1.5;color:var(--study-link);}
 .ratio-chips [aria-checked="true"]{border-color:var(--study-border);background:var(--study-card);color:var(--study-link);box-shadow:0 1px 2px rgba(28,25,23,.04);}
-.batch-options{display:grid;gap:0;}.batch-options button{display:grid;grid-template-columns:auto minmax(0,1fr) 14px;align-items:center;gap:6px;min-height:34px;width:100%;padding:5px 8px;border:0;border-radius:7px;background:transparent;color:var(--study-label);text-align:left;}.batch-options strong{font-size:.8125rem;line-height:1.5;font-weight:600;}.batch-options span{font-size:.6875rem;line-height:1.5;text-align:right;color:var(--study-tertiary-label);overflow-wrap:anywhere;}.batch-options [aria-selected="true"]{background:var(--study-again-fill);color:var(--study-link);}.check-hidden{visibility:hidden;}
+.batch-options{display:grid;gap:0;}.batch-options button{display:grid;grid-template-columns:auto minmax(0,1fr) 14px;align-items:center;gap:6px;min-height:44px;width:100%;padding:5px 8px;border:0;border-radius:7px;background:transparent;color:var(--study-label);text-align:left;}.batch-options strong{font-size:.8125rem;line-height:1.5;font-weight:600;}.batch-options span{font-size:.6875rem;line-height:1.5;text-align:right;color:var(--study-tertiary-label);overflow-wrap:anywhere;}.batch-option-details{display:grid;gap:1px;min-width:0;}.batch-option-details>span{white-space:nowrap;}.completion-note{margin:6px 8px 2px;font-size:.6875rem;line-height:1.5;color:var(--study-secondary-label);}.batch-options [aria-selected="true"]{background:var(--study-again-fill);color:var(--study-link);}.check-hidden{visibility:hidden;}
 [aria-disabled="true"]{opacity:.6;cursor:wait;}button:active:not([aria-disabled="true"]){transform:scale(.985);}
 @media(prefers-reduced-motion:no-preference){.batch-trigger>svg{transition:transform .16s ease;}button{transition:background .16s ease;}}
 </style>

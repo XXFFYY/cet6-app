@@ -16,6 +16,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_batch_completion.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_checkin_and_resume.cjs",
     "passed": true
   },
