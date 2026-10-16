@@ -7,7 +7,7 @@ APP = Path(__file__).resolve().parents[1]
 DATA = Path('/home/ubuntu/cet6-data')
 SITE = Path('/home/ubuntu/.hermes-personal/briefing-site/public/files')
 NAMES = ['cet6-app.html', 'cet6-master-workspace.html', 'cet6-master-demo.html']
-ICON_NAMES = ['cet6-icon.svg', 'apple-touch-icon.png', 'cet6-icon-192.png', 'cet6-icon-512.png']
+ICON_NAMES = ['cet6-icon.svg', 'apple-touch-icon.png', 'cet6-icon-192.png', 'cet6-icon-512.png', 'sw.js', 'cet6-manifest.json']
 DATA_NAMES = ['shanbay_cet6_core_1854.json', 'book_cet6_lianlian_6731.json', 'book_cet6_xdf_luanxu_4264.json', 'book_cet6_shanguo_5422.json']
 
 def main():
@@ -30,6 +30,9 @@ def main():
         temporary.write_bytes(content)
         temporary.chmod(0o644)
         os.replace(temporary, target)
+        if name in ('sw.js', 'cet6-manifest.json'):
+            root_target = SITE.parent / name
+            shutil.copy2(target, root_target)
         asset_digest = hashlib.sha256(content).hexdigest()
         assert hashlib.sha256(target.read_bytes()).hexdigest() == asset_digest
         assets.append({'path': str(target), 'sha256': asset_digest, 'bytes': len(content)})

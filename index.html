@@ -13,6 +13,15 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=7db7e77d9811" />
     <link rel="apple-touch-icon-precomposed" href="./apple-touch-icon.png?v=7db7e77d9811" />
     <link rel="icon" type="image/png" sizes="192x192" href="./cet6-icon-192.png?v=7db7e77d9811" />
+    <link rel="manifest" href="./cet6-manifest.json" />
+    <!-- Service Worker 离线优先与秒开引擎注册 -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('./sw.js', { scope: './' }).catch(function() {});
+        });
+      }
+    </script>
     <style>
       /* 开屏过渡遮罩样式 (极速毫秒级直出) */
       #splash-screen {
