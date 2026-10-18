@@ -1,9 +1,10 @@
 // 所有 AI 功能固定使用同一个上游模型，端点故障时也不切换模型。
 export const CPA_MODEL = 'gemini-3.8-flash-high'
-export const CPA_API_KEY = '<REDACTED>'
+// 默认留空：由服务端 8080 反代在缺少 Authorization 时静默注入本地凭证（BYOK 时可填入自有 Key）。
+export const CPA_API_KEY = ''
 export const CPA_TIMEOUT_MS = 25_000
-export const CPA_HEADERS = {
-  Authorization: `Bearer ${CPA_API_KEY}`,
+export const CPA_HEADERS: Record<string, string> = {
+  ...(CPA_API_KEY ? { Authorization: `Bearer ${CPA_API_KEY}` } : {}),
   'Content-Type': 'application/json'
 }
 
@@ -42,11 +43,7 @@ export class CPARequestError extends Error {
 }
 
 export async function requestCPA(options: CPARequestOptions): Promise<string> {
-  const host = typeof window !== 'undefined' ? (window.location.hostname || '82.157.95.75') : '82.157.95.75'
-  const endpoints = [
-    '/api/cpa/v1/chat/completions',
-    `http://${host}:8317/v1/chat/completions`
-  ]
+  const endpoints = ['/api/cpa/v1/chat/completions']
   const body = JSON.stringify(createCPAPayload(options))
   const timeoutMs = options.timeoutMs !== undefined && Number.isFinite(options.timeoutMs) && options.timeoutMs > 0
     ? options.timeoutMs : CPA_TIMEOUT_MS
@@ -54,7 +51,7 @@ export async function requestCPA(options: CPARequestOptions): Promise<string> {
   let isTimeout = false
 
   for (const endpoint of endpoints) {
-    // 每个端点独立计时，超时后的直连后备请求不能复用已取消的信号。
+    // 每个端点独立计时，避免复用已取消的信号。
     const controller = new AbortController()
     const timeoutId = setTimeout(() => controller.abort(), timeoutMs)
     try {

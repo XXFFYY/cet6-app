@@ -49,8 +49,8 @@ const checks=[];
     let attempts=0;console.error=()=>{};
     global.fetch=(endpoint,init)=>new Promise((resolve,reject)=>{attempts++;init.signal.addEventListener('abort',()=>reject(new Error('aborted')),{once:true});});
     await assert.rejects(requestCPA({messages:[{role:'user',content:'timeout'}],timeoutMs:15}),e=>e instanceof CPARequestError&&e.isTimeout&&e.message.includes('0.015 秒'));
-    assert.equal(attempts,2);assert.deepEqual(timeLimits.slice(-2),[15,15]);assert.equal(cleared.length,4);
-    checks.push('Configured timeout aborts each endpoint independently and reports the effective limit');
+    assert.equal(attempts,1);assert.deepEqual(timeLimits.slice(-1),[15]);assert.equal(cleared.length,3);
+    checks.push('Configured timeout aborts the single proxy endpoint and reports the effective limit');
     console.log(JSON.stringify({passed:checks.length,checks},null,2));
   } finally {global.fetch=globals.fetch;global.localStorage=globals.localStorage;global.setTimeout=globals.setTimeout;global.clearTimeout=globals.clearTimeout;console.error=globals.error;}
 })().catch(error=>{console.error(error);process.exitCode=1;});

@@ -144,6 +144,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_study_merge_tombstone.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_study_p4.cjs",
     "passed": true
   },
