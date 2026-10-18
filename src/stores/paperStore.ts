@@ -1170,26 +1170,32 @@ export const usePaperStore = defineStore('paper', {
           // 构造标准段落数据结构，兼容 ReadingPane.vue
           const rawParagraphs = readingParagraphs(p)
           
+          // 静态译文（Level 0 内容包）：sentences_zh[段落][句子] 与分句结果按索引对齐，paragraphs_zh[段落] 为可选整段译文
+          const staticSentZh: unknown[] = Array.isArray(p.sentences_zh) ? p.sentences_zh : []
+          const staticParaZh: unknown[] = Array.isArray(p.paragraphs_zh) ? p.paragraphs_zh : []
           let globalSentIdx = 0
           const paragraphs = rawParagraphs.map((paraText: string, pIdx: number) => {
             // 清理段落内多余的换行与连续空白，并按句末标点分句
             const normalizedPara = paraText.replace(/[\r\n]+/g, ' ').replace(/\s+/g, ' ').trim()
             const rawSents = normalizedPara.split(/(?<=[.?!][”\"]?)\s+/).filter(Boolean)
-            const sentences = rawSents.map((st: string) => {
+            // 句数与静态译文不一致时视为错位，整段放弃静态译文，避免译文张冠李戴
+            const paraSentZh = staticSentZh[pIdx]
+            const sentZh: string[] = Array.isArray(paraSentZh) && paraSentZh.length === rawSents.length ? paraSentZh : []
+            const sentences = rawSents.map((st: string, sIdx: number) => {
               const cleanSentenceText = st.replace(/[\r\n]+/g, ' ').replace(/\s+/g, ' ').trim()
               if (!cleanSentenceText) return null
               globalSentIdx++
               return {
                 sentence_id: `${paperId}_p${idx + 1}_s${globalSentIdx}`,
                 text: cleanSentenceText,
-                translation_zh: '',
+                translation_zh: typeof sentZh[sIdx] === 'string' ? sentZh[sIdx] : '',
                 speaker: null,
                 core_tokens: []
               }
             }).filter(Boolean) as any[]
             return {
               paragraph_id: `${paperId}_p${idx + 1}_para${pIdx + 1}`,
-              translation_zh: '',
+              translation_zh: typeof staticParaZh[pIdx] === 'string' ? staticParaZh[pIdx] as string : '',
               sentences: sentences
             }
           })

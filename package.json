@@ -10,6 +10,7 @@
     "test:review": "node scripts/test_ebbinghaus.cjs && node scripts/test_speech.cjs",
     "verify:review": "node scripts/verify_vocabulary_review.cjs",
     "verify:immersion": "node scripts/verify_immersion_flow.cjs",
+    "verify:offline-translation": "node scripts/verify_offline_translation_sample.cjs",
     "verify:p0": "node scripts/verify_p0_consistency.cjs",
     "verify:p1": "node scripts/verify_p1_task_flow.cjs",
     "verify:p2": "node scripts/verify_p2_context_loop.cjs",
