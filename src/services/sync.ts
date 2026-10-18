@@ -1,7 +1,7 @@
 import { readonly, ref } from 'vue'
 import { getDB, STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, getActiveStorageUser, getStorageGeneration, STORAGE_USER_CHANGING_EVENT, STUDY_DATA_IMPORTED_EVENT } from './storage'
 import { apiRequest, AUTH_CHANGED_EVENT, currentUser, getAuthToken } from './auth'
-import { emptyStudyData, isStudySetting, mergeStudyData, type StudyData } from './studyMerge'
+import { emptyStudyData, isStudySetting, mergeStudyData, TOMBSTONE_PREFIX, type StudyData } from './studyMerge'
 export { mergeStudyData } from './studyMerge'
 export type { StudyData } from './studyMerge'
 const state = ref<'idle' | 'syncing' | 'synced' | 'error'>('idle'), syncedAt = ref<number | null>(null), error = ref('')
@@ -14,6 +14,7 @@ function readSnapshot(tx: any): Promise<StudyData> {
     keys.forEach((key: string, i: number) => {
       if (isStudySetting(key)) data.settings[key] = values[i]
       if (key.startsWith('_sync:timestamp:')) data.settings_updated_at[key.slice(16)] = values[i]
+      if (key.startsWith(TOMBSTONE_PREFIX) && Number.isFinite(values[i]) && values[i] > 0) data.tombstones![key.slice(TOMBSTONE_PREFIX.length)] = values[i]
     })
     return data
   })
@@ -44,6 +45,12 @@ export async function importAndMergeStudyData(remoteData: Partial<StudyData>, st
       if (JSON.stringify(local.settings[key]) !== JSON.stringify(value)) writes.push(tx.objectStore('settings').put(value, key))
       if ((local.settings_updated_at[key] || 0) !== (merged.settings_updated_at[key] || 0)) writes.push(tx.objectStore('settings').put(merged.settings_updated_at[key] || 0, `_sync:timestamp:${key}`))
     }
+    // Tombstones win over local copies: physically remove anything the merge dropped.
+    for (const [store, key] of [['vocabulary','word'], ['attempts','attempt_id']] as const) {
+      const kept = new Set(merged[store].map(value => value[key]))
+      for (const value of local[store]) if (!kept.has(value[key])) writes.push(tx.objectStore(store).delete(value[key]))
+    }
+    for (const [id, deletedAt] of Object.entries(merged.tombstones || {})) if ((local.tombstones?.[id] || 0) !== deletedAt) writes.push(tx.objectStore('settings').put(deletedAt, TOMBSTONE_PREFIX + id))
     await Promise.all(writes)
     if (!current()) { tx.abort(); await tx.done.catch(() => {}); return }
     await tx.done

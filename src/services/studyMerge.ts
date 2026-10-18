@@ -4,8 +4,11 @@ export interface StudyData {
   attempts: Record<string, any>[]
   settings: Record<string, any>
   settings_updated_at: Record<string, number>
+  /** `${store}:${id}` -> deleted_at (ms). A record survives only if it was updated after its tombstone. */
+  tombstones?: Record<string, number>
 }
-export const emptyStudyData = (): StudyData => ({ vocabulary: [], attempts: [], settings: {}, settings_updated_at: {} })
+export const emptyStudyData = (): StudyData => ({ vocabulary: [], attempts: [], settings: {}, settings_updated_at: {}, tombstones: {} })
+export const TOMBSTONE_PREFIX = '_sync:tombstone:'
 export const isStudySetting = (key: string) => !/^_sync:|token|password|secret|api.?key/i.test(key) && /^(shanbay:|dashboard:|study-duration:|studyDuration$|reviewed_questions$|wrong_question_retests$|daily[_:-]|goal|target)/.test(key)
 export function recordTime(value: any): number {
   if (!value || typeof value !== 'object') return 0
@@ -34,12 +37,15 @@ function mergeValue(key: string, a: any, b: any, ta = 0, tb = 0): any {
   return (tb || recordTime(b)) > (ta || recordTime(a)) ? b : a
 }
 export function mergeStudyData(local: Partial<StudyData>, remote: Partial<StudyData>): StudyData {
-  const result = emptyStudyData()
+  const result = emptyStudyData(), tombstones = result.tombstones!
+  for (const source of [local.tombstones, remote.tombstones]) for (const [id, at] of Object.entries(source || {})) if (Number.isFinite(at) && at > 0) tombstones[id] = Math.max(tombstones[id] || 0, at)
   for (const [store, key] of [['vocabulary','word'], ['attempts','attempt_id']] as const) {
     const normalize = (v: Record<string, any>): Record<string, any> => store === 'vocabulary' ? {...v, stage: v.stage || 0, review_count: v.review_count || 0} : {...v, answers: v.answers || {}}
-    const records = new Map((local[store] || []).map(v => [v[key], normalize(v)]))
+    // Records not updated after their tombstone are deleted, from either side, before they can contribute fields.
+    const alive = (v: Record<string, any>) => !(tombstones[`${store}:${v[key]}`] >= recordTime(v))
+    const records = new Map((local[store] || []).filter(alive).map(v => [v[key], normalize(v)]))
     for (const value of remote[store] || []) {
-      if (!value || typeof value[key] !== 'string') continue
+      if (!value || typeof value[key] !== 'string' || !alive(value)) continue
       const old = records.get(value[key])
       if (!old) { records.set(value[key], normalize(value)); continue }
       const merged = {...old, ...value, ...(recordTime(value) > recordTime(old) ? value : old)}

@@ -148,11 +148,22 @@ def merge_value(key, a, b, ta=0, tb=0):
 
 def merge_data(a, b):
     result = {}
+    tombstones = {}
+    for source in (a.get('tombstones'), b.get('tombstones')):
+        for tombstone_id, deleted_at in (source or {}).items():
+            if isinstance(deleted_at, (int, float)) and not isinstance(deleted_at, bool) and deleted_at > 0:
+                tombstones[tombstone_id] = max(tombstones.get(tombstone_id, 0), deleted_at)
     for store, key in [('vocabulary', 'word'), ('attempts', 'attempt_id')]:
         def normalize(v):
             return {**v, 'stage': v.get('stage', 0), 'review_count': v.get('review_count', 0)} if store == 'vocabulary' else {**v, 'answers': v.get('answers', {})}
-        records = {v[key]: normalize(v) for v in a.get(store, [])}
+        # Records not updated after their tombstone are deleted, from either side, before they can contribute fields.
+        def alive(v):
+            deleted_at = tombstones.get(f'{store}:{v[key]}', 0)
+            return not deleted_at or timestamp(v) > deleted_at
+        records = {v[key]: normalize(v) for v in a.get(store, []) if alive(v)}
         for value in b.get(store, []):
+            if not alive(value):
+                continue
             old = records.get(value[key])
             if not old:
                 records[value[key]] = normalize(value)
@@ -173,11 +184,12 @@ def merge_data(a, b):
     ma, mb = a.get('settings_updated_at', {}), b.get('settings_updated_at', {})
     result['settings'] = {k: merge_value(k, sa.get(k), sb.get(k), ma.get(k, 0), mb.get(k, 0)) for k in sa.keys() | sb.keys()}
     result['settings_updated_at'] = {k: max(ma.get(k, 0), mb.get(k, 0)) for k in result['settings']}
+    result['tombstones'] = tombstones
     return result
 
 
 def valid_data(data):
-    if not isinstance(data, dict) or set(data) - {'vocabulary', 'attempts', 'settings', 'settings_updated_at'}:
+    if not isinstance(data, dict) or set(data) - {'vocabulary', 'attempts', 'settings', 'settings_updated_at', 'tombstones'}:
         return False
     for store, key in [('vocabulary', 'word'), ('attempts', 'attempt_id')]:
         values = data.get(store, [])
@@ -196,6 +208,14 @@ def valid_data(data):
         return False
     if any(not isinstance(v, (int, float)) or isinstance(v, bool) or not 0 <= v <= time.time()*1000+300000 for v in data.get('settings_updated_at', {}).values()):
         return False
+    tombstones = data.get('tombstones', {})
+    if not isinstance(tombstones, dict) or len(tombstones) > 100000:
+        return False
+    for tombstone_id, deleted_at in tombstones.items():
+        if not isinstance(tombstone_id, str) or not tombstone_id.startswith(('vocabulary:', 'attempts:')) or len(tombstone_id) > 520:
+            return False
+        if not isinstance(deleted_at, (int, float)) or isinstance(deleted_at, bool) or not 0 < deleted_at <= time.time()*1000+300000:
+            return False
     # Validate shape-sensitive merge fields before entering a write transaction.
     for key, value in data.get('settings', {}).items():
         if key.startswith('_sync:') or re.search(r'token|password|secret|api.?key', key, re.I):

@@ -1,4 +1,5 @@
 import { trackStudyDatabase } from './storageTracking'
+import { TOMBSTONE_PREFIX } from './studyMerge'
 import { prepareShanbayAdvance, applyShanbayThreePassRating, isShanbaySessionComplete, normalizeShanbayDaily, normalizeShanbayProgress, settleShanbayProgress, validShanbayProgress, seedShanbayInitialProgress, localStudyDate, shanbaySessionDate, expiredShanbaySession, normalizeShanbaySession, shanbaySessionWordKind } from './shanbay'
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { UserAnswerRecord, VocabularyItem, VocabularySourceContext, WrongQuestionItem, WrongQuestionRetestRecord } from '../types/paper'
@@ -352,8 +353,8 @@ export function getDB(tracked = true) {
 }
 
 export async function clearAttempt(attemptId: string) {
-  const db = await getDB()
-  await db.delete('attempts', attemptId)
+  const db = await getDB(), tx = db.transaction(['attempts', 'settings'], 'readwrite')
+  await Promise.all([tx.objectStore('attempts').delete(attemptId), tx.objectStore('settings').put(Date.now(), `${TOMBSTONE_PREFIX}attempts:${attemptId}`), tx.done])
   notifyAttemptsChanged()
 }
 
@@ -779,14 +780,15 @@ export async function saveShanbayPresentation(bookId: string, context: StudyActi
 }
 
 export async function clearAllVocabulary() {
-  const db = await getDB()
-  await db.clear('vocabulary')
+  const db = await getDB(), tx = db.transaction(['vocabulary', 'settings'], 'readwrite')
+  const words = await tx.objectStore('vocabulary').getAllKeys(), deletedAt = Date.now()
+  await Promise.all([...words.map(word => tx.objectStore('settings').put(deletedAt, `${TOMBSTONE_PREFIX}vocabulary:${word}`)), tx.objectStore('vocabulary').clear(), tx.done])
   notifyVocabularyChanged()
 }
 
 export async function removeWordFromNotebook(word: string) {
-  const db = await getDB()
-  await db.delete('vocabulary', word)
+  const db = await getDB(), tx = db.transaction(['vocabulary', 'settings'], 'readwrite')
+  await Promise.all([tx.objectStore('vocabulary').delete(word), tx.objectStore('settings').put(Date.now(), `${TOMBSTONE_PREFIX}vocabulary:${word}`), tx.done])
   notifyVocabularyChanged()
 }
 

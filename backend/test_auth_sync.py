@@ -330,5 +330,35 @@ class AuthSyncTest(unittest.TestCase):
         self.assertEqual(self.request('/api/sync/push', token=token, raw='{"data":NaN}')[0], 400)
         self.assertEqual(self.request('/api/sync/pull', token=token)[1]['data'], data)
 
+    def test_sync_tombstones_delete_and_recreate(self):
+        token = self.register()['token']
+        now = int(time.time()*1000)
+        push = lambda data: self.assertEqual(self.request('/api/sync/push', {'data': data}, token)[0], 200)
+        pull = lambda: self.request('/api/sync/pull', token=token)[1]['data']
+        push({'vocabulary':[{'word':'abandon','stage':2,'updated_at':now-5000},{'word':'keep','updated_at':now-5000}], 'attempts':[{'attempt_id':'ab_x','start_time':now-5000,'answers':{}}]})
+        # Deleting on one device removes the cloud copies and is persisted/pulled as a tombstone.
+        push({'tombstones':{'vocabulary:abandon':now-1000,'attempts:ab_x':now-1000}})
+        data = pull()
+        self.assertEqual([v['word'] for v in data['vocabulary']], ['keep'])
+        self.assertEqual(data['attempts'], [])
+        self.assertEqual(data['tombstones'], {'vocabulary:abandon':now-1000,'attempts:ab_x':now-1000})
+        # A stale device cannot resurrect them, and older tombstones never lower a newer one.
+        push({'vocabulary':[{'word':'abandon','stage':9,'updated_at':now-5000}], 'attempts':[{'attempt_id':'ab_x','start_time':now-5000,'answers':{}}], 'tombstones':{'vocabulary:abandon':now-4000}})
+        data = pull()
+        self.assertEqual([v['word'] for v in data['vocabulary']], ['keep'])
+        self.assertEqual(data['attempts'], [])
+        self.assertEqual(data['tombstones']['vocabulary:abandon'], now-1000)
+        # Re-creating after the deletion keeps the new record without inheriting stale fields.
+        push({'vocabulary':[{'word':'abandon','stage':0,'updated_at':now}], 'attempts':[{'attempt_id':'ab_x','start_time':now,'answers':{}}]})
+        data = pull()
+        self.assertEqual({v['word']: v['stage'] for v in data['vocabulary']}, {'abandon':0, 'keep':0})
+        self.assertEqual([a['attempt_id'] for a in data['attempts']], ['ab_x'])
+        self.assertEqual(pull(), data)
+        # Malformed tombstones are rejected atomically.
+        for invalid in ({'tombstones':[]}, {'tombstones':{'vocabulary:x':'1'}}, {'tombstones':{'vocabulary:x':0}}, {'tombstones':{'vocabulary:x':True}}, {'tombstones':{'vocabulary:x':now*10}}, {'tombstones':{'other:x':1}}, {'tombstones':{'vocabulary:'+'x'*600:1}}):
+            with self.subTest(invalid=invalid):
+                self.assertEqual(self.request('/api/sync/push', {'data':invalid}, token)[0], 400)
+        self.assertEqual(pull(), data)
+
 if __name__ == '__main__':
     unittest.main()
