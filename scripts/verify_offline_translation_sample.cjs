@@ -99,15 +99,14 @@ function checkNumbers(en, zh, id) {
   assert.ok(!flat.some(s => /^(U\.|S\.|K\.)$/.test(s.text)), '不应存在单字母缩写碎片句');
   console.log('✓ 关键数字与专名抽查通过');
 
-  // 兼容性：未注水试卷保持 translation_zh 为空、结构不变
+  // 兼容性：其他试卷已全量注水（见 verify_all_offline_translations.cjs），此处只确认结构未受损
   for (const id of ['cet6_2016-06_01', 'cet6_2026-06_02']) {
     const old = await load(id);
     const sents = old.units.flatMap(u => u.paragraphs.flatMap(p => p.sentences));
     assert.ok(sents.length > 0, `${id} 无句子`);
-    assert.ok(sents.every(s => s.translation_zh === ''), `${id}: 未注水试卷不应出现译文`);
     assert.ok(old.units.every(u => u.questions.length > 0 && u.questions.every(q => q.options.length === 4 && q.answer_option_id)), `${id}: 题目结构受损`);
   }
-  console.log('✓ 未注水试卷向后兼容（translation_zh 仍为空，题目结构不变）');
+  console.log('✓ 其他试卷题目结构完整');
 
   // 判分相关字段不受影响：答案 ID 指向存在的选项
   for (const q of paper.units.flatMap(u => u.questions)) {
