@@ -22,6 +22,7 @@ import allPapersBundle from '../assets/all_papers_bundle.json'
 import allListeningBundle from '../assets/all_listening_bundle.json'
 import allSectionsABBundle from '../assets/all_sections_ab_bundle.json'
 import { readingParagraphs } from '../services/readingParagraphs'
+import { splitIntoSentences } from '../services/sentences'
 import { lookupWordOrPhrase, currentDefinitionText, getFastLocalLookup, type DefinitionItem, type MeaningSelectionSource } from '../services/dictionary'
 
 let globalLookupQueryId = 0
@@ -1177,7 +1178,7 @@ export const usePaperStore = defineStore('paper', {
           const paragraphs = rawParagraphs.map((paraText: string, pIdx: number) => {
             // 清理段落内多余的换行与连续空白，并按句末标点分句
             const normalizedPara = paraText.replace(/[\r\n]+/g, ' ').replace(/\s+/g, ' ').trim()
-            const rawSents = normalizedPara.split(/(?<=[.?!][”\"]?)\s+/).filter(Boolean)
+            const rawSents = splitIntoSentences(normalizedPara)
             // 句数与静态译文不一致时视为错位，整段放弃静态译文，避免译文张冠李戴
             const paraSentZh = staticSentZh[pIdx]
             const sentZh: string[] = Array.isArray(paraSentZh) && paraSentZh.length === rawSents.length ? paraSentZh : []

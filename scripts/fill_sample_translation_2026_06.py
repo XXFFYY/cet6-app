@@ -6,8 +6,8 @@ Schema（向后兼容，缺省即沿用旧行为）：
   passage.paragraphs_zh[段落索引]          -> 可选整段译文（填写后 ReadingPane 优先显示整段）
 
 译文以 (英文原句, 中文译文) 成对内置；注水时逐句校验英文与 bundle 分句结果完全一致，
-不一致即中止，杜绝错位。分句逻辑与 src/stores/paperStore.ts 严格一致。
-说明：分句正则会把 "U. S." / "U. K." 拆成碎片，碎片句按语序拆分翻译，连读通顺。
+不一致即中止，杜绝错位。分句逻辑与 src/services/sentences.ts 严格一致。
+说明：分句使用带缩写保护的 splitIntoSentences，"U. S." / "U. K." / "Mr." 等不再被拆成碎片。
 
 用法：python3 -I scripts/fill_sample_translation_2026_06.py [--check]
 """
@@ -18,9 +18,6 @@ from pathlib import Path
 
 PAPER_ID = 'cet6_2026-06_01'
 BUNDLE = Path(__file__).resolve().parent.parent / 'src' / 'assets' / 'all_papers_bundle.json'
-
-# JS: /(?<=[.?!][”\"]?)\s+/ —— Python 不支持变长后行断言，拆成等价的两个定长分支
-SPLIT_RE = re.compile(r'(?:(?<=[.?!])|(?<=[.?!][”"]))\s+')
 
 # 每篇 -> 每段 -> [(英文原句, 中文译文)]
 TRANSLATIONS = [
@@ -102,26 +99,16 @@ TRANSLATIONS = [
              "我们发现，2019年，全球最大的跨国企业将其在其他国家所赚利润的37%——9690亿美元——转移到了避税天堂。"),
             ("The figure was less than 2% in the 1970s.",
              "这一比例在20世纪70年代还不到2%。"),
-            # "U. S." 被分句碎片化：以下三段连读为完整一句
-            ("The main reasons for the large increase were the growth of the tax avoidance industry in the 1980s and U.",
-             "这一大幅增长的主要原因是20世纪80年代避税产业的发展，以及"),
-            ("S.",
-             "美国"),
-            ("policies that made it easier to shift profits from high-tax countries to tax havens.",
-             "的政策使得利润更容易从高税率国家转移到避税天堂。"),
+            ("The main reasons for the large increase were the growth of the tax avoidance industry in the 1980s and U. S. policies that made it easier to shift profits from high-tax countries to tax havens.",
+             "这一大幅增长的主要原因是20世纪80年代避税产业的发展，以及美国那些使利润更容易从高税率国家转移到避税天堂的政策。"),
         ],
         [
             ("We estimate that the amount of corporate taxes lost as a result reached 10% of total corporate revenue in 2019, up from less than 0.1% in the 1970s.",
              "我们估计，由此损失的企业税额在2019年达到企业总收入的10%，而20世纪70年代还不足0.1%。"),
             ("In 2019, the total government tax loss globally was $250 billion.",
              "2019年，全球政府税收损失总额为2500亿美元。"),
-            # "U. S. ... U. K. and Germany." 被分句碎片化：连读为“仅美国跨国公司就占了其中约一半，其次是英国和德国。”
-            ("U.", "仅"),
-            ("S.", "美国"),
-            ("multinational corporations alone accounted for about half of that, followed by the U.",
-             "跨国公司就占了其中约一半，其次是"),
-            ("K.", "英国"),
-            ("and Germany.", "和德国。"),
+            ("U. S. multinational corporations alone accounted for about half of that, followed by the U. K. and Germany.",
+             "仅美国跨国公司就占了其中约一半，其次是英国和德国。"),
         ],
         [
             ("How do policymakers fix this?",
@@ -140,16 +127,10 @@ TRANSLATIONS = [
              "如果各国能够就全球最低企业税率（比如说20%）达成一致，利润转移问题将基本消失，因为避税天堂将不复存在。"),
         ],
         [
-            # "U. K." 被分句碎片化：s24 + s25 连读为完整一句
-            ("This type of mechanism is exactly what more than 130 countries signed onto in 2021, with implementation of a 15% minimum tax set to begin soon in the EU, U.",
-             "这种机制正是130多个国家在2021年签署加入的，15%最低税率的实施即将在欧盟、"),
-            ("K., Japan, Indonesia and many other countries.",
-             "英国、日本、印度尼西亚等许多国家启动。"),
-            # "The U. S. has notably..." 被分句碎片化：连读为“值得注意的是，美国尚未能通过这项立法。”
-            ("The U.", "值得注意的是，"),
-            ("S.", "美国"),
-            ("has notably not been able to pass this legislation.",
-             "尚未能通过这项立法。"),
+            ("This type of mechanism is exactly what more than 130 countries signed onto in 2021, with implementation of a 15% minimum tax set to begin soon in the EU, U. K., Japan, Indonesia and many other countries.",
+             "这种机制正是130多个国家在2021年签署加入的，15%最低税率的实施即将在欧盟、英国、日本、印度尼西亚等许多国家启动。"),
+            ("The U. S. has notably not been able to pass this legislation.",
+             "值得注意的是，美国尚未能通过这项立法。"),
         ],
         [
             ("Our research suggests implementing this type of tax reform is necessary in reversing the shift of ever-greater amounts of corporate profits to tax havens —— instead of being taxed by the governments where they operate and create value.",
@@ -171,10 +152,63 @@ def reading_paragraphs(passage):
     return out
 
 
+# 以下为 src/services/sentences.ts 的 splitIntoSentences 的逐行移植，两边必须保持一致
+NON_TERMINAL = {
+    'mr', 'mrs', 'ms', 'dr', 'prof', 'sr', 'jr', 'st', 'mt',
+    'vs', 'fig', 'figs', 'vol', 'pp', 'approx', 'dept',
+    'gen', 'gov', 'sen', 'rep', 'lt', 'col', 'capt', 'cf',
+    'e.g', 'i.e',
+}
+SOFT_ABBR = {'etc', 'al', 'inc', 'ltd', 'co', 'corp'}
+STARTERS = re.compile(r'^(?:I|He|She|It|We|You|They|The|A|An|This|That|These|Those|But|However|Then|Next|Meanwhile)\b')
+ENDINGS = re.compile(r'[.!?]+["\'”’\)\]\}]*')
+
+
+def is_abbreviation(before, following):
+    m = re.search(r'([A-Za-z]+(?:\.[A-Za-z]+)*)$', before)
+    if not m:
+        return False
+    token = m.group(1)
+    low = token.lower()
+    if low in NON_TERMINAL:
+        return True
+    if low in ('no', 'nos'):
+        return bool(re.match(r'\d', following))
+    if re.fullmatch(r'[A-Z]', token) and token != 'I':
+        return bool(re.match(r'[A-Z]\.', following)) or not STARTERS.match(following)
+    if re.fullmatch(r'(?:[A-Z]\.)+[A-Z]', token) or re.fullmatch(r'(?:a|p)\.m', token, re.I):
+        return not STARTERS.match(following)
+    if low in SOFT_ABBR:
+        return bool(re.match(r'[a-z]', following))
+    return False
+
+
 def split_sentences(para):
-    """等价于 paperStore.loadPaperById 的分句逻辑"""
-    norm = re.sub(r'\s+', ' ', re.sub(r'[\r\n]+', ' ', para)).strip()
-    return [s for s in SPLIT_RE.split(norm) if s]
+    """等价于 paperStore.loadPaperById 使用的 splitIntoSentences（src/services/sentences.ts）"""
+    source = re.sub(r'\s+', ' ', para).strip()
+    if not source:
+        return []
+    out, start = [], 0
+    for m in ENDINGS.finditer(source):
+        end = m.end()
+        if end < len(source) and source[end] != ' ':
+            continue
+        following = source[end:].lstrip()
+        if following:
+            if m.group(0) == '.' and is_abbreviation(source[:m.start()], following):
+                continue
+            if m.group(0).startswith('...') and re.match(r'[a-z]', following):
+                continue
+            if re.search(r'["\'”’]', m.group(0)) and re.match(r'[a-z]', following):
+                continue
+        sent = source[start:end].strip()
+        if sent:
+            out.append(sent)
+        start = end
+    tail = source[start:].strip()
+    if tail:
+        out.append(tail)
+    return out
 
 
 def build_translations(paper):

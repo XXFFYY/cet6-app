@@ -31,8 +31,9 @@ async function load(paperId) {
 
 const HAN = /[一-鿿]/;
 const BAD = /[�\u0000-\u0008\u000B\u000C\u000E-\u001F]|\?\?|undefined|null/;
-// 分句正则会把 "U. S." / "U. K." 拆成碎片，碎片句只校验非空与无乱码
-const isFragment = en => /(^|\s)[A-Z]\.$/.test(en) || !/[.?!]["”]?$/.test(en) || /^[a-z]/.test(en);
+// 缩写（U. S. / U. K. / Mr. 等）不得把句子切成碎片：句子须以句末标点收尾、首字符不是小写、足够长
+const isFragment = en => en.length < 5 || !/[.?!]["”]?$/.test(en) || /^[a-z]/.test(en) || /(^|\s)[A-Z]\.$/.test(en);
+const ABBR_TAIL = /(?:^|\s)(?:[A-Z]|Mr|Mrs|Ms|Dr|Prof|St|Jr|Sr|vs|e\.g|i\.e|al)\.$/;
 
 function checkNumbers(en, zh, id) {
   const stripped = en.replace(/\$[\d,.]+\s*\w*/g, '');
@@ -48,7 +49,8 @@ function checkNumbers(en, zh, id) {
   const paper = await load('cet6_2026-06_01');
   assert.equal(paper.units.length, 2, '应有两篇仔细阅读');
   const expectParas = [5, 9];
-  let total = 0, fragments = 0;
+  const expectSentCounts = [[3, 5, 3, 7, 3], [2, 1, 2, 3, 3, 4, 2, 2, 1]];
+  let total = 0;
 
   paper.units.forEach((unit, ui) => {
     assert.equal(unit.paragraphs.length, expectParas[ui], `Passage ${ui + 1} 段落数`);
@@ -67,7 +69,8 @@ function checkNumbers(en, zh, id) {
         assert.ok(HAN.test(zh), `${s.sentence_id}: 译文不含中文`);
         assert.ok(!BAD.test(zh), `${s.sentence_id}: 译文含乱码/占位符: ${zh}`);
         assert.ok(!/[A-Za-z]{4,}/.test(zh.replace(/G-20/g, '')), `${s.sentence_id}: 译文残留英文: ${zh}`);
-        if (isFragment(s.text)) { fragments++; continue; }
+        assert.ok(!isFragment(s.text), `${s.sentence_id}: 疑似分句碎片: ${JSON.stringify(s.text)}`);
+        assert.ok(!ABBR_TAIL.test(s.text), `${s.sentence_id}: 句子以缩写结尾，疑似在缩写处误断: ${JSON.stringify(s.text)}`);
         // 完整句：以句末标点收尾（无截断）、长度比合理、数字对应
         assert.ok(/[。？！”）]$/.test(zh), `${s.sentence_id}: 译文疑似截断（无句末标点）: ${zh}`);
         const ratio = zh.length / s.text.length;
@@ -76,8 +79,9 @@ function checkNumbers(en, zh, id) {
       }
     }
   });
-  assert.equal(total, 50, `句子总数应为 50，实际 ${total}`);
-  console.log(`✓ cet6_2026-06_01: ${total} 句全部具备静态译文（其中 ${fragments} 个 U.S./U.K. 分句碎片）`);
+  assert.equal(total, 41, `句子总数应为 41（Passage 1: 23, Passage 2: 18），实际 ${total}`);
+  assert.deepEqual(paper.units.map(u => u.paragraphs.map(p => p.sentences.length)), expectSentCounts, '各段句数');
+  console.log(`✓ cet6_2026-06_01: ${total} 句全部具备静态译文，且无缩写分句碎片`);
 
   // 命名实体抽查
   const flat = paper.units.flatMap(u => u.paragraphs.flatMap(p => p.sentences));
@@ -86,6 +90,13 @@ function checkNumbers(en, zh, id) {
   assert.match(find(/Matt Hancock/), /汉考克/);
   assert.match(find(/37%/), /37%.*9690亿美元/);
   assert.match(find(/Bahamas/), /巴哈马.*开曼群岛/);
+  // U. S. / U. K. 相关整句必须以整句形式存在且译文通顺
+  assert.match(find(/^The main reasons for the large increase/), /^这一大幅增长.*避税产业.*美国.*政策/);
+  assert.match(find(/^U\. S\. multinational corporations alone/), /^仅美国跨国公司.*英国和德国。$/);
+  assert.match(find(/EU, U\. K\., Japan/), /欧盟、英国、日本、印度尼西亚/);
+  assert.match(find(/^The U\. S\. has notably/), /^值得注意的是，美国尚未能通过这项立法。$/);
+  assert.match(find(/\$250 billion/), /2500亿美元/);
+  assert.ok(!flat.some(s => /^(U\.|S\.|K\.)$/.test(s.text)), '不应存在单字母缩写碎片句');
   console.log('✓ 关键数字与专名抽查通过');
 
   // 兼容性：未注水试卷保持 translation_zh 为空、结构不变

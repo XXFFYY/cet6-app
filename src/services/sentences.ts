@@ -1,15 +1,20 @@
 // 句界只由句末标点决定；[26] 等挖空标记始终留在原句内。
 const nonTerminalAbbreviations = new Set([
   'mr', 'mrs', 'ms', 'dr', 'prof', 'sr', 'jr', 'st', 'mt',
-  'vs', 'fig', 'figs', 'no', 'nos', 'vol', 'pp', 'approx', 'dept',
+  'vs', 'fig', 'figs', 'vol', 'pp', 'approx', 'dept',
+  'gen', 'gov', 'sen', 'rep', 'lt', 'col', 'capt', 'cf',
   'e.g', 'i.e'
 ])
+// 既可能是缩写、也可能落在句末：后面接小写才视为句中缩写（et al. found / Inc. announced）。
+const softAbbreviations = new Set(['etc', 'al', 'inc', 'ltd', 'co', 'corp'])
 const sentenceStarters = /^(?:I|He|She|It|We|You|They|The|A|An|This|That|These|Those|But|However|Then|Next|Meanwhile)\b/
 
 function isAbbreviation(textBeforePeriod: string, following: string): boolean {
   const token = textBeforePeriod.match(/([A-Za-z]+(?:\.[A-Za-z]+)*)$/)?.[1]
   if (!token) return false
   if (nonTerminalAbbreviations.has(token.toLowerCase())) return true
+  // No. 5 是编号；The answer is no. 是句末
+  if (/^nos?$/i.test(token)) return /^\d/.test(following)
   // 姓名首字母（J. Smith）、缩写（U.S. government）和时间避免误切。
   if (/^[A-Z]$/.test(token) && token !== 'I') {
     return /^[A-Z]\./.test(following) || !sentenceStarters.test(following)
@@ -17,7 +22,7 @@ function isAbbreviation(textBeforePeriod: string, following: string): boolean {
   if (/^(?:[A-Z]\.)+[A-Z]$/.test(token) || /^(?:a|p)\.m$/i.test(token)) {
     return !sentenceStarters.test(following)
   }
-  if (token.toLowerCase() === 'etc') return /^[a-z]/.test(following)
+  if (softAbbreviations.has(token.toLowerCase())) return /^[a-z]/.test(following)
   return false
 }
 
