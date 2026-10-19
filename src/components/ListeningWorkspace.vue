@@ -13,6 +13,7 @@ import { findListeningLoopSentence, listeningLoopRestartMs, nextListeningLoopMod
 import { dismissCustomSelection, customSelectionState } from '../services/customSelection'
 import { useQuestionSwipe } from '../composables/useQuestionSwipe'
 import { createAudioSeekGuard } from '../services/audioSeekGuard'
+import { isTranscriptScrollGesture, type TranscriptTouchPoint } from '../services/transcriptGesture'
 import { 
   Play, 
   Pause, 
@@ -453,11 +454,11 @@ function handleTranscriptScroll() {
   scheduleTranscriptResume()
 }
 
-let transcriptTouchStart: { x: number; y: number } | null = null
+let transcriptTouchStart: TranscriptTouchPoint | null = null
 const transcriptGestureMoved = ref(false)
 function beginTranscriptTouch(event: TouchEvent) {
   const touch = event.touches[0]
-  transcriptTouchStart = touch ? { x: touch.clientX, y: touch.clientY } : null
+  transcriptTouchStart = touch ? { x: touch.clientX, y: touch.clientY, scrollTop: transcriptList.value?.scrollTop ?? 0 } : null
   transcriptGestureMoved.value = false
   transcriptTouchActive = true
   pauseTranscriptFollow()
@@ -466,7 +467,7 @@ function beginTranscriptTouch(event: TouchEvent) {
 function moveTranscriptTouch(event: TouchEvent) {
   const touch = event.touches[0]
   if (!touch || !transcriptTouchStart) return
-  if (Math.hypot(touch.clientX - transcriptTouchStart.x, touch.clientY - transcriptTouchStart.y) > 8) {
+  if (isTranscriptScrollGesture(transcriptTouchStart, touch.clientX, touch.clientY, transcriptList.value?.scrollTop ?? 0)) {
     transcriptGestureMoved.value = true
     pauseTranscriptFollow()
   }
@@ -549,15 +550,17 @@ function playTranscriptSentence(sentence: ListeningTranscriptSentence) {
   interruptTranscriptScroll()
   clearLocatedClue()
   clearTranscriptResume()
+  clearTranscriptOpenAlignment()
   resetDrag()
   store.focusedListeningSentenceId = sentence.sentence_id
   followTranscript.value = true
+  // Retarget the pinned loop before seeking so a stale end-of-sentence time can't bounce back.
   if (loopMode.value === 'sentence' && validListeningLoopRange(sentence)) sentenceLoopId.value = sentence.sentence_id
   contextAudioStopMs.value = store.contextView && loopMode.value === 'none' ? sentence.end_ms : null
   // Reuse the player seek path, which also starts paused audio and catches play errors.
   store.seekAudioToMs(sentence.start_ms)
   store.audioPlaying = true
-  void nextTick(() => scrollToActiveSentence())
+  void nextTick(() => scrollToActiveSentence(false, true))
 }
 function clickTranscriptRow(sentence:ListeningTranscriptSentence,event:MouseEvent){
   if(window.getSelection()?.toString()||(event.target as Element|null)?.closest('.transcript-translation'))return

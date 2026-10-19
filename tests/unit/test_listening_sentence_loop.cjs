@@ -3,7 +3,7 @@ const path = require('node:path');
 const { buildSync } = require('esbuild');
 const root = path.resolve(__dirname, '../..');
 const code = buildSync({
-  stdin: { resolveDir: root, loader: 'ts', contents: "export * from './src/services/listeningLoop';export {createAudioSeekGuard} from './src/services/audioSeekGuard';" },
+  stdin: { resolveDir: root, loader: 'ts', contents: "export * from './src/services/listeningLoop';export {createAudioSeekGuard} from './src/services/audioSeekGuard';export * from './src/services/transcriptGesture';" },
   bundle: true, write: false, platform: 'node', format: 'cjs'
 }).outputFiles[0].text;
 const loaded = { exports: {} };
@@ -50,10 +50,47 @@ for (let cycle = 0; cycle < 3; cycle++) {
   clock += 500;
   assert.equal(guard.accepts(1500), true);
 }
-console.log(JSON.stringify({ passed: 5, checks: [
+// Clicking a later/earlier sentence while looping: the pinned id switches immediately, so a stale
+// playhead from the old sentence must never restart the old range.
+for (const [from, to] of [[0, 2], [1, 2], [2, 0], [1, 0]]) {
+  const pinned = sentences[to];
+  for (const staleMs of [sentences[from].start_ms, sentences[from].end_ms - 1, sentences[from].end_ms, sentences[from].end_ms + 10]) {
+    const restart = api.listeningLoopRestartMs('sentence', pinned, staleMs, true);
+    if (staleMs >= pinned.end_ms) assert.equal(restart, pinned.start_ms, 'only the new range may restart');
+    else assert.equal(restart, null, `stale ${staleMs}ms from sentence ${from} must not bounce loop ${to}`);
+  }
+  assert.equal(api.findListeningLoopSentence(sentences, sentences[to].start_ms, to).sentence_id, to);
+}
+{
+  const pending = api.createAudioSeekGuard(() => clock);
+  pending.begin(sentences[2].start_ms);
+  assert.equal(pending.accepts(sentences[1].end_ms), false, 'old playhead is rejected until the seek lands');
+  assert.equal(pending.accepts(sentences[2].start_ms), true);
+}
+
+// Tap vs. scroll: finger jitter on a half-visible row must still count as a tap.
+const touch = { x: 100, y: 400, scrollTop: 120 };
+assert.equal(api.isTranscriptScrollGesture(touch, 108, 405, 120), false);
+assert.equal(api.isTranscriptScrollGesture(touch, 100, 412, 120), false, '12px jitter without list movement is a tap');
+assert.equal(api.isTranscriptScrollGesture(touch, 100, 380, 120), true, 'long travel is a scroll');
+assert.equal(api.isTranscriptScrollGesture(touch, 100, 404, 130), true, 'list actually scrolled');
+assert.equal(api.isTranscriptScrollGesture(touch, 100, 404, 122), false, 'sub-pixel/inertia settle is still a tap');
+
+// Wiring guard: explicit sentence taps retarget the loop and cancel pending resume/alignment.
+const source = require('node:fs').readFileSync(path.join(root, 'src/components/ListeningWorkspace.vue'), 'utf8');
+const play = source.slice(source.indexOf('function playTranscriptSentence'), source.indexOf('function clickTranscriptRow'));
+for (const needle of ['clearTranscriptResume()', 'clearTranscriptOpenAlignment()', 'sentenceLoopId.value = sentence.sentence_id', 'scrollToActiveSentence(false, true)'])
+  assert.ok(play.includes(needle), `playTranscriptSentence must call ${needle}`);
+assert.ok(play.indexOf('sentenceLoopId.value = sentence.sentence_id') < play.indexOf('store.seekAudioToMs'), 'loop id is retargeted before seeking');
+assert.ok(source.includes('isTranscriptScrollGesture('), 'touchmove uses the tap/scroll classifier');
+
+console.log(JSON.stringify({ passed: 8, checks: [
   'Three-state cycling and valid timestamp selection handle ID zero, gaps and unavailable transcripts',
   'Pinned sentences retain their boundary despite the adjacent sentence becoming active',
   'Exact/overshot boundaries loop, invalid ranges and paused/none playback never seek',
   'Selecting another sentence retargets its loop; chapter loops retain a zero start',
-  'Repeated looping cooperates with the existing stale timestamp seek guard'
+  'Repeated looping cooperates with the existing stale timestamp seek guard',
+  'Switching sentence while looping never restarts the old range from a stale playhead',
+  'Finger jitter is a tap; real travel or list movement is a scroll',
+  'playTranscriptSentence retargets the loop before seeking and clears resume/alignment timers'
 ] }, null, 2));
