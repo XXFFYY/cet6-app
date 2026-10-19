@@ -13,7 +13,7 @@ import type { ReadingTaskAnchor, ListeningTaskAnchor } from '../stores/paperStor
 type ReadingBundle = Record<string, { passages: { questions: { number: number }[] }[] }>
 export const readingUnits = manifest.flatMap(p => ((papers as ReadingBundle)[p.paper_id]?.passages || []).flatMap((unit, unitIndex) => unit.questions.length ? [{ paperId: p.paper_id, title: p.title, unitIndex, numbers: unit.questions.map(q => q.number) }] : []))
 export const listeningUnits = manifest.filter(p => p.has_audio).flatMap(p => {
-  const paper = (listening as Record<string, ListeningPaper>)[p.paper_id]
+  const paper = (listening as unknown as Record<string, ListeningPaper>)[p.paper_id]
   if (!paper?.audio_url) return []
   return paper.sections.flatMap((section, sectionIndex) => section.units.flatMap((unit, unitIndex) => unit.questions.length ? [{ paperId: p.paper_id, title: p.title, sectionIndex, unitIndex, numbers: unit.questions.map(q => q.number) }] : []))
 })
@@ -102,7 +102,7 @@ export function extractResumeCandidates(sources: DashboardSources, readingAnchor
       if (!unit) continue
       const key = `${paperId}:${unit.sectionIndex}:${unit.unitIndex}`
       if ((audios.get(key)?.updatedAt || 0) >= answer.timestamp) continue
-      const question = (listening as Record<string, ListeningPaper>)[paperId]?.sections[unit.sectionIndex]?.units[unit.unitIndex]?.questions.find(q => q.number === meta.questionNumber)
+      const question = (listening as unknown as Record<string, ListeningPaper>)[paperId]?.sections[unit.sectionIndex]?.units[unit.unitIndex]?.questions.find(q => q.number === meta.questionNumber)
       audios.set(key, {paperId,sectionIndex:unit.sectionIndex,unitIndex:unit.unitIndex,timeMs:question?.audio_start_ms || 0,questionNumber:meta.questionNumber,sentenceId:null,updatedAt:answer.timestamp})
     } else if (meta.sectionMode) {
       const unitIndex = meta.sectionMode === 'sectionC' ? readingUnits.find(u => u.paperId === paperId && u.numbers.includes(meta.questionNumber!))?.unitIndex : 0

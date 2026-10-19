@@ -14,7 +14,7 @@ export function vocabularyContextLabel(source: VocabularySourceContext): string 
     const label = source.readingSectionMode === 'sectionA' ? '选词填空' : source.readingSectionMode === 'sectionB' ? '长篇阅读' : '仔细阅读'
     return `${source.paperTitle} · ${label}${!source.readingSectionMode || source.readingSectionMode === 'sectionC' ? ` P${(source.passageIndex || 0) + 1}` : ''}`
   }
-  const paper = (listeningBundle as Record<string, ListeningPaper>)[source.paperId]
+  const paper = (listeningBundle as unknown as Record<string, ListeningPaper>)[source.paperId]
   let index = 0
   const section = paper?.sections.find(s => {
     const start = index

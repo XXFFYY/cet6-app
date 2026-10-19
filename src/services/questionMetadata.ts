@@ -31,7 +31,7 @@ export function questionMetadata(rawPaperId: string, questionId: string): Metada
       options: ab!.sectionB!.paragraphs.map(p => ({ id: p.letter, label: p.letter, text: p.text })) } : null
   }
   if (questionId.startsWith('listen_q_')) {
-    const paper = (listening as Record<string, ListeningPaper>)[paperId]
+    const paper = (listening as unknown as Record<string, ListeningPaper>)[paperId]
     for (const [unitIndex, unit] of (paper?.sections.flatMap(s => s.units) || []).entries()) {
       const questionIndex = unit.questions.findIndex(q => q.number === number)
       const q = unit.questions[questionIndex]

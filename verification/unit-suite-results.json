@@ -72,6 +72,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_listening_batch2_static.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_listening_explanation.cjs",
     "passed": true
   },
