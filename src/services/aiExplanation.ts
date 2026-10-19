@@ -56,6 +56,11 @@ function validateListeningExplanation(value: unknown, params: ListeningExplanati
   }
 }
 
+/** Offline-injected explanations are used as-is when they still match the transcript and options. */
+export function staticListeningExplanation(value: unknown, params: ListeningExplanationParams): AIListeningExplanation | null {
+  return validateListeningExplanation(value, params)
+}
+
 /** Valid localStorage hits return synchronously; cache misses share an asynchronous CPA request. */
 export function getOrGenerateListeningExplanation(params: ListeningExplanationParams): AIListeningExplanation | Promise<AIListeningExplanation> {
   const cacheKey = `cet6_ai_listening_exp_${params.paperId}_${params.questionNumber}`

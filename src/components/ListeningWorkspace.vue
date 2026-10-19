@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted, onUnmounted, onBeforeUnmount, nextTick } from 'vue'
 import type { ListeningQuestion, ListeningTranscriptSentence } from '../types/paper'
-import { getOrGenerateListeningExplanation, type AIListeningExplanation, type ListeningExplanationParams } from '../services/aiExplanation'
+import { getOrGenerateListeningExplanation, staticListeningExplanation, type AIListeningExplanation, type ListeningExplanationParams } from '../services/aiExplanation'
 import { claimMediaFocus, onMediaFocus } from '../services/mediaFocus'
 import { ensureAudioSession, setAudioSessionMode, setListeningMediaMetadata, setMediaSessionPlaybackState, setMediaSessionAction } from '../services/audioSession'
 import { usePaperStore } from '../stores/paperStore'
@@ -112,7 +112,12 @@ function loadListeningExplanation(q: ListeningQuestion) {
     correctLabel:q.official_answer,
     transcript:transcript.value.map(({sentence_id,start_ms,end_ms,text}) => ({sentence_id,start_ms,end_ms,text}))
   }
+  const staticHit = staticListeningExplanation(q.explanation, params)
   const key = explanationKey(q.number), source = JSON.stringify(params)
+  if (staticHit) {
+    explanationStates.value[key] = {source,explanation:staticHit,loading:false,error:'',expanded:true}
+    return
+  }
   const previous = explanationStates.value[key]
   if (previous?.source === source && (previous.explanation || previous.loading)) return
   explanationStates.value[key] = {source,explanation:null,loading:false,error:'',expanded:true}
@@ -196,8 +201,12 @@ async function loadQuizTranslations() {
     ...Object.entries(q.options).filter(([, text]) => text.trim()).map(([label, text]) => ({key:quizTranslationKey(q.number, label),text}))
   ])
   // Fill memory hits in the same render cycle as the translation toggle.
+  const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
+    [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
+    ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
+  ]))
   const missing = items.filter(item => {
-    const hit = getSyncTranslation(item.key, item.text)
+    const hit = staticZh.get(item.key) || getSyncTranslation(item.key, item.text)
     if (hit) quizTranslations.value[item.key] = hit
     return !quizTranslations.value[item.key]
   })
@@ -847,6 +856,21 @@ function restartLoopAtBoundary(currentMs: number, ended = false): boolean {
 // Native timeupdate can be 250ms apart. Frame checks keep short loops close to their
 // boundary while the existing seek guard still rejects old queued media events.
 let loopFrame: number | null = null
+// Between assigning currentTime and the media `seeked` event, currentTime may still report the
+// old position; the boundary monitor stays suspended so it cannot bounce a sentence switch back.
+let loopSeekPending = false
+let loopSeekTimer: ReturnType<typeof setTimeout> | null = null
+function settleLoopSeek() {
+  loopSeekPending = false
+  if (loopSeekTimer !== null) clearTimeout(loopSeekTimer)
+  loopSeekTimer = null
+}
+function suspendLoopMonitorUntilSeeked() {
+  settleLoopSeek()
+  loopSeekPending = true
+  // Some engines skip `seeked` when the target equals the current position; never stay suspended.
+  loopSeekTimer = setTimeout(settleLoopSeek, 1200)
+}
 function stopLoopMonitor() {
   if (loopFrame !== null) cancelAnimationFrame(loopFrame)
   loopFrame = null
@@ -855,7 +879,7 @@ function monitorLoopBoundary() {
   loopFrame = null
   if (playbackDisposed || !store.audioPlaying || loopMode.value === 'none') return
   const audio = audioElement.value
-  if (audio && !audio.paused && !isDragging.value) {
+  if (audio && !audio.paused && !isDragging.value && !loopSeekPending && !audio.seeking) {
     const currentMs = Math.floor(audio.currentTime * 1000)
     if (audioSeekGuard.accepts(currentMs, store.audioPlaybackRate)) restartLoopAtBoundary(currentMs)
   }
@@ -925,10 +949,14 @@ function setAudioPosition(targetMs: number, preserveSentenceLoop = false) {
     ? currentSentence.value : transcript.value.find(item => target >= item.start_ms && target < item.end_ms)
   if (loopMode.value === 'sentence' && !preserveSentenceLoop) sentenceLoopId.value = findListeningLoopSentence(transcript.value, target)?.sentence_id ?? null
   if (sentence) store.focusedListeningSentenceId = sentence.sentence_id
-  if (audioElement.value && audioElement.value.readyState >= 1) audioElement.value.currentTime = target / 1000
+  if (audioElement.value && audioElement.value.readyState >= 1) {
+    if (loopMode.value !== 'none') suspendLoopMonitorUntilSeeked()
+    audioElement.value.currentTime = target / 1000
+  }
 }
 
 function onAudioSeeked() {
+  settleLoopSeek()
   if (!audioElement.value) return
   audioSeekGuard.settled(Math.floor(audioElement.value.currentTime * 1000), store.audioPlaybackRate)
   onAudioTimeUpdate()
@@ -1058,6 +1086,7 @@ function handleLostPointerCapture(e: PointerEvent) {
 
 onBeforeUnmount(() => {
   stopLoopMonitor()
+  settleLoopSeek()
   dismissCustomSelection()
   audioSeekGuard.clear()
   resetDrag()
@@ -1075,6 +1104,7 @@ watch(() => store.currentListeningPaper?.paper_id, () => {
   loopMode.value = 'none'
   dismissCustomSelection()
   audioSeekGuard.clear()
+  settleLoopSeek()
   pauseListeningAudio()
   resetDrag()
   fallbackAttempted.value = false

@@ -249,6 +249,18 @@ export interface ListeningQuestion {
   audio_start_ms: number | null
   audio_end_ms: number | null
   audio_stem?: string | null
+  /** Offline-injected Chinese for the spoken question stem (resolveListeningQuestionStem). */
+  stem_zh?: string
+  options_zh?: { A: string; B: string; C: string; D: string }
+  explanation?: ListeningQuestionExplanation
+}
+
+export interface ListeningQuestionExplanation {
+  clue_sentence: string
+  clue_sentence_zh: string
+  clue_sentence_id: number
+  why_correct: string
+  why_wrong: Record<string, string>
 }
 
 export interface ListeningTranscriptSentence {
