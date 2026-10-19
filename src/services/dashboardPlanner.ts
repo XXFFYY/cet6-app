@@ -1,21 +1,19 @@
 import manifest from '../assets/library_manifest.json'
-import papers from '../assets/all_papers_bundle.json'
-import listening from '../assets/all_listening_bundle.json'
-import sections from '../assets/all_sections_ab_bundle.json'
+import { getPaperEntry } from './contentPack/packIndex'
 import { canonicalPaperId, questionMetadata } from './questionMetadata'
 import { createShanbaySession, localStudyDate, SHANBAY_BOOK_ID, expiredShanbaySession, isShanbaySessionComplete } from './shanbay'
 import { isWordDue } from './ebbinghaus'
 import { isStudyReviewDue } from './studyCalendar'
-import type { ListeningPaper, SectionABBundleItem, UserAnswerRecord } from '../types/paper'
+import type { UserAnswerRecord } from '../types/paper'
 import type { DashboardDailyPlan, DashboardResume, DashboardSources, DashboardTask, TimeBudget } from '../types/dashboard'
 import type { ReadingTaskAnchor, ListeningTaskAnchor } from '../stores/paperStore'
 
-type ReadingBundle = Record<string, { passages: { questions: { number: number }[] }[] }>
-export const readingUnits = manifest.flatMap(p => ((papers as ReadingBundle)[p.paper_id]?.passages || []).flatMap((unit, unitIndex) => unit.questions.length ? [{ paperId: p.paper_id, title: p.title, unitIndex, numbers: unit.questions.map(q => q.number) }] : []))
+// 题组目录来自随首包的内容索引（pack.json），无需加载任何题库分块。
+export const readingUnits = manifest.flatMap(p => (getPaperEntry(p.paper_id)?.reading?.units || []).flatMap((unit, unitIndex) => unit.numbers.length ? [{ paperId: p.paper_id, title: p.title, unitIndex, numbers: [...unit.numbers] }] : []))
 export const listeningUnits = manifest.filter(p => p.has_audio).flatMap(p => {
-  const paper = (listening as unknown as Record<string, ListeningPaper>)[p.paper_id]
-  if (!paper?.audio_url) return []
-  return paper.sections.flatMap((section, sectionIndex) => section.units.flatMap((unit, unitIndex) => unit.questions.length ? [{ paperId: p.paper_id, title: p.title, sectionIndex, unitIndex, numbers: unit.questions.map(q => q.number) }] : []))
+  const listening = getPaperEntry(p.paper_id)?.listening
+  if (!listening?.audioUrl) return []
+  return listening.sections.flatMap((section, sectionIndex) => section.units.flatMap((unit, unitIndex) => unit.numbers.length ? [{ paperId: p.paper_id, title: p.title, sectionIndex, unitIndex, numbers: [...unit.numbers] }] : []))
 })
 const answerIndexes = new WeakMap<DashboardSources, Map<string, Map<number, UserAnswerRecord>>>()
 export function savedAnswers(sources: DashboardSources, paperId: string, mode: 'sectionA' | 'sectionB' | 'sectionC' | 'listening') {
@@ -102,8 +100,9 @@ export function extractResumeCandidates(sources: DashboardSources, readingAnchor
       if (!unit) continue
       const key = `${paperId}:${unit.sectionIndex}:${unit.unitIndex}`
       if ((audios.get(key)?.updatedAt || 0) >= answer.timestamp) continue
-      const question = (listening as unknown as Record<string, ListeningPaper>)[paperId]?.sections[unit.sectionIndex]?.units[unit.unitIndex]?.questions.find(q => q.number === meta.questionNumber)
-      audios.set(key, {paperId,sectionIndex:unit.sectionIndex,unitIndex:unit.unitIndex,timeMs:question?.audio_start_ms || 0,questionNumber:meta.questionNumber,sentenceId:null,updatedAt:answer.timestamp})
+      const summary = getPaperEntry(paperId)?.listening?.sections[unit.sectionIndex]?.units[unit.unitIndex]
+      const startMs = summary?.startMs[summary.numbers.indexOf(meta.questionNumber)]
+      audios.set(key, {paperId,sectionIndex:unit.sectionIndex,unitIndex:unit.unitIndex,timeMs:startMs || 0,questionNumber:meta.questionNumber,sentenceId:null,updatedAt:answer.timestamp})
     } else if (meta.sectionMode) {
       const unitIndex = meta.sectionMode === 'sectionC' ? readingUnits.find(u => u.paperId === paperId && u.numbers.includes(meta.questionNumber!))?.unitIndex : 0
       if (unitIndex === undefined) continue
@@ -119,8 +118,8 @@ export function extractResumeCandidates(sources: DashboardSources, readingAnchor
       const unit = readingUnits.find(u=>u.paperId===a.paperId && u.unitIndex===a.unitIndex)
       if (unit) item = readingTask(unit, now)
     } else {
-      const ab = (sections as Record<string, SectionABBundleItem>)[a.paperId]
-      const numbers = a.sectionMode === 'sectionA' ? ab?.sectionA?.blanks.map(q=>q.id) : a.sectionMode === 'sectionB' ? ab?.sectionB?.questions.map(q=>q.id) : undefined
+      const ab = getPaperEntry(a.paperId)?.sectionAB
+      const numbers = a.sectionMode === 'sectionA' ? ab?.sectionA?.numbers.slice() : a.sectionMode === 'sectionB' ? ab?.sectionB?.numbers.slice() : undefined
       if (numbers?.length) item = task('reading', `${a.paperId}:${a.sectionMode}:0`, { paperId: a.paperId, sectionMode: a.sectionMode, unitIndex: 0, questionNumbers: numbers, target: numbers.length, title: a.sectionMode === 'sectionA' ? '选词填空' : '长篇匹配', detail: manifest.find(p=>p.paper_id===a.paperId)?.title || '', minutes: 12 }, now)
     }
     if (!item) continue
@@ -228,8 +227,7 @@ export function taskEvidence(item: DashboardTask, sources: DashboardSources): { 
 export function isTaskExecutable(item: DashboardTask, sources: DashboardSources): boolean {
   if(item.kind==='reading') {
     if(item.sectionMode==='sectionA' || item.sectionMode==='sectionB') {
-      const ab=(sections as Record<string,SectionABBundleItem>)[item.paperId || '']
-      return !!ab?.[item.sectionMode]
+      return !!getPaperEntry(item.paperId || '')?.sectionAB?.[item.sectionMode]
     }
     return readingUnits.some(u=>u.paperId===item.paperId && u.unitIndex===item.unitIndex)
   }

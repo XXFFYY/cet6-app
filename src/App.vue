@@ -7,6 +7,7 @@ import { usePaperStore } from './stores/paperStore'
 import { useDashboardStore } from './stores/dashboardStore'
 import rawPaperData from '../public/data/2023-12-set1-careful-reading.json'
 import GlobalNav from './components/GlobalNav.vue'
+import ContentLoadStatus from './components/ContentLoadStatus.vue'
 import BottomTabBar from './components/BottomTabBar.vue'
 import ContextRibbon from './components/ContextRibbon.vue'
 import ReadingHomeView from './components/ReadingHomeView.vue'
@@ -210,6 +211,7 @@ onMounted(async () => {
 </script>
 
 <template>
+  <ContentLoadStatus />
   <CheckInModal :open="dashboardStore.checkInOpen" :source="dashboardStore.checkInTriggerSource" :date="localStudyDate()" :words="dashboardStore.studiedWords" :practice-seconds="dashboardStore.practiceSeconds" :vocabulary-seconds="dashboardStore.vocabularySeconds" :total="dashboardStore.totalCheckInDays" :streak="dashboardStore.streak" :busy="dashboardStore.checkInBusy" :error="dashboardStore.checkInError" @confirm="dashboardStore.confirmCheckIn"/>
   <div class="workspace-layout" :class="{ 'is-blind-retest': store.isWrongChallengeAnswering, 'is-dashboard': displayedPage.startsWith('dashboard:') }" :data-transition-locked="pageInputLocked" @pointerdown.capture="guardPageInput" @click.capture="guardPageInput" @keydown.capture="guardPageInput">
     <!-- Tier 1: 全局精简情境顶栏 (带返回键与当前页面状态) -->

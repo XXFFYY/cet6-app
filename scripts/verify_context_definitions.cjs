@@ -9,6 +9,7 @@ const {build}=require('esbuild');
 const {parse,compileScript,compileStyle}=require('@vue/compiler-sfc');
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const root=path.resolve(__dirname,'..');
+require('../tests/helpers/pack_fixture.cjs').installNodeFetch(); // 内容包分块经 /data/packs/* 按需加载：Node 下从 public/ 读取
 (async()=>{
   const styles=[];
   const compiled=await build({stdin:{resolveDir:root,loader:'ts',contents:`

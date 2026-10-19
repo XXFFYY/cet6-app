@@ -6,6 +6,7 @@ const path = require('node:path');
 const Module = require('node:module');
 const { buildSync } = require('esbuild');
 const root = path.resolve(__dirname, '..');
+require('../tests/helpers/pack_fixture.cjs').installNodeFetch(); // 内容包分块经 /data/packs/* 按需加载：Node 下从 public/ 读取
 
 const compiled = buildSync({
   entryPoints: [path.join(root, 'src/stores/paperStore.ts')],

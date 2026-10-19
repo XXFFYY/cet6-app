@@ -18,14 +18,23 @@ import { identityStorageKey, saveAttemptAnswer, getAttempt, getLatestPracticePro
 import { canonicalPaperId, optionLabel } from '../services/questionMetadata'
 import { getWeaknessAnalysis, type WeaknessAnalysisReport, type WeaknessAdvice } from '../services/analysisService'
 import libraryManifest from '../assets/library_manifest.json'
-import allPapersBundle from '../assets/all_papers_bundle.json'
-import allListeningBundle from '../assets/all_listening_bundle.json'
-import allSectionsABBundle from '../assets/all_sections_ab_bundle.json'
+import { loadPaperUnit } from '../services/contentPack/packLoader'
 import { readingParagraphs } from '../services/readingParagraphs'
 import { splitIntoSentences } from '../services/sentences'
 import { lookupWordOrPhrase, currentDefinitionText, getFastLocalLookup, type DefinitionItem, type MeaningSelectionSource } from '../services/dictionary'
 
 let globalLookupQueryId = 0
+// 内容包分块是异步到达的：后发起的加载永远胜出，先发起但后到达的结果直接丢弃，避免串卷。
+let setPaperSeq = 0
+let readingLoadSeq = 0
+let listeningLoadSeq = 0
+let contentLoadDepth = 0
+async function trackContentLoad<T>(store: { contentLoading: boolean }, work: Promise<T>): Promise<T> {
+  contentLoadDepth++
+  store.contentLoading = true
+  try { return await work } finally { if (--contentLoadDepth === 0) store.contentLoading = false }
+}
+const CONTENT_LOAD_ERROR = '试卷内容暂时无法载入，请检查网络后重试。'
 let wrongQuestionsLoadVersion = 0
 let weaknessAnalysisLoadVersion = 0
 
@@ -134,6 +143,9 @@ export const usePaperStore = defineStore('paper', {
     vocabularyEntryIntent: null as VocabularyEntryIntent | null,
     contextView: null as { source: VocabularySourceContext; word: string; requestId: number } | null,
     contextJumpLoading: false,
+    // 内容包分块的拉取状态：UI 只显示极简加载脉冲，失败时给出可重试的轻提示。
+    contentLoading: false,
+    contentError: '',
     contextLocationError: '',
     wrongQuestions: [] as WrongQuestionItem[],
     wrongQuestionsLoading: false,
@@ -894,6 +906,12 @@ export const usePaperStore = defineStore('paper', {
       // The annotated paper keeps its evidence IDs and saved attempt key,
       // while its library identity must match the A/B bundle.
       const paperId = paper.paper_id === 'cet6_2023_12_set1' ? 'cet6_2023-12_01' : paper.paper_id
+      // Section A/B 在按需分块里：先取回再切换试卷，保证 currentPaper 与 A/B 永远属于同一套卷。
+      const seq = ++setPaperSeq
+      let abItem: SectionABBundleItem | null = null
+      try { abItem = await trackContentLoad(this, loadPaperUnit('sectionAB', paperId)) }
+      catch (error) { console.error('Failed to load Section A/B chunk:', error); this.contentError = CONTENT_LOAD_ERROR }
+      if (seq !== setPaperSeq) return
       this.currentPaper = paperId === paper.paper_id ? paper : { ...paper, paper_id: paperId }
       this.currentUnitIndex = 0
       this.currentQuestionIndex = 0
@@ -901,8 +919,6 @@ export const usePaperStore = defineStore('paper', {
       this.userAnswers = {}
 
       // 尝试匹配 Section A & B
-      const abBundle = allSectionsABBundle as Record<string, SectionABBundleItem>
-      const abItem = abBundle[paperId]
       if (abItem) {
         this.currentSectionA = this.normalizeSectionA(abItem.sectionA || null)
         this.currentSectionB = this.normalizeSectionB(abItem.sectionB || null)
@@ -1157,6 +1173,7 @@ export const usePaperStore = defineStore('paper', {
     },
 
     async loadPaperById(paperId: string) {
+      const seq = ++readingLoadSeq
       if (paperId === 'cet6_2023-12_01') {
         const raw = await import('../../public/data/2023-12-set1-careful-reading.json')
         await this.setPaper(raw.default as any)
@@ -1164,8 +1181,10 @@ export const usePaperStore = defineStore('paper', {
       }
 
       try {
-        const data = (allPapersBundle as any)[paperId]
-        if (!data) throw new Error('Paper not found in bundle: ' + paperId)
+        const data: any = await trackContentLoad(this, loadPaperUnit('reading', paperId))
+        if (!data) throw new Error('Paper not found in content pack: ' + paperId)
+        if (seq !== readingLoadSeq) return // 加载期间已有更新的换卷请求
+        this.contentError = ''
         
         const units = data.passages.map((p: any, idx: number) => {
           // 构造标准段落数据结构，兼容 ReadingPane.vue
@@ -1271,19 +1290,23 @@ export const usePaperStore = defineStore('paper', {
 
       } catch (err) {
         console.error('Failed to load paper:', err)
+        if (seq === readingLoadSeq) this.contentError = CONTENT_LOAD_ERROR
       }
     },
 
     // ================= 听力 Actions =================
     async loadListeningPaperById(paperId: string) {
+      const seq = ++listeningLoadSeq
       try {
-        const bundle = allListeningBundle as Record<string, any>
-        let data = bundle[paperId]
+        let data: any = await trackContentLoad(this, loadPaperUnit('listening', paperId))
         if (!data) {
+          // 内容包未收录的卷（无音频的旧卷）沿用历史静态文件。
           const res = await fetch(`/data/listening/${paperId}.json`)
           data = await res.json()
         }
         if (!data) throw new Error('Listening paper not found: ' + paperId)
+        if (seq !== listeningLoadSeq) return
+        this.contentError = ''
 
         this.currentListeningPaper = data as ListeningPaper
         this.currentListeningSectionIndex = 0
@@ -1311,6 +1334,7 @@ export const usePaperStore = defineStore('paper', {
         this.audioSeekTargetMs = null
       } catch (err) {
         console.error('Failed to load listening paper:', err)
+        if (seq === listeningLoadSeq) this.contentError = CONTENT_LOAD_ERROR
       }
     },
 
@@ -1530,8 +1554,10 @@ export const usePaperStore = defineStore('paper', {
               }
             }
             if ([0.75, 1, 1.25, 1.5].includes(sess.audioPlaybackRate)) this.audioPlaybackRate = sess.audioPlaybackRate
-            if (sess.lastListeningPaperId && libraryManifest.some(p => p.paper_id === sess.lastListeningPaperId && p.has_audio)) await this.loadListeningPaperById(sess.lastListeningPaperId)
-            await this.loadPaperById(sess.lastPaperId)
+            await Promise.all([
+              sess.lastListeningPaperId && libraryManifest.some(p => p.paper_id === sess.lastListeningPaperId && p.has_audio) ? this.loadListeningPaperById(sess.lastListeningPaperId) : undefined,
+              this.loadPaperById(sess.lastPaperId)
+            ])
             if (['sectionA', 'sectionB', 'sectionC'].includes(sess.readingSectionMode)) {
               this.readingSectionMode = sess.readingSectionMode
             }

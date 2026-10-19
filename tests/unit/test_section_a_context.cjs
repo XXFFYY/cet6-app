@@ -5,6 +5,7 @@ const http = require('node:http');
 const { buildSync } = require('esbuild');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const root = path.resolve(__dirname, '../..');
+const { servePack } = require('../helpers/pack_fixture.cjs');
 const sections = JSON.parse(fs.readFileSync(path.join(root, 'src/assets/all_sections_ab_bundle.json')));
 const paperId = 'cet6_2023-12_01';
 const blanks = sections[paperId].sectionA.blanks.slice(0, 2);
@@ -15,7 +16,7 @@ const fixture = buildSync({stdin: {resolveDir: root, loader: 'ts', contents: "im
 (async () => {
   let server, browser;
   try {
-    server = http.createServer((_req, res) => res.end('<!doctype html><title>Section A context</title>'));
+    server = http.createServer((req, res) => { if (!servePack(req, res)) res.end('<!doctype html><title>Section A context</title>') });
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     browser = await chromium.launch({headless: true, args: ['--no-sandbox']});
     const page = await browser.newPage();

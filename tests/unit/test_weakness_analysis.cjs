@@ -3,10 +3,11 @@ const path=require('node:path');
 const Module=require('node:module');
 const {buildSync}=require('esbuild');
 const root=path.resolve(__dirname,'../..');
-const bundle=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export * from './src/services/analysisService'; export * from './src/services/questionMetadata';"},bundle:true,write:false,platform:'node',format:'cjs'});
+const bundle=buildSync({stdin:{resolveDir:root,loader:'ts',contents:"export * from './src/services/analysisService'; export * from './src/services/questionMetadata'; export {primePaperUnit} from './src/services/contentPack/packLoader';"},bundle:true,write:false,platform:'node',format:'cjs'});
 const fixture=new Module(path.join(root,'analysis-test.cjs'),module);fixture._compile(bundle.outputFiles[0].text,path.join(root,'analysis-test.cjs'));
 const {computeWeaknessAnalysis,questionMetadata,optionLabel,wrongQuestionId}=fixture.exports;
 const paperId='cet6_2023-12_01',checks=[];
+require('../helpers/pack_fixture.cjs').primeFromDisk(fixture.exports,[paperId]);
 function answer(id,correct,timestamp=1){const m=questionMetadata(paperId,id),o=m.options.find(o=>(o.label===optionLabel(m.correctOptionId))===correct);return {question_id:id,selected_option_id:o.id,is_correct:correct,timestamp};}
 function attempt(id,answers){return {attempt_id:id,paper_id:paperId,start_time:1,answers:Object.fromEntries(answers.map(x=>[x.question_id,x]))};}
 function wrong(q,timestamp,reviewed=false){const m=questionMetadata(paperId,q),a=answer(q,false,timestamp);return {...m,id:wrongQuestionId(paperId,m.sourceQuestionId),selectedOptionId:a.selected_option_id,timestamp,reviewed};}

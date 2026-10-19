@@ -3,8 +3,8 @@ import { TOMBSTONE_PREFIX } from './studyMerge'
 import { prepareShanbayAdvance, applyShanbayThreePassRating, isShanbaySessionComplete, normalizeShanbayDaily, normalizeShanbayProgress, settleShanbayProgress, validShanbayProgress, seedShanbayInitialProgress, localStudyDate, shanbaySessionDate, expiredShanbaySession, normalizeShanbaySession, shanbaySessionWordKind } from './shanbay'
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { UserAnswerRecord, VocabularyItem, VocabularySourceContext, WrongQuestionItem, WrongQuestionRetestRecord } from '../types/paper'
-import { questionMetadata, wrongQuestionId, optionLabel } from './questionMetadata'
-import { completeSectionAContext } from './sectionAContext'
+import { questionMetadata, wrongQuestionId, optionLabel, ensureAttemptsContent, ensureQuestionContent } from './questionMetadata'
+import { completeSectionAContext, ensureSectionAContext } from './sectionAContext'
 import { resolveWordLemma } from './wordLemma'
 import type { ShanbayBook, ShanbayProgress, ShanbayRating, ShanbayStudySession, ShanbayDailyState, StudyActionContext, VocabularyBookContext } from '../types/shanbay'
 import type { ConfusingWordResult } from '../types/confusingWords'
@@ -261,6 +261,8 @@ export async function getWeaknessAnalysisData() {
   try {
     const [attempts, markers, retests] = await Promise.all([tx.objectStore('attempts').getAll(), settings.get('reviewed_questions'), settings.get('wrong_question_retests')])
     await tx.done
+    // 只有错题需要题干/选项（在按需分块里）：事务结束后只预热答错题涉及的分块，失败时错题仍可列出（仅缺题干与选项）。
+    await ensureAttemptsContent(attempts, answer => answer.is_correct === false)
     return { attempts, wrongQuestions: deriveWrongQuestions(attempts, markers, retests), retests: (retests || {}) as Record<string, StoredRetest> }
   } catch (error) {
     await tx.done.catch(() => {})
@@ -272,6 +274,9 @@ export async function getWeaknessAnalysisData() {
 export async function recordWrongQuestionRetest(questionId: string, isCorrect: boolean, selectedOptionId: string,
   expectedSource?: { timestamp: number; selectedOptionId: string }): Promise<void> {
   const db = await getDB()
+  // 事务里要用到该题的选项：id 形如 `${paperId}:${sourceQuestionId}`，事务外先把对应分块备好。
+  const separator = questionId.indexOf(':')
+  if (separator > 0) await ensureQuestionContent([{ paperId: questionId.slice(0, separator), questionId: questionId.slice(separator + 1) }])
   const tx = db.transaction(['attempts', 'settings'], 'readwrite')
   const settings = tx.objectStore('settings')
   try {
@@ -531,6 +536,9 @@ export const normalizeVocabularyKey = (value: string) => value.trim().toLowerCas
 
 export async function saveWordToNotebook(wordItem: { word: string; lemma?: string; sentence_context: string; sense_zh: string; contextSource?: VocabularySourceContext; bookContext?: VocabularyBookContext }) {
   const db = await getDB()
+  // 事务内不能 await 非 IndexedDB 操作：先把新旧语境涉及的选词填空分块备好，事务里只做同步补全。
+  const existing = await db.get('vocabulary', wordItem.word).catch(() => undefined)
+  await ensureSectionAContext([wordItem.contextSource, existing?.contextSource, ...(existing?.contextSources || [])])
   const tx = db.transaction('vocabulary', 'readwrite')
   try {
     let previous = await tx.store.get(wordItem.word)

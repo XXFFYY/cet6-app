@@ -10,6 +10,7 @@ const fs = require('fs')
 const path = require('path')
 
 const root = path.resolve(__dirname, '..')
+require('../tests/helpers/pack_fixture.cjs').installNodeFetch(); // 内容包分块经 /data/packs/* 按需加载：Node 下从 public/ 读取
 const bundle = JSON.parse(fs.readFileSync(path.join(root, 'src/assets/all_papers_bundle.json'), 'utf8'))
 const LABELS = ['A', 'B', 'C', 'D']
 const EXPECT_PAPERS = 63
