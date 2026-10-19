@@ -128,9 +128,15 @@ function toggleOptionTranslations() {
   if (showOptionTranslations.value) loadOptionTranslations()
 }
 
+// 离线注水的 meaning_zh 优先，其次才是本地词典 / 在线查询结果
+function wordMeaning(item: { word: string; meaning_zh?: string }): string {
+  return item.meaning_zh?.trim() || optionMeanings[wordMeaningKey(item.word)] || ''
+}
+
 async function loadOptionTranslations() {
   if (!sectionA.value || isLoadingOptionTranslations.value) return
-  const words = sectionA.value.word_bank.map(item => item.word)
+  if (sectionA.value.word_bank.every(item => item.meaning_zh?.trim())) return
+  const words = sectionA.value.word_bank.filter(item => !item.meaning_zh?.trim()).map(item => item.word)
   // Render dictionary hits immediately, before any storage or network await.
   Object.assign(optionMeanings, getLocalWordMeanings(words))
   if (words.every(word => optionMeanings[wordMeaningKey(word)])) return
@@ -272,12 +278,27 @@ watch(
   { immediate: true }
 )
 
+// 离线注水的 sentences_zh[段落][句子] 与 clozeParagraphs 按索引 1:1 对齐；句数不符视为未注水
+function staticSentenceZh(paraIndex: number, sentenceIndex: number): string {
+  return sectionA.value?.sentences_zh?.[paraIndex - 1]?.[sentenceIndex - 1]?.trim() || ''
+}
+
+function staticParagraphZh(para: ClozeParagraph): string {
+  const zh = sectionA.value?.sentences_zh?.[para.paraIndex - 1]
+  if (!Array.isArray(zh) || zh.length !== para.sentences.length || !zh.every(t => t?.trim())) return ''
+  return zh.map(t => t.trim()).join('')
+}
+
 function preloadSectionAParagraphs() {
   if (clozeParagraphs.value.length === 0) return
-  const items = clozeParagraphs.value.map(p => ({
+  const items = clozeParagraphs.value.filter(p => !staticParagraphZh(p)).map(p => ({
     id: `secA_para_${store.currentPaper?.paper_id}_${p.paraIndex}`,
     text: p.text
   }))
+  if (items.length === 0) {
+    syncPopulateSectionATranslations()
+    return
+  }
   preloadTranslations(items).then(() => {
     syncPopulateSectionATranslations()
   })
@@ -288,7 +309,7 @@ function syncPopulateSectionATranslations(): boolean {
   let allFound = true
   for (const p of clozeParagraphs.value) {
     const k = `secA_para_${store.currentPaper?.paper_id}_${p.paraIndex}`
-    const hit = getSyncTranslation(k, p.text)
+    const hit = staticParagraphZh(p) || getSyncTranslation(k, p.text)
     if (hit) {
       paragraphTranslations[p.paraIndex] = hit
     } else {
@@ -347,8 +368,30 @@ async function loadParagraphTranslations() {
   }
 }
 
+function staticAnalysisMap(): Record<number, BankedClozeBlankAnalysis> | null {
+  if (!sectionA.value || !sectionA.value.blanks.every(b => b.analysis?.explanation?.trim() && b.analysis.grammar_role?.trim())) return null
+  const result: Record<number, BankedClozeBlankAnalysis> = {}
+  for (const b of sectionA.value.blanks) {
+    result[b.id] = {
+      blank_id: b.id,
+      correct_letter: b.answer,
+      correct_word: b.correct_word,
+      word_pos: b.analysis!.word_pos || '',
+      grammar_clue: b.analysis!.grammar_role,
+      context_logic: b.analysis!.explanation
+    }
+  }
+  return result
+}
+
 async function loadAnalysis() {
   if (!sectionA.value || isLoadingAnalysis.value) return
+  const offline = staticAnalysisMap()
+  if (offline) {
+    Object.assign(analysisMap, offline)
+    analysisError.value = ''
+    return
+  }
   isLoadingAnalysis.value = true
   analysisError.value = ''
   try {
@@ -730,9 +773,9 @@ function handleBlankClick(blankId: number) {
               <span
                 v-if="showOptionTranslations"
                 class="word-meaning"
-                :class="{ 'is-pending': !optionMeanings[wordMeaningKey(item.word)] }"
+                :class="{ 'is-pending': !wordMeaning(item) }"
               >
-                {{ optionMeanings[wordMeaningKey(item.word)] || (isLoadingOptionTranslations ? '正在查询词义…' : '暂未获取词义') }}
+                {{ wordMeaning(item) || (isLoadingOptionTranslations ? '正在查询词义…' : '暂未获取词义') }}
               </span>
             </span>
             <span 
@@ -751,7 +794,7 @@ function handleBlankClick(blankId: number) {
       v-if="selectedSentenceFocus"
       :sentence-id="selectedSentenceFocus.sentenceId"
       :text="selectedSentenceFocus.text"
-      :translation-zh="getSyncTranslation(selectedSentenceFocus.sentenceId, selectedSentenceFocus.text) || undefined"
+      :translation-zh="staticSentenceZh(selectedSentenceFocus.paraIndex, selectedSentenceFocus.sentenceIndex) || getSyncTranslation(selectedSentenceFocus.sentenceId, selectedSentenceFocus.text) || undefined"
       :fallback-translation-zh="paragraphTranslations[selectedSentenceFocus.paraIndex]"
       :badge-text="'🎯 精读句子 (Para ' + selectedSentenceFocus.paraIndex + '_s' + selectedSentenceFocus.sentenceIndex + ')'"
       :can-prev="focusIndex>0" :can-next="focusIndex>=0 && focusIndex<focusSentences.length-1"

@@ -66,12 +66,17 @@ watch(
   { immediate: true }
 )
 
+// 离线注水的 translation_zh / statement_zh / evidence 优先；缺失时才回退在线翻译与 AI 解析
 function preloadSectionBParagraphs() {
   if (!sectionB.value) return
-  const items = sectionB.value.paragraphs.map(p => ({
+  const items = sectionB.value.paragraphs.filter(p => !p.translation_zh?.trim()).map(p => ({
     id: `secB_para_${store.currentPaper?.paper_id}_${p.letter}`,
     text: p.text
   }))
+  if (items.length === 0) {
+    syncPopulateSectionBTranslations()
+    return
+  }
   preloadTranslations(items).then(() => {
     syncPopulateSectionBTranslations()
   })
@@ -82,7 +87,7 @@ function syncPopulateSectionBTranslations(): boolean {
   let allFound = true
   for (const p of sectionB.value.paragraphs) {
     const k = `secB_para_${store.currentPaper?.paper_id}_${p.letter}`
-    const hit = getSyncTranslation(k, p.text)
+    const hit = p.translation_zh?.trim() || getSyncTranslation(k, p.text)
     if (hit) {
       paragraphTranslations[p.letter] = hit
     } else {
@@ -94,10 +99,14 @@ function syncPopulateSectionBTranslations(): boolean {
 
 function preloadSectionBStatements() {
   if (!sectionB.value) return
-  const items = sectionB.value.questions.map(q => ({
+  const items = sectionB.value.questions.filter(q => !q.statement_zh?.trim()).map(q => ({
     id: `secB_q_${store.currentPaper?.paper_id}_${q.id}`,
     text: q.statement
   }))
+  if (items.length === 0) {
+    syncPopulateSectionBStatementTranslations()
+    return
+  }
   preloadTranslations(items).then(() => {
     syncPopulateSectionBStatementTranslations()
   })
@@ -108,7 +117,7 @@ function syncPopulateSectionBStatementTranslations(): boolean {
   let allFound = true
   for (const q of sectionB.value.questions) {
     const k = `secB_q_${store.currentPaper?.paper_id}_${q.id}`
-    const hit = getSyncTranslation(k, q.statement)
+    const hit = q.statement_zh?.trim() || getSyncTranslation(k, q.statement)
     if (hit) {
       statementTranslations[q.id] = hit
     } else {
@@ -200,8 +209,32 @@ async function loadParagraphTranslations() {
   }
 }
 
+function staticQuestionsAnalysis(): Record<number, LongReadingQuestionAnalysis> | null {
+  const questions = sectionB.value?.questions
+  if (!questions?.length || !questions.every(q => q.evidence?.clue_sentence?.trim() && q.evidence.why_matched?.trim())) return null
+  const result: Record<number, LongReadingQuestionAnalysis> = {}
+  for (const q of questions) {
+    result[q.id] = {
+      question_id: q.id,
+      target_paragraph: q.answer,
+      statement_en: q.statement,
+      statement_zh: q.statement_zh || '',
+      clue_quote: q.evidence!.clue_sentence,
+      clue_quote_zh: q.evidence!.clue_sentence_zh,
+      paraphrase_logic: q.evidence!.why_matched
+    }
+  }
+  return result
+}
+
 async function loadQuestionsAnalysis() {
   if (!sectionB.value || isLoadingAnalysis.value) return
+  const offline = staticQuestionsAnalysis()
+  if (offline) {
+    Object.assign(questionsAnalysis, offline)
+    analysisError.value = ''
+    return
+  }
   isLoadingAnalysis.value = true
   analysisError.value = ''
   try {
@@ -391,8 +424,8 @@ function handleSentenceClick(sentence: LongReadingSentence, letter: string) {
               <div class="q-statement-box">
                 <p class="q-statement">{{ q.statement }}</p>
                 <!-- 题干中文翻译 -->
-                <p v-if="store.showTranslation && (statementTranslations[q.id] || questionsAnalysis[q.id]?.statement_zh)" class="q-statement-zh selectable-text">
-                  {{ statementTranslations[q.id] || questionsAnalysis[q.id]?.statement_zh }}
+                <p v-if="store.showTranslation && (q.statement_zh || statementTranslations[q.id] || questionsAnalysis[q.id]?.statement_zh)" class="q-statement-zh selectable-text">
+                  {{ q.statement_zh || statementTranslations[q.id] || questionsAnalysis[q.id]?.statement_zh }}
                 </p>
                 <p v-else-if="store.showTranslation && isTranslatingStatements" class="q-statement-loading">
                   <span class="loading-spin">⏳</span> 译文获取中...

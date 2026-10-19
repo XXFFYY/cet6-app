@@ -166,15 +166,25 @@ export interface UserAnswerRecord {
 }
 
 // ================= 选词填空 (Section A) 数据模型 =================
+export interface BankedClozeBlankStaticAnalysis {
+  grammar_role: string
+  explanation: string
+  word_pos?: string
+}
+
 export interface BankedClozeBlank {
   id: number
   answer: string
   correct_word: string
+  /** 离线注水的逐空解析；缺省时回退在线 AI 解析 */
+  analysis?: BankedClozeBlankStaticAnalysis
 }
 
 export interface BankedClozeWord {
   letter: string
   word: string
+  /** 离线注水的词性 + 中文释义，如 "adv. 自动地" */
+  meaning_zh?: string
 }
 
 export interface SectionABankedCloze {
@@ -182,18 +192,29 @@ export interface SectionABankedCloze {
   passage: string
   blanks: BankedClozeBlank[]
   word_bank: BankedClozeWord[]
+  /** 离线译文 [段落][句子]，与 SectionABankedCloze.vue 的分段/分句 1:1 对齐，挖空已按答案补全 */
+  sentences_zh?: string[][]
 }
 
 // ================= 长篇阅读 (Section B) 数据模型 =================
 export interface LongReadingParagraph {
   letter: string
   text: string
+  translation_zh?: string
+}
+
+export interface LongReadingEvidence {
+  clue_sentence: string
+  clue_sentence_zh: string
+  why_matched: string
 }
 
 export interface LongReadingQuestion {
   id: number
   statement: string
   answer: string
+  statement_zh?: string
+  evidence?: LongReadingEvidence
 }
 
 export interface SectionBLongReading {
