@@ -143,6 +143,7 @@ const GUEST_DB_NAME = 'cet6_master_db_guest'
 export const STUDY_DATA_IMPORTED_EVENT = 'cet6:study-data-imported'
 export const STORAGE_USER_CHANGING_EVENT = 'cet6:storage-user-changing'
 export const STORAGE_USER_CHANGED_EVENT = 'cet6:storage-user-changed'
+export const STORAGE_BLOCKING_EVENT = 'cet6:storage-blocking'
 let activeStorageUser: string | null = null
 let storageGeneration = 0
 export const getActiveStorageUser = () => activeStorageUser
@@ -324,7 +325,19 @@ function notifyVocabularyChanged() {
 }
 
 let trackedDB: Promise<IDBPDatabase<CET6DB>> | null = null
+let persistRequested = false
+/** Ask the browser not to evict our data under disk pressure. Best effort; silently ignored where unsupported. */
+export function requestPersistentStorage() {
+  if (persistRequested) return
+  persistRequested = true
+  try {
+    if (typeof navigator !== 'undefined' && navigator.storage?.persist) {
+      navigator.storage.persist().catch(error => console.warn('[storage] 持久化存储申请失败', error))
+    }
+  } catch (error) { console.warn('[storage] 持久化存储申请失败', error) }
+}
 export function getDB(tracked = true) {
+  requestPersistentStorage()
   if (!dbPromise) {
     const name = getActiveStorageName()
     const opening = openDB<CET6DB>(name, 2, {
@@ -342,6 +355,20 @@ export function getDB(tracked = true) {
           const settings = db.createObjectStore('settings')
           if (name === GUEST_DB_NAME && oldVersion === 0) settings.put('pending', '_storage:legacy-migration')
         }
+      },
+      blocked(currentVersion, blockedVersion) {
+        console.warn(`[storage] ${name} v${blockedVersion} 的升级被其他标签页持有的 v${currentVersion} 连接阻塞，请关闭其他标签页`)
+      },
+      blocking(currentVersion, blockedVersion) {
+        // Another tab wants to upgrade: release this connection so it is not deadlocked, and reopen lazily afterwards.
+        console.warn(`[storage] 其他标签页请求将 ${name} 升级到 v${blockedVersion}，当前 v${currentVersion} 连接已关闭`)
+        const closing = opening
+        void closing.then(db => db.close()).catch(() => {})
+        if (dbPromise === closing) { dbPromise = null; trackedDB = null }
+        if (typeof window !== 'undefined') window.dispatchEvent(new Event(STORAGE_BLOCKING_EVENT))
+      },
+      terminated() {
+        if (dbPromise === opening) { dbPromise = null; trackedDB = null }
       }
     }).then(db => name === GUEST_DB_NAME ? migrateLegacyGuest(db) : db)
     dbPromise = opening

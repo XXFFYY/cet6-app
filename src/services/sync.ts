@@ -1,13 +1,15 @@
 import { readonly, ref } from 'vue'
 import { getDB, STUDY_ACTIVITY_CHANGED_EVENT, VOCABULARY_CHANGED_EVENT, ATTEMPTS_CHANGED_EVENT, getActiveStorageUser, getStorageGeneration, STORAGE_USER_CHANGING_EVENT, STUDY_DATA_IMPORTED_EVENT } from './storage'
-import { apiRequest, AUTH_CHANGED_EVENT, currentUser, getAuthToken } from './auth'
+import { ApiError, apiRequest, AUTH_CHANGED_EVENT, currentUser, getAuthToken } from './auth'
 import { emptyStudyData, isStudySetting, mergeStudyData, TOMBSTONE_PREFIX, type StudyData } from './studyMerge'
 export { mergeStudyData } from './studyMerge'
 export type { StudyData } from './studyMerge'
 const state = ref<'idle' | 'syncing' | 'synced' | 'error'>('idle'), syncedAt = ref<number | null>(null), error = ref('')
 export const syncState = readonly(state), lastSyncedAt = readonly(syncedAt), syncError = readonly(error)
 export { STUDY_DATA_IMPORTED_EVENT } from './storage'
-const canSync = () => !!getAuthToken() && !!currentUser.value && getActiveStorageUser() === currentUser.value.id
+// Set once the server answers 426: this page's code is outdated, so only a reload (new bundle) may sync again.
+let schemaUpgradeRequired = false
+const canSync = () => !schemaUpgradeRequired && !!getAuthToken() && !!currentUser.value && getActiveStorageUser() === currentUser.value.id
 function readSnapshot(tx: any): Promise<StudyData> {
   return Promise.all([tx.objectStore('vocabulary').getAll(), tx.objectStore('attempts').getAll(), tx.objectStore('settings').getAllKeys(), tx.objectStore('settings').getAll()]).then(([vocabulary, attempts, keys, values]) => {
     const data = {...emptyStudyData(), vocabulary, attempts}
@@ -85,6 +87,12 @@ export function syncNow(): Promise<void> {
         syncedAt.value = Date.now(); state.value = 'synced'; retryDelay = 5000
       } catch (reason) {
         if (!current()) continue
+        if (reason instanceof ApiError && (reason.status === 426 || reason.code === 'SCHEMA_UPGRADE_REQUIRED')) {
+          schemaUpgradeRequired = true; clearTimeout(timer); clearTimeout(retry)
+          console.error('[sync] 服务端要求同步协议版本升级 (SCHEMA_UPGRADE_REQUIRED)，已停止同步；请刷新页面加载最新版本', reason)
+          state.value = 'error'; error.value = '客户端版本过低，请刷新页面后重试，学习记录仍在本机'
+          break
+        }
         state.value = 'error'; error.value = reason instanceof Error ? reason.message : '同步失败，学习记录仍在本机'
         // Bounded exponential retries also recover from a temporary server failure while online.
         if (navigator.onLine) { retry = setTimeout(() => { void syncNow() }, retryDelay); retryDelay = Math.min(60000, retryDelay * 2) }

@@ -346,6 +346,15 @@ def dispatch(method, path, payload, token, ip, device):
         db.close()
 
 
+SYNC_SCHEMA_REQUIRED = 2
+
+
+def client_sync_schema(value):
+    """Parse X-Sync-Schema; anything missing or malformed counts as schema 0."""
+    value = (value or '').strip()
+    return int(value) if re.fullmatch(r'[0-9]{1,6}', value) else 0
+
+
 def handle(handler, method):
     """Return True for owned routes; preserve all existing site routes."""
     from urllib.parse import urlsplit
@@ -353,6 +362,11 @@ def handle(handler, method):
     if not path.startswith(('/api/auth/', '/api/sync/')):
         return False
     try:
+        # Version gate: pre-tombstone clients (or stale service-worker shells) must never merge into the cloud.
+        if path == '/api/sync/push' and client_sync_schema(handler.headers.get('X-Sync-Schema')) < SYNC_SCHEMA_REQUIRED:
+            handler.close_connection = True
+            handler._send_json(426, {'ok': False, 'error': '客户端版本过低，请刷新应用重试', 'code': 'SCHEMA_UPGRADE_REQUIRED', 'required_schema': SYNC_SCHEMA_REQUIRED})
+            return True
         payload = {}
         if method == 'POST':
             lengths = handler.headers.get_all('Content-Length', [])

@@ -111,11 +111,13 @@ class AuthSyncTest(unittest.TestCase):
         self.codes[email] = code
         return True, ''
 
-    def request(self, path, data=None, token='', raw=None):
+    def request(self, path, data=None, token='', raw=None, schema='2'):
         conn = http.client.HTTPConnection('127.0.0.1', self.server.server_port, timeout=15)
         headers = {'Content-Type': 'application/json'}
         if token:
             headers['Authorization'] = 'Bearer '+token
+        if schema is not None:
+            headers['X-Sync-Schema'] = schema
         body = raw if raw is not None else (json.dumps(data) if data is not None else None)
         conn.request('POST' if body is not None else 'GET', path, body, headers)
         response = conn.getresponse()
@@ -329,6 +331,19 @@ class AuthSyncTest(unittest.TestCase):
             self.assertEqual(self.request('/api/sync/push', {'data':invalid}, token)[0], 400)
         self.assertEqual(self.request('/api/sync/push', token=token, raw='{"data":NaN}')[0], 400)
         self.assertEqual(self.request('/api/sync/pull', token=token)[1]['data'], data)
+
+    def test_push_requires_sync_schema_2(self):
+        token = self.register()['token']
+        data = {'vocabulary':[{'word':'gate','stage':1,'updated_at':100}]}
+        for schema in (None, '1', '0', '', 'abc', '-2', '1.9'):
+            status, body = self.request('/api/sync/push', {'data':data}, token, schema=schema)
+            self.assertEqual(status, 426, schema)
+            self.assertEqual(body, {'ok': False, 'error': '客户端版本过低，请刷新应用重试', 'code': 'SCHEMA_UPGRADE_REQUIRED', 'required_schema': 2})
+        # Rejected pushes wrote nothing.
+        self.assertEqual(self.request('/api/sync/pull', token=token, schema=None)[1]['data'].get('vocabulary', []), [])
+        self.assertEqual(self.request('/api/sync/push', {'data':data}, token, schema='2')[0], 200)
+        self.assertEqual(self.request('/api/sync/push', {'data':data}, token, schema='3')[0], 200)
+        self.assertEqual(self.request('/api/sync/pull', token=token, schema=None)[1]['data']['vocabulary'][0]['word'], 'gate')
 
     def test_sync_tombstones_delete_and_recreate(self):
         token = self.register()['token']

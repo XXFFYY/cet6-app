@@ -13,15 +13,16 @@ const PROFILE_CACHE_TOKEN_KEY = 'cet6_auth_user_cache_token'
 export const PENDING_PROFILE_KEY = 'cet6_pending_profile'
 export const AUTH_CHANGED_EVENT = 'cet6:auth-changed'
 export function getAuthToken() { try { return localStorage.getItem(TOKEN_KEY) || '' } catch { return '' } }
-export class ApiError extends Error { constructor(message: string, public status: number) { super(message) } }
+export const SYNC_SCHEMA_VERSION = 2
+export class ApiError extends Error { constructor(message: string, public status: number, public code?: string) { super(message) } }
 export async function apiRequest(path: string, payload?: unknown, token = getAuthToken()) {
   const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 30000)
   try {
-    const response = await fetch(path, {method: payload === undefined ? 'GET' : 'POST', headers: {...(payload === undefined ? {} : {'Content-Type':'application/json'}), ...(token ? {Authorization: `Bearer ${token}`} : {})}, ...(payload === undefined ? {} : {body: JSON.stringify(payload)}), signal: controller.signal, cache: 'no-store'})
+    const response = await fetch(path, {method: payload === undefined ? 'GET' : 'POST', headers: {'X-Sync-Schema': String(SYNC_SCHEMA_VERSION), ...(payload === undefined ? {} : {'Content-Type':'application/json'}), ...(token ? {Authorization: `Bearer ${token}`} : {})}, ...(payload === undefined ? {} : {body: JSON.stringify(payload)}), signal: controller.signal, cache: 'no-store'})
     const data = await response.json()
     if (!response.ok || !data.ok) {
       if (response.status === 401 && token && token === getAuthToken()) await clearLocalAuth()
-      throw new ApiError(data.error || '请求失败，请稍后重试', response.status)
+      throw new ApiError(data.error || '请求失败，请稍后重试', response.status, data.code)
     }
     return data
   } catch (error) {
