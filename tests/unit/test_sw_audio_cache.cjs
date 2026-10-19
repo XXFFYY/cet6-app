@@ -77,5 +77,9 @@ function sandbox(){
   sb=sandbox();await sb.caches.open('cet6-audio-cache-v1');await sb.caches.open('old-cache');
   let activation;sb.listeners.activate({waitUntil:p=>{activation=p}});await activation;
   assert.deepEqual([...sb.stores.keys()],['cet6-audio-cache-v1']);
+  // 4. 前端业务层不得再用 navigator.onLine 短路音频请求，且预加载窗口覆盖整批词
+  const read=f=>fs.readFileSync(path.resolve(__dirname,'../../src',f),'utf8');
+  for(const f of ['services/speech.ts','services/shanbayAudio.ts'])assert.ok(!/navigator\.onLine/.test(read(f)),f+' must not short-circuit on navigator.onLine');
+  assert.match(read('stores/shanbayStore.ts'),/queueIds\.slice\(0,30\)/,'audio preload window must cover up to 30 words');
   console.log('PASS sw audio cache');
 })().catch(e=>{console.error(e);process.exit(1)});

@@ -88,7 +88,7 @@ export function createStudyAudioPlayer(onState: (state: StudyAudioVM) => void) {
     function next() {
       if (id !== generation) return
       release()
-      if (index >= sources.length || Date.now() >= deadline || window.navigator.onLine === false) { fallback(); return }
+      if (index >= sources.length || Date.now() >= deadline) { fallback(); return }
       const candidate = sources[index++]!, currentAttempt = ++attempt
       const valid = () => id === generation && currentAttempt === attempt
       const failed = () => { if (valid()) next() }

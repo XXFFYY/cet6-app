@@ -1,21 +1,21 @@
 {
-  "published_at": "2026-10-19T01:23:40.370924+00:00",
-  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261019-012340-web",
+  "published_at": "2026-10-19T01:28:42.456230+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261019-012842-web",
   "files": [
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
-      "sha256": "8a4d7a38513cf542a0c0fc7a8547c75d97efdeeedb580e9e40060a8bc8906edb",
-      "bytes": 5529986
+      "sha256": "3a1fac13d9d89e0472c1bd1c73dbbd09b4840459c96de0fbccf9d02227a99152",
+      "bytes": 5529906
     },
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-workspace.html",
-      "sha256": "8a4d7a38513cf542a0c0fc7a8547c75d97efdeeedb580e9e40060a8bc8906edb",
-      "bytes": 5529986
+      "sha256": "3a1fac13d9d89e0472c1bd1c73dbbd09b4840459c96de0fbccf9d02227a99152",
+      "bytes": 5529906
     },
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-master-demo.html",
-      "sha256": "8a4d7a38513cf542a0c0fc7a8547c75d97efdeeedb580e9e40060a8bc8906edb",
-      "bytes": 5529986
+      "sha256": "3a1fac13d9d89e0472c1bd1c73dbbd09b4840459c96de0fbccf9d02227a99152",
+      "bytes": 5529906
     }
   ],
   "assets": [

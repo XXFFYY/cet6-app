@@ -63,7 +63,7 @@ export const useShanbayStore = defineStore('shanbay', () => {
   const audioWindowIds=computed(()=>{
     if(!book.value)return []
     const current=session.value?.queueIds.length?session.value:createShanbaySession(book.value,progress.value,hub.state.core.batchSize,undefined,todayDaily.value,clock.value,studyRatio.value)
-    return current.queueIds.slice(0,10)
+    return current.queueIds.slice(0,30)
   })
   function preloadAudios(accent=preloadAccent.value){
     preloadAccent.value=accent;preloadController?.abort()

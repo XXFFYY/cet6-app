@@ -85,7 +85,6 @@ export function playWordAudio(text: string | null | undefined): void {
       synth.speak(utterance)
     } catch { /* Autoplay restrictions must never interrupt reviewing. */ }
   }
-  if (window.navigator.onLine === false) { fallback(); return }
   const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word)}&type=2`
   const playElement = () => { if (id !== playbackId || fellBack) return; try {
     const audio = new Audio(url)

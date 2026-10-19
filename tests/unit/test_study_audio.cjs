@@ -10,3 +10,13 @@ second.play('word:b',[],'uk','word');const late=spoken.at(-1).onstart;claimMedia
 const baseline={vocabularyId:'x',status:'learning',proficiency:4,reviewCount:7,lastStudiedAt:1,lastRating:'hard',nextReviewAt:1};const snapshot=JSON.stringify(baseline);for(const rating of ['good','hard','again','good']){const entry=deriveShanbayProgress('x',baseline,rating,100);assert.equal(entry.reviewCount,8);assert.equal(entry.proficiency,rating==='good'?4:rating==='hard'?4:0);}assert.equal(JSON.stringify(baseline),snapshot);
 const urls=studyPreloadUrls([{vocabulary_id:'one',audio_us_urls:['one-us'],audio_uk_urls:['one-uk'],examples:[{type:'general',audio_us:'general',audio_uk:''},{type:'exam',audio_us:'exam',audio_uk:''}]},{vocabulary_id:'two',audio_us_urls:['two-us'],audio_uk_urls:[],examples:[]}]);assert.equal(JSON.stringify(urls),JSON.stringify(['one-us','two-us','general','exam']));
 console.log(JSON.stringify({passed:5,checks:['Global recording ownership and actual alternate accent','Speech phase/source follow real start/end and clear timers','Late callbacks and listening ownership cannot revive speech; sentences never synthesize','Repeated correction derives from the immutable baseline and counts only once','Preload prioritizes all upcoming word recordings before standard/exam clips with stable deduplication']},null,2));
+{
+  // 离线（navigator.onLine === false）不再短路：候选录音仍应请求，全部失败后才回退系统发音
+  env.window.navigator.onLine=false;
+  const offline=createStudyAudioPlayer(()=>{}),before=audios.length,spokenBefore=spoken.length;
+  offline.play('word:offline',[source],'us','offline');
+  assert.equal(audios.length,before+1,'offline must still attempt the recording');
+  assert.equal(audios.at(-1).url,source.url);assert.equal(spoken.length,spokenBefore);
+  audios.at(-1).onerror();assert.ok(spoken.length>spokenBefore,'falls back to speech only after the source fails');
+  offline.dispose();env.window.navigator.onLine=true;
+}
