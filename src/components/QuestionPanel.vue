@@ -138,6 +138,13 @@ async function loadExplanation() {
   if (!currentQ.value) return
   const q = currentQ.value
   const correctLabel = getCorrectOptionLabel() || 'A'
+  // 静态解析（离线内容包）优先：0 延迟直出，不触发任何网络 API；题眼句 id 已随题目注入 clue_sentence_ids
+  if (q.explanation && q.explanation.why_correct) {
+    explanationError.value = ''
+    aiExplanation.value = q.explanation
+    loadingExplanation.value = false
+    return
+  }
   const unit = store.currentUnit
   const passageText = unit?.paragraphs.map((p, idx) => `[Paragraph ${idx + 1}]\n` + p.sentences.map(s => s.text).join(' ')).join('\n\n') || ''
   const allSentences = unit?.paragraphs.flatMap(p => p.sentences) || []

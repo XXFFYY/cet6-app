@@ -12,6 +12,7 @@
     "verify:immersion": "node scripts/verify_immersion_flow.cjs",
     "verify:offline-translation": "node scripts/verify_offline_translation_sample.cjs",
     "verify:all-translations": "node scripts/verify_all_offline_translations.cjs",
+    "verify:careful-reading-questions": "node scripts/verify_careful_reading_questions.cjs",
     "verify:p0": "node scripts/verify_p0_consistency.cjs",
     "verify:p1": "node scripts/verify_p1_task_flow.cjs",
     "verify:p2": "node scripts/verify_p2_context_loop.cjs",

@@ -42,7 +42,7 @@ export function questionMetadata(rawPaperId: string, questionId: string): Metada
     return null
   }
   if (paperId === 'cet6_2023-12_01') {
-    for (const [unitIndex, unit] of (annotated as Paper).units.entries()) {
+    for (const [unitIndex, unit] of (annotated as unknown as Paper).units.entries()) {
       const questionIndex = unit.questions.findIndex(q => q.question_id === questionId || q.number === number)
       const q = unit.questions[questionIndex]
       if (q) return { ...base, sourceQuestionId: q.question_id, mode: 'reading', sectionMode: 'sectionC', unitIndex, questionIndex, questionText: q.stem || '', correctOptionId: q.answer_option_id, clueSentenceIds: [...q.clue_sentence_ids],

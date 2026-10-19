@@ -1214,22 +1214,27 @@ export const usePaperStore = defineStore('paper', {
               return {
                 option_id: `opt_${paperId}_${q.number}_${label}`,
                 label: label,
-                text: optText
+                text: optText,
+                translation_zh: q.options_zh?.[label] || ''
               }
             })
 
             const correctLabel = (q.answer || q.official_answer || 'A').toUpperCase()
             const answerOptId = `opt_${paperId}_${q.number}_${correctLabel}`
+            // 静态解析（Level 0 内容包）：题眼句 id 预先写入，答题后无需网络即可定位
+            const clueSentenceId = q.explanation?.clue_sentence_id
 
             return {
               question_id: `q_${paperId}_${q.number}`,
               number: q.number,
               kind: 'single_choice' as const,
               stem: q.stem,
+              stem_translation_zh: q.stem_zh || null,
               options: normOptions,
               answer_option_id: answerOptId,
               answer_source_id: 'official_key',
-              clue_sentence_ids: [],
+              clue_sentence_ids: clueSentenceId ? [clueSentenceId] : [],
+              explanation: q.explanation,
               explanation_zh: q.explanation_zh || `参考答案为 [${correctLabel}]。点击选项查看正误反馈。`,
               paraphrase_matrix: [],
               distractors: [],

@@ -5,7 +5,7 @@ import { optionLabel } from './questionMetadata'
 /** Existing content only: no guessed evidence or generated explanations. */
 export function wrongQuestionReviewDetails(item: WrongQuestionItem): { explanation: string; evidence: string[] } {
   if (item.mode === 'reading' && item.sectionMode === 'sectionC' && item.paperId === 'cet6_2023-12_01') {
-    const unit = (annotated as Paper).units[item.unitIndex || 0]
+    const unit = (annotated as unknown as Paper).units[item.unitIndex || 0]
     const question = unit?.questions.find(q => q.number === item.questionNumber)
     if (question) return {
       explanation: question.explanation_zh,

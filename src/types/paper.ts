@@ -1,3 +1,4 @@
+import type { AIQuestionExplanation } from '../services/aiExplanation'
 export interface WrongQuestionRetestRecord {
   retestCount: number
   lastRetestCorrect?: boolean
@@ -122,6 +123,8 @@ export interface Question {
   answer_source_id: string
   clue_sentence_ids: string[]
   explanation_zh: string
+  /** 离线静态深度解析（题眼句/同义替换/干扰项错因）；存在时前端直出，不请求网络 AI */
+  explanation?: AIQuestionExplanation | null
   paraphrase_matrix: Paraphrase[]
   distractors: Distractor[]
   review_status: 'draft' | 'reviewed'

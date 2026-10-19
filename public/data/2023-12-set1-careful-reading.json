@@ -324,22 +324,26 @@
             {
               "option_id": "q46_opt_a",
               "label": "A",
-              "text": "Its critics’ voice has not been heard throughout the country."
+              "text": "Its critics’ voice has not been heard throughout the country.",
+              "translation_zh": "全国各地都没有听到其批评者的声音。"
             },
             {
               "option_id": "q46_opt_b",
               "label": "B",
-              "text": "There seem to be no other options available to replace it."
+              "text": "There seem to be no other options available to replace it.",
+              "translation_zh": "似乎没有其他可用的选项来取代它。"
             },
             {
               "option_id": "q46_opt_c",
               "label": "C",
-              "text": "The cult of tax cuts has been relentlessly propagated by all policymakers."
+              "text": "The cult of tax cuts has been relentlessly propagated by all policymakers.",
+              "translation_zh": "对减税的狂热崇拜一直受到所有决策者的无情宣扬。"
             },
             {
               "option_id": "q46_opt_d",
               "label": "D",
-              "text": "There appears to be a misunderstanding of the formula among the public."
+              "text": "There appears to be a misunderstanding of the formula among the public.",
+              "translation_zh": "公众对该公式似乎存在误解。"
             }
           ],
           "answer_option_id": "q46_opt_b",
@@ -368,7 +372,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "为什么减税公式虽然无效却依然广受欢迎？",
+          "explanation": {
+            "clue_sentence": "And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals.",
+            "clue_sentence_zh": "尽管对减税的盲目崇拜引来了众多批评者，但它缺乏明显的竞争对手。",
+            "clue_paragraph": 2,
+            "clue_sentence_id": "p1_s4",
+            "why_correct": "题干针对“减税公式虽然无效却依然流行”的原因进行提问，直接定位到第2段[P2-S2]和[P2-S3]。[P2-S3]明确指出减税公式“lacks for obvious rivals”（缺乏明显的竞争对手/替代方案）。选项B中的“no other options available to replace it”是对“lacks for obvious rivals”的精准同义替换，逻辑完全吻合。",
+            "why_wrong": {
+              "A": "与原文相反，[P2-S3]明确提到它“has attracted many critics”（引来了许多批评者），并非批评者的声音没有被听到。",
+              "C": "张冠李戴且过度夸大，[P1-S1]指出这是共和党（Republican Party）的宣传成功，并非“所有决策者（all policymakers）”。",
+              "D": "无中生有，原文未提及公众对减税公式存在“误解（misunderstanding）”。"
+            }
+          }
         },
         {
           "question_id": "q47",
@@ -379,22 +396,26 @@
             {
               "option_id": "q47_opt_a",
               "label": "A",
-              "text": "Aiding people left behind by economic growth."
+              "text": "Aiding people left behind by economic growth.",
+              "translation_zh": "援助在经济增长中被落下的人群。"
             },
             {
               "option_id": "q47_opt_b",
               "label": "B",
-              "text": "Prioritizing the growth of the nation’s GDP."
+              "text": "Prioritizing the growth of the nation’s GDP.",
+              "translation_zh": "优先考虑国家GDP的增长。"
             },
             {
               "option_id": "q47_opt_c",
               "label": "C",
-              "text": "Increasing the compensation for labor."
+              "text": "Increasing the compensation for labor.",
+              "translation_zh": "提高劳动报酬。"
             },
             {
               "option_id": "q47_opt_d",
               "label": "D",
-              "text": "Introducing even more extensive tax cuts."
+              "text": "Introducing even more extensive tax cuts.",
+              "translation_zh": "推行更广泛的减税措施。"
             }
           ],
           "answer_option_id": "q47_opt_c",
@@ -424,7 +445,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "作者认为在美国推动经济增长更有效的举措是什么？",
+          "explanation": {
+            "clue_sentence": "Raising the wages of American workers ought to be the priority of economic policymakers.",
+            "clue_sentence_zh": "提高美国工人的工资应当成为经济决策者的当务之急。",
+            "clue_paragraph": 5,
+            "clue_sentence_id": "p1_s10",
+            "why_correct": "题干问作者认为推动美国经济增长的更有效举措是什么。定位到第4段[P4-S8]与第5段[P5-S9]，作者指出推动增长的最佳人选是“higher wages”，并强调“Raising the wages of American workers ought to be the priority”。选项C中的“Increasing the compensation for labor”正是“Raising the wages of American workers”的同义改写，故为正确答案。",
+            "why_wrong": {
+              "A": "张冠李戴，这是第3段[P3-S4]中民主党政客竞选时倾向宣传的主张，而非作者提出的推动经济增长的核心策略。",
+              "B": "与原文相反，第5段[P5-S10]明确指出我们应当“paying less attention to... GDP and focusing instead on the growth of workers' paychecks”（少关注GDP，多关注工人薪资）。",
+              "D": "与原文相反，作者通篇都在批判和反思减税政策的无效性，不可能主张更广泛的减税。"
+            }
+          }
         },
         {
           "question_id": "q48",
@@ -435,22 +469,26 @@
             {
               "option_id": "q48_opt_a",
               "label": "A",
-              "text": "The growth of workers’ paychecks ultimately boosts the nation’s economy."
+              "text": "The growth of workers’ paychecks ultimately boosts the nation’s economy.",
+              "translation_zh": "工人薪资的增长最终会促进国家经济的发展。"
             },
             {
               "option_id": "q48_opt_b",
               "label": "B",
-              "text": "Paying a premium to maintain a reliable workforce attracts more customers."
+              "text": "Paying a premium to maintain a reliable workforce attracts more customers.",
+              "translation_zh": "支付高额报酬以维持稳定的员工队伍能吸引更多客户。"
             },
             {
               "option_id": "q48_opt_c",
               "label": "C",
-              "text": "Consumption stimulates the desire for higher wages."
+              "text": "Consumption stimulates the desire for higher wages.",
+              "translation_zh": "消费激发了对更高工资的渴望。"
             },
             {
               "option_id": "q48_opt_d",
               "label": "D",
-              "text": "Familiar arguments for higher wages are outdated."
+              "text": "Familiar arguments for higher wages are outdated.",
+              "translation_zh": "主张提高工资的传统论点已经过时。"
             }
           ],
           "answer_option_id": "q48_opt_a",
@@ -480,7 +518,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "支持作者观点的内在逻辑是什么？",
+          "explanation": {
+            "clue_sentence": "The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more.",
+            "clue_sentence_zh": "同样的逻辑依然成立：消费驱动美国经济，而收入更高的工人能消费更多。",
+            "clue_paragraph": 8,
+            "clue_sentence_id": "p1_s17",
+            "why_correct": "题干询问作者观点的底层逻辑。定位到第6段至第8段，作者在[P6-S12]指出“higher wages can fuel the engine of economic growth”，并在[P8-S16]总结其逻辑：“消费驱动美国经济，而拿更多报酬的工人能消费更多”。选项A“The growth of workers' paychecks ultimately boosts the nation's economy”准确概括了“涨工资带动消费，进而推动经济增长”的核心逻辑主线。",
+            "why_wrong": {
+              "B": "偷换概念且以偏概全，第7段[P7-S14]提到福特付高薪是为了“maintain a reliable workforce”，福特工人买福特车只是意外收获（unexpected benefit），并非此项所表述的因果机制。",
+              "C": "因果倒置，原文是涨工资刺激更多消费（spend more），而非消费刺激对更高工资的渴望。",
+              "D": "曲解文意，第6段[P6-S11]作者说“Set aside, for the moment, the familiar argument...: fairness”（暂时抛开关于公平的传统论点），并不等于该论点已经“过时（outdated）”。"
+            }
+          }
         },
         {
           "question_id": "q49",
@@ -491,22 +542,26 @@
             {
               "option_id": "q49_opt_a",
               "label": "A",
-              "text": "Fairness in distribution."
+              "text": "Fairness in distribution.",
+              "translation_zh": "分配中的公平。"
             },
             {
               "option_id": "q49_opt_b",
               "label": "B",
-              "text": "Increase in productivity."
+              "text": "Increase in productivity.",
+              "translation_zh": "生产率的提高。"
             },
             {
               "option_id": "q49_opt_c",
               "label": "C",
-              "text": "The priority of economic policymakers."
+              "text": "The priority of economic policymakers.",
+              "translation_zh": "经济决策者的优先考量。"
             },
             {
               "option_id": "q49_opt_d",
               "label": "D",
-              "text": "The unerring judgment of market forces."
+              "text": "The unerring judgment of market forces.",
+              "translation_zh": "市场力量的准确判断。"
             }
           ],
           "answer_option_id": "q49_opt_b",
@@ -534,7 +589,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "根据传统观点，提高工资的基础是什么？",
+          "explanation": {
+            "clue_sentence": "The conventional wisdom held that productivity growth was the only route to higher wages.",
+            "clue_sentence_zh": "传统观念认为，生产率的增长是实现更高工资的唯一途径。",
+            "clue_paragraph": 10,
+            "clue_sentence_id": "p1_s21",
+            "why_correct": "根据题干关键词“conventional wisdom”和“higher wages”，精准定位至第10段[P10-S18]：“The conventional wisdom held that productivity growth was the only route to higher wages.”。选项B中的“Increase in productivity”与原文中的“productivity growth”完全对应，是传统观点认定的唯一途径（基础）。",
+            "why_wrong": {
+              "A": "张冠李戴，第6段[P6-S11]将“公平（fairness）”称为“the familiar argument for higher wages”，但并非传统经济学（conventional wisdom）所强调的工资增长路径。",
+              "C": "张冠李戴，这是作者在第5段[P5-S9]提出的主张，而非传统经济学观点。",
+              "D": "偷换概念，第9段[P9-S17]提到主流经济学家认为报酬水平反映了市场力量的判断，但这被用来证明“不可能人为下令持续增加工资”，并非传统观念中提高工资的路径与基础。"
+            }
+          }
         },
         {
           "question_id": "q50",
@@ -545,22 +613,26 @@
             {
               "option_id": "q50_opt_a",
               "label": "A",
-              "text": "People have failed to see a corresponding increase in wages and in productivity."
+              "text": "People have failed to see a corresponding increase in wages and in productivity.",
+              "translation_zh": "人们未能看到工资与生产率实现相应的同步增长。"
             },
             {
               "option_id": "q50_opt_b",
               "label": "B",
-              "text": "People have been disheartened by the widening gap between the haves and have-nots."
+              "text": "People have been disheartened by the widening gap between the haves and have-nots.",
+              "translation_zh": "贫富差距的扩大令人们感到沮丧。"
             },
             {
               "option_id": "q50_opt_c",
               "label": "C",
-              "text": "People have witnessed a tug of war between Republicans and Democrats over tax cuts."
+              "text": "People have witnessed a tug of war between Republicans and Democrats over tax cuts.",
+              "translation_zh": "人们见证了共和党与民主党在减税问题上的拉锯战。"
             },
             {
               "option_id": "q50_opt_d",
               "label": "D",
-              "text": "People have seen the link disappearing between productivity and workers’ well-being."
+              "text": "People have seen the link disappearing between productivity and workers’ well-being.",
+              "translation_zh": "人们看到生产率与工人的福祉之间的联系正在消失。"
             }
           ],
           "answer_option_id": "q50_opt_a",
@@ -589,7 +661,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "关于过去50年左右美国现实世界的情况，我们能了解到什么？",
+          "explanation": {
+            "clue_sentence": "One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.",
+            "clue_sentence_zh": "一个清晰的证据是，自大约1970年以来，生产率增长与工资增长之间的差距不断扩大。",
+            "clue_paragraph": 12,
+            "clue_sentence_id": "p1_s29",
+            "why_correct": "题干中“past 50 years or so”对应第12段[P12-S25]中的“since roughly 1970”（从1970年至今约50年）。[P12-S25]和[P12-S26]明确指出，生产率增长与工资增长的差距不断扩大，生产率增长了一倍多，而工资增长却远远落后。选项A“未能看到工资与生产率的相应增长”正是对生产率翻倍而工资增长严重滞后（widening gap / lagged far behind）的反向概括，符合文意。",
+            "why_wrong": {
+              "B": "无中生有，原文第12段讨论的是生产率增长与工资增长之间的差距（widening gap between productivity growth and wage growth），并非富人与穷人之间的贫富差距，且“disheartened”无依据。",
+              "C": "张冠李戴，第12段[P12-S24]指出的拉锯战（tug of war）发生在“雇主和工人（employers and workers）”之间，而非两党在减税上的拉锯战。",
+              "D": "过度推论，原文仅指出生产率与工资增长脱节，并未断言生产率与“工人的福祉（workers' well-being）”之间的联系彻底消失。"
+            }
+          }
         }
       ]
     },
@@ -786,22 +871,26 @@
             {
               "option_id": "q51_opt_a",
               "label": "A",
-              "text": "Insight."
+              "text": "Insight.",
+              "translation_zh": "洞察力。"
             },
             {
               "option_id": "q51_opt_b",
               "label": "B",
-              "text": "Expertise."
+              "text": "Expertise.",
+              "translation_zh": "专业素养。"
             },
             {
               "option_id": "q51_opt_c",
               "label": "C",
-              "text": "Integrity."
+              "text": "Integrity.",
+              "translation_zh": "正直与诚信。"
             },
             {
               "option_id": "q51_opt_d",
               "label": "D",
-              "text": "Diversity."
+              "text": "Diversity.",
+              "translation_zh": "多样性。"
             }
           ],
           "answer_option_id": "q51_opt_d",
@@ -839,7 +928,20 @@
               ]
             }
           ],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "鉴于学术期刊编辑部承担着重要的职责，我们会期望它展现出什么？",
+          "explanation": {
+            "clue_sentence": "You’d hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities.",
+            "clue_sentence_zh": "那么，你会希望期刊能够竭尽所能建立一个多元化的编辑委员会，以反映各种各样的声音、经历和身份。",
+            "clue_paragraph": 1,
+            "clue_sentence_id": "p2_s2",
+            "why_correct": "题干中的“in view of its important responsibilities”对应第一段第一句中提到的编辑决定论文能否发表并影响学科发展方向这一重任；而“would we expect”对应第二句中的“You’d hope, then”。该句明确指出人们期望期刊建立一个“diverse editorial board”（多元化的编委会），因此D项“Diversity”（多样性）是名词形式的精准同义替换。",
+            "why_wrong": {
+              "A": "属于无中生有，原文第1段完全没有提及“Insight”（洞察力）。",
+              "B": "属于无中生有，原文未提及对编辑部“Expertise”（专业素养/专门技能）的期望，重点在于声音和身份的多元。",
+              "C": "属于无中生有，原文未涉及“Integrity”（正直/诚信）这一品质。"
+            }
+          }
         },
         {
           "question_id": "q52",
@@ -850,22 +952,26 @@
             {
               "option_id": "q52_opt_a",
               "label": "A",
-              "text": "The majority of top psychology and neuroscience journals reflect a variety of voices, experiences and identities."
+              "text": "The majority of top psychology and neuroscience journals reflect a variety of voices, experiences and identities.",
+              "translation_zh": "大多数顶级心理学和神经科学期刊反映了各种各样的声音、经历和身份。"
             },
             {
               "option_id": "q52_opt_b",
               "label": "B",
-              "text": "The editorial boards of most psychology and neuroscience journals do influence the direction their field takes."
+              "text": "The editorial boards of most psychology and neuroscience journals do influence the direction their field takes.",
+              "translation_zh": "大多数心理学和神经科学期刊的编委会确实影响了其领域的发展方向。"
             },
             {
               "option_id": "q52_opt_c",
               "label": "C",
-              "text": "The editorial boards of the most important journals in psychology and neuroscience are maledominated."
+              "text": "The editorial boards of the most important journals in psychology and neuroscience are maledominated.",
+              "translation_zh": "心理学和神经科学领域最重要期刊的编委会由男性主导。"
             },
             {
               "option_id": "q52_opt_d",
               "label": "D",
-              "text": "The majority of editors in top psychology and neuroscience journals have relevant backgrounds."
+              "text": "The majority of editors in top psychology and neuroscience journals have relevant backgrounds.",
+              "translation_zh": "顶级心理学和神经科学期刊的大多数编辑都具备相关背景。"
             }
           ],
           "answer_option_id": "q52_opt_c",
@@ -895,7 +1001,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "我们从《自然·神经科学》的一项新研究结果中了解到了什么？",
+          "explanation": {
+            "clue_sentence": "The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the field and influencing the kind of research that gets published.",
+            "clue_sentence_zh": "该团队发现，顶级心理学和神经科学期刊中的大多数编辑均为男性且常驻美国：这种情况可能会加剧该领域现有的性别不平等，并影响所发表的研究类型。",
+            "clue_paragraph": 2,
+            "clue_sentence_id": "p2_s4",
+            "why_correct": "根据题干定位到第2段。研究团队发现“the majority of editors in top psychology and neuroscience journals are male”（顶级心理学和神经科学期刊中的大多数编辑均为男性），C项中的“the most important journals”同义替换“top journals”，“maledominated”（由男性主导）同义替换“the majority ... are male”，因此C项为正确答案。",
+            "why_wrong": {
+              "A": "与原文相反，第1段提出希望反映多样性，而第2段的研究结论说明现实恰恰相反，未能实现多元化。",
+              "B": "张冠李戴，影响学科发展方向是第1段第1句中期刊编辑拥有的普遍权力，而非该新研究所揭示的关于性别构成的具体发现。",
+              "D": "偷换概念，原文指出这些编辑常驻美国（based in the United States），而非指具有相关专业背景（relevant backgrounds）。"
+            }
+          }
         },
         {
           "question_id": "q53",
@@ -906,22 +1025,26 @@
             {
               "option_id": "q53_opt_a",
               "label": "A",
-              "text": "There were quite a few female editors who also distinguished themselves as influential psychology researchers."
+              "text": "There were quite a few female editors who also distinguished themselves as influential psychology researchers.",
+              "translation_zh": "有相当多的女性编辑同样作为有影响力的心理学研究者脱颖而出。"
             },
             {
               "option_id": "q53_opt_b",
               "label": "B",
-              "text": "The number of female editors was simply disproportionate to that of women engaged in psychology research."
+              "text": "The number of female editors was simply disproportionate to that of women engaged in psychology research.",
+              "translation_zh": "女性编辑的人数与从事心理学研究的女性人数完全不成比例。"
             },
             {
               "option_id": "q53_opt_c",
               "label": "C",
-              "text": "The proportion of female editors was increasingly lower at senior levels."
+              "text": "The proportion of female editors was increasingly lower at senior levels.",
+              "translation_zh": "在高级职位上，女性编辑的比例越来越低。"
             },
             {
               "option_id": "q53_opt_d",
               "label": "D",
-              "text": "There were few female editors who could move up to senior positions."
+              "text": "There were few female editors who could move up to senior positions.",
+              "translation_zh": "很少有女性编辑能够晋升到高级职位。"
             }
           ],
           "answer_option_id": "q53_opt_b",
@@ -951,7 +1074,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "关于心理学期刊编辑中的性别差异，作者强调了什么事实？",
+          "explanation": {
+            "clue_sentence": "Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers.",
+            "clue_sentence_zh": "至关重要的是，女性编辑的比例显著低于女性心理学研究人员的整体比例。",
+            "clue_paragraph": 3,
+            "clue_sentence_id": "p2_s11",
+            "why_correct": "题干询问作者所强调的心理学期刊编辑性别差异的事实，定位词“highlight”对应第3段第3句开头的副词“Crucially”（至关重要的是）。该句指出女性编辑的比例“significantly lower than the overall proportion of women psychology researchers”，即两者比例严重失衡。B项中的“disproportionate to”（不成比例）准确概括了这一差异。",
+            "why_wrong": {
+              "A": "属于无中生有，第3段完全没有提到女性编辑作为研究者脱颖而出的情况。",
+              "C": "过度推论，第3段第2句仅提到“在每个资历层级，男性编辑都显著多于女性”，并没有表示女性编辑比例越到高级别就越来越低（increasingly lower）。",
+              "D": "偷换概念，原文指出各层级中男性明显更多，但并未断言“很少有女性能升至高位”。"
+            }
+          }
         },
         {
           "question_id": "q54",
@@ -962,22 +1098,26 @@
             {
               "option_id": "q54_opt_a",
               "label": "A",
-              "text": "Women’s views are underrepresented in the editorial boards of top psychology and neuroscience journals."
+              "text": "Women’s views are underrepresented in the editorial boards of top psychology and neuroscience journals.",
+              "translation_zh": "在顶级心理学和神经科学期刊的编委会中，女性的观点未能得到充分代表。"
             },
             {
               "option_id": "q54_opt_b",
               "label": "B",
-              "text": "Male editors of top psychology and neuroscience journals tend to be biased against their female colleagues."
+              "text": "Male editors of top psychology and neuroscience journals tend to be biased against their female colleagues.",
+              "translation_zh": "顶级心理学和神经科学期刊的男性编辑往往对其女性同行持有偏见。"
             },
             {
               "option_id": "q54_opt_c",
               "label": "C",
-              "text": "Male researchers have enough representation in the editorial boards to ensure their publications."
+              "text": "Male researchers have enough representation in the editorial boards to ensure their publications.",
+              "translation_zh": "男性研究人员在编委会中有足够的代表来确保其论文的发表。"
             },
             {
               "option_id": "q54_opt_d",
               "label": "D",
-              "text": "Female editors have to struggle to get women’s research articles published in academic journals."
+              "text": "Female editors have to struggle to get women’s research articles published in academic journals.",
+              "translation_zh": "女性编辑必须奋力拼搏才能使女性的研究论文在学术期刊上发表。"
             }
           ],
           "answer_option_id": "q54_opt_a",
@@ -1005,7 +1145,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "从新研究团队根据其发现得出的结论中，我们可以推断出什么？",
+          "explanation": {
+            "clue_sentence": "Based on their results, the team concludes that “the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and neuroscience.”",
+            "clue_sentence_zh": "基于他们的研究结果，该团队得出结论：“在心理学和神经科学领域最公认的学术期刊的编辑职位中，男性的观点、价值观和决策偏差被过度代表了。”",
+            "clue_paragraph": 5,
+            "clue_sentence_id": "p2_s17",
+            "why_correct": "根据第5段研究团队的结论，男性的想法和偏见在顶级期刊编辑职位中是“overrepresented”（代表过多/比例过高）。反向推断即可得出：女性的观点和声音在该编委会中是“underrepresented”（代表不足/未得到充分代表），A项构成了严谨的反向等价推论。",
+            "why_wrong": {
+              "B": "偷换概念，原文说的是“decision-making biases of men”（男性的决策偏见），而非男性编辑对女性同行带有歧视或偏见（biased against female colleagues）。",
+              "C": "过度推论，男性观念占主导并不等同于男性研究者能保证（ensure）其论文一定发表。",
+              "D": "属于无中生有，原文未提及女性编辑需要努力争取让女性论文发表的情节。"
+            }
+          }
         },
         {
           "question_id": "q55",
@@ -1016,22 +1169,26 @@
             {
               "option_id": "q55_opt_a",
               "label": "A",
-              "text": "Strike a balance between male and female editors."
+              "text": "Strike a balance between male and female editors.",
+              "translation_zh": "在男女编辑之间达成平衡。"
             },
             {
               "option_id": "q55_opt_b",
               "label": "B",
-              "text": "Increase women’s employment in senior positions."
+              "text": "Increase women’s employment in senior positions.",
+              "translation_zh": "增加高级职位中女性的录用。"
             },
             {
               "option_id": "q55_opt_c",
               "label": "C",
-              "text": "Enlarge the body of female academics."
+              "text": "Enlarge the body of female academics.",
+              "translation_zh": "扩大女性学者的队伍。"
             },
             {
               "option_id": "q55_opt_d",
               "label": "D",
-              "text": "Implement overall structural reforms."
+              "text": "Implement overall structural reforms.",
+              "translation_zh": "实施全面的结构性改革。"
             }
           ],
           "answer_option_id": "q55_opt_d",
@@ -1062,7 +1219,20 @@
             }
           ],
           "distractors": [],
-          "review_status": "reviewed"
+          "review_status": "reviewed",
+          "stem_translation_zh": "作者建议我们应该怎么做，而不是仅仅将编委会的不平等归咎于传统？",
+          "explanation": {
+            "clue_sentence": "Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers.",
+            "clue_sentence_zh": "我们不应仅仅将编辑委员会的不平等归咎于传统，而应积极打破这些现存的障碍。",
+            "clue_paragraph": 7,
+            "clue_sentence_id": "p2_s23",
+            "why_correct": "题干的“instead of simply blaming the inequality of editorial boards on tradition”对应第7段最后一句（P7-S16）。该句提出应当“actively breaking down these existing barriers”，结合前两句所指出的“structural reasons that women are disadvantaged in science”（薪资低、育儿负担重等导致论文和资助较少的结构性原因），可明确打破这些障碍即意味着进行全面的结构性改革，D项“Implement overall structural reforms”是对整段逻辑主线的精确概括。",
+            "why_wrong": {
+              "A": "以偏概全，平衡男女编辑是期望的结果，而非作者给出的具体行动建议（打破结构性障碍）。",
+              "B": "张冠李戴，第6段指出寄希望于女性晋升到高级职位是传统观念的托词，已被本项研究否定。",
+              "C": "与原文相反，第7段第1句明确指出“a lack of female academics is not the problem”（女性学者不足并不是问题所在）。"
+            }
+          }
         }
       ]
     }
