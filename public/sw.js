@@ -1,5 +1,9 @@
 // CET-6 Master Service Worker (Local-First 离线秒开引擎)
 const CACHE_NAME = 'cet6-master-cache-v1';
+const AUDIO_CACHE_NAME = 'cet6-audio-cache-v1';
+const MAX_AUDIO_CACHE_ENTRIES = 1000; // 最多缓存 1000 条音频
+const AUDIO_EVICT_BATCH = 100; // 超限时一次清理最旧的条目数
+const AUDIO_PROXY_PATH = '/api/audio-proxy';
 
 // 核心预缓存资源列表 (相对路径适配 /files/)
 const PRECACHE_ASSETS = [
@@ -27,7 +31,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((keys) => {
       return Promise.all(
         keys.map((key) => {
-          if (key !== CACHE_NAME) {
+          if (key !== CACHE_NAME && key !== AUDIO_CACHE_NAME) {
             return caches.delete(key);
           }
         })
@@ -36,13 +40,45 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// 音频缓存裁剪：Cache.keys() 按写入顺序返回，超限后删除最旧的一批 (FIFO)
+async function trimAudioCache(cache) {
+  const keys = await cache.keys();
+  if (keys.length <= MAX_AUDIO_CACHE_ENTRIES) return;
+  await Promise.all(keys.slice(0, AUDIO_EVICT_BATCH).map((key) => cache.delete(key)));
+}
+
+// 音频代理 Cache-First：命中即离线秒播，未命中走网络并异步落盘；断网无缓存时抛出网络错误，前端降级到系统 TTS
+async function audioCacheFirst(event, req) {
+  const cache = await caches.open(AUDIO_CACHE_NAME);
+  const cached = await cache.match(req);
+  if (cached) return cached;
+
+  const res = await fetch(req);
+  if (res && res.status === 200) {
+    event.waitUntil(
+      cache.put(req, res.clone())
+        .then(() => trimAudioCache(cache))
+        .catch(() => {})
+    );
+  }
+  return res;
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
 
-  // 1. API 接口、音频反代及动态状态直通网络，绝不缓存
+  // 0. 音频反代：Cache-First 持久化 (Range 请求无法安全复用整段缓存，直通网络)
+  if (url.origin === self.location.origin && url.pathname === AUDIO_PROXY_PATH) {
+    if (!req.headers.has('range')) {
+      event.respondWith(audioCacheFirst(event, req));
+    }
+    return;
+  }
+
+  // 1. 其余 API 接口及动态状态直通网络，绝不缓存
   if (url.pathname.startsWith('/api/') || url.pathname.includes('/ask/')) {
     return;
   }

@@ -160,6 +160,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_sw_audio_cache.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_sync_engine.cjs",
     "passed": true
   },

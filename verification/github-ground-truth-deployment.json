@@ -1,6 +1,6 @@
 {
-  "published_at": "2026-10-19T00:19:33.088504+00:00",
-  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261019-001933-web",
+  "published_at": "2026-10-19T00:38:30.278730+00:00",
+  "backup_directory": "/home/ubuntu/cet6-data/ground_truth/backups/20261019-003830-web",
   "files": [
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-app.html",
@@ -41,8 +41,8 @@
     },
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/sw.js",
-      "sha256": "cb95cf793ab453f1f23df61b7be0d2ac664659d9697f050205a065aac7e070dd",
-      "bytes": 2563
+      "sha256": "ba8b7f0020450fc04d55c547c374d4dbd6d68b0fea5258aaee19678abba3135c",
+      "bytes": 3979
     },
     {
       "path": "/home/ubuntu/.hermes-personal/briefing-site/public/files/cet6-manifest.json",
