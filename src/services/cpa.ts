@@ -1,4 +1,6 @@
-// 所有 AI 功能固定使用同一个上游模型，端点故障时也不切换模型。
+import { customChatEndpoint, customRequestHeaders, getProviderState, type AIProviderState } from './aiProvider'
+
+// 内置服务固定使用同一个上游模型，端点故障时也不切换模型；自定义 Provider 使用用户填写的模型。
 export const CPA_MODEL = 'gemini-3.8-flash-high'
 // 默认留空：由服务端 8080 反代在缺少 Authorization 时静默注入本地凭证（BYOK 时可填入自有 Key）。
 export const CPA_API_KEY = ''
@@ -17,7 +19,11 @@ export interface CPARequestOptions {
   silent?: boolean
 }
 
-export function createCPAPayload(options: CPARequestOptions) {
+const DEFAULT_ENDPOINT = '/api/cpa/v1/chat/completions'
+
+/** 自定义 Provider 使用通用 OpenAI payload：不携带 Gemini 专有的 thinking / reasoning_effort 字段。 */
+export function createCPAPayload(options: CPARequestOptions, provider: AIProviderState = getProviderState()) {
+  if (provider.type === 'custom') return createOpenAIPayload(options, provider.custom.model)
   const effort = options.reasoning_effort ?? 'none'
   const payload: Record<string, unknown> = {
     model: CPA_MODEL,
@@ -35,6 +41,18 @@ export function createCPAPayload(options: CPARequestOptions) {
   return payload
 }
 
+function createOpenAIPayload(options: CPARequestOptions, model: string) {
+  const payload: Record<string, unknown> = {
+    model,
+    messages: options.messages,
+    ...(options.response_format ? { response_format: options.response_format } : {})
+  }
+  if (typeof options.max_tokens === 'number' && Number.isFinite(options.max_tokens) && options.max_tokens > 0) {
+    payload.max_tokens = options.max_tokens
+  }
+  return payload
+}
+
 export class CPARequestError extends Error {
   constructor(message: string, public readonly isTimeout: boolean) {
     super(message)
@@ -43,8 +61,15 @@ export class CPARequestError extends Error {
 }
 
 export async function requestCPA(options: CPARequestOptions): Promise<string> {
-  const endpoints = ['/api/cpa/v1/chat/completions']
-  const body = JSON.stringify(createCPAPayload(options))
+  const provider = getProviderState()
+  if (provider.type === 'offline') {
+    throw new CPARequestError('当前已开启纯离线模式，未发送网络请求。可前往“我的 - AI 设置”切换。', false)
+  }
+  const custom = provider.type === 'custom'
+  const endpoints = [custom ? customChatEndpoint(provider.custom) : DEFAULT_ENDPOINT]
+  const headers = custom ? customRequestHeaders(provider.custom) : CPA_HEADERS
+  const model = custom ? provider.custom.model : CPA_MODEL
+  const body = JSON.stringify(createCPAPayload(options, provider))
   const timeoutMs = options.timeoutMs !== undefined && Number.isFinite(options.timeoutMs) && options.timeoutMs > 0
     ? options.timeoutMs : CPA_TIMEOUT_MS
   const errors: string[] = []
@@ -57,7 +82,7 @@ export async function requestCPA(options: CPARequestOptions): Promise<string> {
     try {
       const response = await fetch(endpoint, {
         method: 'POST',
-        headers: CPA_HEADERS,
+        headers,
         body,
         signal: controller.signal
       })
@@ -78,7 +103,7 @@ export async function requestCPA(options: CPARequestOptions): Promise<string> {
         ? `请求超过 ${timeoutMs / 1000} 秒`
         : error instanceof Error ? error.message : String(error)
       errors.push(`${endpoint}: ${detail}`)
-      if(!options.silent)console.error('[CPA] 请求失败', { endpoint, model: CPA_MODEL, detail })
+      if(!options.silent)console.error('[CPA] 请求失败', { endpoint, model, detail })
     } finally {
       // JSON 读取也属于请求，成功、失败与超时都必须清理定时器。
       clearTimeout(timeoutId)

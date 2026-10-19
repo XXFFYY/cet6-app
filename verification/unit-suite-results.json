@@ -8,6 +8,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_ai_provider.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_audio_seek_guard.cjs",
     "passed": true
   },
