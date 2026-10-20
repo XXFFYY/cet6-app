@@ -51,6 +51,7 @@
     "verify:study:p4:step3": "node verification/verify_study_p4_step3.cjs",
     "test:shanbay:strict": "node tests/unit/test_shanbay_strict_storage.cjs",
     "verify:study:p4:step4": "node verification/verify_study_p4_step4.cjs",
+    "test:ai:abstraction": "node tests/unit/test_cet6_phase2_aiprovider_abstraction.cjs",
     "test": "node scripts/test_unit.cjs"
   },
   "dependencies": {
