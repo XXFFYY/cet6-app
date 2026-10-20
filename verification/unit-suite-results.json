@@ -32,6 +32,14 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_cet6_phase2_aiprovider_abstraction.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_cet6_phase2_content_pack_and_offline.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_checkin_and_resume.cjs",
     "passed": true
   },
@@ -45,6 +53,10 @@
   },
   {
     "test": "tests/unit/test_confusing_words_prose.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_content_pack_loader.cjs",
     "passed": true
   },
   {
@@ -77,6 +89,10 @@
   },
   {
     "test": "tests/unit/test_listening_explanation.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_listening_instant_translation.cjs",
     "passed": true
   },
   {

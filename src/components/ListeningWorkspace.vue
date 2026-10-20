@@ -40,9 +40,11 @@ import {
 } from 'lucide-vue-next'
 import {
   getSyncTranslation,
+  setMemoryTranslation,
   translateSingleSentence,
   translateTextItems
 } from '../services/aiTranslate'
+import { canUseCapability } from '../services/aiRuntime'
 
 const store = usePaperStore()
 
@@ -185,6 +187,7 @@ function openListeningCoach(sentence: ListeningTranscriptSentence) {
 
 const showTranscriptTranslation = ref(false)
 const sentenceTranslations = ref<Record<string, string>>({})
+const transcriptTranslationPending = ref<Record<string, boolean>>({})
 const transcriptTranslationLoads = new Set<string>()
 
 const quizTranslations = ref<Record<string, string>>({})
@@ -194,7 +197,34 @@ function quizTranslationKey(number: number, part: string) {
   return `listening:${store.currentListeningPaper?.paper_id}:${store.currentListeningUnit?.unit_id}:q${number}:${part}`
 }
 
+function syncStaticQuizTranslations() {
+  if (!store.currentListeningUnit) return
+  const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
+    [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
+    ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
+  ]))
+  for (const q of unitQuestions.value) {
+    const stemKey = quizTranslationKey(q.number, 'stem')
+    const stemText = questionStems.value.get(q.number) || ''
+    const stemZh = staticZh.get(stemKey) || (stemText ? getSyncTranslation(stemKey, stemText) : null)
+    if (stemZh) {
+      quizTranslations.value[stemKey] = stemZh
+      if (stemText) setMemoryTranslation(stemKey, stemText, stemZh)
+    }
+    for (const [label, text] of Object.entries(q.options)) {
+      if (!text.trim()) continue
+      const optKey = quizTranslationKey(q.number, label)
+      const optZh = staticZh.get(optKey) || getSyncTranslation(optKey, text)
+      if (optZh) {
+        quizTranslations.value[optKey] = optZh
+        setMemoryTranslation(optKey, text, optZh)
+      }
+    }
+  }
+}
+
 async function loadQuizTranslations() {
+  syncStaticQuizTranslations()
   if (!store.showTranslation || !store.currentListeningUnit) return
   const items = unitQuestions.value.flatMap(q => [
     ...(questionStems.value.get(q.number) ? [{key:quizTranslationKey(q.number, 'stem'),text:questionStems.value.get(q.number)!}] : []),
@@ -212,6 +242,7 @@ async function loadQuizTranslations() {
   })
   const requestKey = JSON.stringify(missing)
   if (!missing.length || quizTranslationLoads.has(requestKey)) return
+  if (!canUseCapability('translate.sentences')) return
   quizTranslationLoads.add(requestKey)
   for (const item of missing) quizTranslationPending.value[item.key] = true
   try {
@@ -227,6 +258,7 @@ async function loadQuizTranslations() {
   }
 }
 watch([() => store.showTranslation, unitQuestions, questionStems], () => { void loadQuizTranslations() }, {immediate:true})
+watch([unitQuestions, questionStems], () => { syncStaticQuizTranslations() }, { immediate: true })
 
 interface TranscriptViewportAnchor {
   list: HTMLElement
@@ -287,6 +319,21 @@ function getSentenceKey(id: number) {
   return `${store.currentListeningUnit?.unit_id || 'listening'}_s${id}`
 }
 
+function syncStaticTranscriptTranslations() {
+  const sentences = transcript.value
+  if (!sentences.length) return
+  const cachedTranslations: Record<string, string> = {}
+  for (const s of sentences) {
+    const key = getSentenceKey(s.sentence_id)
+    const cached = s.translation_zh || getSyncTranslation(key, s.text)
+    if (cached) {
+      cachedTranslations[key] = cached
+      setMemoryTranslation(key, s.text, cached)
+    }
+  }
+  Object.assign(sentenceTranslations.value, cachedTranslations)
+}
+
 async function loadTranscriptTranslations() {
   const sentences = transcript.value
   const unitId = store.currentListeningUnit?.unit_id
@@ -299,43 +346,63 @@ async function loadTranscriptTranslations() {
     const cached = s.translation_zh || getSyncTranslation(key, s.text)
     if (cached) {
       cachedTranslations[key] = cached
+      setMemoryTranslation(key, s.text, cached)
     } else {
       missing.push({ key, text: s.text })
     }
   }
 
+  // Pre-fill synchronous translations right away so there is zero latency
+  Object.assign(sentenceTranslations.value, cachedTranslations)
+
+  if (!missing.length) return
+  if (!canUseCapability('translate.sentences')) return
+
   transcriptTranslationLoads.add(unitId)
+  for (const item of missing) transcriptTranslationPending.value[item.key] = true
   try {
-    await preserveTranscriptViewport(() => Object.assign(sentenceTranslations.value, cachedTranslations))
-    if (missing.length > 0) {
-      const BATCH_SIZE = 15
-      for (let i = 0; i < missing.length; i += BATCH_SIZE) {
-        const batch = missing.slice(i, i + BATCH_SIZE)
-        const batchResult = await translateTextItems(batch, '英语六级听力原文与录音稿')
-        await preserveTranscriptViewport(() => {
-          for (const [k, v] of Object.entries(batchResult)) {
-            if (v) sentenceTranslations.value[k] = v
-          }
-        })
-      }
+    const BATCH_SIZE = 15
+    for (let i = 0; i < missing.length; i += BATCH_SIZE) {
+      const batch = missing.slice(i, i + BATCH_SIZE)
+      const batchResult = await translateTextItems(batch, '英语六级听力原文与录音稿')
+      await preserveTranscriptViewport(() => {
+        for (const [k, v] of Object.entries(batchResult)) {
+          if (v) sentenceTranslations.value[k] = v
+        }
+      })
+      for (const item of batch) transcriptTranslationPending.value[item.key] = false
     }
   } catch (err) {
     console.warn('Transcript batch translation failed:', err)
   } finally {
+    for (const item of missing) transcriptTranslationPending.value[item.key] = false
     transcriptTranslationLoads.delete(unitId)
   }
 }
 
 async function toggleTranscriptTranslation() {
+  syncStaticTranscriptTranslations()
   await preserveTranscriptViewport(() => { showTranscriptTranslation.value = !showTranscriptTranslation.value })
   if (showTranscriptTranslation.value) {
-    loadTranscriptTranslations()
+    void loadTranscriptTranslations()
   }
 }
 
-watch(() => store.currentListeningUnit?.unit_id, () => {
+watch(transcript, () => {
+  syncStaticTranscriptTranslations()
   if (showTranscriptTranslation.value) {
-    loadTranscriptTranslations()
+    void loadTranscriptTranslations()
+  }
+}, { immediate: true })
+
+watch(() => store.currentListeningUnit?.unit_id, () => {
+  syncStaticQuizTranslations()
+  syncStaticTranscriptTranslations()
+  if (store.showTranslation) {
+    void loadQuizTranslations()
+  }
+  if (showTranscriptTranslation.value) {
+    void loadTranscriptTranslations()
   }
 })
 
@@ -1332,7 +1399,7 @@ function handleListeningTextSelection(sentenceText?: string) {
                 <span v-else class="asr-empty">
                   🎙️ Question {{ q.number }} · 录音提问在音频中播报，结合下方选项作答
                 </span>
-                <div v-if="showListeningStem && store.showTranslation && questionStems.get(q.number)" class="option-translation stem-translation">{{ quizTranslations[quizTranslationKey(q.number, 'stem')] || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+                <div v-if="showListeningStem && store.showTranslation && questionStems.get(q.number)" class="option-translation stem-translation">{{ q.stem_zh || quizTranslations[quizTranslationKey(q.number, 'stem')] || getSyncTranslation(quizTranslationKey(q.number, 'stem'), questionStems.get(q.number) || '') || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
               </div>
             </div>
           </Transition>
@@ -1359,7 +1426,7 @@ function handleListeningTextSelection(sentenceText?: string) {
               <div class="opt-label">{{ optKey }}</div>
               <div class="opt-text">
                 <InteractiveText :text="text as string" :enable-word-lookup="!store.isWrongChallengeAnswering" @sentence-click="selectOptionFromWorkspace(q.number, optKey as string)" />
-                <div v-if="store.showTranslation" class="option-translation">{{ quizTranslations[quizTranslationKey(q.number, String(optKey))] || (quizTranslationPending[quizTranslationKey(q.number, String(optKey))] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+                <div v-if="store.showTranslation" class="option-translation">{{ q.options_zh?.[optKey as 'A' | 'B' | 'C' | 'D'] || quizTranslations[quizTranslationKey(q.number, String(optKey))] || getSyncTranslation(quizTranslationKey(q.number, String(optKey)), text as string) || (quizTranslationPending[quizTranslationKey(q.number, String(optKey))] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
               </div>
               <div class="opt-mark" v-if="store.listeningShowAnswer[q.number]">
                 <CheckCircle2 v-if="optKey === q.official_answer" class="mark-icon correct" :size="16" />
@@ -1461,8 +1528,9 @@ function handleListeningTextSelection(sentenceText?: string) {
           <div class="transcript-content">
             <span class="transcript-text" lang="en"><InteractiveText :text="sentence.text" :context-sentence="sentence.text" :sentence-id="String(sentence.sentence_id)" @sentence-click="clickTranscriptRow(sentence, $event)" /><button type="button" class="acoustic-lens-inline-btn" :class="{ active: activeSentenceId === sentence.sentence_id }" title="原声透镜：剖析发音与意群" aria-label="打开原声透镜" @click.stop="openListeningCoach(sentence)"><Sparkles :size="13" aria-hidden="true" /></button></span>
             <div v-if="showTranscriptTranslation" class="transcript-translation selectable-text">
-              <span v-if="sentenceTranslations[getSentenceKey(sentence.sentence_id)]">{{ sentenceTranslations[getSentenceKey(sentence.sentence_id)] }}</span>
-              <span v-else class="transcript-translation-pending">获取译文中…</span>
+              <span v-if="sentence.translation_zh || sentenceTranslations[getSentenceKey(sentence.sentence_id)] || getSyncTranslation(getSentenceKey(sentence.sentence_id), sentence.text)">{{ sentence.translation_zh || sentenceTranslations[getSentenceKey(sentence.sentence_id)] || getSyncTranslation(getSentenceKey(sentence.sentence_id), sentence.text) }}</span>
+              <span v-else-if="transcriptTranslationPending[getSentenceKey(sentence.sentence_id)]" class="transcript-translation-pending">获取译文中…</span>
+              <span v-else class="transcript-translation-pending">译文暂未获取</span>
             </div>
             <div v-if="loopMode === 'sentence' && sentenceLoopId === sentence.sentence_id" class="transcript-sentence-tools">
               <span class="sentence-loop-badge"><Repeat1 :size="12" /> 循环中</span>

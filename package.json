@@ -52,6 +52,7 @@
     "test:shanbay:strict": "node tests/unit/test_shanbay_strict_storage.cjs",
     "verify:study:p4:step4": "node verification/verify_study_p4_step4.cjs",
     "test:ai:abstraction": "node tests/unit/test_cet6_phase2_aiprovider_abstraction.cjs",
+    "test:content-pack:offline": "node tests/unit/test_cet6_phase2_content_pack_and_offline.cjs",
     "test": "node scripts/test_unit.cjs"
   },
   "dependencies": {
