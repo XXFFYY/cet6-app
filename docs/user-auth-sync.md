@@ -46,9 +46,7 @@
 
 `POST /api/auth/profile` 使用现有 Bearer 会话，仅接受可选的 `nickname`、`avatar` 字段。接口限制昵称为 1–30 个字符，头像接受预设 key（`clay`、`sage`、`ocean`、`sand`、`iris`、`rose`、`slate`、`citrus`）、空字符串，或总长不超过 200,000 字符的 PNG/JPEG/WebP Base64 Data URL。后端校验 MIME、Base64 及图片签名，拒绝 SVG、脚本、格式错误及超长数据。个人资料接口请求体上限为 204,096 字节，为图片及 JSON 字段预留空间；其他认证接口保持 4 KB 上限。省略字段保留原值。更新 `users.nickname`、`avatar`、`updated_at`，返回公开用户信息。注册、登录及 `/api/auth/me` 均返回昵称与头像，旧账号对应空字符串。数据库初始化幂等增加两个字段，注册显式指定原有列名以兼容迁移。
 
-`tests/unit/test_profile_edit.cjs` 验证认证服务更新、广播、失败保留与切换账号时的旧响应保护。`backend/test_auth_sync.py` 覆盖旧表迁移、HTTP 持久化、输入验证与账号隔离。构建后运行 `node tests/e2e/test_profile_edit.cjs`，使用一次性 SQLite 和真实 HTTP 接口验证 Chromium/WebKit 编辑、取消、失败重试、刷新、重新登录、不同设备恢复、焦点与移动端布局，不发送邮件、不写入生产账号。
-
-`node tests/e2e/test_custom_avatar.cjs` 使用同样的隔离后端，验证三种图片格式、横竖图居中裁剪、压缩尺寸、无效/超大文件、预设切换、自定义头像保存与恢复，以及极简弹窗、退出和登录/注册入口。Chromium 与 WebKit 深色模式的结果及截图保存在 `verification/custom-avatar/`。
+`tests/unit/test_profile_edit.cjs` 验证认证服务更新、广播、失败保留与切换账号时的旧响应保护。
 
 ## 无感后台运行
 
