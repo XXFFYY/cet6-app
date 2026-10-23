@@ -32,6 +32,10 @@
     "passed": true
   },
   {
+    "test": "tests/unit/test_cet6_listening_offline_instant.cjs",
+    "passed": true
+  },
+  {
     "test": "tests/unit/test_cet6_phase2_aiprovider_abstraction.cjs",
     "passed": true
   },
@@ -121,6 +125,10 @@
   },
   {
     "test": "tests/unit/test_profile_modal.cjs",
+    "passed": true
+  },
+  {
+    "test": "tests/unit/test_reading_pack_sections_ab.cjs",
     "passed": true
   },
   {

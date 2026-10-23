@@ -39,6 +39,12 @@ import {
   X
 } from 'lucide-vue-next'
 import {
+  buildStaticTranscriptMap,
+  buildStaticQuizMap,
+  listMissingTranscriptItems,
+  listMissingQuizItems
+} from '../services/listeningStaticTranslations'
+import {
   getSyncTranslation,
   setMemoryTranslation,
   translateSingleSentence,
@@ -199,6 +205,10 @@ function quizTranslationKey(number: number, part: string) {
 
 function syncStaticQuizTranslations() {
   if (!store.currentListeningUnit) return
+  const paperId = store.currentListeningPaper?.paper_id
+  const unitId = store.currentListeningUnit?.unit_id
+  const staticMap = buildStaticQuizMap(paperId, unitId, unitQuestions.value)
+  Object.assign(quizTranslations.value, staticMap)
   const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
     [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
     ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
@@ -206,7 +216,7 @@ function syncStaticQuizTranslations() {
   for (const q of unitQuestions.value) {
     const stemKey = quizTranslationKey(q.number, 'stem')
     const stemText = questionStems.value.get(q.number) || ''
-    const stemZh = staticZh.get(stemKey) || (stemText ? getSyncTranslation(stemKey, stemText) : null)
+    const stemZh = staticMap[stemKey] || staticZh.get(stemKey) || (stemText ? getSyncTranslation(stemKey, stemText) : null)
     if (stemZh) {
       quizTranslations.value[stemKey] = stemZh
       if (stemText) setMemoryTranslation(stemKey, stemText, stemZh)
@@ -214,7 +224,7 @@ function syncStaticQuizTranslations() {
     for (const [label, text] of Object.entries(q.options)) {
       if (!text.trim()) continue
       const optKey = quizTranslationKey(q.number, label)
-      const optZh = staticZh.get(optKey) || getSyncTranslation(optKey, text)
+      const optZh = staticMap[optKey] || staticZh.get(optKey) || getSyncTranslation(optKey, text)
       if (optZh) {
         quizTranslations.value[optKey] = optZh
         setMemoryTranslation(optKey, text, optZh)
@@ -226,17 +236,20 @@ function syncStaticQuizTranslations() {
 async function loadQuizTranslations() {
   syncStaticQuizTranslations()
   if (!store.showTranslation || !store.currentListeningUnit) return
-  const items = unitQuestions.value.flatMap(q => [
-    ...(questionStems.value.get(q.number) ? [{key:quizTranslationKey(q.number, 'stem'),text:questionStems.value.get(q.number)!}] : []),
-    ...Object.entries(q.options).filter(([, text]) => text.trim()).map(([label, text]) => ({key:quizTranslationKey(q.number, label),text}))
-  ])
+  const paperId = store.currentListeningPaper?.paper_id
+  const unitId = store.currentListeningUnit?.unit_id
+  const stemStringMap = new Map<number, string>()
+  for (const [num, stem] of questionStems.value.entries()) {
+    if (stem) stemStringMap.set(num, stem)
+  }
+  const items = listMissingQuizItems(paperId, unitId, unitQuestions.value, stemStringMap)
   // Fill memory hits in the same render cycle as the translation toggle.
   const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
     [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
     ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
   ]))
   const missing = items.filter(item => {
-    const hit = staticZh.get(item.key) || getSyncTranslation(item.key, item.text)
+    const hit = staticZh.get(item.key) || getSyncTranslation(item.key, item.text) || quizTranslations.value[item.key]
     if (hit) quizTranslations.value[item.key] = hit
     return !quizTranslations.value[item.key]
   })
@@ -321,11 +334,14 @@ function getSentenceKey(id: number) {
 
 function syncStaticTranscriptTranslations() {
   const sentences = transcript.value
+  const unitId = store.currentListeningUnit?.unit_id
   if (!sentences.length) return
+  const staticMap = buildStaticTranscriptMap(unitId, sentences)
+  Object.assign(sentenceTranslations.value, staticMap)
   const cachedTranslations: Record<string, string> = {}
   for (const s of sentences) {
     const key = getSentenceKey(s.sentence_id)
-    const cached = s.translation_zh || getSyncTranslation(key, s.text)
+    const cached = staticMap[key] || s.translation_zh || getSyncTranslation(key, s.text)
     if (cached) {
       cachedTranslations[key] = cached
       setMemoryTranslation(key, s.text, cached)
@@ -335,10 +351,12 @@ function syncStaticTranscriptTranslations() {
 }
 
 async function loadTranscriptTranslations() {
+  syncStaticTranscriptTranslations()
   const sentences = transcript.value
   const unitId = store.currentListeningUnit?.unit_id
   if (!sentences.length || !unitId || transcriptTranslationLoads.has(unitId)) return
 
+  const items = listMissingTranscriptItems(unitId, sentences)
   const missing: { key: string; text: string }[] = []
   const cachedTranslations: Record<string, string> = {}
   for (const s of sentences) {
@@ -347,8 +365,15 @@ async function loadTranscriptTranslations() {
     if (cached) {
       cachedTranslations[key] = cached
       setMemoryTranslation(key, s.text, cached)
+    }
+  }
+  for (const item of items) {
+    const cached = cachedTranslations[item.key] || getSyncTranslation(item.key, item.text)
+    if (cached) {
+      cachedTranslations[item.key] = cached
+      setMemoryTranslation(item.key, item.text, cached)
     } else {
-      missing.push({ key, text: s.text })
+      missing.push(item)
     }
   }
 
@@ -1399,7 +1424,7 @@ function handleListeningTextSelection(sentenceText?: string) {
                 <span v-else class="asr-empty">
                   🎙️ Question {{ q.number }} · 录音提问在音频中播报，结合下方选项作答
                 </span>
-                <div v-if="showListeningStem && store.showTranslation && questionStems.get(q.number)" class="option-translation stem-translation">{{ q.stem_zh || quizTranslations[quizTranslationKey(q.number, 'stem')] || getSyncTranslation(quizTranslationKey(q.number, 'stem'), questionStems.get(q.number) || '') || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+                <div v-if="showListeningStem && store.showTranslation && questionStems.get(q.number)" class="option-translation stem-translation">{{ q.stem_zh || quizTranslations[quizTranslationKey(q.number, 'stem')] || getSyncTranslation(quizTranslationKey(q.number, 'stem'), questionStems.get(q.number) || '') || (quizTranslationPending[quizTranslationKey(q.number, 'stem')] ? '⏳ 翻译解析中...' : '') }}</div>
               </div>
             </div>
           </Transition>
@@ -1426,7 +1451,7 @@ function handleListeningTextSelection(sentenceText?: string) {
               <div class="opt-label">{{ optKey }}</div>
               <div class="opt-text">
                 <InteractiveText :text="text as string" :enable-word-lookup="!store.isWrongChallengeAnswering" @sentence-click="selectOptionFromWorkspace(q.number, optKey as string)" />
-                <div v-if="store.showTranslation" class="option-translation">{{ q.options_zh?.[optKey as 'A' | 'B' | 'C' | 'D'] || quizTranslations[quizTranslationKey(q.number, String(optKey))] || getSyncTranslation(quizTranslationKey(q.number, String(optKey)), text as string) || (quizTranslationPending[quizTranslationKey(q.number, String(optKey))] ? '⏳ 译文解析中...' : '译文暂未获取') }}</div>
+                <div v-if="store.showTranslation" class="option-translation">{{ q.options_zh?.[optKey as 'A' | 'B' | 'C' | 'D'] || quizTranslations[quizTranslationKey(q.number, String(optKey))] || getSyncTranslation(quizTranslationKey(q.number, String(optKey)), text as string) || (quizTranslationPending[quizTranslationKey(q.number, String(optKey))] ? '⏳ 翻译解析中...' : '') }}</div>
               </div>
               <div class="opt-mark" v-if="store.listeningShowAnswer[q.number]">
                 <CheckCircle2 v-if="optKey === q.official_answer" class="mark-icon correct" :size="16" />
@@ -1529,8 +1554,6 @@ function handleListeningTextSelection(sentenceText?: string) {
             <span class="transcript-text" lang="en"><InteractiveText :text="sentence.text" :context-sentence="sentence.text" :sentence-id="String(sentence.sentence_id)" @sentence-click="clickTranscriptRow(sentence, $event)" /><button type="button" class="acoustic-lens-inline-btn" :class="{ active: activeSentenceId === sentence.sentence_id }" title="原声透镜：剖析发音与意群" aria-label="打开原声透镜" @click.stop="openListeningCoach(sentence)"><Sparkles :size="13" aria-hidden="true" /></button></span>
             <div v-if="showTranscriptTranslation" class="transcript-translation selectable-text">
               <span v-if="sentence.translation_zh || sentenceTranslations[getSentenceKey(sentence.sentence_id)] || getSyncTranslation(getSentenceKey(sentence.sentence_id), sentence.text)">{{ sentence.translation_zh || sentenceTranslations[getSentenceKey(sentence.sentence_id)] || getSyncTranslation(getSentenceKey(sentence.sentence_id), sentence.text) }}</span>
-              <span v-else-if="transcriptTranslationPending[getSentenceKey(sentence.sentence_id)]" class="transcript-translation-pending">获取译文中…</span>
-              <span v-else class="transcript-translation-pending">译文暂未获取</span>
             </div>
             <div v-if="loopMode === 'sentence' && sentenceLoopId === sentence.sentence_id" class="transcript-sentence-tools">
               <span class="sentence-loop-badge"><Repeat1 :size="12" /> 循环中</span>
@@ -1779,7 +1802,6 @@ function handleListeningTextSelection(sentenceText?: string) {
 .transcript-text { min-width: 0; overflow-wrap: break-word; word-break: normal; white-space: normal; font-family: var(--font-serif); font-size: 14.5px; line-height: 1.6; transition: color 0.25s ease; }
 .transcript-sentence.active .transcript-text { color: var(--accent-olive); }
 .transcript-translation { font-size: 12.5px; line-height: 1.5; color: var(--accent-olive); font-family: var(--font-sans,system-ui); opacity: .92; padding-top: 2px; }
-.transcript-translation-pending { font-size: 12px; color: var(--ink-faint); font-style: italic; }
 .listening-action-dock { flex-shrink: 0; position: relative; z-index: 70; padding: 0 14px max(8px,env(safe-area-inset-bottom)); border-top: 1px solid var(--border-whisper); background: var(--surface-material); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 -4px 18px rgba(28,25,23,.04); }
 .dock-scrubber-row { height: 34px; display: flex; align-items: center; cursor: pointer; touch-action: none; user-select: none; position: relative; }
 .scrub-track { position: relative; height: 4px; width: 100%; border-radius: 4px; background: var(--control-track); }

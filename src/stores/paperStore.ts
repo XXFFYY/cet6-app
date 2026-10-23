@@ -918,10 +918,12 @@ export const usePaperStore = defineStore('paper', {
       this.attemptId = 'attempt_' + paper.paper_id
       this.userAnswers = {}
 
-      // 尝试匹配 Section A & B
-      if (abItem) {
-        this.currentSectionA = this.normalizeSectionA(abItem.sectionA || null)
-        this.currentSectionB = this.normalizeSectionB(abItem.sectionB || null)
+      // 尝试匹配 Section A & B（分块与直读双重保障）
+      const secA = abItem?.sectionA || (paper as any).sectionA || null
+      const secB = abItem?.sectionB || (paper as any).sectionB || null
+      if (secA || secB) {
+        this.currentSectionA = this.normalizeSectionA(secA)
+        this.currentSectionB = this.normalizeSectionB(secB)
       } else {
         this.currentSectionA = null
         this.currentSectionB = null
@@ -1285,7 +1287,9 @@ export const usePaperStore = defineStore('paper', {
           },
           sources: [],
           audio_assets: [],
-          units: units
+          units: units,
+          sectionA: data.sectionA,
+          sectionB: data.sectionB
         } as any)
 
       } catch (err) {

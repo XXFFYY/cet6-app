@@ -1,4 +1,4 @@
-import type { ListeningPaper, SectionABBundleItem } from '../../types/paper'
+import type { ListeningPaper, SectionABBundleItem, SectionABankedCloze, SectionBLongReading } from '../../types/paper'
 
 /**
  * Content Pack 协议 v1。
@@ -101,6 +101,8 @@ export interface PaperContentUnit {
       options: Record<string, string> | { label?: string; option_id?: string; text: string }[]
     }[]
   }[]
+  sectionA?: SectionABankedCloze
+  sectionB?: SectionBLongReading
 }
 
 export type SectionABContentUnit = SectionABBundleItem

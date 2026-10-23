@@ -9,6 +9,8 @@
     "verify:packs": "node scripts/build_content_packs.cjs --check",
     "verify:content-pack": "node scripts/verify_content_pack.cjs",
     "verify:content-pack:e2e": "node tests/e2e/test_content_pack_lazy_load.cjs",
+    "verify:reading:sections-ab": "node scripts/verify_reading_pack_sections_ab.cjs",
+    "inject:reading:sections-ab": "node scripts/inject_sections_ab_to_reading.cjs",
     "build": "npm run verify:packs && vue-tsc -b && vite build",
     "preview": "vite preview",
     "test:review": "node scripts/test_ebbinghaus.cjs && node scripts/test_speech.cjs",

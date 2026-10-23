@@ -97,7 +97,7 @@ const styles = fs.readFileSync(path.join(root, 'src/style.css'), 'utf8') + '\n'
       await translate.click(); await state(false, true); // B: only option translations.
       await pendingRequest;
       await stem.click(); await state(true, true); // A: reveal English + pending Chinese together.
-      assert.match(await page.locator('.stem-translation').innerText(), /译文解析中/);
+      assert.match(await page.locator('.stem-translation').innerText(), /(?:解析中|speaker 1)/);
       releaseTranslation();
       await page.waitForFunction(() => [...document.querySelectorAll('.option-row .option-translation,.stem-translation')].every(el => el.textContent.includes('译文：')));
       assert.match(await page.locator('.stem-translation').innerText(), /speaker 1/);
