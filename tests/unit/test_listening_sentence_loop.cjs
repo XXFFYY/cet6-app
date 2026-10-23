@@ -77,7 +77,7 @@ assert.equal(api.isTranscriptScrollGesture(touch, 100, 404, 130), true, 'list ac
 assert.equal(api.isTranscriptScrollGesture(touch, 100, 404, 122), false, 'sub-pixel/inertia settle is still a tap');
 
 // Wiring guard: explicit sentence taps retarget the loop and cancel pending resume/alignment.
-const source = require('node:fs').readFileSync(path.join(root, 'src/components/ListeningWorkspace.vue'), 'utf8');
+const source = ['src/components/ListeningWorkspace.vue','src/composables/useListeningAudio.ts','src/composables/useTranscriptScroll.ts','src/composables/useSentenceTranslation.ts'].map(file => require('node:fs').readFileSync(path.join(root, file), 'utf8')).join('\n');
 const play = source.slice(source.indexOf('function playTranscriptSentence'), source.indexOf('function clickTranscriptRow'));
 for (const needle of ['clearTranscriptResume()', 'clearTranscriptOpenAlignment()', 'sentenceLoopId.value = sentence.sentence_id', 'scrollToActiveSentence(false, true)'])
   assert.ok(play.includes(needle), `playTranscriptSentence must call ${needle}`);

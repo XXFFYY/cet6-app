@@ -2,18 +2,17 @@
 import { ref, computed, watch, onMounted, onUnmounted, onBeforeUnmount, nextTick } from 'vue'
 import type { ListeningQuestion, ListeningTranscriptSentence } from '../types/paper'
 import { getOrGenerateListeningExplanation, staticListeningExplanation, type AIListeningExplanation, type ListeningExplanationParams } from '../services/aiExplanation'
-import { claimMediaFocus, onMediaFocus } from '../services/mediaFocus'
-import { ensureAudioSession, setAudioSessionMode, setListeningMediaMetadata, setMediaSessionPlaybackState, setMediaSessionAction } from '../services/audioSession'
+import { getSyncTranslation } from '../services/aiTranslate'
 import { usePaperStore } from '../stores/paperStore'
 import InteractiveText from './InteractiveText.vue'
 import ListeningCoachSheet from './ListeningCoachSheet.vue'
 import { createListeningCoachPrewarmer } from '../services/aiListeningCoach'
 import { resolveListeningQuestionStem } from '../services/listeningStem'
-import { findListeningLoopSentence, listeningLoopRestartMs, nextListeningLoopMode, validListeningLoopRange, type LoopMode, type ListeningLoopRange } from '../services/listeningLoop'
 import { dismissCustomSelection, customSelectionState } from '../services/customSelection'
 import { useQuestionSwipe } from '../composables/useQuestionSwipe'
-import { createAudioSeekGuard } from '../services/audioSeekGuard'
-import { isTranscriptScrollGesture, type TranscriptTouchPoint } from '../services/transcriptGesture'
+import { useListeningAudio } from '../composables/useListeningAudio'
+import { useTranscriptScroll } from '../composables/useTranscriptScroll'
+import { useSentenceTranslation } from '../composables/useSentenceTranslation'
 import { 
   Play, 
   Pause, 
@@ -38,24 +37,9 @@ import {
   Languages,
   X
 } from 'lucide-vue-next'
-import {
-  buildStaticTranscriptMap,
-  buildStaticQuizMap,
-  listMissingTranscriptItems,
-  listMissingQuizItems
-} from '../services/listeningStaticTranslations'
-import {
-  getSyncTranslation,
-  setMemoryTranslation,
-  translateSingleSentence,
-  translateTextItems
-} from '../services/aiTranslate'
-import { canUseCapability } from '../services/aiRuntime'
 
 const store = usePaperStore()
 
-const audioElement = ref<HTMLAudioElement | null>(null)
-const audioSeekGuard = createAudioSeekGuard()
 const workbench = ref<HTMLElement | null>(null)
 const audioDock = ref<HTMLElement | null>(null)
 const dockHeight = ref(128)
@@ -65,17 +49,6 @@ const moreMenuOpen = ref(false)
 const fullTranscript = ref(false)
 const sheetPreviewHeight = ref<number | null>(null)
 const picker = ref<HTMLElement | null>(null)
-const isDragging = ref(false)
-const dragPercent = ref(0)
-let dragPointerId: number | null = null
-let dragTarget: HTMLElement | null = null
-let dragUnitRange: { startMs: number; durationMs: number } | null = null
-const audioMuted = ref(false)
-const audioError = ref(false)
-const fallbackAttempted = ref(false)
-const loopMode = ref<LoopMode>('none')
-const loopUnit = computed(() => loopMode.value === 'unit')
-const sentenceLoopId = ref<number | null>(null)
 const coachSentence = ref<ListeningTranscriptSentence | null>(null)
 const showTipsDrawer = ref(false)
 const showListeningStem = ref(false)
@@ -86,9 +59,6 @@ const questionSwipe = useQuestionSwipe({
   next: () => swipeQuestion(1),
   previous: () => swipeQuestion(-1)
 })
-const followTranscript = ref(!store.contextView)
-const transcriptList = ref<HTMLElement | null>(null)
-const contextAudioStopMs = ref<number | null>(null)
 const transcript = computed(() => store.currentListeningUnit?.transcript || [])
 const unitQuestions = computed(() => store.workspaceWrongChallenge ? store.currentListeningUnit?.questions.filter(q => q.number === store.workspaceWrongChallenge!.item.questionNumber) || [] : store.currentListeningUnit?.questions || [])
 const questionStems = computed(() => new Map(unitQuestions.value.map(q => [q.number, resolveListeningQuestionStem(q, transcript.value)])))
@@ -159,10 +129,26 @@ const shortUnitLabel = computed(() => {
   return `${/conversation/i.test(title) ? '对话' : /passage/i.test(title) ? '短文' : /recording|lecture/i.test(title) ? '讲座' : '单元'} ${number}`
 })
 const compactUnitTitle = computed(() => `${store.currentListeningPaper?.meta.exam_session || '听力'} · ${shortUnitLabel.value}`)
-const currentSentence = computed(() => transcript.value.find(sentence => sentence.sentence_id === sentenceLoopId.value) ?? null)
-const activeSentenceId = computed(() => (loopMode.value === 'sentence' ? currentSentence.value?.sentence_id : null) ?? transcript.value.find(sentence =>
-  store.audioCurrentTimeMs >= sentence.start_ms && store.audioCurrentTimeMs < sentence.end_ms
-)?.sentence_id ?? null)
+
+const audio = useListeningAudio({ transcript, shortUnitLabel, onPause: () => scroll.freezeTranscript(), onPlay: () => scroll.followOnPlay() })
+const scroll = useTranscriptScroll({ audio, transcript, showTranscript, clueIdFor: q => explanationState(q.number)?.explanation?.clue_sentence_id })
+const translation = useSentenceTranslation({ transcript, unitQuestions, questionStems, preserveTranscriptViewport: scroll.preserveTranscriptViewport })
+const {
+  audioElement, isDragging, audioMuted, audioError, loopMode, sentenceLoopId, activeSentenceId, loopLabel, loopTooltip,
+  cycleLoopMode, beginQuestionBrowsing, currentAudioSrc, onAudioPlay, onAudioPause, onAudioTimeUpdate, onAudioSeeked, onAudioLoadedMetadata,
+  onAudioError, onAudioEnded, togglePlay, skipSeconds, speedMenuOpen, speedOptions, toggleSpeedMenu, setSpeed, handlePointerDown,
+  handlePointerMove, handlePointerUp, handleLostPointerCapture, displayedPercent
+} = audio
+const {
+  followTranscript, transcriptList, locatedClueId, transcriptGestureMoved, alignTranscriptOnOpen, handleTranscriptSheetTransition,
+  locateListeningClue, clearLocatedClue, scheduleTranscriptResume, handleTranscriptScroll, beginTranscriptTouch, moveTranscriptTouch, endTranscriptTouch,
+  guardTranscriptClick, handleTranscriptNavigation, interruptTranscriptScroll, playTranscriptSentence, clickTranscriptRow, resumeTranscriptFollow, pauseTranscriptFollow
+} = scroll
+const {
+  showTranscriptTranslation, sentenceTranslations, quizTranslations, quizTranslationPending, quizTranslationKey,
+  getSentenceKey, toggleTranscriptTranslation
+} = translation
+watch(() => [store.currentListeningPaper?.paper_id, store.currentListeningUnit], () => { coachSentence.value = null })
 const coachPrewarmer = createListeningCoachPrewarmer()
 watch([() => store.audioPlaying, activeSentenceId, transcript, coachSentence,
   () => customSelectionState.active, () => store.globalLookupModal], () => {
@@ -171,19 +157,6 @@ watch([() => store.audioPlaying, activeSentenceId, transcript, coachSentence,
   coachPrewarmer.schedule(sentence ?? null)
 }, { immediate: true })
 onBeforeUnmount(coachPrewarmer.cancel)
-const loopLabel = computed(() => loopMode.value === 'sentence' ? '单句循环' : loopUnit.value ? '篇章循环' : '循环关闭')
-const loopTooltip = computed(() => `${loopLabel.value} · 点击切换为${loopMode.value === 'none' ? '篇章循环' : loopMode.value === 'unit' ? '单句循环' : '无循环'}`)
-
-function cycleLoopMode() {
-  const next = nextListeningLoopMode(loopMode.value)
-  // Untimed transcripts cannot define a safe sentence loop; keep ordinary controls usable.
-  const sentence = findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs)
-  loopMode.value = next === 'sentence' && !sentence ? 'none' : next
-  sentenceLoopId.value = loopMode.value === 'sentence' ? sentence!.sentence_id : null
-  contextAudioStopMs.value = store.contextView && loopMode.value === 'none'
-    ? findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs, store.focusedListeningSentenceId)?.end_ms ?? null : null
-  if (loopMode.value === 'sentence' && sentence && (store.audioCurrentTimeMs < sentence.start_ms || store.audioCurrentTimeMs >= sentence.end_ms)) setAudioPosition(sentence.start_ms, true)
-}
 
 function openListeningCoach(sentence: ListeningTranscriptSentence) {
   dismissCustomSelection()
@@ -191,510 +164,6 @@ function openListeningCoach(sentence: ListeningTranscriptSentence) {
   coachSentence.value = { ...sentence }
 }
 
-const showTranscriptTranslation = ref(false)
-const sentenceTranslations = ref<Record<string, string>>({})
-const transcriptTranslationPending = ref<Record<string, boolean>>({})
-const transcriptTranslationLoads = new Set<string>()
-
-const quizTranslations = ref<Record<string, string>>({})
-const quizTranslationPending = ref<Record<string, boolean>>({})
-const quizTranslationLoads = new Set<string>()
-function quizTranslationKey(number: number, part: string) {
-  return `listening:${store.currentListeningPaper?.paper_id}:${store.currentListeningUnit?.unit_id}:q${number}:${part}`
-}
-
-function syncStaticQuizTranslations() {
-  if (!store.currentListeningUnit) return
-  const paperId = store.currentListeningPaper?.paper_id
-  const unitId = store.currentListeningUnit?.unit_id
-  const staticMap = buildStaticQuizMap(paperId, unitId, unitQuestions.value)
-  Object.assign(quizTranslations.value, staticMap)
-  const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
-    [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
-    ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
-  ]))
-  for (const q of unitQuestions.value) {
-    const stemKey = quizTranslationKey(q.number, 'stem')
-    const stemText = questionStems.value.get(q.number) || ''
-    const stemZh = staticMap[stemKey] || staticZh.get(stemKey) || (stemText ? getSyncTranslation(stemKey, stemText) : null)
-    if (stemZh) {
-      quizTranslations.value[stemKey] = stemZh
-      if (stemText) setMemoryTranslation(stemKey, stemText, stemZh)
-    }
-    for (const [label, text] of Object.entries(q.options)) {
-      if (!text.trim()) continue
-      const optKey = quizTranslationKey(q.number, label)
-      const optZh = staticMap[optKey] || staticZh.get(optKey) || getSyncTranslation(optKey, text)
-      if (optZh) {
-        quizTranslations.value[optKey] = optZh
-        setMemoryTranslation(optKey, text, optZh)
-      }
-    }
-  }
-}
-
-async function loadQuizTranslations() {
-  syncStaticQuizTranslations()
-  if (!store.showTranslation || !store.currentListeningUnit) return
-  const paperId = store.currentListeningPaper?.paper_id
-  const unitId = store.currentListeningUnit?.unit_id
-  const stemStringMap = new Map<number, string>()
-  for (const [num, stem] of questionStems.value.entries()) {
-    if (stem) stemStringMap.set(num, stem)
-  }
-  const items = listMissingQuizItems(paperId, unitId, unitQuestions.value, stemStringMap)
-  // Fill memory hits in the same render cycle as the translation toggle.
-  const staticZh = new Map<string, string | undefined>(unitQuestions.value.flatMap(q => [
-    [quizTranslationKey(q.number, 'stem'), q.stem_zh] as const,
-    ...Object.entries(q.options_zh || {}).map(([label, zh]) => [quizTranslationKey(q.number, label), zh] as const)
-  ]))
-  const missing = items.filter(item => {
-    const hit = staticZh.get(item.key) || getSyncTranslation(item.key, item.text) || quizTranslations.value[item.key]
-    if (hit) quizTranslations.value[item.key] = hit
-    return !quizTranslations.value[item.key]
-  })
-  const requestKey = JSON.stringify(missing)
-  if (!missing.length || quizTranslationLoads.has(requestKey)) return
-  if (!canUseCapability('translate.sentences')) return
-  quizTranslationLoads.add(requestKey)
-  for (const item of missing) quizTranslationPending.value[item.key] = true
-  try {
-    for (let i = 0; i < missing.length; i += 20) {
-      const batch = missing.slice(i, i + 20)
-      const result = await translateTextItems(batch, '英语六级听力题干与 A/B/C/D 选项')
-      Object.assign(quizTranslations.value, result)
-      for (const item of batch) quizTranslationPending.value[item.key] = false
-    }
-  } finally {
-    for (const item of missing) quizTranslationPending.value[item.key] = false
-    quizTranslationLoads.delete(requestKey)
-  }
-}
-watch([() => store.showTranslation, unitQuestions, questionStems], () => { void loadQuizTranslations() }, {immediate:true})
-watch([unitQuestions, questionStems], () => { syncStaticQuizTranslations() }, { immediate: true })
-
-interface TranscriptViewportAnchor {
-  list: HTMLElement
-  unitId: string | undefined
-  sentenceId: string
-  offset: number
-}
-let translationViewportChanges = 0
-let transcriptResumeSuppressedUntil = 0
-
-function captureTranscriptAnchor(): TranscriptViewportAnchor | null {
-  const list = transcriptList.value
-  if (!list) return null
-  const bounds = list.getBoundingClientRect()
-  const visible = (el: HTMLElement) => {
-    const rect = el.getBoundingClientRect()
-    return rect.bottom > bounds.top && rect.top < bounds.bottom
-  }
-  const active = list.querySelector<HTMLElement>(`[data-sentence-id="${activeSentenceId.value}"]`)
-  let anchor = store.audioPlaying && active && visible(active) ? active : null
-  if (!anchor) {
-    const center = bounds.top + list.clientHeight / 2
-    let distance = Infinity
-    for (const row of list.querySelectorAll<HTMLElement>('.transcript-sentence')) {
-      if (!visible(row)) continue
-      const rect = row.getBoundingClientRect()
-      const candidateDistance = Math.abs((rect.top + rect.bottom) / 2 - center)
-      if (candidateDistance < distance) { anchor = row; distance = candidateDistance }
-    }
-  }
-  return anchor ? { list, unitId: store.currentListeningUnit?.unit_id, sentenceId: anchor.dataset.sentenceId!, offset: anchor.getBoundingClientRect().top - bounds.top } : null
-}
-
-async function preserveTranscriptViewport(change: () => void) {
-  clearTranscriptOpenAlignment()
-  const anchor = captureTranscriptAnchor()
-  clearTranscriptResume()
-  translationViewportChanges++
-  const list = transcriptList.value
-  if (list) list.scrollTo({ top: list.scrollTop, behavior: 'instant' })
-  try {
-    change()
-    await nextTick()
-    if (!anchor || anchor.list !== transcriptList.value || anchor.unitId !== store.currentListeningUnit?.unit_id) return
-    const row = anchor.list.querySelector<HTMLElement>(`[data-sentence-id="${anchor.sentenceId}"]`)
-    if (!row) return
-    const delta = row.getBoundingClientRect().top - anchor.list.getBoundingClientRect().top - anchor.offset
-    // Instant compensation avoids showing an intermediate frame with the sentence pushed away.
-    transcriptResumeSuppressedUntil = performance.now() + 350
-    anchor.list.scrollTo({ top: anchor.list.scrollTop + delta, behavior: 'instant' })
-  } finally {
-    translationViewportChanges--
-    scheduleTranscriptResume()
-  }
-}
-
-function getSentenceKey(id: number) {
-  return `${store.currentListeningUnit?.unit_id || 'listening'}_s${id}`
-}
-
-function syncStaticTranscriptTranslations() {
-  const sentences = transcript.value
-  const unitId = store.currentListeningUnit?.unit_id
-  if (!sentences.length) return
-  const staticMap = buildStaticTranscriptMap(unitId, sentences)
-  Object.assign(sentenceTranslations.value, staticMap)
-  const cachedTranslations: Record<string, string> = {}
-  for (const s of sentences) {
-    const key = getSentenceKey(s.sentence_id)
-    const cached = staticMap[key] || s.translation_zh || getSyncTranslation(key, s.text)
-    if (cached) {
-      cachedTranslations[key] = cached
-      setMemoryTranslation(key, s.text, cached)
-    }
-  }
-  Object.assign(sentenceTranslations.value, cachedTranslations)
-}
-
-async function loadTranscriptTranslations() {
-  syncStaticTranscriptTranslations()
-  const sentences = transcript.value
-  const unitId = store.currentListeningUnit?.unit_id
-  if (!sentences.length || !unitId || transcriptTranslationLoads.has(unitId)) return
-
-  const items = listMissingTranscriptItems(unitId, sentences)
-  const missing: { key: string; text: string }[] = []
-  const cachedTranslations: Record<string, string> = {}
-  for (const s of sentences) {
-    const key = getSentenceKey(s.sentence_id)
-    const cached = s.translation_zh || getSyncTranslation(key, s.text)
-    if (cached) {
-      cachedTranslations[key] = cached
-      setMemoryTranslation(key, s.text, cached)
-    }
-  }
-  for (const item of items) {
-    const cached = cachedTranslations[item.key] || getSyncTranslation(item.key, item.text)
-    if (cached) {
-      cachedTranslations[item.key] = cached
-      setMemoryTranslation(item.key, item.text, cached)
-    } else {
-      missing.push(item)
-    }
-  }
-
-  // Pre-fill synchronous translations right away so there is zero latency
-  Object.assign(sentenceTranslations.value, cachedTranslations)
-
-  if (!missing.length) return
-  if (!canUseCapability('translate.sentences')) return
-
-  transcriptTranslationLoads.add(unitId)
-  for (const item of missing) transcriptTranslationPending.value[item.key] = true
-  try {
-    const BATCH_SIZE = 15
-    for (let i = 0; i < missing.length; i += BATCH_SIZE) {
-      const batch = missing.slice(i, i + BATCH_SIZE)
-      const batchResult = await translateTextItems(batch, '英语六级听力原文与录音稿')
-      await preserveTranscriptViewport(() => {
-        for (const [k, v] of Object.entries(batchResult)) {
-          if (v) sentenceTranslations.value[k] = v
-        }
-      })
-      for (const item of batch) transcriptTranslationPending.value[item.key] = false
-    }
-  } catch (err) {
-    console.warn('Transcript batch translation failed:', err)
-  } finally {
-    for (const item of missing) transcriptTranslationPending.value[item.key] = false
-    transcriptTranslationLoads.delete(unitId)
-  }
-}
-
-async function toggleTranscriptTranslation() {
-  syncStaticTranscriptTranslations()
-  await preserveTranscriptViewport(() => { showTranscriptTranslation.value = !showTranscriptTranslation.value })
-  if (showTranscriptTranslation.value) {
-    void loadTranscriptTranslations()
-  }
-}
-
-watch(transcript, () => {
-  syncStaticTranscriptTranslations()
-  if (showTranscriptTranslation.value) {
-    void loadTranscriptTranslations()
-  }
-}, { immediate: true })
-
-watch(() => store.currentListeningUnit?.unit_id, () => {
-  syncStaticQuizTranslations()
-  syncStaticTranscriptTranslations()
-  if (store.showTranslation) {
-    void loadQuizTranslations()
-  }
-  if (showTranscriptTranslation.value) {
-    void loadTranscriptTranslations()
-  }
-})
-
-function scrollToActiveSentence(instant = false, allowFocused = false) {
-  if (translationViewportChanges) return
-  const list = transcriptList.value
-  const contextSentenceId = allowFocused && store.contextView && !followTranscript.value ? store.contextView.source.sentenceId : null
-  const sentenceId = contextSentenceId ?? activeSentenceId.value ?? (allowFocused ? store.focusedListeningSentenceId : null)
-  const sentence = list?.querySelector<HTMLElement>(`[data-sentence-id="${sentenceId}"]`)
-  if (!list || !sentence) return
-  const listBounds = list.getBoundingClientRect()
-  const sentenceBounds = sentence.getBoundingClientRect()
-  const targetTop = Math.min(list.scrollHeight - list.clientHeight,
-    Math.max(0, list.scrollTop + sentenceBounds.top - listBounds.top - Math.max(8, list.clientHeight * 0.36)))
-  if (Math.abs(targetTop - list.scrollTop) < 2) return
-  list.scrollTo({
-    top: targetTop,
-    behavior: instant ? 'instant' : window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
-  })
-}
-
-let transcriptOpenTimer: ReturnType<typeof setTimeout> | null = null
-let aligningTranscriptOpen = false
-let transcriptOpenGeneration = 0
-
-function clearTranscriptOpenAlignment() {
-  if (transcriptOpenTimer !== null) clearTimeout(transcriptOpenTimer)
-  transcriptOpenTimer = null
-  aligningTranscriptOpen = false
-  transcriptOpenGeneration++
-}
-
-async function alignTranscriptOnOpen() {
-  clearTranscriptOpenAlignment()
-  const generation = transcriptOpenGeneration
-  aligningTranscriptOpen = true
-  clearTranscriptResume()
-  if (!store.contextView) followTranscript.value = true
-  await nextTick()
-  if (!showTranscript.value || generation !== transcriptOpenGeneration) return
-  if (audioElement.value && audioElement.value.readyState >= 1) onAudioTimeUpdate()
-  updateTranscriptLayout()
-  scrollToActiveSentence(true, true)
-  // The sheet has a 220ms height transition; calibrate after its final layout settles.
-  transcriptOpenTimer = setTimeout(finishTranscriptOpenAlignment, 240)
-}
-
-function finishTranscriptOpenAlignment() {
-  if (showTranscript.value && aligningTranscriptOpen) {
-    updateTranscriptLayout()
-    scrollToActiveSentence(true, true)
-  }
-  clearTranscriptOpenAlignment()
-}
-
-function handleTranscriptSheetTransition(event: TransitionEvent) {
-  if (event.propertyName === 'height' && locatedClueId.value !== null) {
-    centerLocatedClue()
-    return
-  }
-  if (event.propertyName === 'height' && aligningTranscriptOpen) finishTranscriptOpenAlignment()
-}
-
-let transcriptResumeTimer: ReturnType<typeof setTimeout> | null = null
-let transcriptTouchActive = false
-let transcriptLayoutObserver: ResizeObserver | null = null
-const locatedClueId = ref<number | null>(null)
-let clueHighlightTimer: ReturnType<typeof setTimeout> | null = null
-let clueLocationGeneration = 0
-
-function clearLocatedClue() {
-  if (clueHighlightTimer !== null) clearTimeout(clueHighlightTimer)
-  clueHighlightTimer = null
-  locatedClueId.value = null
-  clueLocationGeneration++
-}
-
-function centerLocatedClue() {
-  if (locatedClueId.value === null || !showTranscript.value) return
-  transcriptList.value?.querySelector<HTMLElement>(`#transcript-sentence-${locatedClueId.value}`)?.scrollIntoView({
-    behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'
-  })
-}
-
-async function locateListeningClue(q: ListeningQuestion) {
-  const id = explanationState(q.number)?.explanation?.clue_sentence_id
-  if (id === undefined || !transcript.value.some(s => s.sentence_id === id)) return
-  clearLocatedClue()
-  clearTranscriptOpenAlignment()
-  clearTranscriptResume()
-  dismissCustomSelection()
-  followTranscript.value = false
-  locatedClueId.value = id
-  const generation = clueLocationGeneration
-  showTranscript.value = true
-  await nextTick()
-  if (generation !== clueLocationGeneration) return
-  centerLocatedClue()
-  clueHighlightTimer = setTimeout(() => {
-    clearLocatedClue()
-    scheduleTranscriptResume()
-  }, 2500)
-}
-
-function clearTranscriptResume() {
-  if (transcriptResumeTimer !== null) clearTimeout(transcriptResumeTimer)
-  transcriptResumeTimer = null
-}
-
-function scheduleTranscriptResume() {
-  clearTranscriptResume()
-  if (locatedClueId.value !== null || translationViewportChanges || followTranscript.value || transcriptTouchActive
-    || !showTranscript.value || !store.audioPlaying || store.contextView) return
-  transcriptResumeTimer = setTimeout(() => {
-    transcriptResumeTimer = null
-    if (locatedClueId.value !== null || translationViewportChanges || performance.now() < transcriptResumeSuppressedUntil
-      || followTranscript.value || transcriptTouchActive || !showTranscript.value || !store.audioPlaying
-      || store.contextView || customSelectionState.active || store.globalLookupModal) return
-    resumeTranscriptFollow()
-  }, 3000)
-}
-
-function handleTranscriptScroll() {
-  if (translationViewportChanges || performance.now() < transcriptResumeSuppressedUntil) return
-  scheduleTranscriptResume()
-}
-
-let transcriptTouchStart: TranscriptTouchPoint | null = null
-const transcriptGestureMoved = ref(false)
-function beginTranscriptTouch(event: TouchEvent) {
-  const touch = event.touches[0]
-  transcriptTouchStart = touch ? { x: touch.clientX, y: touch.clientY, scrollTop: transcriptList.value?.scrollTop ?? 0 } : null
-  transcriptGestureMoved.value = false
-  transcriptTouchActive = true
-  pauseTranscriptFollow()
-}
-
-function moveTranscriptTouch(event: TouchEvent) {
-  const touch = event.touches[0]
-  if (!touch || !transcriptTouchStart) return
-  if (isTranscriptScrollGesture(transcriptTouchStart, touch.clientX, touch.clientY, transcriptList.value?.scrollTop ?? 0)) {
-    transcriptGestureMoved.value = true
-    pauseTranscriptFollow()
-  }
-}
-
-function endTranscriptTouch(event: TouchEvent) {
-  if (event.type === 'touchcancel') transcriptGestureMoved.value = true
-  transcriptTouchActive = false
-  transcriptTouchStart = null
-  scheduleTranscriptResume()
-}
-
-function guardTranscriptClick(event: MouseEvent) {
-  if (transcriptGestureMoved.value && event.detail !== 0) {
-    transcriptGestureMoved.value = false
-    event.preventDefault()
-    event.stopImmediatePropagation()
-  }
-}
-
-function updateTranscriptLayout() {
-  const list = transcriptList.value
-  if (!list || locatedClueId.value !== null) return
-  // Fixed CSS padding keeps the first/last rows natural; middle sentences still follow at 36%.
-  if (aligningTranscriptOpen || (followTranscript.value && store.audioPlaying && !transcriptTouchActive)) scrollToActiveSentence(aligningTranscriptOpen, aligningTranscriptOpen)
-}
-
-watch(transcriptList, (list, previous) => {
-  clearTranscriptResume()
-  transcriptTouchActive = false
-  if (previous) transcriptLayoutObserver?.unobserve(previous)
-  if (!list) return
-  transcriptLayoutObserver ??= new ResizeObserver(updateTranscriptLayout)
-  transcriptLayoutObserver.observe(list)
-  updateTranscriptLayout()
-}, { flush: 'post' })
-
-function pauseTranscriptFollow() {
-  clearLocatedClue()
-  clearTranscriptOpenAlignment()
-  transcriptResumeSuppressedUntil = 0
-  clearTranscriptResume()
-  dismissCustomSelection()
-  followTranscript.value = false
-  const list = transcriptList.value
-  // Stop a pending smooth scroll so a user's wheel/touch gesture takes over.
-  if (list) list.scrollTo({ top: list.scrollTop, behavior: 'instant' })
-  scheduleTranscriptResume()
-}
-
-// A long press owns lookup without emitting the row's short-tap playback event.
-watch(()=>customSelectionState.active,active=>{
-  if(!active || !showTranscript.value || customSelectionState.contextSource?.mode!=='listening')return
-  clearTranscriptResume();clearTranscriptOpenAlignment();followTranscript.value=false
-  const list=transcriptList.value
-  if(list)list.scrollTo({top:list.scrollTop,behavior:'instant'})
-})
-
-function handleTranscriptNavigation(event: KeyboardEvent) {
-  if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(event.key)
-    || (event.code === 'Space' && event.target === transcriptList.value)) pauseTranscriptFollow()
-}
-
-function resumeTranscriptFollow() {
-  clearLocatedClue()
-  clearTranscriptResume()
-  followTranscript.value = true
-  scrollToActiveSentence()
-}
-
-function interruptTranscriptScroll(event?: PointerEvent) {
-  if (event) transcriptGestureMoved.value = false
-  clearTranscriptOpenAlignment()
-  const list = transcriptList.value
-  if (list) list.scrollTo({ top: list.scrollTop, behavior: 'instant' })
-}
-
-function playTranscriptSentence(sentence: ListeningTranscriptSentence) {
-  dismissCustomSelection()
-  interruptTranscriptScroll()
-  clearLocatedClue()
-  clearTranscriptResume()
-  clearTranscriptOpenAlignment()
-  resetDrag()
-  store.focusedListeningSentenceId = sentence.sentence_id
-  followTranscript.value = true
-  // Retarget the pinned loop before seeking so a stale end-of-sentence time can't bounce back.
-  if (loopMode.value === 'sentence' && validListeningLoopRange(sentence)) sentenceLoopId.value = sentence.sentence_id
-  contextAudioStopMs.value = store.contextView && loopMode.value === 'none' ? sentence.end_ms : null
-  // Reuse the player seek path, which also starts paused audio and catches play errors.
-  store.seekAudioToMs(sentence.start_ms)
-  store.audioPlaying = true
-  void nextTick(() => scrollToActiveSentence(false, true))
-}
-function clickTranscriptRow(sentence:ListeningTranscriptSentence,event:MouseEvent){
-  if(window.getSelection()?.toString()||(event.target as Element|null)?.closest('.transcript-translation'))return
-  playTranscriptSentence(sentence)
-}
-
-watch(showTranscript, visible => {
-  if (visible && locatedClueId.value === null) void alignTranscriptOnOpen()
-  else if (!visible) { clearLocatedClue(); clearTranscriptOpenAlignment(); clearTranscriptResume() }
-}, { immediate: true })
-
-watch(activeSentenceId, async sentenceId => {
-  if (customSelectionState.active && customSelectionState.contextSource?.mode === 'listening') dismissCustomSelection()
-  if (!showTranscript.value || sentenceId === null || !followTranscript.value || !store.audioPlaying || transcriptTouchActive) return
-  await nextTick()
-  if (store.audioPlaying && !transcriptTouchActive && followTranscript.value && showTranscript.value && activeSentenceId.value === sentenceId) scrollToActiveSentence(aligningTranscriptOpen)
-})
-
-watch(() => store.currentListeningUnit, async () => {
-  coachSentence.value = null
-  contextAudioStopMs.value = null
-  sentenceLoopId.value = loopMode.value === 'sentence' ? findListeningLoopSentence(transcript.value, store.audioCurrentTimeMs)?.sentence_id ?? null : null
-  if (loopMode.value === 'sentence' && sentenceLoopId.value === null) loopMode.value = 'none'
-  dismissCustomSelection()
-  clearLocatedClue()
-  clearTranscriptResume()
-  transcriptTouchActive = false
-  followTranscript.value = true
-  if (!transcript.value.length) showTranscript.value = false
-  await nextTick()
-  if (store.audioPlaying && transcriptList.value) transcriptList.value.scrollTop = 0
-  if (store.audioPlaying && showTranscript.value) scrollToActiveSentence(true)
-})
 
 // 当前单元内已答题数
 const unitAnsweredCount = computed(() => {
@@ -702,32 +171,9 @@ const unitAnsweredCount = computed(() => {
   return qs.filter(q => !!store.listeningAnswers[q.number]).length
 })
 
-// Question navigation changes focus; replay stays an explicit audio action.
-let userBrowsingQuestionNumber: number | null = null
-let browsingAudioQuestionNumber: number | null = null
-let lastAudioQuestionNumber: number | null = null
-let lastAudioUnitKey: string | null = null
-
-function audioQuestionAt(ms: number) {
-  return store.allListeningQuestions.find(q => q.audio_start_ms !== null && q.audio_end_ms !== null
-    && ms >= q.audio_start_ms && ms < q.audio_end_ms) || null
-}
-
-function clearQuestionBrowsing() {
-  userBrowsingQuestionNumber = null
-  browsingAudioQuestionNumber = null
-}
-
-watch(() => store.currentListeningPaper?.paper_id, () => {
-  clearQuestionBrowsing()
-  lastAudioQuestionNumber = null
-  lastAudioUnitKey = null
-})
-
 function scrollToQuestion(qNum: number) {
   dismissCustomSelection()
-  userBrowsingQuestionNumber = qNum
-  browsingAudioQuestionNumber = audioQuestionAt((audioElement.value?.currentTime ?? store.audioCurrentTimeMs / 1000) * 1000)?.number ?? lastAudioQuestionNumber
+  beginQuestionBrowsing(qNum)
   store.setListeningQuestionNumber(qNum)
   void nextTick(() => {
     const viewport = workbench.value?.querySelector<HTMLElement>('.listening-quiz-viewport')
@@ -852,10 +298,6 @@ onMounted(() => {
   window.addEventListener('keydown', handleWorkspaceKey, true)
 })
 onUnmounted(() => {
-  clearLocatedClue()
-  clearTranscriptResume()
-  clearTranscriptOpenAlignment()
-  transcriptLayoutObserver?.disconnect()
   layoutObserver?.disconnect()
   window.removeEventListener('keydown', handleWorkspaceKey, true)
 })
@@ -869,391 +311,12 @@ function formatTime(ms: number | null | undefined): string {
   return `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`
 }
 
-const currentAudioSrc = computed(() => {
-  if (!store.currentListeningPaper) return ''
-  // 优先使用本机带 HTTP 206 Range 支持的高速原版音频，发生错误自动回退 CDN
-  if (!fallbackAttempted.value) {
-    return `/audio/${store.currentListeningPaper.paper_id}.mp3`
-  }
-  return store.currentListeningPaper.audio_url || `/audio/${store.currentListeningPaper.paper_id}.mp3`
-})
-
-let audioRequestVersion=0,playbackDisposed=false
-function prepareListeningSession(){
-  claimMediaFocus('listening')
-  setAudioSessionMode('playback');ensureAudioSession()
-  setListeningMediaMetadata({title:store.currentListeningPaper?.meta.title||'真题听力训练',artist:shortUnitLabel.value,album:'CET-6 备考工作台'})
-  setMediaSessionAction('play',()=>{void playListeningAudio()})
-  setMediaSessionAction('pause',pauseListeningAudio)
-  setMediaSessionAction('stop',pauseListeningAudio)
-  setMediaSessionAction('seekbackward',details=>skipSeconds(-(details.seekOffset||5)))
-  setMediaSessionAction('seekforward',details=>skipSeconds(details.seekOffset||5))
-  setMediaSessionAction('seekto',details=>{
-    if(details.seekTime===undefined||!audioElement.value)return
-    const {startMs,endMs}=store.listeningUnitTiming
-    setAudioPosition(Math.max(startMs,Math.min(endMs,details.seekTime*1000)))
-  })
-}
-function pauseListeningAudio(){
-  audioRequestVersion++
-  audioElement.value?.pause();store.audioPlaying=false
-  setAudioSessionMode('ambient')
-}
-async function playListeningAudio(){
-  const audio=audioElement.value;if(!audio||playbackDisposed)return
-  const version=++audioRequestVersion
-  prepareListeningSession()
-  try{
-    await audio.play()
-    if(playbackDisposed||version!==audioRequestVersion||audio!==audioElement.value)return
-    store.audioPlaying=true;setMediaSessionPlaybackState('playing')
-  }catch(err){
-    if(playbackDisposed||version!==audioRequestVersion)return
-    pauseListeningAudio();console.warn('Playback blocked or failed:',err)
-  }
-}
-function onAudioPlay(){
-  if(playbackDisposed||!audioElement.value||audioElement.value.paused)return
-  prepareListeningSession();store.audioPlaying=true;setMediaSessionPlaybackState('playing')
-}
-function onAudioPause(){
-  // A queued pause event from a source replacement must not cancel a newer play request.
-  if (audioElement.value?.ended && loopMode.value !== 'none') return
-  if(!playbackDisposed&&audioElement.value?.paused)pauseListeningAudio()
-}
-// 音频播放控制
-function togglePlay() {
-  if (!audioElement.value) return
-  if (store.audioPlaying) pauseListeningAudio()
-  else void playListeningAudio()
-}
-
-function playbackLoopRange(): ListeningLoopRange | null {
-  if (loopMode.value === 'sentence') return currentSentence.value
-  const unit = userBrowsingQuestionNumber !== null
-    ? store.currentListeningPaper?.sections.flatMap(section => section.units).find(unit => unit.questions.some(q => q.number === browsingAudioQuestionNumber)) || store.currentListeningUnit
-    : store.currentListeningUnit
-  return unit?.audio_start_ms != null && unit.audio_end_ms != null ? { start_ms: unit.audio_start_ms, end_ms: unit.audio_end_ms } : null
-}
-
-function restartLoopAtBoundary(currentMs: number, ended = false): boolean {
-  if (playbackDisposed) return false
-  const target = listeningLoopRestartMs(loopMode.value, playbackLoopRange(), currentMs, ended || store.audioPlaying)
-  if (target === null || isDragging.value) return false
-  setAudioPosition(target, true)
-  if (ended) void playListeningAudio()
-  return true
-}
-
-// Native timeupdate can be 250ms apart. Frame checks keep short loops close to their
-// boundary while the existing seek guard still rejects old queued media events.
-let loopFrame: number | null = null
-// Between assigning currentTime and the media `seeked` event, currentTime may still report the
-// old position; the boundary monitor stays suspended so it cannot bounce a sentence switch back.
-let loopSeekPending = false
-let loopSeekTimer: ReturnType<typeof setTimeout> | null = null
-function settleLoopSeek() {
-  loopSeekPending = false
-  if (loopSeekTimer !== null) clearTimeout(loopSeekTimer)
-  loopSeekTimer = null
-}
-function suspendLoopMonitorUntilSeeked() {
-  settleLoopSeek()
-  loopSeekPending = true
-  // Some engines skip `seeked` when the target equals the current position; never stay suspended.
-  loopSeekTimer = setTimeout(settleLoopSeek, 1200)
-}
-function stopLoopMonitor() {
-  if (loopFrame !== null) cancelAnimationFrame(loopFrame)
-  loopFrame = null
-}
-function monitorLoopBoundary() {
-  loopFrame = null
-  if (playbackDisposed || !store.audioPlaying || loopMode.value === 'none') return
-  const audio = audioElement.value
-  if (audio && !audio.paused && !isDragging.value && !loopSeekPending && !audio.seeking) {
-    const currentMs = Math.floor(audio.currentTime * 1000)
-    if (audioSeekGuard.accepts(currentMs, store.audioPlaybackRate)) restartLoopAtBoundary(currentMs)
-  }
-  loopFrame = requestAnimationFrame(monitorLoopBoundary)
-}
-watch([loopMode, () => store.audioPlaying], () => {
-  stopLoopMonitor()
-  if (store.audioPlaying && loopMode.value !== 'none') loopFrame = requestAnimationFrame(monitorLoopBoundary)
-})
-
-function onAudioTimeUpdate() {
-  if (isDragging.value) return
-  if (!audioElement.value) return
-  const currentMs = Math.floor(audioElement.value.currentTime * 1000)
-  if (!audioSeekGuard.accepts(currentMs, store.audioPlaybackRate)) return
-  // Test the pinned sentence before publishing the new timestamp or applying context stops.
-  if (restartLoopAtBoundary(currentMs)) return
-  store.audioCurrentTimeMs = currentMs
-  if (contextAudioStopMs.value !== null && currentMs >= contextAudioStopMs.value) {
-    pauseListeningAudio()
-    contextAudioStopMs.value = null
-    return
-  }
-
-  // 自动根据当前播放时间判断高亮题目
-  if (store.currentListeningPaper && !store.workspaceWrongChallenge && (!store.contextView || store.audioPlaying)) {
-    if (store.audioPlaying) {
-      // Material narration belongs to the unit even before its first question is read.
-      for (const [sectionIndex, section] of store.currentListeningPaper.sections.entries()) {
-        const unitIndex = section.units.findIndex(unit => unit.audio_start_ms !== null && unit.audio_end_ms !== null
-          && currentMs >= unit.audio_start_ms && currentMs < unit.audio_end_ms)
-        if (unitIndex < 0) continue
-        const key = `${sectionIndex}:${unitIndex}`
-        if (key !== lastAudioUnitKey) {
-          const crossedUnit = lastAudioUnitKey !== null
-          lastAudioUnitKey = key
-          if ((crossedUnit || userBrowsingQuestionNumber === null)
-            && (sectionIndex !== store.currentListeningSectionIndex || unitIndex !== store.currentListeningUnitIndex)) {
-            clearQuestionBrowsing()
-            store.setListeningUnit(sectionIndex, unitIndex)
-          }
-        }
-        break
-      }
-    }
-    const q = audioQuestionAt(currentMs)
-    // A paused scrub to exactly 100% belongs to the selected unit, even at a shared boundary.
-    const pausedAtUnitEnd = !store.audioPlaying && Math.abs(currentMs - store.listeningUnitTiming.endMs) < 2
-    if (q && !pausedAtUnitEnd) {
-      // Gaps between questions never clear the override; entering another real interval does.
-      if (userBrowsingQuestionNumber !== null && q.number !== browsingAudioQuestionNumber) clearQuestionBrowsing()
-      if (userBrowsingQuestionNumber === null) store.setListeningQuestionNumber(q.number)
-      lastAudioQuestionNumber = q.number
-    }
-  }
-  const sentence = loopMode.value === 'sentence' ? currentSentence.value
-    : transcript.value.find(s => currentMs >= s.start_ms && currentMs < s.end_ms)
-  if (sentence && (!store.contextView || store.audioPlaying)) store.focusedListeningSentenceId = sentence.sentence_id
-}
-
-function setAudioPosition(targetMs: number, preserveSentenceLoop = false) {
-  dismissCustomSelection()
-  const target = Math.max(0, Math.min(targetMs, store.audioDurationMs || targetMs))
-  audioSeekGuard.begin(target)
-  store.audioCurrentTimeMs = Math.floor(target)
-  const sentence = preserveSentenceLoop && currentSentence.value?.start_ms === target
-    ? currentSentence.value : transcript.value.find(item => target >= item.start_ms && target < item.end_ms)
-  if (loopMode.value === 'sentence' && !preserveSentenceLoop) sentenceLoopId.value = findListeningLoopSentence(transcript.value, target)?.sentence_id ?? null
-  if (sentence) store.focusedListeningSentenceId = sentence.sentence_id
-  if (audioElement.value && audioElement.value.readyState >= 1) {
-    if (loopMode.value !== 'none') suspendLoopMonitorUntilSeeked()
-    audioElement.value.currentTime = target / 1000
-  }
-}
-
-function onAudioSeeked() {
-  settleLoopSeek()
-  if (!audioElement.value) return
-  audioSeekGuard.settled(Math.floor(audioElement.value.currentTime * 1000), store.audioPlaybackRate)
-  onAudioTimeUpdate()
-}
-
-function onAudioLoadedMetadata() {
-  if (!audioElement.value) return
-  if (audioElement.value.duration && !isNaN(audioElement.value.duration)) {
-    store.audioDurationMs = Math.floor(audioElement.value.duration * 1000)
-  }
-  audioElement.value.playbackRate = store.audioPlaybackRate
-  // A new media element starts at zero; apply the checkpoint only after metadata is ready.
-  const target = store.audioSeekTargetMs ?? store.audioCurrentTimeMs
-  setAudioPosition(target)
-  store.audioSeekTargetMs = null
-}
-
-function onAudioError() {
-  console.warn('Audio load error for:', currentAudioSrc.value)
-  const shouldResume=store.audioPlaying
-  if (!fallbackAttempted.value && store.currentListeningPaper?.audio_url) {
-    fallbackAttempted.value = true
-    audioError.value = false
-    if (audioElement.value) {
-      audioElement.value.src = store.currentListeningPaper.audio_url
-      audioElement.value.load()
-      if (shouldResume) void playListeningAudio()
-    }
-  } else {
-    audioError.value = true
-    pauseListeningAudio()
-  }
-}
-
-function onAudioEnded() {
-  if (audioElement.value && restartLoopAtBoundary(Math.floor(audioElement.value.currentTime * 1000), true)) return
-  pauseListeningAudio()
-}
-
-// 快进 / 快退 5 秒
-function skipSeconds(sec: number) {
-  if (!audioElement.value) return
-  clearQuestionBrowsing()
-  const { startMs, endMs } = store.listeningUnitTiming
-  const newTime = Math.max(startMs / 1000, Math.min(endMs / 1000, audioElement.value.currentTime + sec))
-  setAudioPosition(newTime * 1000)
-}
-
-// 切换倍速
-const speedMenuOpen = ref(false)
-const speedOptions = [0.75, 1.0, 1.25, 1.5]
-
-function toggleSpeedMenu() {
-  speedMenuOpen.value = !speedMenuOpen.value
-}
-
-function setSpeed(rate: number) {
-  store.audioPlaybackRate = rate
-  if (audioElement.value) {
-    audioElement.value.playbackRate = rate
-  }
-  speedMenuOpen.value = false
-}
-
-// 监听倍速变化，确保原生音频同步生效
-watch(() => store.audioPlaybackRate, (newRate) => {
-  if (audioElement.value) {
-    audioElement.value.playbackRate = newRate
-  }
-})
-
-// Keep the drag preview independent of the playing audio until release.
-function calculateRatio(e: PointerEvent, target: HTMLElement): number {
-  const rect = target.getBoundingClientRect()
-  return rect.width > 0 ? Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)) : 0
-}
-
-function resetDrag() {
-  const target = dragTarget
-  const pointerId = dragPointerId
-  isDragging.value = false
-  dragTarget = null
-  dragPointerId = null
-  dragUnitRange = null
-  try {
-    if (target && pointerId !== null && target.hasPointerCapture(pointerId)) target.releasePointerCapture(pointerId)
-  } catch { /* The browser may already have released a cancelled pointer. */ }
-}
-
-function handlePointerDown(e: PointerEvent) {
-  if (e.button !== 0 || isDragging.value) return
-  dismissCustomSelection()
-  dragTarget = e.currentTarget as HTMLElement
-  dragPointerId = e.pointerId
-  const { startMs, durationMs } = store.listeningUnitTiming
-  dragUnitRange = { startMs, durationMs }
-  isDragging.value = true
-  dragPercent.value = calculateRatio(e, dragTarget) * 100
-  try { dragTarget.setPointerCapture(e.pointerId) } catch {}
-  e.preventDefault()
-}
-
-function handlePointerMove(e: PointerEvent) {
-  if (!isDragging.value || e.pointerId !== dragPointerId || !dragTarget) return
-  dragPercent.value = calculateRatio(e, dragTarget) * 100
-}
-
-function handlePointerUp(e: PointerEvent) {
-  if (!isDragging.value || e.pointerId !== dragPointerId || !dragTarget) return
-  if (e.type === 'pointercancel') { resetDrag(); return }
-  dragPercent.value = calculateRatio(e, dragTarget) * 100
-  const range = dragUnitRange
-  try {
-    if (range) {
-      clearQuestionBrowsing()
-      const targetMs = range.startMs + dragPercent.value / 100 * range.durationMs
-      setAudioPosition(targetMs)
-    }
-  } finally {
-    resetDrag()
-  }
-}
-
-function handleLostPointerCapture(e: PointerEvent) {
-  if (e.pointerId === dragPointerId) resetDrag()
-}
-
-onBeforeUnmount(() => {
-  stopLoopMonitor()
-  settleLoopSeek()
-  dismissCustomSelection()
-  audioSeekGuard.clear()
-  resetDrag()
-  playbackDisposed=true;pauseListeningAudio()
-  // Release the media backend before the leaving DOM finishes its transition. WebKit can
-  // otherwise publish a late paused state when that still-loaded element is removed.
-  audioElement.value?.removeAttribute('src');audioElement.value?.load()
-  setAudioSessionMode('ambient')
-})
-
-// 监听换卷，重置 fallback 状态
-watch(() => store.currentListeningPaper?.paper_id, () => {
-  coachSentence.value = null
-  sentenceLoopId.value = null
-  loopMode.value = 'none'
-  dismissCustomSelection()
-  audioSeekGuard.clear()
-  settleLoopSeek()
-  pauseListeningAudio()
-  resetDrag()
-  fallbackAttempted.value = false
-  audioError.value = false
-})
-
-// 监听外界主动发起的 seek 请求 (例如点选特定题目跳转)
-watch(() => store.audioSeekTargetMs, (newMs) => {
-  if (newMs !== null) {
-    clearQuestionBrowsing()
-    setAudioPosition(newMs, loopMode.value === 'sentence' && currentSentence.value?.start_ms === newMs)
-    if (!audioElement.value || audioElement.value.readyState < 1) return
-    store.audioSeekTargetMs = null
-    if (!store.contextView) {
-      void playListeningAudio()
-    }
-  }
-}, { flush: 'sync' })
-
-// 监听播放状态
-const releaseMediaFocus = onMediaFocus(owner => { if (owner !== 'listening') pauseListeningAudio() })
-onUnmounted(releaseMediaFocus)
-watch(() => store.audioPlaying, (playing) => {
-  if(playbackDisposed)return
-  if(!playing){
-    clearTranscriptResume()
-    clearTranscriptOpenAlignment()
-    const list = transcriptList.value
-    if (list) list.scrollTo({ top: list.scrollTop, behavior: 'instant' })
-    pauseListeningAudio();return
-  }
-  scheduleTranscriptResume()
-  if (followTranscript.value && showTranscript.value) void nextTick(() => {
-    if (store.audioPlaying && followTranscript.value && !transcriptTouchActive) scrollToActiveSentence()
-  })
-  if (!audioElement.value) {setAudioSessionMode('ambient');return}
-  if (playing && audioElement.value.paused) {
-    void playListeningAudio()
-  } else {
-    prepareListeningSession();setMediaSessionPlaybackState('playing')
-  }
-}, { flush: 'sync' })
-watch(shortUnitLabel,()=>{if(store.audioPlaying)prepareListeningSession()})
-
 // 默认如果没选真题，加载 2023-12 卷一听力
 onMounted(() => {
   if (!store.currentListeningPaper) {
     store.loadListeningPaperById('cet6_2023-12_01')
   }
 })
-
-// 计算进度百分比
-const progressPercent = computed(() => {
-  const { currentTimeMs, durationMs } = store.listeningUnitTiming
-  return currentTimeMs / durationMs * 100
-})
-const displayedPercent = computed(() => isDragging.value ? dragPercent.value : progressPercent.value)
 
 // 播放时波形状态
 const isSectionA = computed(() => store.currentListeningSection?.section_id === 'section_a')
@@ -1294,14 +357,6 @@ function selectOptionFromWorkspace(qNumber: number, optKey: string) {
   store.selectListeningOption(qNumber, optKey)
 }
 
-function handleListeningTextSelection(sentenceText?: string) {
-  setTimeout(() => {
-    const selection = window.getSelection()?.toString().trim()
-    if (selection && selection.length > 1 && /^[a-zA-Z\s\-']+$/.test(selection)) {
-      store.openGlobalLookup(selection, sentenceText || selection)
-    }
-  }, 100)
-}
 </script>
 
 <template>

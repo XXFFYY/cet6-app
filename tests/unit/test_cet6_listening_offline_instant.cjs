@@ -34,7 +34,7 @@ function readPapers() {
 function allUnits(papers) {
   return papers.flatMap(p => p.sections.flatMap(s => s.units.map(u => ({ paperId: p.paper_id, unit: u }))));
 }
-function readVue() { return fs.readFileSync(VUE_PATH, 'utf8'); }
+function readVue() { return ['src/components/ListeningWorkspace.vue','src/composables/useListeningAudio.ts','src/composables/useTranscriptScroll.ts','src/composables/useSentenceTranslation.ts'].map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n'); }
 
 // ───────────── 回归：静态数据完整性（当前应为绿） ─────────────
 

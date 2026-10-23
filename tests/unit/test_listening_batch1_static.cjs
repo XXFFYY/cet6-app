@@ -25,7 +25,7 @@ assert.equal(staticListeningExplanation({ ...good, clue_sentence: 'Not in transc
 assert.equal(staticListeningExplanation({ ...good, why_wrong: { A: 'x', C: 'y' } }, params), null, 'missing distractor reason');
 
 // 2. 组件消费：译文存在时直读，不触发在线翻译；静态解析/选项译文优先于在线路径。
-const vue = read('src/components/ListeningWorkspace.vue');
+const vue = ['src/components/ListeningWorkspace.vue','src/composables/useListeningAudio.ts','src/composables/useTranscriptScroll.ts','src/composables/useSentenceTranslation.ts'].map(read).join('\n');
 assert.match(vue, /s\.translation_zh \|\| getSyncTranslation/, 'transcript translation_zh is read before any network translation');
 assert.match(vue, /staticListeningExplanation\(q\.explanation, params\)/);
 assert.match(vue, /staticZh\.get\(item\.key\) \|\| getSyncTranslation/, 'static stem/options translations win over cache and network');
