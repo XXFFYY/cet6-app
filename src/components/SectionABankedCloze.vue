@@ -9,6 +9,8 @@ import { createLongPress } from '../services/longPress'
 import { triggerCustomSelection, customSelectionState, dismissCustomSelection } from '../services/customSelection'
 import InteractiveText from './InteractiveText.vue'
 import SentenceFocusDock from './SentenceFocusDock.vue'
+import { useBankSheet } from '../composables/useBankSheet'
+import { useBlankGrading } from '../composables/useBlankGrading'
 
 const store = usePaperStore()
 
@@ -24,76 +26,8 @@ const optionMeanings = reactive<Record<string, string>>({})
 const optionTranslationError = ref('')
 let optionTranslationVersion = 0
 
-// 备选词池抽屉折叠与拖拽状态
-type BankSheetMode = 'peek' | 'half' | 'full'
-const bankSheetMode = ref<BankSheetMode>(store.wrongReview ? 'peek' : 'half')
-const customBankHeightVh = ref<number | null>(null)
-const isBankDragging = ref(false)
-let bankDragCleanup:()=>void=()=>{}
-let bankDidDrag=false
-let bankDragStartY = 0
-let bankDragStartHeightVh = 38
-
-function setBankSheetMode(mode: BankSheetMode) {
-  bankSheetMode.value = mode
-  customBankHeightVh.value = null
-}
-
-function toggleBankSheet() {
-  if(bankDidDrag){bankDidDrag=false;return}
-  if (bankSheetMode.value === 'peek') {
-    setBankSheetMode('half')
-  } else if (bankSheetMode.value === 'half') {
-    setBankSheetMode('peek')
-  } else {
-    setBankSheetMode('half')
-  }
-}
-
-function onBankDragStart(e: MouseEvent | TouchEvent) {
-  bankDragCleanup();bankDidDrag=false
-  isBankDragging.value = true
-  bankDragStartY = 'touches' in e ? e.touches[0].clientY : e.clientY
-  const curHeightPx = document.querySelector('.word-bank-card')?.clientHeight || (window.innerHeight * 0.38)
-  bankDragStartHeightVh = (curHeightPx / window.innerHeight) * 100
-
-  const onDragMove = (moveEvt: MouseEvent | TouchEvent) => {
-    if (!isBankDragging.value) return
-    const currentY = 'touches' in moveEvt ? moveEvt.touches[0].clientY : moveEvt.clientY
-    if(Math.abs(bankDragStartY-currentY)>8)bankDidDrag=true
-    if(moveEvt.cancelable)moveEvt.preventDefault()
-    const deltaY = bankDragStartY - currentY // 向上拖为正，向下拖为负
-    const deltaVh = (deltaY / window.innerHeight) * 100
-    const nextVh = Math.min(Math.max(bankDragStartHeightVh + deltaVh, 8), 75)
-    customBankHeightVh.value = Math.round(nextVh)
-  }
-
-  const onDragEnd = () => {
-    isBankDragging.value = false
-    window.removeEventListener('mousemove', onDragMove)
-    window.removeEventListener('mouseup', onDragEnd)
-    window.removeEventListener('touchmove', onDragMove)
-    window.removeEventListener('touchend', onDragEnd)
-    window.removeEventListener('touchcancel',onDragEnd)
-
-    if (customBankHeightVh.value !== null) {
-      if (customBankHeightVh.value < 16) {
-        setBankSheetMode('peek')
-      } else if (customBankHeightVh.value > 52) {
-        setBankSheetMode('full')
-      } else {
-        setBankSheetMode('half')
-      }
-    }
-  }
-
-  bankDragCleanup=onDragEnd
-  window.addEventListener('touchcancel',onDragEnd)
-  window.addEventListener('mousemove', onDragMove)
-  window.addEventListener('mouseup', onDragEnd)
-  window.addEventListener('touchmove', onDragMove, { passive: false })
-  window.addEventListener('touchend', onDragEnd)
-}
+const { bankSheetMode, isBankDragging, bankSheetStyle, setBankSheetMode, toggleBankSheet, onBankDragStart, cancelBankDrag } = useBankSheet(store.wrongReview ? 'peek' : 'half')
+const { getBlankWord, isBlankCorrect, getBlankCorrectAnswer, getBlankCorrectWord, completeContextSentence } = useBlankGrading(sectionA)
 
 const analysisExpanded=ref(true)
 function toggleAnalysis(){
@@ -101,18 +35,6 @@ function toggleAnalysis(){
   else {store.sectionAShowResult=true;analysisExpanded.value=true}
   void store.persistSectionAB()
 }
-const bankSheetStyle = computed(() => {
-  if (customBankHeightVh.value !== null) {
-    return { height: `${customBankHeightVh.value}vh` }
-  }
-  if (bankSheetMode.value === 'peek') {
-    return { height: '54px' }
-  }
-  if (bankSheetMode.value === 'full') {
-    return { height: '65vh' }
-  }
-  return { height: '36vh' }
-})
 
 watch(sectionA, () => {
   wordPress.cancel();analysisExpanded.value=true
@@ -409,38 +331,6 @@ async function loadAnalysis() {
   }
 }
 
-function getBlankWord(blankId: number): string {
-  const letter = store.sectionAAnswers[blankId]
-  if (!letter || !sectionA.value) return ''
-  const item = sectionA.value.word_bank.find(w => w.letter === letter)
-  return item ? `${letter}. ${item.word}` : letter
-}
-
-function isBlankCorrect(blankId: number): boolean {
-  if (!sectionA.value) return false
-  const blank = sectionA.value.blanks.find(b => b.id === blankId)
-  return blank ? store.sectionAAnswers[blankId] === blank.answer : false
-}
-
-function getBlankCorrectAnswer(blankId: number): string {
-  if (!sectionA.value) return ''
-  const blank = sectionA.value.blanks.find(b => b.id === blankId)
-  return blank ? blank.answer : ''
-}
-
-function getBlankCorrectWord(blankId: number): string {
-  if (!sectionA.value) return ''
-  const blank = sectionA.value.blanks.find(b => b.id === blankId)
-  if (!blank) return ''
-  if (blank.correct_word) return blank.correct_word
-  const item = sectionA.value.word_bank.find(w => w.letter === blank.answer)
-  return item ? item.word : ''
-}
-
-function completeContextSentence(sentence: string): string {
-  return sentence.replace(/\[(\d{2})\]/g, (placeholder, id: string) => getBlankCorrectWord(Number(id)) || placeholder)
-}
-
 const highlightedBlank=ref<number|null>(null)
 let highlightTimer:ReturnType<typeof setTimeout>|undefined
 async function locateBlank(blankId:number,analysis:boolean){
@@ -472,7 +362,7 @@ const wordPress=createLongPress((_event,target)=>{
   const r=target.getBoundingClientRect()
   triggerCustomSelection({instanceId:bankLookupId,text:item.word,...wordBankContext(item),rect:{top:r.top,bottom:r.bottom,left:r.left,right:r.right,width:r.width,height:r.height},canExpandLeft:false,canExpandRight:false,canShrinkLeft:false,canShrinkRight:false,onExpandLeft:()=>{},onExpandRight:()=>{},onShrinkLeft:()=>{},onShrinkRight:()=>{},onClear:()=>{}})
 })
-onBeforeUnmount(()=>{wordPress.cancel();bankDragCleanup();clearTimeout(highlightTimer);if(customSelectionState.activeInstanceId===bankLookupId)dismissCustomSelection()})
+onBeforeUnmount(()=>{wordPress.cancel();cancelBankDrag();clearTimeout(highlightTimer);if(customSelectionState.activeInstanceId===bankLookupId)dismissCustomSelection()})
 
 // 抽屉只接收完整句子，标识在当前试卷、段落与句序内稳定。
 interface SectionASentenceFocus {
