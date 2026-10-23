@@ -19,6 +19,7 @@
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -40,7 +41,8 @@ ENDPOINTS = [
     'http://127.0.0.1:8080/api/cpa/v1/chat/completions',
     'http://127.0.0.1:8317/v1/chat/completions',
 ]
-HEADERS = {'Authorization': 'Bearer <REDACTED>', 'Content-Type': 'application/json'}
+CPA_API_KEY = os.environ.get('CPA_API_KEY', '').strip() or sys.exit('CPA_API_KEY 未设置，请参考 .env.example')
+HEADERS = {'Authorization': f'Bearer {CPA_API_KEY}', 'Content-Type': 'application/json'}
 MODEL = 'gemini-3.8-flash-high'
 TIMEOUT = 180
 MAX_ATTEMPTS = 6

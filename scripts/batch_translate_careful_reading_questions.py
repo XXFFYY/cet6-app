@@ -22,6 +22,7 @@ import argparse
 import difflib
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -40,7 +41,8 @@ BUNDLE = ROOT / 'src' / 'assets' / 'all_papers_bundle.json'
 PUBLIC_2023_12 = ROOT / 'public' / 'data' / '2023-12-set1-careful-reading.json'
 CHECKPOINT = ROOT / 'scripts' / 'careful_reading_questions_checkpoint.json'
 ENDPOINT = 'http://127.0.0.1:8080/api/antigravity/v1/chat/completions'
-HEADERS = {'Authorization': 'Bearer <REDACTED>', 'Content-Type': 'application/json'}
+CPA_API_KEY = os.environ.get('CPA_API_KEY', '').strip() or sys.exit('CPA_API_KEY 未设置，请参考 .env.example')
+HEADERS = {'Authorization': f'Bearer {CPA_API_KEY}', 'Content-Type': 'application/json'}
 MODEL = 'gemini-3.8-flash-no'
 TIMEOUT = 180
 MAX_ATTEMPTS = 6

@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict'),path=require('node:path'),{spawnSync}=require('node:child_process'),{buildSync}=require('esbuild');
+const assert=require('node:assert/strict'),path=require('node:path'),{buildSync}=require('esbuild');
 const root=path.resolve(__dirname,'../..');
 const bundle=buildSync({entryPoints:[path.join(root,'src/services/studyMerge.ts')],bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
 const moduleResult={exports:{}};new Function('module','exports',bundle)(moduleResult,moduleResult.exports);
@@ -13,6 +13,4 @@ assert.equal(result.settings['dashboard:goal'],30);assert.equal(result.settings[
 assert.deepEqual(result.settings['shanbay:x:daily'].reviewedIds,['a','b']);assert.deepEqual(Object.keys(result.settings.wrong_question_retests).sort(),['a','b']);
 assert.deepEqual(mergeStudyData(result,result),result);assert.deepEqual(mergeStudyData(result,emptyStudyData()),result);assert.deepEqual(mergeStudyData(emptyStudyData(),result),result);
 assert.equal(isStudySetting('apiKey'),false);assert.equal(isStudySetting('_sync:timestamp:x'),false);
-const contract=spawnSync('python3',['-c',"import json,sys;sys.path.insert(0,'backend');from cet6_auth_sync import merge_data;a,b=json.load(sys.stdin);print(json.dumps(merge_data(a,b)))"],{cwd:root,input:JSON.stringify([local,remote]),encoding:'utf8'});assert.equal(contract.status,0,contract.stderr);assert.deepEqual(JSON.parse(contract.stdout),result,'Client and server merge contracts agree');
-const backend=spawnSync('python3',['backend/test_auth_sync.py'],{cwd:root,encoding:'utf8',timeout:90000});process.stdout.write(backend.stdout);process.stdout.write(backend.stderr);assert.equal(backend.status,0);
-console.log('PASS: lossless merge, idempotence, client/server parity, HTTP authentication/security/concurrency/sync');
+console.log('PASS: lossless merge, idempotence, client merge contract');

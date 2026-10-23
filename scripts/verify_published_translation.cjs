@@ -29,7 +29,7 @@ const base = process.env.CET6_BASE || 'http://127.0.0.1:8080';
       if(!request.url().endsWith('/v1/chat/completions') || request.method()!=='POST')return;
       const payload=request.postDataJSON();
       assert.equal(payload.model,'gemini-3.8-flash-high');
-      assert.equal(request.headers().authorization,'Bearer <REDACTED>');
+      assert.ok(!request.headers().authorization||/^Bearer \S+$/.test(request.headers().authorization));
       if(payload.messages[0].content.includes('英文单句')) {
         singleRequests.push({endpoint:request.url(),model:payload.model,text_en:payload.messages.at(-1).content});
       }

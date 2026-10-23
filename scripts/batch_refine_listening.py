@@ -33,14 +33,14 @@ TIMEOUT_SECONDS = 35
 
 def load_env_key() -> str:
     value = os.environ.get('CPA_API_KEY', '').strip()
-    env_path = Path('/home/ubuntu/.hermes-personal/.env')
+    env_path = Path('.env')
     if not value and env_path.exists():
         for line in env_path.read_text().splitlines():
             if line.startswith('CPA_API_KEY='):
                 value = line.split('=', 1)[1].strip().strip('\"\'')
                 break
     if not value:
-        raise RuntimeError('CPA_API_KEY is missing from environment and /home/ubuntu/.hermes-personal/.env')
+        raise RuntimeError('CPA_API_KEY is missing from environment and .env')
     return value
 
 def digest(path: Path) -> str:

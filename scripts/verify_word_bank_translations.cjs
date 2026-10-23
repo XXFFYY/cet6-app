@@ -26,7 +26,7 @@ const definitions={buffer:'n. 缓冲物；v. 缓冲',correlated:'adj. 相关的�
       assert.deepEqual(payload.thinking,{type:'disabled'});
       assert.equal(payload.thinking_budget,0);
       assert.equal(payload.reasoning_effort,'none');
-      assert.equal(route.request().headers().authorization,'Bearer <REDACTED>');
+      assert.ok(!route.request().headers().authorization||/^Bearer \S+$/.test(route.request().headers().authorization));
       const isBank=payload.messages[0].content.startsWith('你是大学英语六级词汇老师');
       let content='参考译文。';
       if(isBank) {

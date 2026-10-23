@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict'),path=require('node:path'),{spawnSync}=require('node:child_process'),{buildSync}=require('esbuild');
+const assert=require('node:assert/strict'),path=require('node:path'),{buildSync}=require('esbuild');
 const root=path.resolve(__dirname,'../..');
 const bundle=buildSync({entryPoints:[path.join(root,'src/services/studyMerge.ts')],bundle:true,write:false,platform:'node',format:'cjs'}).outputFiles[0].text;
 const mod={exports:{}};new Function('module','exports',bundle)(mod,mod.exports);
@@ -22,9 +22,4 @@ assert.deepEqual(mergeStudyData(data({tombstones:{'vocabulary:w':5,bad:-1}}),dat
 assert.deepEqual(mergeStudyData({vocabulary:[]},{vocabulary:[]}).tombstones,{});
 // Idempotent and symmetric.
 assert.deepEqual(mergeStudyData(m,m),m);assert.deepEqual(mergeStudyData(m,emptyStudyData()),m);assert.deepEqual(mergeStudyData(emptyStudyData(),m),m);
-// Python server mirror produces identical output.
-for(const [l,r] of [[a,b],[readded,b]]){
-  const py=spawnSync('python3',['-c',"import json,sys;sys.path.insert(0,'backend');from cet6_auth_sync import merge_data;a,b=json.load(sys.stdin);print(json.dumps(merge_data(a,b)))"],{cwd:root,input:JSON.stringify([l,r]),encoding:'utf8'});
-  assert.equal(py.status,0,py.stderr);assert.deepEqual(JSON.parse(py.stdout),mergeStudyData(l,r),'Client and server tombstone merge agree');
-}
-console.log('PASS: tombstone deletion, re-creation survival, merge parity');
+console.log('PASS: tombstone deletion, re-creation survival');

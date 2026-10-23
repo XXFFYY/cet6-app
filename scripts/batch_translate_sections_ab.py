@@ -25,6 +25,7 @@ scripts/cache/sections_ab_translations_cache.json；每个任务完成即落盘�
 import argparse
 import hashlib
 import json
+import os
 import math
 import random
 import re
@@ -47,7 +48,7 @@ ENDPOINTS = [
     'http://127.0.0.1:8080/api/cpa/v1/chat/completions',
     'http://127.0.0.1:8317/v1/chat/completions',
 ]
-AUTH = 'Bearer <REDACTED>'
+AUTH = 'Bearer ' + (os.environ.get('CPA_API_KEY', '').strip() or sys.exit('CPA_API_KEY 未设置，请参考 .env.example'))
 MODEL = 'gemini-3.8-flash-high'
 TIMEOUT = 240
 MAX_ATTEMPTS = 6

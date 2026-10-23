@@ -70,7 +70,7 @@ const root = path.resolve(__dirname, '..');
       const request = route.request();
       const payload = request.postDataJSON();
       assert.equal(payload.model,'gemini-3.8-flash-high');
-      assert.equal(request.headers().authorization,'Bearer <REDACTED>');
+      assert.ok(!request.headers().authorization||/^Bearer \S+$/.test(request.headers().authorization));
       assert.equal(payload.thinking.type,'disabled');
       assert.equal(payload.thinking_budget,0);
       assert.equal(payload.reasoning_effort,'none');

@@ -24,6 +24,7 @@ Checkpoint：scripts/cache/listening_batch1_checkpoint.json，键为 paper_id#un
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -38,7 +39,8 @@ ROOT = Path(__file__).resolve().parent.parent
 BUNDLE = ROOT / 'src' / 'assets' / 'all_listening_bundle.json'
 CHECKPOINT = ROOT / 'scripts' / 'cache' / 'listening_batch1_checkpoint.json'
 ENDPOINT = 'http://127.0.0.1:8080/api/antigravity/v1/chat/completions'
-HEADERS = {'Authorization': 'Bearer <REDACTED>', 'Content-Type': 'application/json'}
+CPA_API_KEY = os.environ.get('CPA_API_KEY', '').strip() or sys.exit('CPA_API_KEY 未设置，请参考 .env.example')
+HEADERS = {'Authorization': f'Bearer {CPA_API_KEY}', 'Content-Type': 'application/json'}
 MODEL = 'gemini-3.8-flash-no'
 SECTIONS = ('section_a', 'section_b')
 TIMEOUT = 240

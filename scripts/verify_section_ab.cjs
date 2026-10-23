@@ -34,7 +34,7 @@ const translations = new Map([
     await page.route('**/v1/chat/completions',async route=>{
       const payload = route.request().postDataJSON();
       assert.equal(payload.model,'gemini-3.8-flash-high');
-      assert.equal(route.request().headers().authorization,'Bearer <REDACTED>');
+      assert.ok(!route.request().headers().authorization||/^Bearer \S+$/.test(route.request().headers().authorization));
       const text = payload.messages.at(-1).content;
       const single = payload.messages[0].content.includes('英文单句');
       requests.push({single,text,model:payload.model});
