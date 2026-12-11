@@ -4,7 +4,6 @@
 
 <h1 align="center">CET-6 真题伴读</h1>
 
-<p align="center">在浏览器里做六级真题、逐句听原声，把生词连同遇见它的那句话一起收藏。</p>
 
 <p align="center">
   <a href="#学习功能">学习功能</a> ·
